@@ -26,6 +26,15 @@ Azure Private Link is supported for the following services:
 Azure Private Link is not supported for [BYOC](/docs/platform/concepts/byoc)-hosted services.
 :::
 
+## Costs
+
+Aiven bills Azure Private Link per GB of data processed through it. To check the price
+in each cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+Azure also bills the private endpoints in your Azure subscription. See
+[Azure Private Link pricing](https://azure.microsoft.com/en-us/pricing/details/private-link/).
+
 ## Prerequisites
 
 - [Aiven CLI](/docs/tools/cli) is
