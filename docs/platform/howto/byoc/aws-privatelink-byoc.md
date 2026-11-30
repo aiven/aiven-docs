@@ -16,6 +16,12 @@ Enable and manage AWS PrivateLink for your Aiven services deployed in your own c
   connections](/docs/platform/howto/use-aws-privatelinks#allow-cross-region-connections)
   with a BYOC service, [set up the required permissions](#set-up-permissions) first.
 
+## Costs
+
+AWS PrivateLink for BYOC services comes at no additional Aiven cost. AWS bills the
+PrivateLink resources in your AWS account. See
+[AWS PrivateLink pricing](https://aws.amazon.com/privatelink/pricing/).
+
 ## Prerequisites
 
 - [Aiven CLI](/docs/tools/cli)
