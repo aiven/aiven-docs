@@ -1,11 +1,11 @@
 ---
 title: Use Azure Private Link with Aiven services
-early: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Azure Private Link lets you bring your Aiven services into your virtual network (VNet) over a private endpoint. The endpoint creates a network interface into one of the VNet subnets, and receives a private IP address from its IP range. The private endpoint is routed to your Aiven service.
 
@@ -27,8 +27,6 @@ Azure Private Link is not supported for [BYOC](/docs/platform/concepts/byoc)-hos
 :::
 
 ## Prerequisites
-
-- This feature is in [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 
 - [Aiven CLI](/docs/tools/cli) is
   installed.
@@ -237,7 +235,7 @@ route used by default to connect to the service.
 
 ### Multiple Azure Private Link connections
 
-Use CLI to acquire connection information for more than one AWS
+Use the Aiven CLI to acquire connection information for more than one Azure
 PrivateLink connection.
 
 Each endpoint (connection) has PRIVATELINK_CONNECTION_ID, which you can
@@ -302,3 +300,10 @@ service:
 ```shell
 avn service privatelink azure delete AIVEN_SERVICE
 ```
+
+<RelatedPages/>
+
+- [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
+- [Use Google Private Service Connect with Aiven services](/docs/platform/howto/use-google-private-service-connect)
+- [Static IP addresses](/docs/platform/concepts/static-ips)
+- [avn service privatelink](/docs/tools/cli/service/privatelink)
