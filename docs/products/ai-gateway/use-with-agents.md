@@ -30,57 +30,55 @@ values: [
 
 ## Set up and launch with `aiven-ai-gateway`
 
-The `aiven-ai-gateway` launcher supports Claude Code, Codex, Pi, OpenCode, and OMP.
-Install the coding agent you want to use and the launcher.
-[Install with npm](#install-with-npm) or [install with Go](#install-with-go).
-On macOS, Homebrew installation is coming soon and is not yet available:
+The `aiven-ai-gateway` launcher configures and starts Claude Code, Codex, Pi, OpenCode,
+and OMP with Aiven AI gateway.
 
-```bash
-brew install aiven/tap/aiven-ai-gateway
-```
+1. Install a supported coding agent.
+1. Install `aiven-ai-gateway` with [npm](#install-with-npm) or [Go](#install-with-go).
+1. Run `setup` for your coding agent, for example:
 
-Run setup before launching a session:
+   ```bash
+   aiven-ai-gateway setup claude
+   ```
 
-```bash
-aiven-ai-gateway setup claude
-aiven-ai-gateway launch claude
-```
+   To choose from installed agents in a terminal, run `aiven-ai-gateway setup`.
+   On Windows, add `--plain` to `setup` and `launch` to use numbered prompts instead of
+   interactive lists.
 
-`setup` writes persistent configuration under your home directory.
-It checks model access and sends one minimal request for each API protocol the coding
-agent uses, limited to one output token. These requests can incur usage.
-Enter your API key at the hidden terminal prompt, or use a saved key.
-Keep API keys out of command arguments and agent conversations.
+1. Enter your API key at the hidden prompt, review the configuration preview, and
+   confirm the changes.
 
-Setup previews configuration changes and creates backups of changed existing files.
-It preserves other providers and settings.
-When asked whether to make Aiven the default, press Enter to keep your native default.
-`--yes` also keeps the native default and approves the displayed setup changes.
-Setup does not start a coding session.
+   :::note
+   `setup` creates backups of modified files and keeps other providers intact.
+   It checks model access with one minimal request per API protocol the agent uses,
+   which can incur usage.
+   Press Enter at the default-provider prompt, or pass `--yes`, to keep your existing
+   default.
+   Keep API keys out of command arguments and agent conversations.
+   :::
 
-`launch` starts a session using compatible Aiven configuration.
-It does not install persistent provider configuration or change native defaults.
-If configuration is missing or incompatible, run the setup command printed in the error.
-Compatible manual configuration also satisfies the setup requirement.
+1. Start a coding session, for example:
 
-| Coding agent | Persistent setup                  | Launch a session                   |
+   ```bash
+   aiven-ai-gateway launch claude
+   ```
+
+   To pass native arguments to the coding agent, add them after `--`, for example
+   `aiven-ai-gateway launch codex -- resume`.
+   If `launch` reports missing or incompatible configuration, run the `setup` command
+   it prints.
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
+
+Use the following commands for each supported coding agent:
+
+| Coding agent | Setup                             | Launch                             |
 | ------------ | --------------------------------- | ---------------------------------- |
 | Claude Code  | `aiven-ai-gateway setup claude`   | `aiven-ai-gateway launch claude`   |
 | Codex        | `aiven-ai-gateway setup codex`    | `aiven-ai-gateway launch codex`    |
 | Pi           | `aiven-ai-gateway setup pi`       | `aiven-ai-gateway launch pi`       |
 | OpenCode     | `aiven-ai-gateway setup opencode` | `aiven-ai-gateway launch opencode` |
 | OMP          | `aiven-ai-gateway setup omp`      | `aiven-ai-gateway launch omp`      |
-
-In a terminal, `aiven-ai-gateway setup` lets you select one or more coding agents.
-`aiven-ai-gateway launch` lets you select one installed agent.
-Bare `aiven-ai-gateway` prints help.
-Without an interactive terminal, specify the coding agent.
-Pass native arguments after `--`, for example `aiven-ai-gateway launch codex -- resume`.
-
-For Claude Code, launcher sessions retain canonical user and project settings.
-Custom fields in `~/.claude/aiven.settings.json` are available through the direct command
-`claude --settings ~/.claude/aiven.settings.json`.
-Launcher sessions do not load arbitrary custom fields from that dedicated file.
 
 ### Install with npm
 
@@ -96,8 +94,6 @@ The package installs a native binary for Linux, macOS, or Windows on x64 or ARM6
 for Linux on ARMv7.
 The binary is an optional dependency, so the launcher does not run after an install with
 `--omit=optional`.
-On Windows, add `--plain` to `setup` and `launch` to use numbered prompts instead of
-selection lists.
 
 ### Install with Go
 
@@ -115,12 +111,14 @@ command, such as `setup`.
 
 ### Manage credentials and models
 
-`aiven-ai-gateway login` saves a key after checking model access.
-It does not configure a coding agent.
-`aiven-ai-gateway models` lists models granted to the key.
-`aiven-ai-gateway logout` removes the local credential but retains coding-agent
-configuration.
-It does not revoke the server key or clear environment variables inherited by your shell.
+Use the following commands to manage your saved key and view available models:
+
+- `aiven-ai-gateway login`: Save a key after checking model access without configuring a
+  coding agent.
+- `aiven-ai-gateway models`: List models granted to the key.
+- `aiven-ai-gateway logout`: Remove the local credential while keeping coding-agent
+  configuration. This command does not revoke the server key or clear shell environment
+  variables.
 
 ## Store the API key
 
@@ -146,7 +144,8 @@ environment variable. Do not paste the API key into the conversation.
 
 To configure a coding agent manually, use the following sections.
 Each configuration keeps your other providers intact.
-If a configuration file exists, merge the new settings into it instead of replacing the file.
+If a configuration file exists, merge the new settings into it instead of replacing the
+file.
 
 ## Use Claude Code with AI gateway models
 
@@ -280,6 +279,11 @@ available in your project.
      Other models in the [model list](/docs/products/ai-gateway/model-catalog)
      use the provider default `"openai-completions"` on `https://ai.aiven.io/v1`.
 
+1. Optional: If the `~/.pi/agent/auth.json` file contains a saved `aiven` credential,
+   run `/logout` in Pi and choose `aiven`.
+   Pi sends a saved `aiven` credential before the `AIVEN_AI_GATEWAY_KEY` environment
+   variable.
+
 1. To start Pi with the gateway, run:
 
    ```bash
@@ -289,6 +293,11 @@ available in your project.
 1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
 
 ## Use OpenCode with AI gateway models
+
+This configuration uses `AIVEN_AI_GATEWAY_KEY` for direct OpenCode sessions only.
+To use `aiven-ai-gateway launch opencode`, run `aiven-ai-gateway setup opencode`.
+The launcher requires a shared key file reference such as
+`{file:~/.config/aiven/ai-gateway-key}` for the default gateway.
 
 1. Add an `aiven` entry under `provider` in the `~/.config/opencode/opencode.json` file:
 

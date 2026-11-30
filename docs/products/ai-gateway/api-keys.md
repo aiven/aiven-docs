@@ -6,6 +6,7 @@ early: true
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Create and manage API keys to access AI gateway models.
 
@@ -29,11 +30,6 @@ Create and manage API keys to access AI gateway models.
 1. Copy the key and save it somewhere safe.
    You cannot view the token after you close this window.
 
-To configure coding agents and SDKs to use the key, click **Connect with AI**
-on the **AI gateway** page. For manual setup, see
-[Use with coding agents](/docs/products/ai-gateway/use-with-agents) and
-[Use with SDKs](/docs/products/ai-gateway/use-sdks).
-
 ## Revoke a key
 
 1. In your project click **AI gateway**.
@@ -47,3 +43,8 @@ on the **AI gateway** page. For manual setup, see
 1. Click **API keys**.
 1. For the key to rename, click <ConsoleLabel name="actions"/> > <ConsoleLabel name="editkey"/>.
 1. Click **Save changes**.
+
+<RelatedPages/>
+
+- [Use AI gateway with coding agents](/docs/products/ai-gateway/use-with-agents)
+- [Use AI gateway with SDKs](/docs/products/ai-gateway/use-sdks)
