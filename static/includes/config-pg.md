@@ -137,6 +137,18 @@ the first log entry for a statement/substatement combination or with every entry
     </tr>
     <tr>
       <td>
+        <div className="param"><p className="name"><Link id="pg_cron"/><Link to="#pg_cron"><strong>pg_cron</strong></Link></p><p><code className="type">object</code></p></div>
+        <p className="title">pg_cron extension configuration values</p><div className="description"><p>System-wide settings for the pg_cron extension</p></div>
+        <table className="service-param-children">
+          <tbody>
+          
+          <tr><td><div className="param"><p className="name"><Link id="pg_cron_max_running_jobs"/><Link to="#pg_cron_max_running_jobs"><strong>pg_cron.max_running_jobs</strong></Link></p><p><code className="type">integer</code></p></div><div className="constraints"><ul><li>min: <code>1</code></li><li>max: <code>287</code></li><li><span class="badge badge--warning">Service restart</span></li></ul></div><p className="title">cron.max_running_jobs</p><div className="description"><p>Maximum number of pg_cron jobs that can run concurrently. Only applied to services with the granite service architecture; legacy services accept the value but do not apply it. When omitted, PostgreSQL applies the pg_cron default for the active scheduler mode. Must not exceed max_worker_processes minus one. Changing this parameter causes a service restart.</p></div></td></tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <div className="param"><p className="name"><Link id="pglookout"/><Link to="#pglookout"><strong>pglookout</strong></Link></p><p><code className="type">object</code></p></div><div className="constraints"><ul><li>default: <code>[object Object]</code></li></ul></div>
         <p className="title">PGLookout settings</p><div className="description"><p>System-wide settings for pglookout.</p></div>
         <table className="service-param-children">
