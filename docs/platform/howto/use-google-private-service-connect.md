@@ -28,6 +28,15 @@ For consistency, Google Private Service Connect is called *privatelink*
 in Aiven tools. This applies to all clouds, including Google Cloud.
 :::
 
+## Costs
+
+Aiven bills Private Service Connect per GB of data processed through it. To check the
+price in each cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+Google Cloud also bills the Private Service Connect endpoints in your Google Cloud
+project. See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
+
 ## Prerequisites
 
 - Your Aiven service needs to be hosted in
