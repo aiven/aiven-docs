@@ -236,7 +236,7 @@ route used by default to connect to the service.
 ### Multiple Azure Private Link connections
 
 Use the Aiven CLI to acquire connection information for more than one Azure
-PrivateLink connection.
+Private Link connection.
 
 Each endpoint (connection) has PRIVATELINK_CONNECTION_ID, which you can
 check using the
