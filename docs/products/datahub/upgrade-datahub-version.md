@@ -16,7 +16,7 @@ manually upgrade your service to a newer major version.
 You may need to change your DataHub configuration when upgrading to
 the following versions:
 
-- **Version 1.9**: If you enabled AI descriptions or classifications on version 1.8,
+- **Version 1.9**: If you enabled AI descriptions or classifications on a previous version,
   [change the extra pip libraries values](#update-ai-description-and-classification-configuration).
 
 ## Upgrade a DataHub service
@@ -36,8 +36,9 @@ the following versions:
 
 ## Update AI description and classification configuration
 
-If you use the [AI-generated descriptions or classifications](/docs/products/datahub/enable-ai-description-and-classification)
-in version 1.8, you need to update the configuration after upgrading to Version 1.9.
+If you used the [AI-generated descriptions or classifications](/docs/products/datahub/enable-ai-description-and-classification)
+in a previous version, you need to update the configuration
+after upgrading to Version 1.9.
 
 DataHub version 1.9 does not accept  `-r /opt/aiven/ingestion-libraries/...`
 as extra pip libraries values. To update the values:
