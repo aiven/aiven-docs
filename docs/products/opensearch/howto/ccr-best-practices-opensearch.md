@@ -41,10 +41,13 @@ services on the same version, and plan upgrades for both around the same time.
 
 Aiven checks the following resource requirements when you create or update a CCR pairing:
 
-- A single-node follower can't follow a multi-node leader.
-- The follower's total memory must be at least 80% of the leader's total memory.
+- A follower with one data node can't follow a leader with more than one data node.
+- The follower's data nodes need at least 80% of the memory of the leader's data nodes.
 
-If the follower doesn't meet these requirements, the integration request fails. For
+Only data nodes count, because they hold the replicated indices. If you use
+[dedicated node roles](/docs/products/opensearch/concepts/dedicated-node-roles),
+cluster manager and ML nodes aren't part of the check. If the follower doesn't meet these
+requirements, the integration request fails. For
 predictable performance under replication load, size the follower with the same plan as
 the leader or higher. There's no CPU or architecture check, so leader and follower can use
 different CPU architectures, for example when pairing services across cloud providers.
@@ -85,9 +88,9 @@ keep it predictable:
 - **Pick a follower region on the leader's continent** when it meets your needs.
   Replication within one continent costs less than replication between continents.
 
-The **Create follower** dialog in the Aiven Console shows the rate for the region you
-choose. For a follower in a [custom cloud](/docs/platform/concepts/byoc), Aiven charges a
-flat monthly fee instead. See
+Replication traffic is billed with the follower service. For a follower in a
+[custom cloud](/docs/platform/concepts/byoc), Aiven charges a flat monthly fee instead.
+See
 [Charges](/docs/products/opensearch/concepts/cross-cluster-replication-opensearch#charges).
 
 ## Monitor replication status

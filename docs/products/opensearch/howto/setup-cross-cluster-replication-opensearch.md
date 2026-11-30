@@ -31,8 +31,8 @@ Create a follower for your Aiven for OpenSearch® service, start replicating ind
 ## Prerequisites
 
 - The leader and the follower run the same OpenSearch version, for example 2.19.
-- The follower's total memory is at least 80% of the leader's, and a multi-node leader
-  has a multi-node follower. See
+- The follower's data nodes have at least 80% of the memory of the leader's data nodes,
+  and a leader with more than one data node has a follower with more than one. See
   [Size the follower](/docs/products/opensearch/howto/ccr-best-practices-opensearch#size-the-follower-to-at-least-match-the-leader).
 - Both services are powered on.
 - Neither service has
@@ -59,12 +59,11 @@ Use an existing Aiven for OpenSearch service as the follower, or create a new on
    1. Select **Existing service**.
    1. Select the **Project** and the **Service**. You can select only services that run
       the same OpenSearch version as the leader.
-   1. Check the replication traffic rate in the dialog, and click **Create follower**.
+   1. Click **Connect**.
 
    **To create a new service:**
 
-   1. Select **New service**. The dialog shows the replication traffic rates for a
-      follower on the same continent as the leader and on a different continent.
+   1. Select **New service**.
    1. Click **Create service**.
    1. On the service creation page, enter a name for the follower, and select its cloud,
       region, and service plan. To run the follower in a

@@ -42,12 +42,10 @@ Cross-cluster replication has two cost components:
 
 - **Follower service:** Charged on its own service plan, like any other Aiven for
   OpenSearch service. The price of the leader service plan stays the same.
-- **Replication traffic:** Charged for each GB replicated from the leader to the follower.
-  The rate depends on whether the leader and follower regions are on the same continent,
-  and replication within one continent costs less.
-
-The Aiven Console shows the replication traffic rate in the **Create follower** dialog,
-before you create the follower.
+- **Replication traffic:** Charged for each GB replicated from the leader to the follower,
+  and billed with the follower service. The rate depends on whether the leader and
+  follower regions are on the same continent, and replication within one continent costs
+  less.
 
 For a follower in a [custom cloud](/docs/platform/concepts/byoc), Aiven charges a flat
 monthly fee for each follower service instead of a replication traffic charge. You pay
@@ -57,8 +55,11 @@ your cloud provider directly for the data transfer.
 
 - **Service plans:** Business and Premium plans.
 - **OpenSearch version:** The leader and the follower run the same OpenSearch version.
-- **Follower size:** The follower's total memory is at least 80% of the leader's, and a
-  multi-node leader needs a multi-node follower. You can change the service plans later.
+- **Follower size:** The follower's data nodes have at least 80% of the memory of the
+  leader's data nodes, and a leader with more than one data node needs a follower with
+  more than one data node. With
+  [dedicated node roles](/docs/products/opensearch/concepts/dedicated-node-roles),
+  only data nodes count. You can change the service plans later.
 - **Service state:** Both services are powered on when you create the follower.
 
 ## Limitations {#ccr-limitatons}
