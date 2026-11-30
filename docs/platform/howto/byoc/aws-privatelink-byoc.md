@@ -1,7 +1,6 @@
 ---
 title: Use AWS PrivateLink with BYOC services
 sidebar_label: Use AWS PrivateLink
-limited: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
@@ -11,7 +10,6 @@ Enable and manage AWS PrivateLink for your Aiven services deployed in your own c
 
 ## Limitations
 
-- AWS PrivateLink for Aiven BYOC is a feature with [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
 - You can enable AWS PrivateLink for your Aiven BYOC service only if it uses the [AWS BYOC
   private deployment](/docs/platform/concepts/byoc#byoc-architecture) model.
 - To use [cross-region
@@ -50,3 +48,4 @@ See
 
 - [Create a custom cloud (BYOC environment in Aiven)](/docs/platform/howto/byoc/create-cloud/create-aws-custom-cloud#create-a-custom-cloud)
 - [Download an infrastructure template and a variables file](/docs/platform/howto/byoc/download-infrastructure-template)
+- [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
