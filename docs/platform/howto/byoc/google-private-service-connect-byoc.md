@@ -13,6 +13,12 @@ You can enable Private Service Connect for a BYOC service only if its Google Clo
 cloud uses the **Private** (`standard`)
 [deployment model](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud#generate-an-infrastructure-template).
 
+## Costs
+
+Google Private Service Connect for BYOC services comes at no additional Aiven cost.
+Google Cloud bills the Private Service Connect resources in your Google Cloud project.
+See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
+
 ## Prerequisites
 
 - A [Google Cloud custom cloud](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud)
