@@ -82,7 +82,6 @@ For additional plugin requests, contact [Aiven support](mailto:support@aiven.io)
 
 | Plugin name | Description | Grafana versions | Links |
 | --- | --- | --- | --- |
-| Grafana Image Renderer | Renders panels and dashboards to PNG images using a headless browser | 11, 12 | [Grafana](https://grafana.com/grafana/plugins/grafana-image-renderer/), [GitHub](https://github.com/grafana/grafana-image-renderer) |
 | Logs Drilldown | Explores Loki logs without writing queries | 12, 13 | [Grafana](https://grafana.com/grafana/plugins/grafana-lokiexplore-app/) |
 | Metrics Drilldown | Explores Prometheus-compatible metrics without writing queries | 12, 13 | [Grafana](https://grafana.com/grafana/plugins/grafana-metricsdrilldown-app/) |
 | Profiles Drilldown | Explores Pyroscope profiling data without writing queries | 12, 13 | [Grafana](https://grafana.com/grafana/plugins/grafana-pyroscope-app/) |
