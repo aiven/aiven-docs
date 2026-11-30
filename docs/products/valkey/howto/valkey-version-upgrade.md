@@ -23,12 +23,17 @@ See the supported versions in the
 
 ## Before you upgrade
 
-:::note
+:::note [Note]
 Upgrading your service doesn't change the enabled modules. If you upgrade from
 Valkey 8.1 to 9, Aiven doesn't enable Valkey Bloom and Valkey Search automatically.
 
 To enable them, see
 [Configure Aiven for Valkey™ modules](/docs/products/valkey/howto/configure-modules#version-upgrades).
+:::
+
+:::note [Note]
+Valkey 9.2 compresses the replication stream between nodes by default, which
+reduces network traffic.
 :::
 
 ### Available or upcoming upgrades
