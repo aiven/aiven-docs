@@ -20,9 +20,11 @@ The supported modules and the default list depend on your Valkey version:
 | Valkey version | Supported modules         | Default value                 |
 | -------------- | ------------------------- | ----------------------------- |
 | 8.1            | `json`                    | `["json"]`                    |
-| 9              | `json`, `bloom`, `search` | `["json", "bloom", "search"]` |
+| 9 and later    | `json`, `bloom`, `search` | `["json", "bloom", "search"]` |
 
-New services have all modules available for their Valkey version enabled by default.
+The default list applies to services created on that version.
+Upgrading a service doesn't change the enabled modules.
+If you upgrade from Valkey 8.1, add `bloom` and `search` to `valkey_modules_enabled`.
 
 ## Valkey Bloom
 
@@ -31,7 +33,7 @@ space-efficient data structure that tests set membership: it can tell you that a
 is _possibly in a set_ or _definitely not in a set_, using a fraction of the memory needed
 to store the elements themselves.
 
-Valkey Bloom is available on services running Valkey 9, where it's enabled by default.
+Valkey Bloom is available on services running Valkey 9 and later.
 If you disable the module, Bloom filter commands (`BF.*`) return an unknown command error.
 
 ### Capabilities
@@ -79,7 +81,7 @@ Valkey Search is a high-performance search engine module that supports vector se
 full-text search, numeric filtering, and tag filtering. It enables indexing data stored in
 Valkey Hash or Valkey JSON data types and querying it with low latency.
 
-Valkey Search is available on services running Valkey 9, where it's enabled by default.
+Valkey Search is available on services running Valkey 9 and later.
 If you disable the module, Search commands (`FT.*`) return an unknown command error.
 
 Valkey Search requires the Valkey JSON module to create indexes on JSON
