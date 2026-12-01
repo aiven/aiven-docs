@@ -12,10 +12,6 @@ and Premium `-inkless` plans in Bring Your Own Cloud (BYOC). In BYOC deployments
 manages the Kafka service in your cloud account, while you retain control over your
 infrastructure and data.
 
-:::note
-Diskless topics are **limited availability** on Aiven Cloud.
-:::
-
 ## About diskless topics
 
 Diskless topics store topic data in cloud object storage, such as Amazon S3, Google
