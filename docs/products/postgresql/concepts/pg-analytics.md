@@ -53,9 +53,10 @@ query engine alongside PostgreSQL in your service. When you run a query against 
 Iceberg table, PostgreSQL forwards the analytical parts of that query to DuckDB, which
 reads and writes the underlying Parquet files in your bucket.
 
-Aiven divides the service's resources between PostgreSQL and DuckDB, and gives each
-roughly half of the service's memory. CPU isn't reserved: when the service is busy, the
-two engines get an even share, and when one is idle the other can use the spare capacity.
+Aiven divides the service's resources between PostgreSQL and DuckDB. DuckDB can use up
+to roughly half of the service's memory and never more, so at least half always stays
+reserved for PostgreSQL. CPU isn't reserved: when the service is busy, the two engines get
+an even share, and when one is idle the other can use the spare capacity.
 
 ## Limitations
 

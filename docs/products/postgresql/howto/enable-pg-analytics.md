@@ -45,7 +45,7 @@ room for both engines: PostgreSQL and DuckDB, the analytical query engine that r
 alongside it, each get roughly half of the service's memory, and DuckDB also caches data
 on the service's disk.
 
-Set both `variant` and `service_architecture` on every service you create.
+Set `variant` to `pg_lake` on every service you create.
 
 <Tabs groupId="group2">
 <TabItem value="cli" label="CLI" default>
@@ -56,8 +56,7 @@ avn service create SERVICE_NAME --project PROJECT_NAME \
   --plan PLAN                                          \
   --cloud CLOUD_REGION                                 \
   -c pg_version=17                                     \
-  -c variant=pg_lake                                   \
-  -c service_architecture=granite
+  -c variant=pg_lake
 ```
 
 </TabItem>
@@ -78,8 +77,7 @@ curl --request POST                                          \
     "cloud": "CLOUD_REGION",
     "user_config": {
       "pg_version": "17",
-      "variant": "pg_lake",
-      "service_architecture": "granite"
+      "variant": "pg_lake"
     }
   }'
 ```
