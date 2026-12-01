@@ -6,15 +6,13 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Standard Kafka is an Aiven for Apache Kafka® service type that uses object storage for topic data.
 It is available on Aiven Cloud and runs on Kafka 4.x and later.
-Standard Kafka supports classic topics and, on eligible plans, diskless topics.
+Standard Kafka supports classic topics.
+On eligible plans, Standard Kafka also supports diskless topics.
 
 Standard Kafka is compatible with Apache Kafka APIs and clients.
-
-New customers can create Standard Kafka services. Classic Kafka remains available
-only for existing customers.
-
-In the Aiven CLI and advanced configuration, Standard Kafka is still identified with
-`inkless`.
+New customers can create Standard Kafka services.
+Classic Kafka is available only for existing customers.
+In the Aiven CLI and advanced configuration, Standard Kafka is identified as `inkless`.
 
 ## Key differences from classic Kafka
 

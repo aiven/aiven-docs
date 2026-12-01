@@ -18,7 +18,7 @@ Topics you create are classic topics unless you select the diskless topic type.
   `-inkless` plans. Aiven manages the Kafka service in your cloud account, and you
   control the infrastructure and data.
 
-:::note
+:::note[Note]
 Aiven turns off diskless topics after two days if you do not create one. For more
 information, see
 [Internal metadata service behavior](/docs/products/kafka/diskless/concepts/limitations#internal-metadata-service).
