@@ -38,7 +38,7 @@ To run Kafka in your own cloud account, see
 1. If **Select plan variant** appears, click **Standard** or **Classic**:
 
    - **Standard**: A compute size with usage-based storage and network pricing.
-     Supports classic topics and, on eligible plans, diskless topics.
+     Supports classic topics and diskless topics.
    - **Classic**: A predefined service plan and classic topics.
 
    You cannot change the service type after you create the service.
@@ -80,10 +80,6 @@ To run Kafka in your own cloud account, see
 1. In **Service summary**, review the estimated monthly cost.
 1. Click **Create service**.
 1. Wait until the service status is **Running**.
-
-Aiven makes diskless topics available by default when the service is eligible. For more
-information, see
-[Diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 
 ### Review the cost estimate
 
@@ -188,12 +184,12 @@ Replace the following:
 - `OFFERING_NAME`: Standard Kafka offering returned by `avn inkless offering list`
 - `SERVICE_NAME`: Name of the Kafka service
 
-Aiven makes diskless topics available by default on an eligible plan.
+Optional: Add `-c kafka_diskless.enabled=false` to create the service without
+diskless topics.
 
-Optional: Add `-c kafka_diskless.enabled=false` to create the service without diskless topics.
-
-To turn diskless topics on for an existing service, set `kafka_diskless.enabled` to `true`.
-A plan that does not allow diskless topics rejects the update. For more information, see
+To include diskless topics on an existing service, set `kafka_diskless.enabled`
+to `true`.
+If the plan does not support diskless topics, the update fails. For details, see
 [Plan restrictions](/docs/products/kafka/diskless/concepts/limitations#plan-restrictions).
 
 </TabItem>

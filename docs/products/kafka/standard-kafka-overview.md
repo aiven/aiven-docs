@@ -6,8 +6,7 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Standard Kafka is an Aiven for Apache Kafka® service type that uses object storage for topic data.
 It is available on Aiven Cloud and runs on Kafka 4.x and later.
-Standard Kafka supports classic topics.
-On eligible plans, Standard Kafka also supports diskless topics.
+Standard Kafka supports classic topics and diskless topics in the same service.
 
 Standard Kafka is compatible with Apache Kafka APIs and clients.
 New customers can create Standard Kafka services.
@@ -21,7 +20,6 @@ Standard Kafka changes how Kafka services store and manage data:
 - **Classic topics:** Tiered storage of classic topics is enforced with local retention
   set at 15 minutes or a 5 GB partition limit.
 - **Diskless topics:** Store all retained data in object storage.
-  Aiven makes diskless topics available by default on eligible plans.
   For more information, see
   [Diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 - **Managed configuration:** Some broker-level settings use managed defaults.
@@ -46,7 +44,7 @@ Use Standard Kafka to:
 - Scale storage without managing broker disk capacity.
 - Retain larger volumes of data for extended periods.
 - Scale and recover clusters faster than fixed-storage deployments.
-- Combine classic and diskless topics in the same service on eligible plans.
+- Combine classic and diskless topics in the same service.
 
 ## Existing Classic Kafka services
 

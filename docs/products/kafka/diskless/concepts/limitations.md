@@ -15,13 +15,13 @@ Diskless topics are compatible with Kafka APIs and clients, with some limitation
 
 ## Plan restrictions {#plan-restrictions}
 
-A plan that does not allow diskless topics has these limits:
+A plan that does not support diskless topics has these limits:
 
-- You cannot turn diskless topics on.
+- You cannot turn diskless topics on for the service.
 - Diskless topics that are already on stay on when you change to the plan.
   You can continue to create and use diskless topics.
-- If diskless topics are turned off, you cannot turn them on again. Change to a
-  plan that allows diskless topics, or contact
+- If diskless topics are turned off for the service, you cannot turn them on again.
+  Upgrade to a larger plan, or contact
   [Aiven support](/docs/platform/howto/support#create-a-support-ticket).
 
 ## Internal metadata service behavior {#internal-metadata-service}
@@ -30,11 +30,12 @@ Diskless topics rely on an internal metadata service. Aiven manages this service
 automatically as part of the Kafka service. The service stores the metadata that
 diskless topics require.
 
-If a service has no diskless topics for two days, Aiven automatically disables
-diskless topics and turns off the metadata service.
+If a service has no diskless topic for two days, Aiven turns off diskless topics
+for the service and turns off the metadata service.
+You can turn diskless topics on again at any time.
 
-When you re-enable diskless topics, there can be a short delay before you can create
-or use them while the metadata service starts.
+When you turn them on again, there can be a short delay before you can create or
+use them while the metadata service starts.
 
 ### Aiven Cloud deployments
 

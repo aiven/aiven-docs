@@ -25,7 +25,7 @@ and is not enabled by default. To request access, contact your account team or
 
 ## Prerequisites
 
-- Diskless topics are available on the Kafka service. For more information, see
+- The Kafka service includes diskless topics. For more information, see
   [Diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 - The service runs Apache Kafka® 4.1 or later.
 - You have access to one of the following:

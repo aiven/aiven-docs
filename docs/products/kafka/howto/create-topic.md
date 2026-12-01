@@ -15,8 +15,7 @@ Create topics in your Aiven for Apache Kafka® service to organize message strea
 A topic in Aiven for Apache Kafka is a named stream of messages.
 Producers write data to topics, and consumers read from them.
 
-Classic Kafka services offer classic topics. Standard Kafka services also offer diskless
-topics on eligible plans.
+Available topic types depend on the Kafka service type.
 
 ### Topic types
 
@@ -30,14 +29,13 @@ topics on eligible plans.
   - Support log compaction.
 
 - **Diskless topics**
-  - Available on eligible Standard Kafka plans.
+  - Available only in **Standard Kafka** services.
   - Store topic data directly in cloud object storage.
   - Require a service type and plan that support diskless topics.
   - Select the topic type when creating the topic.
   - You cannot change the topic type after creation.
 
-In Standard Kafka services where diskless topics are available, classic and diskless
-topics can coexist.
+In Standard Kafka services, classic and diskless topics can coexist.
 To choose between them, see
 [Compare diskless and classic topics](/docs/products/kafka/diskless/concepts/topics-vs-classic#compare-classic-and-diskless-topics).
 
@@ -182,6 +180,8 @@ For diskless topics, set `--replication 1`.
 
 Use the `--diskless-enable` flag to create a diskless topic. On Standard Kafka services,
 omitting this flag creates a classic topic with remote storage.
+If creating a diskless topic fails, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
 
 </TabItem>
 </Tabs>
@@ -207,10 +207,10 @@ resource.
 </TabItem>
 <TabItem value="diskless" label="Diskless topic">
 
-To define diskless topics with the
+Diskless topics are supported only in Standard Kafka services.
+
+Define a diskless topic with the
 [`aiven_kafka_topic`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic)
-resource, diskless topics must be available on the Kafka service. The service is an
-[`aiven_kafka`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka)
 resource.
 
 </TabItem>

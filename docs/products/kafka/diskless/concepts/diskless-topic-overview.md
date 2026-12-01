@@ -6,22 +6,19 @@ description: A diskless topic is an Apache Kafka® topic that stores its data in
 import RelatedPages from "@site/src/components/RelatedPages";
 
 A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
-Diskless topics are available in Standard Kafka services for Aiven for Apache Kafka®.
+You can create both classic and diskless topics in a Standard Kafka service.
 Topics you create are classic topics unless you select the diskless topic type.
 
-## Availability
-
-- **Aiven Cloud:** On eligible Standard Kafka plans, diskless topics are available by
-  default. To create a service without diskless topics, see
-  [Create a Professional tier service](/docs/products/kafka/get-started/create-kafka-service).
-- **Bring Your Own Cloud (BYOC):** Diskless topics are available on Business and Premium
-  `-inkless` plans. Aiven manages the Kafka service in your cloud account, and you
-  control the infrastructure and data.
+Standard Kafka services on Aiven Cloud include diskless topics.
+Business and Premium `-inkless` plans in Bring Your Own Cloud (BYOC) also include
+diskless topics.
+In BYOC, Aiven manages the Kafka service in your cloud account, and you control
+the infrastructure and data.
 
 :::note[Note]
-Aiven turns off diskless topics after two days if you do not create one. For more
-information, see
-[Internal metadata service behavior](/docs/products/kafka/diskless/concepts/limitations#internal-metadata-service).
+If a service has no diskless topic for two days, Aiven turns off diskless topics
+for the service. You can turn them on again at any time. For more information, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
 :::
 
 ## About diskless topics
@@ -71,8 +68,8 @@ Diskless topics store data in cloud object storage and do not rely on broker-man
 replication or partition leadership. In Classic Kafka services, classic topics store
 data on broker-local disks and use standard Kafka replication.
 
-On Standard Kafka services where diskless topics are available, you can use both
-diskless and classic topics in the same service. This allows you to:
+On a Standard Kafka service, you can use both diskless and classic topics.
+This allows you to:
 
 - Adopt diskless topics gradually.
 - Continue running workloads that require features not yet supported by diskless topics.
