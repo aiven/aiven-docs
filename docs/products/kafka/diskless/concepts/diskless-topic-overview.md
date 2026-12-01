@@ -15,12 +15,6 @@ diskless topics.
 In BYOC, Aiven manages the Kafka service in your cloud account, and you control
 the infrastructure and data.
 
-:::note[Note]
-If a service has no diskless topic for two days, Aiven turns off diskless topics
-for the service. You can turn them on again at any time. For more information, see
-[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
-:::
-
 ## About diskless topics
 
 Topic data is stored in Amazon S3, Google Cloud Storage (GCS), or Azure Blob Storage.
