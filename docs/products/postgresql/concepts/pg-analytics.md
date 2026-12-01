@@ -19,10 +19,10 @@ PostgreSQL for Analytics is in early availability.
 
 PostgreSQL for Analytics adds columnar, Apache Iceberg table storage to an Aiven for
 PostgreSQL service through the [`pg_lake`](https://github.com/Snowflake-Labs/pg_lake)
-extension. Iceberg tables store their data as
-Parquet files in a storage bucket that you provide, while the catalog that tracks
-those tables lives in your PostgreSQL database. You query the Iceberg tables with
-standard SQL from the same connection you already use for your operational database.
+extension. Iceberg tables store their data as Parquet files in a storage bucket that you
+provide, while the catalog that tracks those tables lives in your PostgreSQL database. You
+query the Iceberg tables with standard SQL from the same connection you already use for
+your operational database.
 
 ## Benefits
 
@@ -72,8 +72,9 @@ an even share, and when one is idle the other can use the spare capacity.
   with room for both engines.
 - PostgreSQL for Analytics runs on PostgreSQL 17. Major version upgrades aren't available
   yet.
-- Forks, read replicas, and
-  [backup to another region](/docs/products/postgresql/howto/backup-to-another-region)
+- Forks, [point-in-time recovery](/docs/products/postgresql/howto/restore-backup), read
+  replicas, [cross-region disaster recovery](/docs/products/postgresql/crdr/crdr-overview),
+  and [backup to another region](/docs/products/postgresql/howto/backup-to-another-region)
   aren't available for these services. You can power the service off.
 
 ### Storage
@@ -86,9 +87,9 @@ an even share, and when one is idle the other can use the spare capacity.
   connected. See [Create an Iceberg table](/docs/products/postgresql/howto/enable-pg-analytics#create-an-iceberg-table).
 - Aiven backups cover your PostgreSQL data but not the contents of your bucket. Back up
   and retain that data with your cloud provider's tools.
-- PostgreSQL for Analytics owns the Iceberg tables it creates. Reading or writing them
-  from engines outside your PostgreSQL service, such as Trino or Apache Spark™, isn't
-  available yet.
+- Only your service writes to the Iceberg tables it creates. Writing to their bucket path
+  from other services or engines, such as Trino or Apache Spark™, can corrupt the tables.
+  Reading them from outside your service isn't available yet.
 
 ### SQL and data types
 

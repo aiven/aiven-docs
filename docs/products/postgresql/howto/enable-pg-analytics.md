@@ -66,10 +66,10 @@ Use the [ServiceCreate](https://api.aiven.io/doc/#tag/Service/operation/ServiceC
 endpoint:
 
 ```bash
-curl --request POST                                                  \
-  --url https://api.aiven.io/v1/project/PROJECT_NAME/service         \
-  --header 'Authorization: Bearer BEARER_TOKEN'                 \
-  --header 'content-type: application/json'                          \
+curl --request POST                                          \
+  --url https://api.aiven.io/v1/project/PROJECT_NAME/service \
+  --header 'Authorization: Bearer BEARER_TOKEN'              \
+  --header 'content-type: application/json'                  \
   --data '{
     "service_name": "SERVICE_NAME",
     "service_type": "pg",
@@ -158,10 +158,10 @@ HMAC key as the access key and secret.
    [ServiceIntegrationEndpointCreate](https://api.aiven.io/doc/#tag/Service_Integrations/operation/ServiceIntegrationEndpointCreate):
 
    ```bash
-   curl --request POST                                                  \
+   curl --request POST                                                       \
      --url https://api.aiven.io/v1/project/PROJECT_NAME/integration_endpoint \
-     --header 'Authorization: Bearer BEARER_TOKEN'                 \
-     --header 'content-type: application/json'                          \
+     --header 'Authorization: Bearer BEARER_TOKEN'                           \
+     --header 'content-type: application/json'                               \
      --data '{
        "endpoint_name": "analytics-storage",
        "endpoint_type": "external_aws_s3",
@@ -173,16 +173,16 @@ HMAC key as the access key and secret.
      }'
    ```
 
-   The response contains the `endpoint_id` you need in the next step.
+   Copy the `endpoint_id` from the response.
 
 1. Connect the endpoint to your service with
    [ServiceIntegrationCreate](https://api.aiven.io/doc/#tag/Service_Integrations/operation/ServiceIntegrationCreate):
 
    ```bash
-   curl --request POST                                                  \
-     --url https://api.aiven.io/v1/project/PROJECT_NAME/integration     \
-     --header 'Authorization: Bearer BEARER_TOKEN'                 \
-     --header 'content-type: application/json'                          \
+   curl --request POST                                              \
+     --url https://api.aiven.io/v1/project/PROJECT_NAME/integration \
+     --header 'Authorization: Bearer BEARER_TOKEN'                  \
+     --header 'content-type: application/json'                      \
      --data '{
        "integration_type": "pg_for_analytics_credentials",
        "source_service": "SERVICE_NAME",
