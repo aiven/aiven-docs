@@ -1,22 +1,33 @@
 ---
 title: Diskless topics for Apache Kafka®
+description: A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Diskless topics are a feature of Standard Kafka services for Aiven for Apache Kafka®.
-They store topic data in cloud object storage without writing to local disk.
+A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
+Diskless topics are available in Standard Kafka services for Aiven for Apache Kafka®.
+Topics you create are classic topics unless you select the diskless topic type.
 
-Diskless topics are available in Standard Kafka services on Aiven Cloud, and on Business
-and Premium `-inkless` plans in Bring Your Own Cloud (BYOC). In BYOC deployments, Aiven
-manages the Kafka service in your cloud account, while you retain control over your
-infrastructure and data.
+## Availability
+
+- **Aiven Cloud:** On eligible Standard Kafka plans, diskless topics are available by
+  default. To create a service without diskless topics, see
+  [Create a Professional tier service](/docs/products/kafka/get-started/create-kafka-service).
+- **Bring Your Own Cloud (BYOC):** Diskless topics are available on Business and Premium
+  `-inkless` plans. Aiven manages the Kafka service in your cloud account, and you
+  control the infrastructure and data.
+
+:::note
+Aiven turns off diskless topics after two days if you do not create one. For more
+information, see
+[Internal metadata service behavior](/docs/products/kafka/diskless/concepts/limitations#internal-metadata-service).
+:::
 
 ## About diskless topics
 
-Diskless topics store topic data in cloud object storage, such as Amazon S3, Google
-Cloud Storage (GCS), or Azure Blob Storage, instead of on broker disks. This design
-simplifies operations, reduces cross-availability zone (AZ) traffic, and supports
+Topic data is stored in Amazon S3, Google Cloud Storage (GCS), or Azure Blob Storage.
+This design simplifies operations, reduces cross-availability zone (AZ) traffic, and supports
 cost-effective scaling.
 
 Data is batched and written to object storage. Partition metadata and message ordering
@@ -60,8 +71,8 @@ Diskless topics store data in cloud object storage and do not rely on broker-man
 replication or partition leadership. In Classic Kafka services, classic topics store
 data on broker-local disks and use standard Kafka replication.
 
-You can use both diskless and classic Kafka topics in the same Standard Kafka service.
-This allows you to:
+On Standard Kafka services where diskless topics are available, you can use both
+diskless and classic topics in the same service. This allows you to:
 
 - Adopt diskless topics gradually.
 - Continue running workloads that require features not yet supported by diskless topics.

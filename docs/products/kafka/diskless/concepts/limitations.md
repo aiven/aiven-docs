@@ -13,6 +13,17 @@ Diskless topics are compatible with Kafka APIs and clients, with some limitation
   classic topic to diskless, see
   [Switch a classic topic to a diskless topic](/docs/products/kafka/howto/switch-topic-to-diskless).
 
+## Plan restrictions {#plan-restrictions}
+
+A plan that does not allow diskless topics has these limits:
+
+- You cannot turn diskless topics on.
+- Diskless topics that are already on stay on when you change to the plan.
+  You can continue to create and use diskless topics.
+- If diskless topics are turned off, you cannot turn them on again. Change to a
+  plan that allows diskless topics, or contact
+  [Aiven support](/docs/platform/howto/support#create-a-support-ticket).
+
 ## Internal metadata service behavior {#internal-metadata-service}
 
 Diskless topics rely on an internal metadata service. Aiven manages this service

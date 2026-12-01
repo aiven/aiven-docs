@@ -5,9 +5,9 @@ sidebar_label: Diskless vs. classic topics
 
 Diskless topics are Apache Kafka®-compatible topics that store data in cloud object storage instead of broker-managed local disks.
 
-Classic and diskless topics can coexist within the same Standard Kafka service. In
-Standard Kafka services, classic topics use managed remote storage by default and you
-cannot change this setting.
+On a Standard Kafka service where diskless topics are available, classic and diskless topics
+can coexist. In Standard Kafka services, classic topics use managed remote storage by
+default and you cannot change this setting.
 
 ## Compare classic and diskless topics
 
@@ -48,7 +48,8 @@ Use **diskless topics** when:
 Apache Kafka clients can produce to and consume from diskless topics using the same APIs
 as for classic topics. No client-side changes are needed.
 
-A single Kafka cluster can contain both diskless and classic topics. This enables:
+A Standard Kafka service where diskless topics are available can contain both diskless and
+classic topics. This enables:
 
 - Gradual adoption of diskless topics by migrating workloads incrementally
 - Using classic topics for workloads that depend on unsupported features

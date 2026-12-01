@@ -80,7 +80,7 @@ regular expression.
 
 To configure default diskless topic regular expressions, you need:
 
-- An Aiven for Apache Kafka® service with diskless topics enabled.
+- An Aiven for Apache Kafka® service where diskless topics are available.
 - A project role or permission that lets you update service configuration. For details,
   see [Project roles and permissions](/docs/platform/concepts/permissions#project-roles-and-permissions).
 

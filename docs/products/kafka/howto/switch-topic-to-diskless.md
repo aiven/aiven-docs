@@ -25,9 +25,8 @@ and is not enabled by default. To request access, contact your account team or
 
 ## Prerequisites
 
-- The [diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview)
-  feature is enabled for the service. To request access, contact your account team or
-  [Aiven support](/docs/platform/howto/support#create-a-support-ticket).
+- Diskless topics are available on the Kafka service. For more information, see
+  [Diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 - The service runs Apache Kafka® 4.1 or later.
 - You have access to one of the following:
 

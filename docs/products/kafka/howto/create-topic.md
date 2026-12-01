@@ -15,7 +15,8 @@ Create topics in your Aiven for Apache Kafka® service to organize message strea
 A topic in Aiven for Apache Kafka is a named stream of messages.
 Producers write data to topics, and consumers read from them.
 
-Available topic types depend on the Kafka service type.
+Classic Kafka services offer classic topics. Standard Kafka services also offer diskless
+topics on eligible plans.
 
 ### Topic types
 
@@ -29,13 +30,14 @@ Available topic types depend on the Kafka service type.
   - Support log compaction.
 
 - **Diskless topics**
-  - Available only in **Standard Kafka** services.
+  - Available on eligible Standard Kafka plans.
   - Store topic data directly in cloud object storage.
   - Require a service type and plan that support diskless topics.
   - Select the topic type when creating the topic.
   - You cannot change the topic type after creation.
 
-In Standard Kafka services, classic and diskless topics can coexist.
+In Standard Kafka services where diskless topics are available, classic and diskless
+topics can coexist.
 To choose between them, see
 [Compare diskless and classic topics](/docs/products/kafka/diskless/concepts/topics-vs-classic#compare-classic-and-diskless-topics).
 
@@ -58,11 +60,9 @@ Before you create topics in your Aiven for Apache Kafka service, review the foll
 
 ## Create an Apache Kafka topic
 
-The topic creation options shown in the Aiven Console depend on the Kafka service type.
-In Classic Kafka services, you create classic topics. Standard Kafka services let you
-choose between classic and diskless topics.
+Create a topic in the Aiven Console, with the Aiven CLI, or with Terraform.
 
-:::tip
+:::tip[AI assistance]
 Use an AI assistant connected to [Aiven MCP](/docs/tools/mcp-server) to
 create a topic and test producing and consuming messages. For example:
 
@@ -180,9 +180,8 @@ avn service topic-create \
 
 For diskless topics, set `--replication 1`.
 
-Use the `--diskless-enable` flag to create a diskless topic. Enable diskless topics on
-the service before creating them. On Standard Kafka services, omitting the flag creates a
-classic topic with remote storage.
+Use the `--diskless-enable` flag to create a diskless topic. On Standard Kafka services,
+omitting this flag creates a classic topic with remote storage.
 
 </TabItem>
 </Tabs>
@@ -208,11 +207,11 @@ resource.
 </TabItem>
 <TabItem value="diskless" label="Diskless topic">
 
-Diskless topics are supported only in Standard Kafka services.
-
-Enable diskless in the [`aiven_kafka`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka)
-resource before defining topics
-with [`aiven_kafka_topic`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic).
+To define diskless topics with the
+[`aiven_kafka_topic`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic)
+resource, diskless topics must be available on the Kafka service. The service is an
+[`aiven_kafka`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka)
+resource.
 
 </TabItem>
 
