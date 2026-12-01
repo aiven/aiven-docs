@@ -32,8 +32,8 @@ your operational database.
   PostgreSQL, with no connectors, streaming tools, or external scheduler to maintain.
 - **Open storage format**: Data is stored as standard Apache Iceberg tables in a bucket
   you own, not in a proprietary format inside the database.
-- **Faster analytical queries**: Queries against Iceberg tables run through a
-  columnar, vectorized engine instead of PostgreSQL's row-based executor, which
+- **Faster analytical queries**: Queries against Iceberg tables run on DuckDB, a
+  columnar, vectorized query engine, instead of PostgreSQL's row-based executor. This
   speeds up queries that scan or aggregate large datasets.
 
 ## When to use PostgreSQL for Analytics
@@ -48,16 +48,14 @@ regular PostgreSQL tables, the Iceberg copy is only as current as your last load
 
 ## How PostgreSQL for Analytics works
 
-PostgreSQL for Analytics runs a separate analytical query engine alongside PostgreSQL
-in your service. When you run a query against an Iceberg table, PostgreSQL forwards the
-analytical parts of that query to this engine, which reads and writes the underlying
-Parquet files in your bucket.
+PostgreSQL for Analytics builds on `pg_lake`, which runs DuckDB as a separate analytical
+query engine alongside PostgreSQL in your service. When you run a query against an
+Iceberg table, PostgreSQL forwards the analytical parts of that query to DuckDB, which
+reads and writes the underlying Parquet files in your bucket.
 
-Aiven divides the service's resources between PostgreSQL and the analytical query
-engine. The analytical engine runs under a hard memory limit of 45% of the service's
-memory and can never exceed it, while PostgreSQL is configured with the memory settings
-of a half-size plan. CPU isn't reserved: when the service is busy, the two engines get
-an even share, and when one is idle the other can use the spare capacity.
+Aiven divides the service's resources between PostgreSQL and DuckDB, and gives each
+roughly half of the service's memory. CPU isn't reserved: when the service is busy, the
+two engines get an even share, and when one is idle the other can use the spare capacity.
 
 ## Limitations
 
@@ -66,10 +64,11 @@ an even share, and when one is idle the other can use the spare capacity.
 - PostgreSQL for Analytics is set when the service is created, so you enable it on a new
   service. See
   [Create your service](/docs/products/postgresql/howto/enable-pg-analytics#create-your-service).
-- PostgreSQL runs with the memory settings of a half-size plan, including a lower
-  connection limit, because it shares the service with the analytical query engine.
-- The analytical query engine caches Iceberg data on the service's disk, so choose a plan
-  with room for both engines.
+- PostgreSQL gets roughly half of the service's memory because it shares the service
+  with DuckDB, so its connection limit is lower than on a regular service with the same
+  plan.
+- DuckDB caches Iceberg data on the service's disk, so choose a plan with room for both
+  engines.
 - PostgreSQL for Analytics runs on PostgreSQL 17. Major version upgrades aren't available
   yet.
 - Forks, [point-in-time recovery](/docs/products/postgresql/howto/restore-backup), read
@@ -113,8 +112,7 @@ an even share, and when one is idle the other can use the spare capacity.
   also run `VACUUM` yourself. See
   [Maintain Iceberg tables](/docs/products/postgresql/howto/enable-pg-analytics#maintain-iceberg-tables).
 - Aiven keeps the `pg_lake` extension and the extensions installed with it up to date,
-  upgrading them during maintenance updates to stay in sync with the analytical query
-  engine.
+  upgrading them during maintenance updates to stay in sync with DuckDB.
 
 ### Performance
 

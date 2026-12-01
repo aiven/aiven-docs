@@ -41,8 +41,9 @@ PostgreSQL for Analytics is in early availability.
 ## Create your service
 
 Create a PostgreSQL for Analytics service with the API or the CLI. Choose a plan with
-room for both engines: PostgreSQL runs with the memory settings of a half-size plan, and
-the analytical query engine needs memory and disk of its own.
+room for both engines: PostgreSQL and DuckDB, the analytical query engine that runs
+alongside it, each get roughly half of the service's memory, and DuckDB also caches data
+on the service's disk.
 
 Set both `variant` and `service_architecture` on every service you create.
 
@@ -94,8 +95,8 @@ If PostgreSQL for Analytics isn't enabled for your project, the request fails wi
 Create an Amazon S3 integration endpoint in your project, then connect that endpoint to
 your service with a PostgreSQL for Analytics Credentials integration. This endpoint type
 holds the bucket URL and the access credentials for both Amazon S3 and Google Cloud
-Storage, and the integration passes them to the analytical query engine. The integration's
-source is your PostgreSQL for Analytics service, and its destination is the endpoint.
+Storage, and the integration passes them to DuckDB. The integration's source is your
+PostgreSQL for Analytics service, and its destination is the endpoint.
 
 Set the endpoint's URL to your bucket:
 
