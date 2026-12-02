@@ -12,7 +12,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
+import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import {mcpUrl} from '@site/src/components/mcpAivenLiveConstants';
 import MCPConfigSection from "@site/src/components/MCPConfigSection";
 import CursorConfigTab from "@site/src/components/CursorConfigTab";
@@ -58,7 +58,7 @@ operations your assistant can perform, use [read-only mode](#read-only-mode) and
 - **Monitor and troubleshoot services**: Review metrics, logs, query activity,
   and configuration.
 - **Discover data assets and lineage**: Search tables, topics, and schemas,
-  and explore lineage with Aiven Context (early availability). Updating descriptions and tags
+  and explore lineage with Aiven Context (limited availability). Updating descriptions and tags
   requires write access.
 - **Search the Aiven documentation**: Ask a question about Aiven products
   and features. The hosted server provides this tool.
@@ -486,14 +486,14 @@ select which groups of tools are available to your AI assistant.
 | `application`  | Applications          | Tools for deploying and redeploying applications and managing version control integrations                         |
 | `integrations` | Integrations          | Tools for managing service integrations and listing available integration and endpoint types                       |
 | `opensearch`   | OpenSearch            | Includes only the `core` tools                                                                                     |
-| `context`      | Context <EarlyBadge/> | Tools for searching data assets, viewing lineage, and updating asset descriptions and tags                         |
+| `context`      | Context <LimitedBadge/> | Tools for searching data assets, viewing lineage, and updating asset descriptions and tags                         |
 | `all`          | All                   | All available tools (default)                                                                                      |
 
 :::note[Note]
 Aiven Context is in
-[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
-To use the `context` scope, your organization must have Aiven Context enabled.
-Contact your Aiven account team to request access.
+[limited availability](/docs/platform/concepts/service-and-feature-releases).
+To use the `context` scope, [enable Aiven Context](/docs/products/context/enable)
+for your organization.
 :::
 
 When configuring service scopes:

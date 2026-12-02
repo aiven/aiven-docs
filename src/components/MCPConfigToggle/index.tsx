@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import EarlyBadge from '../Badges/EarlyBadge';
+import LimitedBadge from '../Badges/LimitedBadge';
 import styles from './styles.module.css';
 
 export const SCOPE_OPTIONS = ['pg', 'kafka', 'opensearch', 'integrations', 'context'] as const;
@@ -206,7 +206,7 @@ export default function MCPConfigToggle({ onChange }: MCPConfigToggleProps): JSX
                 className={styles.checkbox}
               />
               <span>{SCOPE_LABELS[choice]}</span>
-              {choice === 'context' && <EarlyBadge />}
+              {choice === 'context' && <LimitedBadge />}
             </label>
           ))}
         </div>
