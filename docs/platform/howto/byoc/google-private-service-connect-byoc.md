@@ -10,8 +10,9 @@ Connect to your Aiven services deployed in your Google Cloud project using [brin
 ## Limitations
 
 You can enable Private Service Connect for a BYOC service only if its Google Cloud custom
-cloud uses the **Private** (`standard`)
-[deployment model](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud#generate-an-infrastructure-template).
+cloud uses one of the following
+[deployment models](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud#generate-an-infrastructure-template):
+**Private** (`standard`), **HIPAA** (`hipaa`), or **PCI DSS** (`pci_dss`).
 
 ## Costs
 
@@ -22,7 +23,7 @@ See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
 ## Prerequisites
 
 - A [Google Cloud custom cloud](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud)
-  in the **Private** deployment model
+  in the **Private**, **HIPAA**, or **PCI DSS** deployment model
 - An Aiven service running in the custom cloud
 - [Aiven CLI](/docs/tools/cli)
 - [Terraform](https://developer.hashicorp.com/terraform)
