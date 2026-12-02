@@ -1,6 +1,8 @@
 # Verify Service Information Architecture (IA) Compliance
 
-Use this skill to verify that documentation content follows the established information architecture standards in `sidebars.ts`, ensuring consistency and structural integrity across all services and platform sections.
+Use this skill to verify that service documentation follows the established information architecture standards in `sidebars.ts`.
+For non-service areas, use [general-information-architecture](../general-information-architecture/SKILL.md) instead.
+For new service pages, also follow [document placement and navigation](../../docs/document-placement-and-navigation.md).
 
 ## When to Use This Skill
 
