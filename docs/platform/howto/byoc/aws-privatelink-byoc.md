@@ -10,8 +10,9 @@ Enable and manage AWS PrivateLink for your Aiven services deployed in your own c
 
 ## Limitations
 
-- You can enable AWS PrivateLink for your Aiven BYOC service only if it uses the [AWS BYOC
-  private deployment](/docs/platform/concepts/byoc#byoc-architecture) model.
+- You can enable AWS PrivateLink for your Aiven BYOC service only if its custom cloud
+  uses one of the following [deployment models](/docs/platform/concepts/byoc#byoc-architecture):
+  **Private** (`standard`), **HIPAA** (`hipaa`), or **PCI DSS** (`pci_dss`).
 - To use [cross-region
   connections](/docs/platform/howto/use-aws-privatelinks#allow-cross-region-connections)
   with a BYOC service, [set up the required permissions](#set-up-permissions) first.
