@@ -203,6 +203,9 @@ partition:
 1. Initializes the diskless topic partitions from those offsets.
 1. Routes reads and writes for those partitions through the diskless storage
    system.
+1. Copies the remaining classic records to tiered storage. When the copy
+   finishes, Aiven serves the classic records from tiered storage and removes
+   their local copies from the brokers.
 
 Records written before the switch, including records already moved to tiered
 storage, remain readable until they expire based on the topic retention settings.
