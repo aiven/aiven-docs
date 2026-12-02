@@ -7,6 +7,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import UsersConcepts from "@site/static/includes/service-users-concepts.md";
 import UsersLimitation from "@site/static/includes/service-users-limitation.md";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Manage users and permissions in Aiven for OpenSearch by creating Access Control Lists (ACLs) in the Aiven Console.
 
@@ -126,10 +127,11 @@ To access these operations:
 
 1. Open your Aiven for OpenSearch service in the [Aiven Console](https://console.aiven.io).
 1. Click <ConsoleLabel name="serviceusers"/> in the sidebar.
-1. Click <ConsoleLabel name="actions"/> in the respective user row and
-   choose the desired operation:
+1. To view a user's password, go to the **Password** column in the user row and
+   click <ConsoleLabel name="show password"/>.
+1. For other operations, click <ConsoleLabel name="actions"/> in the respective user row
+   and choose the desired operation:
 
-   - Click <ConsoleLabel name="show password"/> to view the password.
    - Click <ConsoleLabel name="reset password"/> to reset the password.
    - Click <ConsoleLabel name="editaclrules"/> to edit ACL rules.
    - Click <ConsoleLabel name="delete user"/> to delete the user.
@@ -152,3 +154,9 @@ To disable access control:
 1. Click <ConsoleLabel name="serviceusers"/> in the sidebar.
 1. Toggle the **Access Control** switch to **Disable**.
 1. Click **Disable** to confirm.
+
+<RelatedPages/>
+
+- [Access control in Aiven for OpenSearch®](/docs/products/opensearch/concepts/access_control)
+- [Enable OpenSearch Security management](/docs/products/opensearch/howto/enable-opensearch-security)
+- [OpenSearch Dashboards](/docs/products/opensearch/dashboards)
