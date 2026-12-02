@@ -71,6 +71,17 @@ This allows you to:
 
 For a detailed comparison, see [Compare diskless and classic topics](/docs/products/kafka/diskless/concepts/topics-vs-classic).
 
+## Create a diskless topic
+
+In the Aiven Console, select **Diskless topic** when you create the topic.
+
+In the Aiven API, Aiven CLI, and Terraform, set `diskless_enable` to `true`.
+The Aiven CLI flag is `--diskless-enable`.
+Kafka clients use the topic configuration `diskless.enable`.
+
+For the steps, see
+[Create Apache Kafka® topics](/docs/products/kafka/howto/create-topic).
+
 For information about how compute, storage, and network usage are billed, see
 [Pricing for Aiven for Apache Kafka®](/docs/products/kafka/concepts/kafka-pricing).
 

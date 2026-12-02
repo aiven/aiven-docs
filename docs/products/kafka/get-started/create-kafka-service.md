@@ -187,7 +187,7 @@ Replace the following:
 Optional: Add `-c kafka_diskless.enabled=false` to create the service without
 diskless topics.
 
-To include diskless topics on an existing service, set `kafka_diskless.enabled`
+To turn on diskless topics for an existing service, set `kafka_diskless.enabled`
 to `true`.
 If the plan does not support diskless topics, the update fails. For details, see
 [Plan restrictions](/docs/products/kafka/diskless/concepts/limitations#plan-restrictions).
