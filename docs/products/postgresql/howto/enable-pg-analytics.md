@@ -35,8 +35,9 @@ PostgreSQL for Analytics is in early availability.
 - Optionally, to connect the bucket with Terraform,
   [Aiven Provider for Terraform](https://registry.terraform.io/providers/aiven/aiven/latest/docs)
   4.64.0 or later.
-- A storage bucket that you own, in the same region as your service, and an access key
-  with permission to read from and write to it.
+- A storage bucket that you own, and an access key with permission to read from and
+  write to it. For the best performance and to avoid data transfer charges, keep the
+  bucket in the same region as your service.
 
 ## Create your service
 
@@ -91,10 +92,11 @@ If PostgreSQL for Analytics isn't enabled for your project, the request fails wi
 ## Connect your storage bucket
 
 Create an Amazon S3 integration endpoint in your project, then connect that endpoint to
-your service with a PostgreSQL for Analytics Credentials integration. This endpoint type
-holds the bucket URL and the access credentials for both Amazon S3 and Google Cloud
-Storage, and the integration passes them to DuckDB. The integration's source is your
-PostgreSQL for Analytics service, and its destination is the endpoint.
+your service with a PostgreSQL for Analytics Credentials integration. Use this endpoint
+type for Google Cloud Storage too: DuckDB connects to Google Cloud Storage through its
+Amazon S3-compatible API. The endpoint holds the bucket URL and the access credentials,
+and the integration passes them to DuckDB. The integration's source is your PostgreSQL for
+Analytics service, and its destination is the endpoint.
 
 Set the endpoint's URL to your bucket:
 

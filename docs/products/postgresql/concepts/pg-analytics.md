@@ -18,11 +18,11 @@ PostgreSQL for Analytics is in early availability.
 ## About PostgreSQL for Analytics
 
 PostgreSQL for Analytics adds columnar, Apache Iceberg table storage to an Aiven for
-PostgreSQL service through the [`pg_lake`](https://github.com/Snowflake-Labs/pg_lake)
-extension. Iceberg tables store their data as Parquet files in a storage bucket that you
-provide, while the catalog that tracks those tables lives in your PostgreSQL database. You
-query the Iceberg tables with standard SQL from the same connection you already use for
-your operational database.
+PostgreSQL service through the [`pg_lake`](https://github.com/Snowflake-Labs/pg_lake) set
+of extensions. Iceberg tables store their data as Parquet files in a storage bucket that
+you provide, while the catalog that tracks those tables lives in your PostgreSQL database.
+You query the Iceberg tables with standard SQL from the same connection you already use
+for your operational database.
 
 ## Benefits
 
@@ -80,8 +80,9 @@ an even share, and when one is idle the other can use the spare capacity.
 ### Storage
 
 - Amazon S3 and Google Cloud Storage are the supported storage.
-- You connect your own bucket, in the same region as your service, and each service needs
-  its own. See
+- You connect your own bucket, and each service needs its own. For the best performance
+  and to avoid data transfer charges, keep the bucket in the same region as your service.
+  See
   [Connect your storage bucket](/docs/products/postgresql/howto/enable-pg-analytics#connect-your-storage-bucket).
 - Every Iceberg table needs an explicit `location` inside the bucket and path you
   connected. See [Create an Iceberg table](/docs/products/postgresql/howto/enable-pg-analytics#create-an-iceberg-table).
@@ -119,8 +120,10 @@ an even share, and when one is idle the other can use the spare capacity.
 
 - PostgreSQL for Analytics runs on a single node, so query performance scales with the
   plan you choose.
-- Iceberg table data is read from and written to object storage, so analytical queries
-  have higher latency than queries against local PostgreSQL tables.
+- Iceberg table data is read from and written to object storage, which adds latency to
+  every query. Queries that scan or aggregate large datasets can still run faster than on
+  regular PostgreSQL tables, but queries that read only a few rows are usually faster on
+  regular tables.
 
 <RelatedPages/>
 
