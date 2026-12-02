@@ -21,7 +21,7 @@ Create and manage API keys to access AI gateway models.
 
 ## Create a key
 
-1. In your project click **AI gateway**.
+1. In your project, click **AI gateway**.
 1. Click **API keys**.
 1. Click **Create key**.
 1. Enter a name.
@@ -32,14 +32,14 @@ Create and manage API keys to access AI gateway models.
 
 ## Revoke a key
 
-1. In your project click **AI gateway**.
+1. In your project, click **AI gateway**.
 1. Click **API keys**.
 1. For the key to revoke, click <ConsoleLabel name="actions"/> > <ConsoleLabel name="revokekey"/>.
 1. Click **Revoke**.
 
 ## Rename a key
 
-1. In your project click **AI gateway**.
+1. In your project, click **AI gateway**.
 1. Click **API keys**.
 1. For the key to rename, click <ConsoleLabel name="actions"/> > <ConsoleLabel name="editkey"/>.
 1. Click **Save changes**.

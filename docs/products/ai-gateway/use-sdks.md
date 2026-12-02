@@ -13,9 +13,8 @@ Use the OpenAI and Anthropic SDKs with the Aiven AI gateway.
 ## Prerequisites
 
 - AI gateway [enabled for your organization](/docs/products/ai-gateway).
-- An [API key](/docs/products/ai-gateway/api-keys) in the `AIVEN_AI_GATEWAY_KEY`
-  environment variable. To store the key, see
-  [Store the API key](/docs/products/ai-gateway/use-with-agents#store-the-api-key).
+- An [API key](/docs/products/ai-gateway/api-keys). Add it to an environment variable
+  named `AIVEN_AI_GATEWAY_KEY`.
 
 ## Use the OpenAI SDK
 
