@@ -33,9 +33,10 @@ tenant:
 1. You create the Virtual WAN, the hub, and the hub connections for your own spokes.
 1. You create a service principal for the Aiven application in your tenant, and allow it
    to manage virtual network connections on your hub.
-1. You send your hub details to Aiven, and Aiven connects the Aiven virtual network to
-   your hub.
+1. You request the connection with the Aiven API, and Aiven creates it on your hub.
 1. You confirm the connection and test reachability from one of your spokes.
+
+Each Aiven VPC connects to one Virtual WAN hub.
 
 ## Prerequisites
 
@@ -46,9 +47,11 @@ tenant:
 - Permissions to create Virtual WAN resources in your Azure subscription
 - Permissions to create service principals in your Microsoft Entra tenant and to assign
   roles on the resource group of your hub
+- An [Aiven API token](/docs/platform/howto/create_authentication_token)
 - Tools:
   - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) with the `virtual-wan`
     extension
+  - [Aiven API](/docs/tools/api)
   - [Aiven Console](https://console.aiven.io/) or [Aiven CLI](/docs/tools/cli)
 
 :::note
@@ -104,6 +107,13 @@ region.
    These are referred to as `USER_SUBSCRIPTION_ID`, `USER_RESOURCE_GROUP`,
    `USER_VWAN_NAME`, and `USER_HUB_NAME`.
 
+1. Identify the owner of your Aiven VPC:
+
+   - For a project VPC, note the name of the project, referred to as `PROJECT_NAME`.
+   - For an organization VPC,
+     [find your organization ID](/docs/platform/reference/get-resource-IDs#get-an-organization-id),
+     referred to as `ORG_ID`.
+
 ## Create the Virtual WAN hub
 
 1. Create the Virtual WAN:
@@ -142,18 +152,6 @@ region.
      --internet-security false
    ```
 
-1. Retrieve the hub resource ID:
-
-   ```bash
-   az network vhub show                          \
-     --resource-group USER_RESOURCE_GROUP        \
-     --name USER_HUB_NAME                        \
-     --query id                                  \
-     --output tsv
-   ```
-
-   The hub resource ID is referred to as `USER_HUB_ID`.
-
 ## Authorize the Aiven application
 
 1. Create a service principal for the Aiven application in your tenant:
@@ -185,13 +183,64 @@ region.
      --scope /subscriptions/USER_SUBSCRIPTION_ID/resourceGroups/USER_RESOURCE_GROUP
    ```
 
-## Request the attachment
+## Connect the Aiven VPC to your hub
 
-Send `USER_TENANT_ID`, `USER_HUB_ID`, and `VPC_ID` to Aiven to request the attachment.
-Aiven creates the hub connection between your hub and the Aiven virtual network.
+1. Set the endpoint URL for your type of Aiven VPC:
 
-Creating the connection takes a few minutes. Aiven confirms when its provisioning state
-reads `Succeeded`.
+   <Tabs groupId="group1">
+   <TabItem value="pj-vpc" label="Project VPC" default>
+
+   ```bash
+   URL="https://api.aiven.io/v1/project/PROJECT_NAME/vpcs/VPC_ID/azure-virtual-hub-connection"
+   ```
+
+   </TabItem>
+   <TabItem value="org-vpc" label="Organization VPC">
+
+   ```bash
+   URL="https://api.aiven.io/v1/organization/ORG_ID/vpc/VPC_ID/azure-virtual-hub-connection"
+   ```
+
+   </TabItem>
+   </Tabs>
+
+1. Request the connection:
+
+   ```bash
+   curl --request POST "$URL"                      \
+     --header "Authorization: Bearer API_TOKEN"    \
+     --header "Content-Type: application/json"     \
+     --data '{
+       "hub_tenant_id": "USER_TENANT_ID",
+       "hub_subscription_id": "USER_SUBSCRIPTION_ID",
+       "hub_resource_group_name": "USER_RESOURCE_GROUP",
+       "virtual_hub_name": "USER_HUB_NAME",
+       "connection_name": "CONNECTION_NAME"
+     }'
+   ```
+
+   `connection_name` is optional. It sets the name of the hub connection on your hub, and
+   can contain up to 80 letters, digits, and hyphens.
+
+Aiven creates the hub connection between your hub and the Aiven virtual network, which
+takes a few minutes.
+
+## Check the connection status
+
+Get the connection:
+
+```bash
+curl --request GET "$URL"                         \
+  --header "Authorization: Bearer API_TOKEN"
+```
+
+The `state` field shows the progress of the connection:
+
+- `PENDING_PEER`: Azure is provisioning the hub connection.
+- `ACTIVE`: The hub connection is ready.
+- `INVALID_SPECIFICATION`: Aiven can't create the hub connection. The `state_info`
+  message describes the cause, for example a hub that doesn't exist in the given
+  subscription and resource group.
 
 ## Verify the attachment
 
@@ -227,7 +276,12 @@ the Aiven VPC address space in the network security groups of your spokes.
 
 ## Detach the VPC
 
-To remove the attachment, contact Aiven to delete the hub connection.
+To remove the attachment, delete the hub connection:
+
+```bash
+curl --request DELETE "$URL"                      \
+  --header "Authorization: Bearer API_TOKEN"
+```
 
 After Aiven removes the connection, you can delete the role assignment of the Aiven service
 principal on the resource group of your hub. Keep the service principal if you peer other
