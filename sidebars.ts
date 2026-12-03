@@ -607,8 +607,8 @@ const sidebars: SidebarsConfig = {
             'products/kafka/howto/get-topic-partition-details',
             'products/kafka/concepts/partition-segments',
             'products/kafka/howto/change-retention-period',
-            'products/kafka/howto/configure-log-cleaner',
             'products/kafka/concepts/log-compaction',
+            'products/kafka/howto/configure-log-cleaner',
             {
               type: 'category',
               label: 'Manage topic catalog',
