@@ -310,8 +310,8 @@ Console](https://console.aiven.io/):
     1.  In the sidebar, click **Integration endpoints**.
     1.  Click **Add endpoint**.
     1.  Click **External Apache Kafka**, and click **Next**.
-    1.  Enter an *Endpoint name* and the *Bootstrap servers*, and choose a
-        *Security protocol*.
+    1.  Enter an **Endpoint name** and the **Bootstrap servers**, and choose a
+        **Security protocol**.
     1.  Click **Add endpoint**.
 1.  Select **Services** from the left sidebar, and access the Aiven for
     Apache Flink service where you plan to integrate the external Apache
