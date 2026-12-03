@@ -16,7 +16,8 @@ Set a cleanup policy for the service or one topic to enable compaction.
 
 ## Enable log compaction for all topics
 
-Set the cleanup policy for the whole service. It applies to every topic that does not have its own cleanup policy.
+Set the cleanup policy for the whole service.
+It applies to every topic that does not have its own cleanup policy.
 
 <Tabs groupId="config-method">
 <TabItem value="console" label="Console" default>
@@ -32,7 +33,9 @@ Set the cleanup policy for the whole service. It applies to every topic that doe
 </TabItem>
 <TabItem value="terraform" label="Terraform">
 
-Set the `log_cleanup_policy` attribute to `compact` in the `kafka` block of [your `aiven_kafka` resource](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka#log_cleanup_policy-1):
+Set the `log_cleanup_policy` attribute to `compact` in the `kafka` block
+of [your `aiven_kafka` resource](
+https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka#log_cleanup_policy-1):
 
 ```hcl
 resource "aiven_kafka" "example_kafka" {
@@ -80,7 +83,9 @@ Set the cleanup policy on one topic. The topic setting overrides the service def
 </TabItem>
 <TabItem value="terraform" label="Terraform">
 
-Set the `cleanup_policy` attribute to `compact` in the `config` block of [your `aiven_kafka_topic` resource](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic#cleanup_policy-1):
+Set the `cleanup_policy` attribute to `compact` in the `config` block
+of [your `aiven_kafka_topic` resource](
+https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic#cleanup_policy-1):
 
 ```hcl
 resource "aiven_kafka_topic" "example_topic" {
@@ -114,7 +119,7 @@ Before the cleaning begins, the cleaner thread will inspect the logs to
 find those with highest **dirty ratio** calculated as the number of
 bytes in the head vs the total number of bytes in the log (tail + head).
 Read more about head and tail definition in the
-[compacted topic documentation][logcompaction].
+[compacted topic documentation](/docs/products/kafka/concepts/log-compaction).
 
 The ratio provides an estimation of how many duplicated
 keys are present in a topic, and therefore needs to be compacted.
@@ -161,5 +166,5 @@ of the topic before the period defined in `delete.retention.ms` is passed.
 
 <RelatedPages/>
 
-- [Compacted topics][logcompaction]
+- [Compacted topics](/docs/products/kafka/concepts/log-compaction)
 - [Kafka advanced parameters](/docs/products/kafka/reference/advanced-params)
