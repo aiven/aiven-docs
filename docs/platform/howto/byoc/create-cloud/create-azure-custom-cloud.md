@@ -1,7 +1,7 @@
 ---
 title: Create a Microsoft Azure-integrated custom cloud
 sidebar_label: Microsoft Azure
-keywords: [Azure, Microsoft Azure, byoc, bring your own cloud, custom cloud]
+keywords: [Azure, Microsoft Azure, byoc, bring your own cloud, custom cloud, compliance, PCI DSS, HIPAA, enhanced compliance]
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
@@ -11,7 +11,7 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Create a [custom cloud](/docs/platform/concepts/byoc) for BYOC in your Aiven organization to better address your specific business needs or project requirements.
 
-Azure supports two deployment models:
+Azure supports the following deployment models:
 
 - **Standard** (`standard`): Two separate VNets (Bastion and Workload) connected via
   VNet peering. Aiven routes management traffic through a bastion host proxy, and
@@ -19,6 +19,9 @@ Azure supports two deployment models:
 - **Standard public** (`standard_public`): A single Workload VNet with publicly
   addressed service VMs. Aiven connects to service nodes directly over the public
   internet.
+- **HIPAA** (`hipaa`) and **PCI DSS** (`pci_dss`): Compliance models that build on the
+  standard model to run services under HIPAA or PCI DSS requirements. See
+  [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance).
 
 To configure a custom cloud in your Aiven organization and prepare your Azure
 subscription so that Aiven can access it:
@@ -214,6 +217,16 @@ In the **Create custom cloud** wizard:
        The service endpoint has two hostnames: a private one and a public one derived
        from it by adding a `public-` prefix. The Service URI shown in the Aiven Console
        displays only the private hostname.
+     - **HIPAA**: Builds on the standard model for healthcare workloads that handle
+       protected health information (PHI).
+     - **PCI DSS**: Builds on the standard model for payment workloads that require
+       cardholder data environment (CDE) isolation.
+
+     If **HIPAA** or **PCI DSS** options are not visible in the console, these
+     compliance deployment models have not been enabled for your organization. Contact
+     your account team to request access. They store service data in your Azure
+     subscription and restrict outbound traffic and public access. See
+     [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance).
    - **Cloud region**: Select an Azure region, for example `westeurope`.
    - **CIDR**: Enter an IP address range for the virtual networks Aiven creates in your
      Azure subscription, for example `10.0.0.0/16`, `172.31.0.0/16`, or
@@ -319,6 +332,14 @@ ready to use.
        The service endpoint has two hostnames: a private one and a public one derived
        from it by adding a `public-` prefix. The Service URI shown in the Aiven
        Console displays only the private hostname.
+     - `hipaa` or `pci_dss` (compliance) models: Build on the `standard` model to run
+       services under HIPAA or PCI DSS requirements. Use `hipaa` for healthcare workloads
+       that handle protected health information (PHI), or `pci_dss` for payment workloads
+       that require cardholder data environment (CDE) isolation. If the command fails
+       because the deployment model is not supported, these compliance deployment models
+       have not been enabled for your organization. Contact your account team to request
+       access. See
+       [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance).
    - `CLOUD_REGION_NAME` with the name of an Azure region where to create your custom
      cloud:
      1. Pick a region from the **Cloud** column in the supported
@@ -482,6 +503,14 @@ ready to use.
         - A **Workload VNet** with a single subnet for service VMs
         - A **network security group (NSG)** allowing all public inbound TCP and UDP
           traffic to workload nodes
+      - For the `hipaa` and `pci_dss` deployment models:
+        - Two **virtual networks** (Bastion VNet and Workload VNet) with subnets
+        - **VNet peering** between the bastion and workload networks
+        - **Network security groups (NSGs)** that allow only the outbound traffic Aiven
+          services need. Outbound internet traffic from workload nodes goes through a
+          proxy on the bastion host, and Aiven creates no NAT gateways.
+        - A **service endpoint** for Azure Storage, which limits workload access to the
+          storage accounts in your subscription
 
    1. Retrieve the values required for the provisioning step:
 
@@ -573,7 +602,6 @@ ready to use.
 
 The following features are not supported for Azure custom clouds:
 
-- **Enhanced compliance (ECE)** deployment models (`pci_dss`, `hipaa`)
 - **Static IPs**
 - **VNet peering** from the Aiven Console: manage peering directly in your Azure
   subscription
@@ -584,3 +612,4 @@ The following features are not supported for Azure custom clouds:
 - [Bring your own cloud networking and security](/docs/platform/howto/byoc/networking-security)
 - [View the status of a custom cloud](/docs/platform/howto/byoc/view-custom-cloud-status)
 - [Manage services hosted in custom clouds](/docs/platform/howto/byoc/manage-byoc-service)
+- [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance)
