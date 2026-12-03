@@ -3,6 +3,7 @@ title: Integrate Aiven for Apache Flink® with Google BigQuery
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Connect Aiven for Apache Flink® with Google BigQuery as a sink using the [Aiven client](/docs/tools/cli) or the [Aiven Console](https://console.aiven.io/).
 
@@ -275,8 +276,8 @@ Console](https://console.aiven.io/):
     -   Go to the **Projects** page where all the services are
         listed.
     -   From the left sidebar, select **Integration endpoints**.
-    -   Select **Google Cloud BigQuery** from the list, and select
-        **Add new endpoint** or **Create new**.
+    -   Click **Add endpoint**.
+    -   Click **Google BigQuery**, and click **Next**.
     -   Enter the following details to set up the integration:
         -   **Endpoint name**: Enter a name for the integration
             endpoint. For example, `Aiven_BigQuery_Integration`.
@@ -298,7 +299,7 @@ Console](https://console.aiven.io/):
             }
             ```
 
-        -   Select **Create**.
+        -   Click **Add endpoint**.
 1.  Select **Services** and access the Aiven for Apache Flink service
     where you plan to integrate the Google BigQuery endpoint.
 1.  If you're integrating with Aiven for Apache Flink for the first
@@ -315,3 +316,8 @@ You
 can now start creating
 [Aiven for Apache Flink applications](/docs/products/flink/howto/create-flink-applications)
 that use Google BigQuery as a sink.
+
+<RelatedPages/>
+
+- [Use Aiven for Apache Flink® applications](/docs/products/flink/howto/create-flink-applications)
+- [Integrate Aiven for Apache Flink® with Apache Kafka®](/docs/products/flink/howto/ext-kafka-flink-integration)

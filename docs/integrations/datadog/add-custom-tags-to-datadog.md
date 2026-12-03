@@ -2,6 +2,9 @@
 title: Add custom tags Datadog integration
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
+
 When using the Datadog integration in the [Aiven Console](https://console.aiven.io/), Aiven automatically includes a set of standard tags in all data sent to Datadog.
 
 These tags consist of: `aiven-cloud:<cloud_name>`,
@@ -24,15 +27,12 @@ will be included in addition to these tags.
 
 To add tags to the endpoint:
 
-1.  Log in to [Aiven Console](https://console.aiven.io/), and select
-    **Integration endpoints**.
-2.  Select **Datadog** from the list of available integration endpoints.
-3.  Select the **Edit endpoint** icon next to the endpoint name to
-    which should get tagged.
-4.  Enter the desired tags in the provided field. You can add multiple
-    tags by selecting the **Add** icon and optionally include
-    descriptions for each tag.
-5.  Select **Save changes**.
+1.  In your project in the [Aiven Console](https://console.aiven.io/), click
+    <ConsoleLabel name="integration endpoints"/>.
+1.  Find your Datadog endpoint, click <ConsoleLabel name="actions"/>, and click
+    **Edit**.
+1.  Enter an **Endpoint tag** and, optionally, a **Comment**, and click **Add tag**.
+1.  Click **Save changes**.
 
 ## Configure tags for a service {#h_e11242c546}
 
@@ -43,14 +43,16 @@ to these tags.
 
 To add tags to the service integration:
 
-1.  Log in to [Aiven Console](https://console.aiven.io/), and select
-    your service.
-2.  On the **Overview** page of your service, go to the **Service
-    integrations** section and select **Manage integrations**.
-3.  Next to the Datadog integration listed at the top on the
-    Integrations screen, select **Edit** from the drop-down menu
-    (ellipsis).
-4.  Enter the desired tags in the provided field. You can add multiple
-    tags by selecting the **Add** icon and optionally include
-    descriptions for each tag.
-5.  Select **Save configuration** to apply the changes.
+1.  In the [Aiven Console](https://console.aiven.io/), open your service.
+1.  On the sidebar, click <ConsoleLabel name="integrations"/>.
+1.  Find the Datadog integration, click <ConsoleLabel name="actions"/>, and click
+    **Edit**.
+1.  Enter a **Custom service tag** and, optionally, a **Comment**, and click
+    **Add tag**.
+1.  Click **Save configuration**.
+
+<RelatedPages/>
+
+- [Send metrics to Datadog](/docs/integrations/datadog/datadog-metrics)
+- [Send logs to Datadog](/docs/integrations/datadog/datadog-logs)
+- [Datadog and Aiven](/docs/integrations/datadog)

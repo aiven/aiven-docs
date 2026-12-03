@@ -32,9 +32,8 @@ Prometheus integration endpoint created:
    **Projects** in the top navigation bar, and select your project.
 1. On the **Services** page, select **Integration endpoints** from the
    left sidebar.
-1. On the **Integration endpoints** page, select **Prometheus** from
-   the list available integration endpoints, and check if there is any
-   endpoint available under **Endpoint Name**.
+1. On the **Integration endpoints** page, check if the list has a **Prometheus**
+   endpoint.
 
 If there is a Prometheus endpoint available, your service supports
 Prometheus. If there's no Prometheus endpoint available, proceed to
@@ -51,12 +50,11 @@ feature:
 1. On the **Services** page, select **Integration endpoints** from the
    left sidebar.
 
-1. On the **Integration endpoints** page, select **Prometheus** from
-   the list available integration endpoints, and select **Add new
-   endpoint**.
+1. On the **Integration endpoints** page, click **Add endpoint**.
 
-1. In the **Create new Prometheus endpoint** window, enter the details
-   for the endpoint, and select **Create**.
+1. Click **Prometheus**, and click **Next**.
+
+1. Enter the details for the endpoint, and click **Add endpoint**.
 
 1. Select **Services** from the sidebar, and go to the service
    that you would like to monitor.

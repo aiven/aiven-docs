@@ -2,6 +2,8 @@
 title: Integrate Aiven for Apache Flink® with Apache Kafka®
 ---
 
+import RelatedPages from "@site/src/components/RelatedPages";
+
 Integrating external/self-hosted Apache Kafka® with Aiven for Apache Flink® allows users to leverage the power of both technologies to build scalable and robust real-time streaming applications.
 
 This section provides instructions on integrating external/self-hosted
@@ -306,10 +308,10 @@ Console](https://console.aiven.io/):
     -   Go to the Projects screen where all the services are
         listed.
     -   From the left sidebar, select **Integration endpoints**.
-    -   Select **External Apache Kafka** from the list, and select
-        **Add new endpoint**.
+    -   Click **Add endpoint**.
+    -   Click **External Apache Kafka**, and click **Next**.
     -   Enter an *Endpoint name* and the *Bootstrap servers*. Then,
-        choose a *Security protocol* and select **Create**.
+        choose a *Security protocol* and click **Add endpoint**.
 1.  Select **Services** from the left sidebar, and access the Aiven for
     Apache Flink service where you plan to integrate the external Apache
     Kafka endpoint.
@@ -327,3 +329,9 @@ The integration is ready, and you can start creating
 [Aiven for Apache Flink applications](/docs/products/flink/howto/create-flink-applications)
 that use the external Apache Kafka service as either a
 source or sink.
+
+<RelatedPages/>
+
+- [Use Aiven for Apache Flink® applications](/docs/products/flink/howto/create-flink-applications)
+- [Integrate an external Apache Kafka® cluster in Aiven](/docs/products/kafka/howto/integrate-external-kafka-cluster)
+- [Integrate Aiven for Apache Flink® with Google BigQuery](/docs/products/flink/howto/connect-bigquery)
