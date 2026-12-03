@@ -32,10 +32,7 @@ Set the cleanup policy for the whole service. It applies to every topic that doe
 </TabItem>
 <TabItem value="terraform" label="Terraform">
 
-Set [`log_cleanup_policy`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka#log_cleanup_policy-1)
-to `compact` in the `kafka` block of your
-[`aiven_kafka`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka)
-resource:
+Set the `log_cleanup_policy` attribute to `compact` in the `kafka` block of [your `aiven_kafka` resource](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka#log_cleanup_policy-1):
 
 ```hcl
 resource "aiven_kafka" "example_kafka" {
@@ -83,10 +80,7 @@ Set the cleanup policy on one topic. The topic setting overrides the service def
 </TabItem>
 <TabItem value="terraform" label="Terraform">
 
-Set [`cleanup_policy`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic#cleanup_policy-1)
-to `compact` in the `config` block of your
-[`aiven_kafka_topic`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic)
-resource:
+Set the `cleanup_policy` attribute to `compact` in the `config` block of [your `aiven_kafka_topic` resource](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic#cleanup_policy-1):
 
 ```hcl
 resource "aiven_kafka_topic" "example_topic" {
