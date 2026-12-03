@@ -59,10 +59,17 @@ For example, on a plan with the default `max_connections` of 100:
 - When three connections are reserved, at most 97 remain for your applications.
 - When six connections are reserved, at most 94 remain for your applications.
 
-Reserved connections guarantee that Aiven always has capacity available, but Aiven is
-not limited to them. Monitoring and service management can also use non-reserved
-connections. The remaining capacity is therefore an upper limit, not a guarantee for
-your applications.
+Reserved connections guarantee that Aiven always has capacity available. Service
+management can also use non-reserved connections. Monitoring can use them too, up to a
+fixed connection limit that it never goes over. The remaining capacity is therefore an
+upper limit, not a guarantee for your applications.
+
+If your service has a
+[Datadog Metrics integration](/docs/integrations/datadog/datadog-metrics), the Datadog
+agent's connections count toward the connections available to your applications. With
+[Datadog Database Monitoring](/docs/products/postgresql/howto/monitor-database-with-datadog)
+enabled, the agent can connect to each of your databases, so it can use more connections
+on a service with many databases.
 
 When you size [connection pools](/docs/products/postgresql/howto/manage-pool), subtract
 six from `max_connections`. This keeps the combined pool size within the limit on any
