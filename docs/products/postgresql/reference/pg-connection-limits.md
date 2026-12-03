@@ -69,7 +69,8 @@ If your service has a
 agent's connections count toward the connections available to your applications. With
 [Datadog Database Monitoring](/docs/products/postgresql/howto/monitor-database-with-datadog)
 enabled, the agent can connect to each of your databases, so it can use more connections
-on a service with many databases.
+on a service with many databases. If your applications run short of connections,
+[increase `max_connections`](#increase-or-decrease-max_connections).
 
 When you size [connection pools](/docs/products/postgresql/howto/manage-pool), subtract
 six from `max_connections`. This keeps the combined pool size within the limit on any
