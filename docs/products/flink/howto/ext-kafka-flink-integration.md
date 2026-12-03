@@ -333,6 +333,6 @@ source or sink.
 
 <RelatedPages/>
 
-- [Use Aiven for Apache Flink® applications](/docs/products/flink/howto/create-flink-applications)
-- [Integrate an external Apache Kafka® cluster in Aiven](/docs/products/kafka/howto/integrate-external-kafka-cluster)
-- [Integrate Aiven for Apache Flink® with Google BigQuery](/docs/products/flink/howto/connect-bigquery)
+- [Use Aiven for Apache Flink applications](/docs/products/flink/howto/create-flink-applications)
+- [Integrate an external Apache Kafka cluster in Aiven](/docs/products/kafka/howto/integrate-external-kafka-cluster)
+- [Integrate Aiven for Apache Flink with Google BigQuery](/docs/products/flink/howto/connect-bigquery)

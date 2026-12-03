@@ -319,5 +319,5 @@ that use Google BigQuery as a sink.
 
 <RelatedPages/>
 
-- [Use Aiven for Apache Flink® applications](/docs/products/flink/howto/create-flink-applications)
-- [Integrate Aiven for Apache Flink® with Apache Kafka®](/docs/products/flink/howto/ext-kafka-flink-integration)
+- [Use Aiven for Apache Flink applications](/docs/products/flink/howto/create-flink-applications)
+- [Integrate Aiven for Apache Flink with Apache Kafka®](/docs/products/flink/howto/ext-kafka-flink-integration)
