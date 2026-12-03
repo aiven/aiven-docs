@@ -22,9 +22,9 @@ To enable Jolokia integration, create a Jolokia endpoint:
 
 1. In the [Aiven Console](https://console.aiven.io/), select your project.
 1. Click <ConsoleLabel name="integration endpoints"/> in the sidebar.
-1. Click **Jolokia** in the list of integration types.
-1. Click **Add new endpoint**.
-1. Enter an endpoint name and click **Create**.
+1. Click **Add endpoint**.
+1. Click **Jolokia**, and click **Next**.
+1. Enter an endpoint name, and click **Add endpoint**.
 
 A username and password are generated automatically. You can reuse the same Jolokia
 endpoint for multiple services in the same project.
@@ -52,8 +52,7 @@ To enable Jolokia integration for an Aiven for Apache Kafka® service:
 
 1. In the [Aiven Console](https://console.aiven.io/), select your Aiven for Apache Kafka
    service.
-1. On the <ConsoleLabel name="overview" /> page,
-   click <ConsoleLabel name="integrations" />.
+1. On the sidebar, click <ConsoleLabel name="integrations" />.
 1. Under **Endpoint integrations**, click **Jolokia**.
 1. Select the Jolokia endpoint you created and click **Enable**.
 
@@ -102,8 +101,8 @@ within the project.
 
 To read a specific metric, use port `6733`, which is the default port for Jolokia.
 Replace `joljkr2l:PWD` with the username and password generated during the Jolokia
-endpoint setup. View the credentials in the endpoint details on the
-<ConsoleLabel name="integration endpoints"/> page.
+endpoint setup. To view the credentials, go to
+<ConsoleLabel name="integration endpoints"/> and click the endpoint name.
 
 ```shell
 curl --cacert ca.pem \
@@ -122,3 +121,8 @@ curl --cacert ca.pem \
     -d \
 '{"type":"search","mbean":"kafka.server:*"}'
 ```
+
+<RelatedPages/>
+
+- [Use Prometheus with Aiven](/docs/platform/howto/integrations/prometheus-metrics)
+- [Send metrics to Datadog](/docs/integrations/datadog/datadog-metrics)

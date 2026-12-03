@@ -24,10 +24,9 @@ To integrate, define an external Kafka service endpoint in the Aiven Console.
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and select your project.
 1. In the left sidebar, click <ConsoleLabel name="integration endpoints"/>.
-1. From the list of available services, select **External Apache Kafka**.
-1. Click **Add a new endpoint**.
-1. In the **Create new External Apache Kafka endpoint** dialog, enter the following
-   details:
+1. Click **Add endpoint**.
+1. Click **External Apache Kafka**, and click **Next**.
+1. In **Configure External Apache Kafka endpoint**, enter the following details:
    - **Endpoint name**: Enter a descriptive name for your Kafka connection.
    - **Bootstrap servers**: Enter a comma-separated list of bootstrap server addresses
      (for example, `kafka-broker-1:9092,kafka-broker-2:9092`).
@@ -42,11 +41,11 @@ To integrate, define an external Kafka service endpoint in the Aiven Console.
    | SASL_PLAINTEXT | SASL authentication without encryption. | <ul><li>Username</li><li>Password</li><li>SASL mechanism</li></ul> |
    | SASL_SSL | SASL authentication with SSL encryption. | <ul><li>Username</li><li>Password</li><li>SASL mechanism</li><li>CA certificate</li><li>Endpoint identification algorithm</li></ul> |
 
-1. Click **Create**.
+1. Click **Add endpoint**.
 
 The external Kafka cluster appears in the **Integration endpoints** list under the name
 specified in **Endpoint name**.
-You can review, edit, or remove it from this list at any time.
+To review it, click its name. To edit or remove it, click <ConsoleLabel name="actions"/>.
 
 
 <RelatedPages/>

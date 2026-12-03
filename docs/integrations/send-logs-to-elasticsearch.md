@@ -24,9 +24,9 @@ Collect these values for the connection:
 Start by setting up an external service integration for Elasticsearch.
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
-1.  In the project,  click <ConsoleLabel name="integration endpoints"/>.
-1.  Select **External Elasticsearch** from the list.
-1.  Select **Add new endpoint**.
+1.  In the project, click <ConsoleLabel name="integration endpoints"/>.
+1.  Click **Add endpoint**.
+1.  Click **External Elasticsearch**, and click **Next**.
 1.  Set a preferred endpoint name, we'll call it `CONNECTION_NAME`
     later.
 1.  In the connection URL field set the connection string in a format
@@ -35,7 +35,7 @@ Start by setting up an external service integration for Elasticsearch.
 1.  Set desired index prefix, that doesn't overlap with any of already
     existing indexes in your Elasticsearch service.
 1.  Optional: Add the body of your CA certificate in PEM format.
-1.  Click **Create**.
+1.  Click **Add endpoint**.
 
 ## Send service logs to Elasticsearch
 

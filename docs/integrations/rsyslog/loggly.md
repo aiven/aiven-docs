@@ -2,6 +2,9 @@
 title: Log integration with Loggly
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
+
 Aiven supports integrating logs with a number of external monitoring systems that support rsyslog protocol, including [Loggly](https://www.loggly.com/).
 
 To integrate your service with Loggly, a new endpoint needs to be added
@@ -24,15 +27,16 @@ Before creating the integration, you will need to generate a Loggly
 To create a Loggly integration using the [Aiven
 Console](https://console.aiven.io):
 
--   Select the Project where the integration needs to be defined
--   Select **Integration endpoints**
--   Go to **Syslog** configuration
--   Define a new endpoint with the following parameters
+1.  In the project where you want to define the integration, click
+    <ConsoleLabel name="integration endpoints"/>.
+1.  Click **Add endpoint**.
+1.  Click **Syslog**, and click **Next**.
+1.  Enter the following parameters:
     -   **Endpoint name** - the name for the endpoint (for example
         `Loggly`)
     -   **Server** - the Loggly hostname `logs-01.loggly.com`
     -   **Port** - the Loggly port `514`
-    -   **TLS** - disabled (see below how to enable TLS with avn client)
+    -   **TLS** - disabled
     -   **Format** - `rfc5424`
     -   **Structured Data** - `TOKEN@NNNNN TAG="your-tag"` replacing
         -   `TOKEN` needs to be replaced with your Loggly **customer
@@ -43,6 +47,7 @@ Console](https://console.aiven.io):
             for up to date information)
         -   `your-tag` with any arbitrary tag value wrapped in double
             quotes
+1.  Click **Add endpoint**.
 
 :::tip
 You can automate the creation of a Loggly integration endpoint using the
@@ -81,3 +86,9 @@ populate the dashboard with the log events from the Aiven service.
 You can automate the creation of the Loggly integration using the
 [Aiven CLI dedicated command](/docs/tools/cli/service/integration#avn_service_integration_create).
 :::
+
+<RelatedPages/>
+
+- [Remote syslog integration](/docs/integrations/rsyslog)
+- [Send Aiven logs to Logtail](/docs/integrations/rsyslog/logtail)
+- [Send logs to Datadog](/docs/integrations/datadog/datadog-logs)
