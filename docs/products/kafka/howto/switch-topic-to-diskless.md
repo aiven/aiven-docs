@@ -1,7 +1,6 @@
 ---
 title: Switch a classic topic to a diskless topic
 sidebar_label: Switch to a diskless topic
-early: true
 ---
 
 import Tabs from '@theme/Tabs';
