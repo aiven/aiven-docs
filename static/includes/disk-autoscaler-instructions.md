@@ -148,8 +148,7 @@ time.
 <TabItem value="console" label="Console" default>
 
 1. On the left sidebar, click <ConsoleLabel name="integration endpoints"/>.
-1. Find your autoscaler endpoint, click <ConsoleLabel name="actions"/>, and click
-   **Edit**.
+1. Find your autoscaler endpoint, and click <ConsoleLabel name="actions"/> > **Edit**.
 1. Set a new maximum disk storage value, and save your changes.
 
 </TabItem>
@@ -212,7 +211,7 @@ Disconnect the service from the autoscaler:
 Delete the autoscaler endpoint, if you no longer need it:
 
 1. On the left sidebar, click <ConsoleLabel name="integration endpoints"/>.
-1. Find your autoscaler endpoint, click <ConsoleLabel name="actions"/>, and click
+1. Find your autoscaler endpoint, and click <ConsoleLabel name="actions"/> >
    **Delete**.
 
 </TabItem>
