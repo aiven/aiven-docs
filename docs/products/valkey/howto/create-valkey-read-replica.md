@@ -1,6 +1,7 @@
 ---
-title: Create read replica in Aiven for Valkey™
-sidebar_label: Create read replica
+title: Create a read replica in Aiven for Valkey™
+sidebar_label: Create a read replica
+description: A read replica in Aiven for Valkey replicates data from a primary service to a separate replica service.
 early: true
 ---
 
@@ -10,26 +11,26 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";
 import CreateReplica from "@site/static/includes/create-replica-console.md";
 
-[Aiven for Valkey™ read replica](/docs/products/valkey/concepts/read-replica) enables data replication from a primary to a replica service, improving performance and increasing redundancy for high availability and disaster recovery.
+A [read replica in Aiven for Valkey™](/docs/products/valkey/concepts/read-replica) replicates data from a primary service to a separate replica service. You can use read replicas to distribute read workloads, increase redundancy, and support disaster recovery.
 
 When you create a read replica, it inherits the enabled modules from its
 primary service by default. Subsequent changes to the module configuration
 aren't automatically synchronized between the services.
 
-A read replica must have at least the modules enabled on its primary service.
-For configuration instructions, see
+A read replica must have at least the same modules enabled as its primary
+service. For configuration instructions, see
 [Change modules on services with read replicas](/docs/products/valkey/howto/configure-modules#change-modules-on-a-service-with-read-replicas).
 
 ## Prerequisites
 
-- Aiven for Valkey service
-- Aiven API token
-- [Aiven CLI tool](https://github.com/aiven/aiven-client)
+- An Aiven for Valkey service
+- [Aiven CLI](/docs/tools/cli)
+- [Aiven API token](/docs/platform/concepts/authentication-tokens)
 
 ## Limitations
 
-- You can create a maximum of **5 read replicas** per primary service.
-- Read replicas are supported only on the **Startup** plan.
+- You can create up to five read replicas per primary service.
+- You can create read replicas only on the Startup plan.
 
 ## Create a read replica
 
@@ -38,155 +39,151 @@ For configuration instructions, see
 
 <CreateReplica/>
 
-The read replica is listed in your project services and can be accessed from the
-**Read replica** section on the service's <ConsoleLabel name="overview"/> page. The
-service type is identified by chips labeled **Primary** or **Replica** at the top.
+The read replica appears in your project's service list. You can also access it
+from the **Read replica** section on the primary service's
+<ConsoleLabel name="overview"/> page.
+
+The **Primary** and **Replica** labels at the top of the service page indicate
+the service's replication role.
 
 </TabItem>
 <TabItem value="2" label="Aiven CLI">
 
-To create a read replica using the Aiven CLI, use the following command with placeholders:
+To create a read replica, run the following command:
 
 ```bash
-avn service create -t valkey -p startup-4 --project PROJECT_NAME \
-    --read-replica-for PRIMARY_SERVICE_NAME REPLICA_SERVICE_NAME
+avn service create -t valkey -p startup-4 \
+  --project PROJECT_NAME \
+  --cloud CLOUD_NAME \
+  --read-replica-for PRIMARY_SERVICE_NAME REPLICA_SERVICE_NAME
 ```
 
-Parameters:
+Replace the following:
 
-- `PROJECT_NAME`: Your project name.
-- `CLOUD_NAME`: Cloud provider name.
-- `PRIMARY_SERVICE_NAME`: Primary service name.
-- `REPLICA_SERVICE_NAME`: Replica service name.
+- `PROJECT_NAME`: Name of your Aiven project.
+- `CLOUD_NAME`: Cloud region identifier for the read replica, such as `google-europe-west1`.
+- `PRIMARY_SERVICE_NAME`: Name of the primary service.
+- `REPLICA_SERVICE_NAME`: Name of the read replica to create.
 
 </TabItem>
 <TabItem value="3" label="Aiven API">
 
-To create a read replica for your Aiven for Valkey service via API, use the following
-command:
+To create a read replica, send the following API request:
 
-```shell
-curl -X POST https://api.aiven.io/v1/project/PROJECT_NAME/service \
--H "Content-Type: application/json" \
--H "Authorization: bearer YOUR_AUTH_TOKEN" \
--d '{
-     "cloud": "CLOUD_NAME",
-     "plan": "startup-4",
-     "service_name": "REPLICA_SERVICE_NAME",
-     "service_type": "valkey",
-     "project": "PROJECT_NAME",
-     "service_integrations": [
-     {
+```bash
+curl -X POST \
+  "https://api.aiven.io/v1/project/PROJECT_NAME/service" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer API_TOKEN" \
+  -d '{
+    "cloud": "CLOUD_NAME",
+    "plan": "startup-4",
+    "service_name": "REPLICA_SERVICE_NAME",
+    "service_type": "valkey",
+    "service_integrations": [
+      {
         "integration_type": "read_replica",
-        "source_service_name": "PRIMARY_SERVICE_NAME"
-        }
-       ]
-     }'
+        "source_service": "PRIMARY_SERVICE_NAME"
+      }
+    ]
+  }'
 ```
 
-Parameters:
+Replace the following:
 
-- `PROJECT_NAME`: Your project name.
-- `YOUR_AUTH_TOKEN`: Your API authentication token.
-- `CLOUD_NAME`: Cloud provider name.
-- `REPLICA_SERVICE_NAME`: Replica service name.
-- `PRIMARY_SERVICE_NAME`: Primary service name.
+- `PROJECT_NAME`: Name of your Aiven project.
+- `API_TOKEN`: Your Aiven API token.
+- `CLOUD_NAME`: Cloud region identifier for the read replica, such as `google-europe-west1`.
+- `REPLICA_SERVICE_NAME`: Name of the read replica to create.
+- `PRIMARY_SERVICE_NAME`: Name of the primary service.
 
 </TabItem>
 </Tabs>
 
-## Promote a replica to a standalone primary
+## Promote a replica to a standalone service
 
-You can promote your read replica to a primary service. After promotion, the replica
-becomes an independent primary service, disconnected from the original.
+When you promote a read replica, it stops replicating data from the primary
+service and becomes an independent service that accepts writes. Its connection
+details remain unchanged, and the original primary service is unaffected.
+
+You can't undo this operation.
 
 <Tabs groupId="method">
 <TabItem value="1" label="Aiven Console">
 
-1. Log in to the [Aiven Console](https://console.aiven.io/) and select your Aiven for
-   Valkey service.
-1. On the <ConsoleLabel name="overview"/> page, scroll to the **Read replica** section.
-1. Click the replica service to promote.
-1. On the **Replica** service's <ConsoleLabel name="overview"/> page, click
-   **Promote to primary**.
-1. In the confirmation dialog, click **Promote**.
+1. Log in to the [Aiven Console](https://console.aiven.io/) and select your primary
+   Aiven for Valkey service.
+1. On the <ConsoleLabel name="overview"/> page, go to the **Read replica** section.
+1. Select the replica service to promote.
+1. On the **Replica** service's <ConsoleLabel name="overview"/> page, go to
+   **Replica status** and click **Promote to standalone**.
+1. In the **Promote to standalone** dialog, review the confirmation details and
+   click **Promote**.
 
 </TabItem>
 <TabItem value="2" label="Aiven CLI">
 
-To promote the replica to primary using the Aiven CLI:
+To promote a read replica to a standalone service:
 
-1. Retrieve the service integration ID with the `integration-list` command:
-
-   ```bash
-   avn service integration-list --project <project_name> <replica_service_name>
-   ```
-
-   Parameters:
-
-   - `--project <project_name>`: Your project name.
-   - `<replica_service_name>`: Your replica service name.
-
-1. Delete the service integration with the following command:
-
-   :::note
-   Deleting the service integration breaks the replication link, promoting the replica
-   to a standalone primary service.
-   :::
+1. List the replica's service integrations:
 
    ```bash
-   avn service integration-delete --project PROJECT_NAME <integration_id>
+   avn service integration-list --project PROJECT_NAME REPLICA_SERVICE_NAME
    ```
 
-   Parameters:
+   Replace the following:
 
-   - `PROJECT_NAME`: Your project name.
-   - `<integration_id>`: The integration ID obtained in the previous step.
+   - `PROJECT_NAME`: Name of your Aiven project.
+   - `REPLICA_SERVICE_NAME`: Name of the read replica to promote.
+
+1. Find the `read_replica` integration that connects the primary service
+   to the replica and note its integration ID.
+
+1. Delete the read replica integration:
+
+   ```bash
+   avn service integration-delete --project PROJECT_NAME INTEGRATION_ID
+   ```
+
+   Replace `INTEGRATION_ID` with the integration ID from the previous step.
 
 </TabItem>
 <TabItem value="3" label="Aiven API">
 
-To promote the replica to primary using the Aiven API:
+Before you begin, install [`jq`](https://jqlang.org/) to extract the integration ID
+from the API response.
 
-1. Get the service integration ID via an API call.
+To promote a read replica to a standalone service:
 
-   ```shell
-   curl -s \
-   -H "Authorization: Bearer <token>" \
-   "https://api.aiven.io/v1/project/PROJECT_NAME/service/REPLICA_SERVICE_NAME/integration" \
-   | jq -r '.service_integrations[] | select(.source_service_name=="PRIMARY_SERVICE_NAME").service_integration_id'
+1. Get the read replica integration ID:
+
+   ```bash
+   curl -sS --fail \
+     -H "Authorization: Bearer API_TOKEN" \
+     "https://api.aiven.io/v1/project/PROJECT_NAME/service/REPLICA_SERVICE_NAME/integration" \
+     | jq -r '.service_integrations[]
+       | select(.integration_type == "read_replica"
+         and .source_service == "PRIMARY_SERVICE_NAME"
+         and .dest_service == "REPLICA_SERVICE_NAME")
+       | .service_integration_id'
    ```
 
-   Parameters:
+   Replace the following:
 
-   - `Authorization: Bearer <token>`: Your API authentication
-     [token](/docs/platform/concepts/authentication-tokens).
-   - `PROJECT_NAME`: Your project name.
-   - `REPLICA_SERVICE_NAME`: Your replica service name.
-   - `PRIMARY_SERVICE_NAME`: Your primary service name.
-   - `service_integration_id`: Extracts the integration ID.
+   - `API_TOKEN`: Your Aiven API token.
+   - `PROJECT_NAME`: Name of your Aiven project.
+   - `REPLICA_SERVICE_NAME`: Name of the read replica to promote.
+   - `PRIMARY_SERVICE_NAME`: Name of the primary service.
 
-1. Delete the service integration using the obtained integration ID.
+1. Delete the read replica integration:
 
-   :::note
-   Deleting the service integration breaks the replication link, promoting the replica
-   to a standalone primary service.
-   :::
-
-   ```shell
-   curl -X DELETE \
-   -H "Authorization: Bearer <token>" \
-   "https://api.aiven.io/v1/project/PROJECT_NAME/integration/INTEGRATION_ID"
-
+   ```bash
+   curl --fail -X DELETE \
+     -H "Authorization: Bearer API_TOKEN" \
+     "https://api.aiven.io/v1/project/PROJECT_NAME/integration/INTEGRATION_ID"
    ```
 
-   Parameters:
-
-   - `YOUR_AUTH_TOKEN`: Your API authentication
-     [token](/docs/platform/concepts/authentication-tokens).
-   - `PROJECT_NAME`: Your project name.
-   - `INTEGRATION_ID`: The integration ID obtained in the previous step.
-
+   Replace `INTEGRATION_ID` with the integration ID returned in the previous step.
 
 </TabItem>
 </Tabs>

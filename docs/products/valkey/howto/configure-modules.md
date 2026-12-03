@@ -148,4 +148,4 @@ Wait for each service to return to **Running** before you change the next one.
 - [Supported Valkey™ modules](/docs/products/valkey/reference/valkey-modules)
 - [Manage Aiven for Valkey™ versions](/docs/products/valkey/howto/valkey-version-upgrade)
 - [Fork your Aiven for Valkey™ service](/docs/products/valkey/howto/fork-service)
-- [Create read replica in Aiven for Valkey™](/docs/products/valkey/howto/create-valkey-read-replica)
+- [Create a read replica in Aiven for Valkey™](/docs/products/valkey/howto/create-valkey-read-replica)
