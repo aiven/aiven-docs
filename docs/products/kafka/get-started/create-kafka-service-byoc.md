@@ -113,7 +113,7 @@ Replace `INKLESS_PLAN_NAME` with a plan such as `business-8-inkless`.
 
 Enabling diskless topics creates an Aiven for PostgreSQL® service in the project.
 For details, see
-[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations#internal-metadata-service).
+[Bring Your Own Cloud (BYOC) deployments](/docs/products/kafka/diskless/concepts/diskless-topics-architecture#byoc-deployments).
 
 ## Request BYOC access {#request-byoc-access}
 
