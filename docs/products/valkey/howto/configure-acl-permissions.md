@@ -5,6 +5,7 @@ sidebar_label: Configure ACLs
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven for Valkey™ uses [access control lists (ACLs)](https://valkey.io/topics/acl/) to manage the usage of commands and keys based on specific username and password combinations.
 Direct use of [ACL commands](https://valkey.io/commands/acl-list/) is restricted to
@@ -43,7 +44,7 @@ To create a user and configure ACLs using the Aiven Console:
    - **Databases** (Valkey 9.1 and later): Enter database IDs separated by spaces,
      for example, `0 3`. Leave **Databases** empty or enter `alldbs` to allow access to all
      databases. Enter `resetdbs` to deny access to all databases.
-1. Once you have defined the ACL permissions for the user, click **Save**.
+1. Once you have defined the ACL permissions for the user, click **Create user**.
 
 </TabItem>
 <TabItem value="cli" label="CLI">
@@ -239,3 +240,8 @@ The new user has the same ACL rules as the original user, including database acc
 1. Find the user you intend to delete and
    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete user"/>.
 1. Confirm the deletion by clicking **Delete** on the confirmation dialog.
+
+<RelatedPages/>
+
+- [Manage Aiven for Valkey™ service users](/docs/products/valkey/howto/manage-service-users)
+- [Connect to your service](/docs/products/valkey/howto/connect-services)
