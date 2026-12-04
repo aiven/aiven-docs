@@ -422,6 +422,9 @@ non-production services. For more information, see
 </TabItem>
 </Tabs>
 
+In your AI assistant, test the connection with a prompt such as
+`List my Aiven projects.` and approve the tool execution if prompted.
+
 </TabItem>
 </Tabs>
 
