@@ -599,3 +599,4 @@ Your new custom cloud is ready to use only after its status changes to
 -   [Bring your own cloud networking and security](/docs/platform/howto/byoc/networking-security)
 -   [View the status of a custom cloud](/docs/platform/howto/byoc/view-custom-cloud-status)
 -   [Manage services hosted in custom clouds](/docs/platform/howto/byoc/manage-byoc-service)
+-   [Use Google Private Service Connect with BYOC services](/docs/platform/howto/byoc/google-private-service-connect-byoc)
