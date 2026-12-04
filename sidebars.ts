@@ -287,6 +287,20 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'Aiven Context',
+      collapsed: false,
+      collapsible: false,
+      className: 'expandedSection',
+      items: [
+        {
+          type: 'link',
+          label: 'Context',
+          href: '/docs/products/context',
+        },
+      ],
+    },
+    {
+      type: 'category',
       label: 'Runtime applications',
       collapsed: false,
       collapsible: false,
@@ -1548,9 +1562,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/grafana/backups-migration',
           },
-          items: [
-            'products/grafana/howto/track-restore-progress',
-          ],
+          items: ['products/grafana/howto/track-restore-progress'],
         },
         {
           type: 'category',
@@ -2383,9 +2395,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/valkey/get-started',
           },
-          items: [
-            'products/valkey/concepts/valkey-free-tier',
-          ],
+          items: ['products/valkey/concepts/valkey-free-tier'],
         },
         {
           type: 'category',
@@ -2714,6 +2724,27 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
+  // Context dedicated sidebar
+  context: [
+    {
+      type: 'link',
+      label: '← Back to Products',
+      href: '/docs/products/overview',
+    },
+    {
+      type: 'category',
+      label: 'Aiven Context',
+      collapsed: false,
+      collapsible: false,
+      className: 'expandedSection',
+      items: [
+        'products/context',
+        'products/context/enable',
+        'products/context/use-mcp',
+      ],
+    },
+  ],
+
   // Runtime
   runtime: [
     {
