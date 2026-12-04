@@ -19,8 +19,11 @@ Enable and manage AWS PrivateLink for your Aiven services deployed in your own c
 
 ## Costs
 
-AWS PrivateLink for BYOC services comes at no additional Aiven cost. AWS bills the
-PrivateLink resources in your AWS account. See
+Aiven bills AWS PrivateLink for BYOC services per GB of data processed through it. To
+check the price for your custom cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+AWS also bills the PrivateLink resources in your AWS account. See
 [AWS PrivateLink pricing](https://aws.amazon.com/privatelink/pricing/).
 
 ## Prerequisites
