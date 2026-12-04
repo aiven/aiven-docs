@@ -1,7 +1,7 @@
 ---
 title: Custom plugins for Aiven for Apache Kafka® Connect
 sidebar_label: Custom plugins
-description: Upload custom Kafka Connect plugins and create connectors from those plugins on Aiven for Apache Kafka Connect.
+description: Upload custom plugins for Aiven for Apache Kafka Connect to add connector, converter, and single message transformation classes that Aiven does not provide.
 limited: true
 keywords:
   [
@@ -15,10 +15,8 @@ keywords:
 
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 
-Custom plugins let you upload your own Kafka Connect plugins and use the connector
-classes they provide with Aiven for Apache Kafka® Connect.
-Use a custom plugin when the connector you need isn't available as an Aiven-managed
-connector or when you need a specific plugin or plugin version.
+Custom plugins let you upload and use your own connectors, converters, and single message transformations (SMTs) with Aiven for Apache Kafka® Connect.
+Use a custom plugin when Aiven doesn't provide the component or when you need a specific plugin version.
 
 This feature is in <LimitedBadge/>. To try it, contact the
 [sales team](https://aiven.io/contact).
@@ -28,7 +26,8 @@ Custom plugins are available on
 
 ## Key concepts
 
-- **Custom plugin**: A JAR or ZIP file that contains one or more connector classes.
+- **Custom plugin**: A JAR or ZIP file that contains one or more plugin classes,
+  such as connectors, converters, and transformations.
   You upload a plugin to Aiven and install it on a Kafka Connect service.
   Unlike Aiven-managed connectors, which Aiven provides and maintains, you upload
   and install custom plugins yourself.
@@ -42,6 +41,10 @@ Custom plugins are available on
   from an external system into Apache Kafka. A sink connector writes data from
   Apache Kafka to an external system. You choose a connector class when you create
   a connector.
+- **Converter class**: A class that converts record keys or values between the
+  Kafka Connect internal format and the serialized form stored in a topic.
+- **Transformation class**: A class that changes each record as it passes through
+  a connector. These classes are also called SMTs.
 - **Connector**: A configured instance of a connector class from a plugin
   installed on a Kafka Connect service. Each connector has its own name and
   configuration. You can create multiple connectors from the same connector class.
@@ -67,14 +70,15 @@ To use a custom plugin:
 
 1. **Upload a plugin.** An organization admin uploads a JAR or ZIP file
    and specifies a plugin version.
-1. **Review connector classes.** Aiven detects the source and sink connector
-   classes. The organization admin reviews each class and can update its
+1. **Review plugin classes.** Aiven detects the plugin classes.
+   The organization admin reviews each class and can update its
    name, author, documentation link, and description.
 1. **Install the plugin.** A project operator or admin installs the plugin on a
    Kafka Connect service. If multiple plugin versions are available, they choose
    the version to install.
-1. **Create a connector.** A developer, operator, or project admin chooses a
-   connector class from the installed plugin and configures the connector.
+1. **Use the plugin classes.** A developer, operator, or project admin creates a
+   connector from a source or sink class. To use a converter or SMT, reference
+   its class name in the connector configuration.
 
 :::warning[Warning]
 Installing a plugin version or changing the installed version restarts Kafka
@@ -105,27 +109,32 @@ A custom plugin has the following requirements:
   [`kafka-connect-maven-plugin`](https://github.com/confluentinc/kafka-connect-maven-plugin).
   Other ZIP structures aren't guaranteed to work.
 - **File size:** No larger than 150 MB.
-- **Contents:** At least one class that implements a Kafka Connect source or sink
-  connector.
+- **Contents:** At least one supported Kafka Connect plugin class: source connector,
+  sink connector, converter, transformation, predicate, or header converter.
 - **Manifest:** A manifest at `META-INF/MANIFEST.MF`.
 
-After you upload a plugin, Aiven detects its source and sink connector classes
-and lists them in the Aiven Console for review.
+After you upload a plugin, Aiven detects its supported plugin classes and lists them
+in the Aiven Console for review.
 
-A plugin file can also contain other Kafka Connect components, such as
-Single Message Transforms, which modify records, or header converters.
-Aiven doesn't list these components separately or support them.
+## Custom converters and transformations
+
+You can use custom converters and SMTs with both Aiven-managed and custom
+connectors. The classes can be part of the same plugin as a custom connector or
+a separate plugin installed on the same Kafka Connect service.
+
+Reference the fully qualified class name in the connector configuration.
+The Aiven Console doesn't support configuring these custom classes.
 
 ## Responsibility for custom plugins
 
 Aiven provides the platform to upload plugins, install them on Kafka Connect
-services, and create connectors from those plugins.
+services, and use their classes in connector configurations.
 
 Your organization is responsible for the custom plugins it uses, especially
 plugins from third parties. This includes making sure that each plugin is secure,
 works with the Kafka Connect version that your service runs, and performs as you
 expect with your data and workload. Your organization is also responsible for the
-connectors it creates from them.
+connectors that use these plugins.
 Only use plugins from sources that you trust.
 
 When you upload a plugin or plugin version, you must confirm that:

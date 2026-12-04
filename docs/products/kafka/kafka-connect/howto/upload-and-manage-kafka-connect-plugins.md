@@ -18,9 +18,9 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Upload custom Kafka Connect plugins to make their connector classes available to Aiven for Apache Kafka® Connect services in your organization.
+Upload custom Kafka Connect plugins to make their plugin classes available to Aiven for Apache Kafka® Connect services in your organization.
 
-For definitions of plugin, plugin version, connector class, and connector, see
+For definitions of plugin, plugin version, plugin class, and connector, see
 [Key concepts](/docs/products/kafka/kafka-connect/concepts/custom-plugins#key-concepts).
 
 ## Prerequisites
@@ -63,25 +63,25 @@ Uploading a plugin makes it available to your organization, but doesn't
 1. Select the checkbox to confirm the plugin terms.
 1. Click **Upload**.
 
-   Aiven validates the file and detects its Kafka Connect source and sink
-   connector classes.
+   Aiven validates the file and detects its Kafka Connect plugin classes.
+   Detection includes source and sink connectors, converters, and transformations.
 
-1. On **Connectors**, review the detected connector classes and enter the details
-   that users see when they select a connector class to create a connector:
-   - **Name**: Required. The name displayed for the connector class. Aiven provides
-     a default based on the connector class name.
-   - **Documentation link**: Optional. A link to the connector class documentation.
-   - **Author**: Optional. The connector class author.
-   - **Description**: Optional. Information about what the connector class does.
+1. On **Plugin classes**, review the detected classes and enter the details
+   that users see in the Aiven Console:
+   - **Name**: Required. The display name of the plugin class. Aiven provides
+     a default based on the class name.
+   - **Documentation link**: Optional. A link to the plugin class documentation.
+   - **Author**: Optional. The plugin class author.
+   - **Description**: Optional. Information about what the plugin class does.
 
-   Aiven also shows the full connector class name and whether the class is a
-   source or sink connector. You can't change the connector class name.
+   Aiven also shows the fully qualified class name and the class type.
+   You can't change the fully qualified class name.
 
 1. Click **Next**.
 1. Click **Done**.
 
 After you upload the plugin, users with the required permissions can install it
-on a Kafka Connect service and create connectors from its connector classes. For
+on a Kafka Connect service and use its plugin classes. For
 instructions, see
 [Create connectors from custom Kafka Connect plugins](/docs/products/kafka/kafka-connect/howto/create-connectors-from-custom-plugins#install-a-plugin).
 
@@ -116,11 +116,11 @@ interrupts its connectors.
 1. Select the checkbox to confirm the plugin terms.
 1. Click **Upload**.
 
-   Aiven validates the file and detects its Kafka Connect source and sink
-   connector classes.
+   Aiven validates the file and detects its Kafka Connect plugin classes.
+   Detection includes source and sink connectors, converters, and transformations.
 
-1. On **Connectors**, review the detected connector classes. Update the **Name**,
-   **Documentation link**, **Author**, or **Description** of any connector class.
+1. On **Plugin classes**, review the detected classes. Update the **Name**,
+   **Documentation link**, **Author**, or **Description** of any class.
 1. Click **Next**.
 1. Click **Done**.
 
@@ -135,7 +135,7 @@ To use the new version on a service,
 1. Click the plugin.
 
 The **Overview** tab shows the plugin details, including when the plugin was created,
-who created it, and the connector classes provided by the plugin.
+who created it, and its plugin classes.
 If you added a description, it also appears in **Plugin details**.
 
 The **Versions** tab shows the versions uploaded for the plugin.
@@ -148,11 +148,11 @@ The **Versions** tab shows the versions uploaded for the plugin.
 1. Click the plugin.
 1. Click the **Versions** tab.
 
-The **Versions** tab lists each uploaded version, the number of connector classes
+The **Versions** tab lists each uploaded version, the number of plugin classes
 it provides, and the number of connectors that use it.
 
-To see who uploaded a version and its connector classes, click the version number.
-The details panel shows each class's type (source or sink) and author.
+To see who uploaded a version and its plugin classes, click the version number.
+The details panel shows each class type and author.
 
 ## Edit plugin details
 
@@ -166,18 +166,18 @@ The details panel shows each class's type (source or sink) and author.
 
 You can't change the plugin name.
 
-## Edit connector class details
+## Edit plugin classes metadata
 
 1. In the [Aiven Console](https://console.aiven.io/), select your organization.
 1. Click **Admin**.
 1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
 1. Click the plugin to edit.
-1. In **Connector classes**, click **Edit**.
+1. In **Plugin classes**, click **Edit**.
 1. Update the **Name**, **Documentation link**, **Author**, or **Description** of
-   any connector class.
+   any plugin class.
 1. Click **Save**.
 
-You can't change the connector class name.
+You can't change the fully qualified class name.
 
 ## Delete a plugin version
 
@@ -240,13 +240,14 @@ A plugin with the same name and version already exists in your organization. Ent
 different **Version**, or delete the existing version first. For more information, see
 [Delete a plugin version](#delete-a-plugin-version).
 
-### No connector classes are detected
+### No plugin classes are detected
 
-The file doesn't contain a Kafka Connect source or sink connector class that
-Aiven can detect.
+Aiven couldn't detect any supported plugin classes in the uploaded file.
 
-Check the plugin documentation or contact the plugin author if an expected class
-is missing.
+Check that the file meets the
+[custom plugin requirements](/docs/products/kafka/kafka-connect/concepts/custom-plugins#custom-plugin-requirements).
+If an expected class is missing, check the plugin documentation or contact the
+plugin author.
 
 ### You can't delete a plugin or a plugin version
 
