@@ -193,6 +193,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>Australia, Melbourne: Melbourne</td>
   </tr>
   <tr>
+    <td>australia</td>
+    <td>aws-ap-southeast-6</td>
+    <td>Australia, New Zealand: Auckland</td>
+  </tr>
+  <tr>
     <td>europe</td>
     <td>aws-eu-central-1</td>
     <td>Europe, Germany: Frankfurt</td>
