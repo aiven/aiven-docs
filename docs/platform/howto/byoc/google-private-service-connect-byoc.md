@@ -16,8 +16,11 @@ cloud uses one of the following
 
 ## Costs
 
-Google Private Service Connect for BYOC services comes at no additional Aiven cost.
-Google Cloud bills the Private Service Connect resources in your Google Cloud project.
+Aiven bills Google Private Service Connect for BYOC services per GB of data processed
+through it. To check the price for your custom cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+Google Cloud also bills the Private Service Connect resources in your Google Cloud project.
 See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
 
 ## Prerequisites
