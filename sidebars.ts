@@ -2840,7 +2840,6 @@ const sidebars: SidebarsConfig = {
           items: [
             'products/ai-gateway/use-with-agents',
             'products/ai-gateway/rest-api',
-            'products/ai-gateway/use-with-agents',
             'products/ai-gateway/use-sdks',
           ],
         },
