@@ -5,7 +5,7 @@ description: >-
   Create and manage Aiven for PostgreSQL, Aiven for Apache Kafka,
   and other Aiven services. Work with PostgreSQL and Kafka data,
   and deploy applications to Aiven Runtime.
-keywords: [MCP, Model Context Protocol, MCP server, PostgreSQL MCP server, Postgres MCP server, Kafka MCP server, OpenSearch MCP server, AI assistants, Cursor, Claude Code, Claude Desktop, VS Code, Gemini CLI, install Aiven MCP, set up Aiven MCP]
+keywords: [MCP, Model Context Protocol, MCP server, PostgreSQL MCP server, Postgres MCP server, Kafka MCP server, OpenSearch MCP server, AI assistants, Cursor, Claude Code, Claude Desktop, VS Code, Gemini CLI, ChatGPT, install Aiven MCP, set up Aiven MCP]
 ---
 
 import Tabs from '@theme/Tabs';
@@ -22,6 +22,7 @@ import CursorIcon from "@site/static/images/icons/cursor.svg";
 import ClaudeDesktopIcon from "@site/static/images/icons/claude-desktop.svg";
 import VSCodeIcon from "@site/static/images/icons/vscode.svg";
 import GeminiCliIcon from "@site/static/images/icons/gemini-cli.svg";
+import ChatGPTIcon from "@site/static/images/icons/chatgpt.svg";
 import OtherClientIcon from "@site/static/images/icons/mcp-client-other.svg";
 import LocalInstallIcon from "@site/static/images/icons/local-install.svg";
 
@@ -86,7 +87,7 @@ For more information, see
   included with your account at no extra cost. Resources you create through
   Aiven MCP may incur charges based on their plans and usage.
 - An MCP-compatible client, such as Cursor, Claude Code, Claude Desktop,
-  VS Code, or Gemini CLI.
+  VS Code, Gemini CLI, or ChatGPT.
 - MCP connections enabled for your organization. If you created your Aiven
   account, you're the organization admin and can enable them in the Aiven
   Console: click **Admin** > <ConsoleLabel name="authenticationpolicy"/> >
@@ -115,7 +116,7 @@ For more information, see
 ## Set up Aiven MCP {#configure-aiven-mcp}
 
 Connect Aiven MCP to Claude Code, Cursor, Claude Desktop, VS Code, Gemini CLI,
-or other MCP clients. You can also install it locally with `npx`.
+ChatGPT, or other MCP clients. You can also install it locally with `npx`.
 
 <Tabs>
 <TabItem value="claude-code" label={<McpClientTabLabel icon={ClaudeCodeIcon} label="Claude Code" />} default>
@@ -217,6 +218,58 @@ For more information, see the [VS Code MCP documentation](https://code.visualstu
 1. Run `/mcp auth aiven` to sign in through your browser.
 1. Test the connection with a prompt such as `List my Aiven projects.` and
    approve the tool execution if prompted.
+
+</TabItem>
+<TabItem value="chatgpt" label={<McpClientTabLabel icon={ChatGPTIcon} label="ChatGPT" />}>
+
+Connect Aiven to ChatGPT with the Aiven plugin.
+
+1. In ChatGPT, go to **Plugins** and click **Browse directory**.
+1. Search for `Aiven` and select the plugin published by Aiven.
+1. Click **Install plugin**.
+1. Click **Connect Aiven**.
+1. Select your Aiven organization, review the requested permissions,
+   and click **Authorize ChatGPT**.
+1. Click **Try in chat**.
+1. To verify the connection, enter the following prompt:
+
+   ```text
+   List my Aiven projects.
+   ```
+
+   Approve the tool execution if prompted.
+
+### Add a custom MCP server
+
+Use this option instead of the plugin to set [read-only mode](#read-only-mode) or [limit tool access](#limit-tool-access).
+
+1. In ChatGPT, go to **Plugins** and click **Browse directory**.
+1. Click **Add** > **Add custom MCP server**.
+1. In **Name**, enter a name, such as `Aiven MCP`.
+1. Choose your options, then paste the generated URL into **Server URL**:
+
+   <MCPConfigSection
+     baseUrl={mcpUrl}
+     format="text"
+     configTemplate={(url) => url}
+   />
+
+1. Under **Authentication**, select **OAuth**.
+1. Click **Create as a plugin**.
+1. Click **Connect Aiven MCP**. The label uses the name you entered.
+1. Select your Aiven organization, review the requested permissions,
+   and click **Authorize ChatGPT**.
+1. Start a new conversation, type `@`, and select your custom plugin.
+1. To verify the connection, enter the following prompt:
+
+   ```text
+   List my Aiven projects.
+   ```
+
+   Approve the tool execution if prompted.
+
+For more information, see
+[Add a custom MCP server](https://developers.openai.com/api/docs/guides/custom-mcp-server).
 
 </TabItem>
 <TabItem value="other" label={<McpClientTabLabel icon={OtherClientIcon} label="Other clients" />}>
@@ -371,12 +424,6 @@ non-production services. For more information, see
 
 </TabItem>
 </Tabs>
-
-After you restart your client, test the connection with the following prompt:
-
-```text
-List my Aiven projects.
-```
 
 After you verify the connection, try
 [creating a PostgreSQL service](/docs/tools/mcp-server/example-prompts#create-a-postgresql-service)
