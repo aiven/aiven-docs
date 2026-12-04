@@ -46,4 +46,4 @@ data consistency under normal conditions.
 
 <RelatedPages/>
 
-[Create an Aiven for Valkey™ read replica and promote it to primary](/docs/products/valkey/howto/create-valkey-read-replica)
+[Create a read replica in Aiven for Valkey™](/docs/products/valkey/howto/create-valkey-read-replica)
