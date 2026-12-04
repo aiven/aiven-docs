@@ -43,6 +43,7 @@ this file. If instructions conflict, follow the more specific guidance.
 | Writing or reviewing documentation | [Aiven documentation style guide](.ai-agents/docs/styleguide.md) |
 | Writing, updating, or reviewing procedures | [Procedural documentation skill](.ai-agents/skills/procedural-documentation/SKILL.md) and [Documenting permissions skill](.ai-agents/skills/documenting-permissions/SKILL.md) |
 | Adding, restructuring, or reviewing service documentation and navigation | [Verify service IA skill](.ai-agents/skills/verify-service-ia/SKILL.md) |
+| Adding, restructuring, or reviewing non-service documentation and navigation | [General information architecture skill](.ai-agents/skills/general-information-architecture/SKILL.md) |
 | Writing commit messages or pull request titles | [Commit messages skill](.ai-agents/skills/commit-messages/SKILL.md) |
 | Setting up the repository or checking contribution requirements before opening a pull request | [README](README.md) and [contribution guide](CONTRIBUTING.md) |
 
