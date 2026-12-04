@@ -4,6 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import rehypeLlmsMarkers from './src/plugins/rehype-llms-markers';
+import remarkFaqStructuredData from './src/plugins/remark-faq-structured-data';
 
 const currentMonth = new Date().getMonth();
 const isJune = currentMonth === 5;
@@ -110,7 +111,7 @@ const config: Config = {
           editUrl: 'https://github.com/aiven/aiven-docs/blob/main',
           showLastUpdateAuthor: false,
           showLastUpdateTime: true,
-          remarkPlugins: [remarkMath],
+          remarkPlugins: [remarkMath, remarkFaqStructuredData],
           rehypePlugins: [rehypeKatex],
         },
         theme: {
