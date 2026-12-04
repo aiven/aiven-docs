@@ -6,16 +6,16 @@ early: true
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
 
-Point your coding agent like Claude Code or Codex at the AI gateway to send requests using your API key.
+Connect Claude Code, Codex, Pi, OpenCode, or OMP to Aiven AI gateway with your API key.
+
+
 
 <RequirementsPanel
   items={[
     {
       label: 'Permissions',
-      values: ['`project:ai_gateway_keys:write`', '`project:ai_gateway_keys:read`', `role:project:admin`, `role:project:manager`],
+      values: ['`project:ai_gateway_keys:write`', '`project:ai_gateway_keys:read`', '`role:project:admin`', '`role:project:manager`'],
     },
   ]}
 />
@@ -25,124 +25,266 @@ Point your coding agent like Claude Code or Codex at the AI gateway to send requ
 - AI gateway [enabled for your organization](/docs/products/ai-gateway).
 - An [API key](/docs/products/ai-gateway/api-keys).
 
-## Use Claude Code with AI gateway models
+## Set up with the AI gateway CLI
 
-To use Claude Code with the AI gateway, set the gateway address,
-your API key, and the model names in the terminal or
-in Claude Code's configuration file.
+The `aiven-ai-gateway` launcher configures and starts Claude Code, Codex, Pi, OpenCode,
+and OMP with the AI gateway.
 
-|             Variable             |          Value          |
-| -------------------------------- | ----------------------- |
-| `ANTHROPIC_BASE_URL`             | `https://ai.aiven.io`   |
-| `ANTHROPIC_AUTH_TOKEN`           | Your AI gateway API key |
-| `ANTHROPIC_MODEL`                | `claude-sonnet-5-5`     |
-| `ANTHROPIC_DEFAULT_OPUS_MODEL`   | `claude-opus-5`         |
-| `ANTHROPIC_DEFAULT_SONNET_MODEL` | `claude-sonnet-5`       |
-| `ANTHROPIC_DEFAULT_HAIKU_MODEL`  | `claude-haiku-5-5`      |
+1. Install `aiven-ai-gateway` with npm or Go.
 
-<AIGatewayModelInfo variable="ANTHROPIC_MODEL" />
+     To install with npm, run:
 
-Claude Code sends smaller jobs, such as session titles and some subagent work,
-to its Opus, Sonnet, and Haiku aliases. Those aliases default to the model you pin.
+         ```bash
+         npm install -g @aivenio/ai-gateway
+         ```
+
+     To install with Go, run:
+
+      ```bash
+      go install github.com/aiven-open/ai-gateway-cli/cmd/aiven-ai-gateway@latest
+      ```
+
+1. Start the setup by running:
+
+   ```bash
+   aiven-ai-gateway setup
+   ```
+
+1. Enter your API key.
+
+1. Choose the coding tools to set up and defaults.
+
+   :::note[Note]
+   The setup creates backups of modified files and keeps other providers intact.
+   It checks model access with one minimal request per API protocol the agent uses,
+   which can incur usage.
+   :::
+
+1. To start a session, run:
+
+   ```bash
+   aiven-ai-gateway launch
+   ```
+
+   To launch a specific tool, add the name to the command, for example:
+
+   ```bash
+   aiven-ai-gateway launch claude
+   ```
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
+
+:::tip[Tip]
+   To pass native arguments to the coding agent, add them after `--`, for example
+   `aiven-ai-gateway launch codex -- resume`.
+:::
+
+## Set up with a prompt
+
+The Aiven Console provides a setup prompt for coding agents.
+
+1. Add an environment variable `AIVEN_AI_GATEWAY_KEY` with your API key.
+1. In your project, click **AI gateway**.
+1. Click **Quick connect**.
+1. Copy the setup prompt and paste it into your coding agent.
+
+## Manually set up coding tools
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 <Tabs groupId="group1">
-<TabItem value="terminal" label="Terminal" default>
+<TabItem value="claude" label="Claude Code" default>
 
-Export the variables for the session. Exports last for that terminal session
-and for programs you start from it.
+1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
 
-```bash
-export ANTHROPIC_BASE_URL="https://ai.aiven.io"
-export ANTHROPIC_AUTH_TOKEN="API_KEY"
-export ANTHROPIC_MODEL="claude-sonnet-5-5"
-export ANTHROPIC_DEFAULT_OPUS_MODEL="claude-opus-5"
-export ANTHROPIC_DEFAULT_SONNET_MODEL="claude-sonnet-5"
-export ANTHROPIC_DEFAULT_HAIKU_MODEL="claude-haiku-5-5"
-```
+1. In the the `.claude/settings.local.json` file in your project, add the following
+   settings. To use the gateway across all projects on your machine,
+  add them to `~/.claude/settings.json`.
+
+   ```json
+   {
+     "apiKeyHelper": "cat ~/.config/aiven/ai-gateway-key",
+     "env": {
+       "ANTHROPIC_BASE_URL": "https://ai.aiven.io",
+       "ANTHROPIC_AUTH_TOKEN": "",
+       "ANTHROPIC_API_KEY": "",
+       "CLAUDE_CODE_USE_BEDROCK": "",
+       "AWS_BEARER_TOKEN_BEDROCK": "",
+       "ANTHROPIC_MODEL": "claude-sonnet-5-5",
+       "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
+       "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
+       "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5"
+     }
+   }
+   ```
+
+   - `apiKeyHelper` reads your API keyfrom the file.
+   - The empty values for `ANTHROPIC_AUTH_TOKEN`, `ANTHROPIC_API_KEY`,
+     `CLAUDE_CODE_USE_BEDROCK`, and `AWS_BEARER_TOKEN_BEDROCK` stop other
+     credentials in your environment from overriding the gateway settings.
+
+    - <AIGatewayModelInfo variable="ANTHROPIC_MODEL" />
+
+       Claude Code sends smaller jobs, such as session titles and some subagent work,
+       to its Opus, Sonnet, and Haiku aliases. Set `ANTHROPIC_DEFAULT_OPUS_MODEL`,
+       `ANTHROPIC_DEFAULT_SONNET_MODEL`, and `ANTHROPIC_DEFAULT_HAIKU_MODEL` to models
+       available in your project.
+
+1. To start Claude Code with the gateway, run:
+
+    ```bash
+    claude --settings .claude/settings.local.json
+    ```
+
+    If you configured the gateway for all projects, you can run `claude`
+    without the `--settings` flag.
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
 
 </TabItem>
-<TabItem value="claude config" label="Claude Code configuration">
+<TabItem value="codex" label="Codex">
 
-Put the values in the `env` block of the `~/.claude/settings.json` file.
-To use these settings in only one project, add them to the
-`.claude/settings.local.json ` file in that project.
+1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
 
-```json
-{
-  "env": {
-    "ANTHROPIC_BASE_URL": "https://ai.aiven.io",
-    "ANTHROPIC_AUTH_TOKEN": "API_KEY",
-    "ANTHROPIC_MODEL": "claude-sonnet-5-5",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5"
-  }
-}
-```
+1. In the `~/.codex/config.toml` file, add the `aiven` provider:
+
+   ```toml
+   [model_providers.aiven]
+   base_url = "https://ai.aiven.io/v1"
+   wire_api = "responses"
+   requires_openai_auth = false
+
+   [model_providers.aiven.auth]
+   apiKey = "!cat ~/.config/aiven/ai-gateway-key"
+
+   [profile.aiven]
+   model_provider = "aiven"
+   model = "<your-model>"  # from AI gateway models list
+   web_search = "disabled"
+   ```
+
+1. Create the `~/.codex/aiven.config.toml` profile file and add the following:
+
+   ```toml
+   model_provider = "aiven"
+   model = "gpt-6.1-sol"
+   web_search = "disabled"
+   ```
+
+   - `web_search = "disabled"` stops Codex from offering its hosted web search tool,
+   which AI gateway refuses on some models, such as Gemini.
+
+    - <AIGatewayModelInfo variable="model" />
+
+1. To start Codex with the gateway, run:
+
+    ```bash
+    codex -p aiven
+    ```
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
+
+</TabItem>
+<TabItem value="pi" label="Pi">
+
+1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
+
+1. In the `~/.pi/agent/models.json` file, add `aiven` in the `providers` :
+
+   ```json
+   {
+     "providers": {
+       "aiven": {
+         "baseUrl": "https://ai.aiven.io/v1",
+         "api": "openai-completions",
+         "apiKey": "!cat ~/.config/aiven/ai-gateway-key",
+         "models": [
+           {
+             "id": "claude-sonnet-5-5",
+             "name": "claude-sonnet-5-5",
+             "api": "anthropic-messages",
+             "baseUrl": "https://ai.aiven.io",
+             "contextWindow": 1000000,
+             "maxTokens": 64000,
+             "reasoning": true,
+             "input": ["text", "image"]
+           },
+           {
+             "id": "gpt-6.1-sol",
+             "name": "gpt-6.1-sol",
+             "api": "openai-responses",
+             "contextWindow": 272000,
+             "maxTokens": 128000,
+             "reasoning": true,
+             "input": ["text", "image"]
+           }
+         ]
+       }
+     }
+   }
+   ```
+
+   - Pi reads the API key from the file at startup.
+   You can add other models in `models`. Model names and details are available in the
+   [model list](/docs/products/ai-gateway/model-catalog).
+
+1. To start Pi with the gateway, run:
+
+   ```bash
+   pi --model aiven/MODEL_NAME
+   ```
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
+
+</TabItem>
+<TabItem value="opencode" label="OpenCode">
+
+1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
+
+1. In the `~/.config/opencode/opencode.json` file, add `aiven` in `provider` block:
+
+   ```json
+   {
+     "$schema": "https://opencode.ai/config.json",
+     "provider": {
+       "aiven": {
+         "npm": "@ai-sdk/openai-compatible",
+         "name": "Aiven AI gateway",
+         "options": {
+           "baseURL": "https://ai.aiven.io/v1",
+           "apiKey": "apiKey": "{file:~/.config/aiven/ai-gateway-key}"
+         },
+         "models": {
+           "claude-sonnet-5-5": {
+             "limit": {
+               "context": 1000000,
+               "output": 64000
+             }
+           }
+         }
+       }
+     }
+   }
+   ```
+
+   You can add other models in `models`. Model names are available in the
+   [model list](/docs/products/ai-gateway/model-catalog).
+
+1. To start OpenCode with the gateway, run:
+
+   ```bash
+   opencode --model aiven/MODEL_NAME
+   ```
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
 
 </TabItem>
 </Tabs>
 
-### Test Claude Code with AI gateway
+## Verify requests in the Aiven Console
 
-1. To start Claude Code, run `claude`.
-
-  :::note[Note]
-  If you exported the variables, run all commands in the same terminal where
-  you exported the variables.
-  :::
-
-1. To confirm the gateway is configured, run `/status`.
-   The **Auth token** is the variable `ANTHROPIC_AUTH_TOKEN` and the
-   **Anthropic base URL** is `https://ai.aiven.io`.
-
-1. Close the status and send a test prompt.
-
-1. To verify the request was sent to the AI gateway, go to the Aiven Console.
-
-1. Click **AI gateway**.
-
-1. To see the request, [view the usage metrics](/docs/products/ai-gateway/metrics)
-   on the page for the API key you used.
-   A new request can take about 15 minutes to appear.
-
-## Use Codex with AI gateway models
-
-1. Export the API key.
-
-   ```bash
-   export AIVEN_AI_GATEWAY_KEY="API_KEY"
-   ```
-
-1. Add a provider to the `~/.codex/config.toml` file.
-
-   ```toml
-   model = "gpt-6.1-sol"
-   model_provider = "aiven"
-
-   [model_providers.aiven]
-   name = "Aiven AI gateway"
-   base_url = "https://ai.aiven.io/v1"
-   env_key = "AIVEN_AI_GATEWAY_KEY"
-   wire_api = "responses"
-   ```
-
-<AIGatewayModelInfo variable="model" />
-
-### Test Codex with AI gateway
-
-In the same terminal where you exported the API key:
-
-1. To start Codex, run `codex`.
-
-1. To confirm the active model is `gpt-6.1-sol`, run `/status`.
-
-1. Send a test prompt.
-
-1. To verify the request was sent to the AI gateway, go to the Aiven Console.
-
-1. Click **AI gateway**.
-
+1. In your project, click **AI gateway**.
 1. To see the request, [view the usage metrics](/docs/products/ai-gateway/metrics)
    on the page for the API key you used.
    A new request can take about 15 minutes to appear.
