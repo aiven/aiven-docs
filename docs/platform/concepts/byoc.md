@@ -16,6 +16,8 @@ import byocGcpPrivate from "@site/static/images/content/figma/byoc-gcp-private.p
 import byocGcpPublic from "@site/static/images/content/figma/byoc-gcp-public.png";
 import byocAzurePrivate from "@site/static/images/content/figma/byoc-azure-private.png";
 import byocAzurePublic from "@site/static/images/content/figma/byoc-azure-public.png";
+import byocAzureEceHipaa from "@site/static/images/content/figma/azure-byoc-ece-hipaa.png";
+import byocAzureEcePciDss from "@site/static/images/content/figma/azure-byoc-ece-pci-dss.png";
 import byocHowItWorks from "@site/static/images/content/figma/byoc-how-it-works.png";
 import RelatedPages from "@site/src/components/RelatedPages";
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
@@ -406,6 +408,8 @@ Aiven Console displays only the private hostname.
 </TabItem>
 <TabItem value="11" label="Azure BYOC ECE HIPAA">
 
+<img src={byocAzureEceHipaa} className="centered zoomable" alt="BYOC Azure HIPAA architecture" width="100%" />
+
 The Azure `hipaa` deployment model is for healthcare workloads that handle protected
 health information (PHI) under HIPAA. It builds on the Azure standard model and shares its
 network topology: a **Bastion VNet** with the bastion host and a **Workload VNet** with
@@ -428,6 +432,8 @@ For the full list of controls, requirements, and limitations, see
 
 </TabItem>
 <TabItem value="12" label="Azure BYOC ECE PCI DSS">
+
+<img src={byocAzureEcePciDss} className="centered zoomable" alt="BYOC Azure PCI DSS architecture" width="100%" />
 
 The Azure `pci_dss` deployment model is for payment workloads that require cardholder data
 environment (CDE) isolation under PCI DSS. It builds on the Azure standard model and
