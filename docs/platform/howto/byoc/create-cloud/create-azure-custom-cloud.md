@@ -20,7 +20,8 @@ Azure supports the following deployment models:
   addressed service VMs. Aiven connects to service nodes directly over the public
   internet.
 - **HIPAA** (`hipaa`) and **PCI DSS** (`pci_dss`): Compliance models that build on the
-  standard model to run services under HIPAA or PCI DSS requirements. See
+  standard model to run services under HIPAA or PCI DSS requirements. Create them with the
+  Aiven CLI. See
   [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance).
 
 To configure a custom cloud in your Aiven organization and prepare your Azure
@@ -217,16 +218,9 @@ In the **Create custom cloud** wizard:
        The service endpoint has two hostnames: a private one and a public one derived
        from it by adding a `public-` prefix. The Service URI shown in the Aiven Console
        displays only the private hostname.
-     - **HIPAA**: Builds on the standard model for healthcare workloads that handle
-       protected health information (PHI).
-     - **PCI DSS**: Builds on the standard model for payment workloads that require
-       cardholder data environment (CDE) isolation.
 
-     If **HIPAA** or **PCI DSS** options are not visible in the console, these
-     compliance deployment models have not been enabled for your organization. Contact
-     your account team to request access. They store service data in your Azure
-     subscription and restrict outbound traffic and public access. See
-     [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance).
+     To use the **HIPAA** (`hipaa`) or **PCI DSS** (`pci_dss`) deployment model, create
+     the custom cloud with the Aiven CLI.
    - **Cloud region**: Select an Azure region, for example `westeurope`.
    - **CIDR**: Enter an IP address range for the virtual networks Aiven creates in your
      Azure subscription, for example `10.0.0.0/16`, `172.31.0.0/16`, or
