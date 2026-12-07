@@ -4,6 +4,7 @@ sidebar_label: Enable PostgreSQL for Analytics
 early: true
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
@@ -113,7 +114,7 @@ HMAC key as the access key and secret.
 <TabItem value="gui" label="Console" default>
 
 1. In the Aiven Console, go to your project.
-1. Click **Integration endpoints**.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Click **Amazon S3**, then click **Add new endpoint**.
 1. Enter an endpoint name.
 1. In **Url**, enter your bucket's URL.

@@ -8,6 +8,7 @@ import TabItem from '@theme/TabItem';
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Organizations and organizational units help you group projects and apply common settings like authentication and access.
 
@@ -35,8 +36,8 @@ within other units.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  In the organization, click **Admin**.
-1.  Click <ConsoleLabel name="Organization"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="organization"/>, click **Organization and units**.
 1.  In the **Organizational units** section, click **Create organizational unit**.
 1.  Enter a name for the unit.
 1.  Click **Create organizational unit**.
@@ -102,3 +103,9 @@ available in the
 
 </TabItem>
 </Tabs>
+
+<RelatedPages/>
+
+- [Organizations, units, and projects](/docs/platform/concepts/orgs-units-projects)
+- [Manage organizations](/docs/platform/howto/manage-organizations)
+- [Manage projects](/docs/platform/howto/manage-project)

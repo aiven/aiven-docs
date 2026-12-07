@@ -4,6 +4,7 @@ title: Manage billing and shipping addresses
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Create addresses in the billing section of the Aiven Platform and use them as billing and shipping addresses in your billing groups.
 
@@ -27,7 +28,7 @@ details up to date.
 
 ## Create an address
 
-1.  In the organization, click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billingaddress"/>.
 1.  Click **Create address**.
 1.  Enter the address details and click **Create address**.
@@ -41,7 +42,7 @@ details up to date.
 
 ## Update an address
 
-1.  In the organization, click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billingaddress"/>.
 1.  Find the address and click **Edit**.
 1.  Edit the address and click **Save changes**.
@@ -57,6 +58,12 @@ You cannot delete an address that is assigned to a billing group. To delete an a
 that is assigned to a billing group,
 [assign a different address to the billing group](/docs/platform/howto/use-billing-groups#update-a-billing-group).
 
-1.  In the organization, click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billingaddress"/>.
 1.  Find the address and click **Delete**.
+
+<RelatedPages/>
+
+- [Manage billing groups](/docs/platform/howto/use-billing-groups)
+- [Tax information for Aiven services](/docs/platform/concepts/tax-information)
+- [Download invoices](/docs/platform/howto/download-invoices)

@@ -282,6 +282,18 @@ export default function ConsoleLabel({name}): ReactElement {
           <ConsoleIconWrapper icon={ConsoleIcons.globeNetwork} /> <b>Networking</b>
         </>
       );
+    case 'usermanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.user} /> <b>User management</b>
+        </>
+      );
+    case 'kafkamanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.kafkaTopic} /> <b>Kafka management</b>
+        </>
+      );
     case 'security':
       return (
         <>

@@ -89,7 +89,8 @@ For more information, see
   VS Code, or Gemini CLI.
 - MCP connections enabled for your organization. If you created your Aiven
   account, you're the organization admin and can enable them in the Aiven
-  Console: click **Admin** > <ConsoleLabel name="authenticationpolicy"/> >
+  Console: on the **Home** page, click <ConsoleLabel name="admin"/>, and in
+  <ConsoleLabel name="security"/>, click **Authentication**. Then click
   **Allow MCP connections**. Otherwise, ask your organization admin to enable
   them.
 
@@ -413,8 +414,8 @@ Aiven Context search and lineage tools still run.
 Organization admins can restrict MCP connections to read-only operations for
 all users in the organization.
 
-1. In the organization, click **Admin** >
-   <ConsoleLabel name="authenticationpolicy"/>.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="security"/>, click **Authentication**.
 1. Select **Restrict MCP connections to read-only operations**.
 
 This policy overrides client-level settings, including any write allowlist.

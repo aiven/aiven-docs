@@ -21,7 +21,7 @@ its databases and tables.
 <Tabs groupId="add-user">
 <TabItem value="console" label="Aiven Console" default>
 
-<AddUser sectionName="connect"/>
+<AddUser/>
 
 A new user gets admin-level privileges unless you select a narrower set. See
 [Restrict privileges for a new user](#restrict-privileges-for-a-new-user).

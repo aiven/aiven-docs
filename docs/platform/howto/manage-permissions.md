@@ -7,6 +7,7 @@ import {ConsoleIcon} from "@site/src/components/ConsoleIcons"
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 You can grant [organization users](/docs/platform/howto/manage-org-users), [application users](/docs/platform/concepts/application-users), and [groups](/docs/platform/howto/manage-groups) access at the organization, organizational unit, and project level through [roles and permissions](/docs/platform/concepts/permissions).
 
@@ -50,9 +51,9 @@ all projects in that unit.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1. In the organization, click **Admin**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 
-1. Click <ConsoleLabel name="orgpermissions"/>.
+1. In <ConsoleLabel name="usermanagement"/>, click **Permissions**.
 
 1. Click **Grant permissions** and select **Grant to users** or **Grant to groups**.
 
@@ -89,9 +90,9 @@ for a user or group. In the Aiven Console, you cannot change the resource for
 existing permissions. To change the resource, remove the existing permissions and
 grant the permissions for the other resource.
 
-1. In the organization, click **Admin**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 
-1. Click <ConsoleLabel name="orgpermissions"/>.
+1. In <ConsoleLabel name="usermanagement"/>, click **Permissions**.
 
 1. For the user or group click <ConsoleLabel name="actions"/> >
    <ConsoleIcon name="edit"/> **Edit permissions**.
@@ -114,9 +115,9 @@ organization or organizational unit level.
 
 To remove all organization and unit permissions for a user or group:
 
-1. In the organization, click **Admin**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 
-1. Click <ConsoleLabel name="orgpermissions"/>.
+1. In <ConsoleLabel name="usermanagement"/>, click **Permissions**.
 
 1. For the user or group click <ConsoleLabel name="actions"/> >
    <ConsoleIcon name="delete"/> **Remove**.
@@ -145,8 +146,8 @@ Aiven also highly recommends enabling
 [two-factor authentication](/docs/platform/howto/user-2fa) for super admin.
 :::
 
-1.  In the organization, click **Admin**.
-1.  Click <ConsoleLabel name="users"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Users**.
 1.  Find the user and click <ConsoleLabel name="actions"/> > <ConsoleLabel name="make super admin"/>.
 
 To revoke super admin privileges for a user, follow the same steps and
@@ -234,3 +235,9 @@ To remove all permissions to a project:
 
 1. For the user or group click <ConsoleLabel name="actions"/> >
    <ConsoleIcon name="delete"/> **Remove**.
+
+<RelatedPages/>
+
+- [Roles and permissions](/docs/platform/concepts/permissions)
+- [Manage groups of users](/docs/platform/howto/manage-groups)
+- [Manage users in an organization](/docs/platform/howto/manage-org-users)
