@@ -28,8 +28,8 @@ Create an organization VPC using a tool of your choice:
 <Tabs groupId="group1">
 <TabItem value="console" label="Aiven Console" default>
 
-1. Log in to the [Aiven Console](https://console.aiven.io/), and click
-   <ConsoleLabel name="admin"/>.
+1. Log in to the [Aiven Console](https://console.aiven.io/).
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**, and
    click **Create VPC** on the **Virtual private clouds** page.
 1. In the **Create VPC** window:
@@ -116,8 +116,8 @@ Delete an organization VPC using a tool of your choice:
 <Tabs groupId="group1">
 <TabItem value="console" label="Aiven Console" default>
 
-1. Log in to the [Aiven Console](https://console.aiven.io/), and click
-   <ConsoleLabel name="admin"/>.
+1. Log in to the [Aiven Console](https://console.aiven.io/).
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**.
 1. On the **Virtual private clouds** page, find a VPC to be deleted and click
    <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete"/>.

@@ -29,7 +29,7 @@ in the verified status, don't remove the verification file from your domain prov
 
 ## Add a domain using a DNS TXT record
 
-1. In the organization, click <ConsoleLabel name="admin"/>.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 
 1. Click <ConsoleLabel name="security"/> > **Domains**.
 
@@ -68,7 +68,7 @@ can retry it by repeating the last step.
 
 ## Add a domain using an HTML file
 
-1. In the organization, click <ConsoleLabel name="admin"/>.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. Click <ConsoleLabel name="security"/> > **Domains**.
 1. Click **Add domain**.
 1. Enter a **Domain name**.
@@ -86,7 +86,7 @@ can retry it by repeating the last step.
 Removing a domain is an irreversible action.
 :::
 
-1. In the organization, click <ConsoleLabel name="admin"/>.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. Click <ConsoleLabel name="security"/> > **Domains**.
 1. Find the domain and click <ConsoleLabel name="actions"/> > **Remove**.
 

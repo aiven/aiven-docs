@@ -28,7 +28,7 @@ comply with your internal security policies.
 
 ## View discovered organizations
 
-1. Click <ConsoleLabel name="admin"/>.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. Click <ConsoleLabel name="security"/> > **Discovered organizations**.
 
 <RelatedPages/>

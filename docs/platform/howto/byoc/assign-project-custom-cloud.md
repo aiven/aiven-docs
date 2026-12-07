@@ -49,8 +49,8 @@ cloud to be available.
 <Tabs groupId="group1">
 <TabItem value="1" label="Aiven Console" default>
 1.  Log in to the [Aiven Console](https://console.aiven.io/), and go to your organization.
-1.  Click <ConsoleLabel name="admin"/> > <ConsoleLabel name="networking"/> >
-    **Bring your own cloud**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/> >
+    <ConsoleLabel name="networking"/> > **Bring your own cloud**.
 1.  In the **Bring your own cloud** view, select a cloud.
 1.  On the selected cloud's page, go to the **Available projects** tab, and modify the
     settings:

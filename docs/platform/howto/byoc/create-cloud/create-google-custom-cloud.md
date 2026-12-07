@@ -106,8 +106,8 @@ Create a custom cloud either in the Aiven Console or with the Aiven CLI.
 #### Launch the BYOC setup
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/), and go to an organization.
-1.  Click <ConsoleLabel name="admin"/> > <ConsoleLabel name="networking"/> >
-    **Bring your own cloud**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/> >
+    <ConsoleLabel name="networking"/> > **Bring your own cloud**.
 1.  In the **Bring your own cloud** view, select **Create custom cloud**.
 
 #### Generate an infrastructure template

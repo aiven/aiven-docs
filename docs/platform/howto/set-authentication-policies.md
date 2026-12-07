@@ -114,7 +114,7 @@ For more information, see
 	]}
 />
 
-1.  In the organization, click <ConsoleLabel name="admin"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
 1.  Click <ConsoleLabel name="security"/> > **Authentication**.
 1.  Configure the settings for your authentication policy.
 1.  Click **Save changes**.
