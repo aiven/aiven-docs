@@ -69,6 +69,11 @@ two engines get an even share, and when one is idle the other can use the spare 
   plan.
 - DuckDB caches Iceberg data on the service's disk, so choose a plan with room for both
   engines.
+- PostgreSQL for Analytics needs extra background workers, so Aiven sets
+  `max_worker_processes` to 10 plus the number of CPU cores on these services. If you set
+  [`pg.max_worker_processes`](/docs/products/postgresql/reference/advanced-params#pg_max_worker_processes)
+  yourself, for example to run more pg_cron jobs at once, keep it at or above that value.
+  A lower value makes Iceberg statements fail with `out of background worker slots`.
 - PostgreSQL for Analytics runs on PostgreSQL 17. Major version upgrades aren't available
   yet.
 - Forks, [point-in-time recovery](/docs/products/postgresql/howto/restore-backup), read
