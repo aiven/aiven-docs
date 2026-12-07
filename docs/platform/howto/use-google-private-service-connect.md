@@ -1,6 +1,5 @@
 ---
 title: Use Google Private Service Connect with Aiven services
-early: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
@@ -9,15 +8,6 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 Enable Google Private Service Connect and use it with your Aiven-managed services.
-
-:::important
-
-- Google Private Service Connect is not supported for
-[BYOC](/docs/platform/concepts/byoc)-hosted services.
-- To activate Google Private Service Connect for Aiven for PostgreSQL®,
-  [contact us](https://aiven.io/contact?department=1306714).
-
-:::
 
 Private Service Connect lets you bring your Aiven services into your
 networks (virtual private clouds) over a private endpoint. The endpoint
@@ -29,11 +19,17 @@ For consistency, Google Private Service Connect is called *privatelink*
 in Aiven tools. This applies to all clouds, including Google Cloud.
 :::
 
+## Costs
+
+Aiven bills Private Service Connect per GB of data processed through it. To check the
+price in each cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+Google Cloud also bills the Private Service Connect endpoints in your Google Cloud
+project. See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
+
 ## Prerequisites
 
-- Google Private Service Connect is an
-  [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-)
-  feature.
 - Your Aiven service needs to be hosted in
   [a project virtual private cloud (VPC)](/docs/platform/howto/manage-project-vpc) in the
   region where the connecting endpoint will be created.
@@ -197,8 +193,7 @@ Allow connectivity to your Aiven services using the Private Service Connect endp
 <TabItem value="1" label="Console" default>
 In the [Aiven Console](https://console.aiven.io/):
 
-1.  On the <ConsoleLabel name="overview"/> page of your service, click
-    <ConsoleLabel name="service settings"/> in the sidebar.
+1.  Open your service, and click <ConsoleLabel name="service settings"/>.
 1.  Go to the **Cloud and network** section, and click <ConsoleLabel name="actions"/> >
     **More network configurations**.
 1.  In the **Network configuration** window:
@@ -265,8 +260,8 @@ If you have one private endpoint connected to your Aiven service, preview the co
 information (URI, hostname, or port required to access the service through the
 private endpoint) in the [Aiven Console](https://console.aiven.io/):
 
-1. Go to your Aiven project, and click <ConsoleLabel name="Services"/> in the sidebar.
-1. Open your service's <ConsoleLabel name="overview"/> page, and go to the
+1. Go to your Aiven project, and click <ConsoleLabel name="Services"/>.
+1. Open your service, click <ConsoleLabel name="overview"/>, and go to the
    **Connection information** section.
 1. Switch to the `privatelink` access route to preview values for `host` and `port`, which
    differ from those for the `dynamic` access route used by default to connect to the service.
@@ -326,3 +321,4 @@ avn service privatelink google delete SERVICE_NAME
 - [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
 - [Use Azure Private Link with Aiven services](/docs/platform/howto/use-azure-privatelink)
 - [Manage project VPCs](/docs/platform/howto/manage-project-vpc)
+- [avn service privatelink](/docs/tools/cli/service/privatelink)
