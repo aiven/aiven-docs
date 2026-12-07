@@ -22,10 +22,6 @@ Azure Private Link is supported for the following services:
 - Aiven for PostgreSQL®
 - Aiven for Caching
 
-:::note
-Azure Private Link is not supported for [BYOC](/docs/platform/concepts/byoc)-hosted services.
-:::
-
 ## Costs
 
 Aiven bills Azure Private Link per GB of data processed through it. To check the price
