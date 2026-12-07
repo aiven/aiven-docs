@@ -4,6 +4,7 @@ title: Set authentication policies for organization users
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 The authentication policy for your organization specifies the ways that users in your organization can access the organization on the Aiven Platform.
 
@@ -113,7 +114,13 @@ For more information, see
 	]}
 />
 
-1.  In the organization, click **Admin**.
-1.  Click <ConsoleLabel name="authenticationpolicy"/>.
+1.  In the organization, click <ConsoleLabel name="admin"/>.
+1.  Click <ConsoleLabel name="security"/> > **Authentication**.
 1.  Configure the settings for your authentication policy.
 1.  Click **Save changes**.
+
+<RelatedPages/>
+
+- [Add SAML identity providers](/docs/platform/howto/saml/add-identity-providers)
+- [Manage two-factor authentication](/docs/platform/howto/user-2fa)
+- [Manage domains](/docs/platform/howto/manage-domains)

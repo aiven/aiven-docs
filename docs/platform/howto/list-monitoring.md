@@ -44,7 +44,7 @@ Console](https://console.aiven.io/) include the following:
 To view the metrics:
 
 1. Open the service.
-1. Click <ConsoleLabel name="metrics"/>.
+1. Click <ConsoleLabel name="monitoring"/> > **Metrics**.
 
 To retrieve service logs with the CLI,
 use [service metrics](/docs/tools/cli/service-cli#avn-service-metrics).
@@ -52,7 +52,7 @@ use [service metrics](/docs/tools/cli/service-cli#avn-service-metrics).
 ## View service logs
 
 1. Open the service.
-1. Click <ConsoleLabel name="logs"/>.
+1. Click <ConsoleLabel name="monitoring"/> > **Logs**.
 
 :::note[Log retention]
 Service logs are retained for 4 days.

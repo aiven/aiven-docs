@@ -14,7 +14,7 @@ Delete a project VPC peering using a tool of your choice:
 <TabItem value="console" label="Aiven Console" default>
 
 1. Log in to the [Aiven Console](https://console.aiven.io/), and go to your project page.
-1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+1. Click <ConsoleLabel name="projectvpcs"/>.
 1. On the **Virtual private clouds** page, select a project VPC.
 1. On the **VPC details** page, go to the **VPC peering connections** section,
    find the peering to be deleted, and click <ConsoleLabel name="actions"/> >

@@ -7,6 +7,7 @@ early: true
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Enable Data API to expose a database in your Aiven for PostgreSQL® service as REST endpoints.
 
@@ -25,7 +26,7 @@ To enable Data API, you need the following:
 
 1. In the [Aiven Console](https://console.aiven.io/login), open your Aiven for PostgreSQL
    service.
-1. Click <ConsoleLabel name="connect"/> > **Data API**.
+1. Click <ConsoleLabel name="datamanagement"/> > **Data API**.
 1. In the **Database** list, select the database to expose.
 1. Click **Set up API**.
 1. In the **Data API for [database]** dialog, configure the following:
@@ -70,3 +71,9 @@ For details on the JWKS URL and audience fields, see
   snippets.
 - [Manage your Data API](/docs/products/postgresql/howto/data-api/manage), including
   exposing more databases and removing the API.
+
+<RelatedPages/>
+
+- [Data API for Aiven for PostgreSQL®](/docs/products/postgresql/howto/data-api)
+- [Build a REST API with Aiven for PostgreSQL® Data
+  API](/docs/products/postgresql/howto/data-api/tutorial)

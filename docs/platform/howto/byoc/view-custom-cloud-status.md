@@ -10,8 +10,8 @@ Find out whether your custom cloud is ready to use by viewing its status.
 
 1.  Log in to [Aiven Console](https://console.aiven.io/) as an
     administrator, and go to an organization.
-1.  From the top navigation bar, select **Admin**.
-1.  From the left sidebar, select <ConsoleLabel name="bringyourowncloud"/>.
+1.  Click <ConsoleLabel name="admin"/> > <ConsoleLabel name="networking"/> >
+    **Bring your own cloud**.
 1.  In the **Bring your own cloud** view, identify your new cloud on the
     list of available clouds and check its status in the **Status**
     column.

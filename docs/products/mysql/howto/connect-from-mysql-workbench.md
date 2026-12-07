@@ -4,6 +4,7 @@ sidebar_label: MySQL Workbench
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 You can use a graphical client like [MySQL Workbench](https://www.mysql.com/products/workbench/) to connect to Aiven for MySQL® services.
 
@@ -25,15 +26,15 @@ settings.
 ## Create an additional database
 
 To create more databases, go to the service's page in [Aiven
-Console](https://console.aiven.io/). In the <ConsoleLabel name="connect"/> section, click
-**Databases**. In the **Databases** view, click **Create database**, enter a
-name for your database and click **Add database**.
+Console](https://console.aiven.io/) and click <ConsoleLabel name="databases"/>. In the
+**Databases** view, click **Create database**, enter a name for your database and click
+**Add database**.
 
 ## Add a database user
 
 To add database users, go to [Aiven Console](https://console.aiven.io/)
 and select your Aiven for MySQL service from the **Services** page. In
-your service's page, in the <ConsoleLabel name="connect"/> section, click **Users**. In the
+your service's page, click <ConsoleLabel name="serviceusers"/>. In the
 **Users** view, click **Add service user**.
 
 In the **Add service user** window, you can choose the
@@ -55,3 +56,10 @@ Changing the authentication method for a user resets the password.
 
 In addition to the authentication method, enter a name for the user in
 **Username**, and then click **Add service user**.
+
+<RelatedPages/>
+
+- [Connect to Aiven for MySQL® from the command
+  line](/docs/products/mysql/howto/connect-from-cli)
+- [Create Aiven for MySQL® databases](/docs/products/mysql/howto/create-database)
+- [Manage Aiven for MySQL® service users](/docs/products/mysql/howto/manage-service-users)

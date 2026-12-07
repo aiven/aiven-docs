@@ -1,11 +1,12 @@
 ---
-title: Manage OpenSearch® log integration
+title: Manage Aiven for OpenSearch® log integration
 sidebar_label: Send logs to OS
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven provides a log integration that sends logs from any Aiven service, such as Aiven for Apache Kafka®, Aiven for PostgreSQL®, and Aiven for Grafana®, to Aiven for OpenSearch®, so you can search, analyze, and monitor all your logs in one place.
 
@@ -72,7 +73,7 @@ Enable logs integration to send logs from your service to Aiven for OpenSearch®
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and go to the service that
     produces the logs to be sent to Aiven for OpenSearch.
-1.  In the <ConsoleLabel name="observe"/> section, click **Logs**.
+1.  Click <ConsoleLabel name="monitoring"/> > **Logs**.
 1.  On the **Logs** page, click **Enable logs integration**.
 1.  In the **Logs integration** window, select an existing Aiven for OpenSearch service
     or create one, and click **Continue**.
@@ -263,7 +264,7 @@ You can change the configuration of the `index prefix` and
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/), and go to your Aiven for
     OpenSearch service.
-1.  In the <ConsoleLabel name="data"/> section, click **Integrations**.
+1.  Click <ConsoleLabel name="integrations"/>.
 1.  On the **Integrations** page, find the integrated service to configure.
 1.  Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="edit"/>.
 1.  After updating `index prefix` or `index retention limit`, click **Edit**.
@@ -436,7 +437,7 @@ To stop sending logs from your service to Aiven for OpenSearch, disable the inte
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/), and go to your integrated
     Aiven for OpenSearch service.
-1.  In the <ConsoleLabel name="data"/> section, click **Integrations**.
+1.  Click <ConsoleLabel name="integrations"/>.
 1.  On the **Integrations** page, find the service sending its logs to your Aiven for
     OpenSearch service.
 1.  Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="disconnect"/>.
@@ -560,3 +561,9 @@ kubectl delete -f FILE_NAME.yaml
 
 </TabItem>
 </Tabs>
+
+<RelatedPages/>
+
+- [Enable slow query logging](/docs/products/opensearch/howto/enable-slow-query-log)
+- [Enable and manage OpenSearch® Audit logs](/docs/products/opensearch/howto/audit-logs)
+- [Metrics, logs, and alerts](/docs/platform/howto/list-monitoring)

@@ -8,6 +8,7 @@ early: true
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import DocCardList from "@theme/DocCardList";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Data API turns your Aiven for PostgreSQL® database into a backend by exposing its tables as secure REST endpoints, without backend code.
 
@@ -16,9 +17,9 @@ Data API is in <EarlyBadge/>.
 :::
 
 To access Data API, open your Aiven for PostgreSQL® service in the
-[Aiven Console](https://console.aiven.io) and click <ConsoleLabel name="connect"/> >
-**Data API**. It auto-generates an API directly from your database schema, powered by
-[PostgREST](https://postgrest.org).
+[Aiven Console](https://console.aiven.io) and click
+<ConsoleLabel name="datamanagement"/> > **Data API**. It auto-generates an API directly
+from your database schema, powered by [PostgREST](https://postgrest.org).
 
 ## What Data API offers
 
@@ -63,6 +64,6 @@ service.
   from your PostgreSQL service. Aiven Runtime applications are supported for select
   cloud providers, regions, and plans.
 
-## Related pages
+<RelatedPages/>
 
 <DocCardList />

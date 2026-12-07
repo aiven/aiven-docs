@@ -33,8 +33,8 @@ In such cases, you can use the
 [connection pooling](/docs/products/postgresql/concepts/pg-connection-pooling),
 based on [PgBouncer](https://www.pgbouncer.org), to handle
 an increase in database connections. You can add and configure the
-connection pooling for your service in the <ConsoleLabel name="pools"/> view in [Aiven
-Console](https://console.aiven.io/).
+connection pooling for your service in the [Aiven Console](https://console.aiven.io/):
+click <ConsoleLabel name="datamanagement"/> > **Connection pools**.
 
 ## Move read-only queries to standby nodes
 

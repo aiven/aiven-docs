@@ -7,6 +7,7 @@ early: true
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 After you enable Data API for a database, you can find your API URL and call your endpoints over HTTPS.
 
@@ -18,7 +19,7 @@ Data API is in <EarlyBadge/>.
 
 1. In the [Aiven Console](https://console.aiven.io/login), open your Aiven for PostgreSQL®
    service.
-1. Click <ConsoleLabel name="connect"/> > **Data API**.
+1. Click <ConsoleLabel name="datamanagement"/> > **Data API**.
 1. Select the database with Data API enabled.
 
 The **Data API** page shows the **API URL** for the database. All endpoints are relative to
@@ -61,3 +62,11 @@ A successful request returns `204 No Content` with an empty body.
 
 For the full query syntax, including filtering, ordering, and pagination, see the
 [PostgREST documentation](https://postgrest.org/en/stable/references/api.html).
+
+<RelatedPages/>
+
+- [Enable Aiven for PostgreSQL® Data
+  API](/docs/products/postgresql/howto/data-api/get-started)
+- [Manage Aiven for PostgreSQL® Data API](/docs/products/postgresql/howto/data-api/manage)
+- [Build a REST API with Aiven for PostgreSQL® Data
+  API](/docs/products/postgresql/howto/data-api/tutorial)

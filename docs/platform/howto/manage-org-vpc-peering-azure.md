@@ -7,6 +7,7 @@ import DeleteOrgPeering from "@site/static/includes/vpc/delete-org-peering.md";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Set up a peering connection between your [Aiven organization VPC](/docs/platform/howto/manage-organization-vpc) and a [Microsoft Azure virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/create-peering-different-subscriptions).
 
@@ -272,8 +273,8 @@ The Aiven application object authenticates with your Azure tenant to grant it ac
    <Tabs groupId="group1">
    <TabItem value="gui" label="Aiven Console" default>
    1. Log in to the [Aiven Console](https://console.aiven.io/).
-   1. Go to your organization, and click **Admin** in the top navigation bar.
-   1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+   1. Go to your organization, and click <ConsoleLabel name="admin"/>.
+   1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**.
    1. On the **Virtual private clouds** page, select your organization VPC.
    1. On the **VPC details** page, go to the **Overview** section, and copy **ID**.
    </TabItem>
@@ -330,9 +331,9 @@ The Aiven application object authenticates with your Azure tenant to grant it ac
 </TabItem>
 <TabItem value="gui" label="Aiven Console">
 
-1. Log in to the [Aiven Console](https://console.aiven.io/), and click **Admin** in the
-   top navigation bar.
-1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+1. Log in to the [Aiven Console](https://console.aiven.io/), and click
+   <ConsoleLabel name="admin"/>.
+1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**.
 1. On the **Virtual private clouds** page, select an organization VPC to peer.
 1. On the **VPC details** page, go to the **VPC peering connections** section and
    click **Create peering request**.
@@ -476,7 +477,7 @@ from your Azure VNet to the Aiven organization VPC:
 
 <DeleteOrgPeering/>
 
-## Related pages
+<RelatedPages/>
 
 - [Manage organization VPCs](/docs/platform/howto/manage-organization-vpc)
 - [Set up an organization VPC peering](/docs/platform/howto/list-organization-vpc-peering)

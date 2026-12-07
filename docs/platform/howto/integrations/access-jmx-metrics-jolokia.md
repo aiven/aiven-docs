@@ -21,7 +21,7 @@ JMX metrics via Jolokia are only supported for Aiven for Apache Kafka® services
 To enable Jolokia integration, create a Jolokia endpoint:
 
 1. In the [Aiven Console](https://console.aiven.io/), select your project.
-1. Click <ConsoleLabel name="integration endpoints"/> in the sidebar.
+1. Click <ConsoleLabel name="integrations"/> > **Integration endpoints**.
 1. Click **Add endpoint**.
 1. Click **Jolokia**, and click **Next**.
 1. Enter an endpoint name, and click **Add endpoint**.
@@ -52,7 +52,7 @@ To enable Jolokia integration for an Aiven for Apache Kafka® service:
 
 1. In the [Aiven Console](https://console.aiven.io/), select your Aiven for Apache Kafka
    service.
-1. On the sidebar, click <ConsoleLabel name="integrations" />.
+1. Click <ConsoleLabel name="streammanagement"/> > **Integrations**.
 1. Under **Endpoint integrations**, click **Jolokia**.
 1. Select the Jolokia endpoint you created and click **Enable**.
 
@@ -101,8 +101,9 @@ within the project.
 
 To read a specific metric, use port `6733`, which is the default port for Jolokia.
 Replace `joljkr2l:PWD` with the username and password generated during the Jolokia
-endpoint setup. To view the credentials, go to
-<ConsoleLabel name="integration endpoints"/> and click the endpoint name.
+endpoint setup. To view the credentials, in the project, click
+<ConsoleLabel name="integrations"/> > **Integration endpoints**, and click the endpoint
+name.
 
 ```shell
 curl --cacert ca.pem \

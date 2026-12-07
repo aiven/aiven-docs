@@ -8,7 +8,7 @@ description: "Get AI-powered query optimization recommendations for an ad-hoc Ai
 import QueryOptimizer from "@site/static/includes/query-optimizer.md"
 import RelatedPages from "@site/src/components/RelatedPages";
 
-<QueryOptimizer service="Aiven for MySQL®"/>
+<QueryOptimizer service="Aiven for MySQL®" optimizerGroup="queriesandanalysis"/>
 
 <RelatedPages/>
 

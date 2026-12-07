@@ -1,5 +1,5 @@
 ---
-title: Enable slow query logging
+title: Enable slow query logging in Aiven for OpenSearch®
 sidebar_label: Enable slow query logs
 ---
 
@@ -68,9 +68,9 @@ Slow query logging uses two advanced configuration parameters:
 <TabItem value="gui" label="Console" default>
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
-1.  On the <ConsoleLabel name="Services"/> page, select your Aiven for OpenSearch service.
-1.  On the <ConsoleLabel name="service settings"/> page, scroll to the
-    **Advanced configuration** section and click **Configure**.
+1.  Click <ConsoleLabel name="Services"/>, and click your Aiven for OpenSearch service.
+1.  Click <ConsoleLabel name="service settings"/>, scroll to the
+    **Advanced configuration** section, and click **Configure**.
 1.  In the **Advanced configuration** window:
 
     1.  Click **Add configuration options**. From the list, select
@@ -247,8 +247,8 @@ After configuring slow query logging, view the logs in the
 [Aiven Console](https://console.aiven.io/):
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
-1.  On the <ConsoleLabel name="Services"/> page, select your Aiven for OpenSearch service.
-1. In the <ConsoleLabel name="observe"/> section, click **Logs**.
+1.  Click <ConsoleLabel name="Services"/>, and click your Aiven for OpenSearch service.
+1. Click <ConsoleLabel name="monitoring"/> > **Logs**.
 1. Search for slow query entries using the search field or filter by log level.
 
 Slow query log entries include:
@@ -282,7 +282,7 @@ To disable slow query logging, set the threshold to `-1`:
 <TabItem value="gui" label="Console" default>
 
 1. Log in to the [Aiven Console](https://console.aiven.io/).
-1. On the <ConsoleLabel name="Services"/> page, select your Aiven for OpenSearch service.
+1. Click <ConsoleLabel name="Services"/>, and click your Aiven for OpenSearch service.
 1. Go to <ConsoleLabel name="service settings"/> > **Advanced configuration**.
 1. Locate the threshold parameters you configured.
 1. Change its value to `-1`.
