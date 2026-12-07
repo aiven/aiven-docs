@@ -27,7 +27,8 @@ You can create projects in your organization or its organizational units.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  Click <ConsoleLabel name="Projects"/> and select **Create project**.
+1.  On the **Home** page, click <ConsoleLabel name="Projects"/> and select
+    **Create project**.
 1.  Enter a name for the project.
 1.  Select an organization or organizational unit to add the project to.
 1.  Select a [billing group](/docs/platform/howto/use-billing-groups).
