@@ -26,7 +26,7 @@ To enable Data API, you need the following:
 
 1. In the [Aiven Console](https://console.aiven.io/login), open your Aiven for PostgreSQL
    service.
-1. Click <ConsoleLabel name="datamanagement"/> > **Data API**.
+1. In <ConsoleLabel name="datamanagement"/>, click **Data API**.
 1. In the **Database** list, select the database to expose.
 1. Click **Set up API**.
 1. In the **Data API for [database]** dialog, configure the following:

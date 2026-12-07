@@ -31,7 +31,7 @@ in the verified status, don't remove the verification file from your domain prov
 
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 
-1. Click <ConsoleLabel name="security"/> > **Domains**.
+1. In <ConsoleLabel name="security"/>, click **Domains**.
 
 1. Click **Add domain**.
 
@@ -69,7 +69,7 @@ can retry it by repeating the last step.
 ## Add a domain using an HTML file
 
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. Click <ConsoleLabel name="security"/> > **Domains**.
+1. In <ConsoleLabel name="security"/>, click **Domains**.
 1. Click **Add domain**.
 1. Enter a **Domain name**.
 1. In the **Verification method**, select **Upload an HTML file to your website**.
@@ -87,7 +87,7 @@ Removing a domain is an irreversible action.
 :::
 
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. Click <ConsoleLabel name="security"/> > **Domains**.
+1. In <ConsoleLabel name="security"/>, click **Domains**.
 1. Find the domain and click <ConsoleLabel name="actions"/> > **Remove**.
 
 <RelatedPages/>

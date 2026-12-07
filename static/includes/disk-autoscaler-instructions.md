@@ -14,7 +14,7 @@ Create an autoscaler endpoint:
 
 1. Log in to [Aiven Console](https://console.aiven.io/), and go to your organization
    and project.
-1. In the project, click <ConsoleLabel name="integrations"/> > **Integration endpoints**.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Click **Add endpoint**.
 1. Click **Aiven Autoscaler**, and click **Next**.
 1. Set the endpoint name and the maximum total disk storage in GB, and click
@@ -147,7 +147,8 @@ time.
 <Tabs groupId="disk-autoscaler">
 <TabItem value="console" label="Console" default>
 
-1. In the project, click <ConsoleLabel name="integrations"/> > **Integration endpoints**.
+1. Go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Find your autoscaler endpoint, and click <ConsoleLabel name="actions"/> > **Edit**.
 1. Set a new maximum disk storage value, and save your changes.
 
@@ -210,7 +211,8 @@ Disconnect the service from the autoscaler:
 
 Delete the autoscaler endpoint, if you no longer need it:
 
-1. In the project, click <ConsoleLabel name="integrations"/> > **Integration endpoints**.
+1. Go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Find your autoscaler endpoint, and click <ConsoleLabel name="actions"/> >
    **Delete**.
 

@@ -12,7 +12,7 @@ Copy your Aiven for OpenSearch® service backups to a secondary region for disas
 
 <BtarConcepts/>
 
-<BtarInstructions backupsNav={<>click <ConsoleLabel name="backupsandrecovery"/> {'>'} <b>Backup management</b></>}/>
+<BtarInstructions backupsNav={<>in <ConsoleLabel name="backupsandrecovery"/>, click <b>Backup management</b></>}/>
 
 <RelatedPages/>
 

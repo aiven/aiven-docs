@@ -248,7 +248,7 @@ After configuring slow query logging, view the logs in the
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
 1.  Click <ConsoleLabel name="Services"/>, and click your Aiven for OpenSearch service.
-1. Click <ConsoleLabel name="monitoring"/> > **Logs**.
+1. In <ConsoleLabel name="monitoring"/>, click **Logs**.
 1. Search for slow query entries using the search field or filter by log level.
 
 Slow query log entries include:

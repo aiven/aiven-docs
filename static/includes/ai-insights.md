@@ -18,7 +18,7 @@ To optimize a query automatically:
 
 1. In the [Aiven Console](https://console.aiven.io/login), open your
    {props.service} service.
-1. Click <ConsoleLabel name={props.optimizerGroup || "monitoring"}/> >
+1. In <ConsoleLabel name={props.optimizerGroup || "monitoring"}/>, click
    **Database optimizer**.
 1. For the query of your choice, click **Optimize**.
 1. In the **Query optimization report** window, see the optimization suggestion and apply

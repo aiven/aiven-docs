@@ -15,7 +15,7 @@ Delete an organization VPC peering using a tool of your choice:
 
 1. Log in to the [Aiven Console](https://console.aiven.io/).
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**.
+1. In <ConsoleLabel name="networking"/>, click **Organization VPCs**.
 1. On the **Virtual private clouds** page, select an organization VPC.
 1. On the **VPC details** page, go to the **VPC peering connections** section,
    find the peering to be deleted, and click <ConsoleLabel name="actions"/> >

@@ -73,7 +73,7 @@ Enable logs integration to send logs from your service to Aiven for OpenSearch®
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and go to the service that
     produces the logs to be sent to Aiven for OpenSearch.
-1.  Click <ConsoleLabel name="monitoring"/> > **Logs**.
+1.  In <ConsoleLabel name="monitoring"/>, click **Logs**.
 1.  On the **Logs** page, click **Enable logs integration**.
 1.  In the **Logs integration** window, select an existing Aiven for OpenSearch service
     or create one, and click **Continue**.

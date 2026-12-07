@@ -72,7 +72,7 @@ Data API verifies request tokens against your IdP's JWKS URL. In Auth0:
 
 1. In the [Aiven Console](https://console.aiven.io/login), open your Aiven for
    PostgreSQL service.
-1. Click <ConsoleLabel name="datamanagement"/> > **Data API**.
+1. In <ConsoleLabel name="datamanagement"/>, click **Data API**.
 1. In the **Database** list, select the database with the `products` table.
 1. Click **Set up API**.
 1. Enter the JWKS URL and audience from step 3.

@@ -34,7 +34,7 @@ In such cases, you can use the
 based on [PgBouncer](https://www.pgbouncer.org), to handle
 an increase in database connections. You can add and configure the
 connection pooling for your service in the [Aiven Console](https://console.aiven.io/):
-click <ConsoleLabel name="datamanagement"/> > **Connection pools**.
+in <ConsoleLabel name="datamanagement"/>, click **Connection pools**.
 
 ## Move read-only queries to standby nodes
 

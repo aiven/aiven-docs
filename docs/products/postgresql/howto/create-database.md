@@ -14,7 +14,7 @@ To create a PostgreSQL® database:
     **Services** page, click the Aiven for PostgreSQL service name
     for which to create a database.
 
-1.  In your service's page, click <ConsoleLabel name="datamanagement"/> > **Databases**.
+1.  In <ConsoleLabel name="datamanagement"/>, click **Databases**.
 
 1.  In the **Databases** page, select **Create database**.
 

@@ -21,8 +21,7 @@ either:
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
 2.  From the **Services** page, select your Aiven for MySQL® service.
-3.  In your service's page, click <ConsoleLabel name="queriesandanalysis"/> >
-    **Current queries**.
+3.  In <ConsoleLabel name="queriesandanalysis"/>, click **Current queries**.
 4.  In the **Current queries** page, you can check the query duration
     and select **Terminate** to stop any long-running queries.
 

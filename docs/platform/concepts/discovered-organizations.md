@@ -29,7 +29,7 @@ comply with your internal security policies.
 ## View discovered organizations
 
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. Click <ConsoleLabel name="security"/> > **Discovered organizations**.
+1. In <ConsoleLabel name="security"/>, click **Discovered organizations**.
 
 <RelatedPages/>
 

@@ -26,7 +26,7 @@ new service.
   to specific URLs and endpoints that change during forking. If you don't reconfigure the
   SSO methods for the forked service, user access can be disrupted.
 
-<ForkInstructions backupsNav={<>click <ConsoleLabel name="backupsandrecovery"/> {'>'} <b>Backup management</b></>}/>
+<ForkInstructions backupsNav={<>in <ConsoleLabel name="backupsandrecovery"/>, click <b>Backup management</b></>}/>
 
 <RelatedPages/>
 

@@ -274,7 +274,7 @@ The Aiven application object authenticates with your Azure tenant to grant it ac
    <TabItem value="gui" label="Aiven Console" default>
    1. Log in to the [Aiven Console](https://console.aiven.io/).
    1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-   1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**.
+   1. In <ConsoleLabel name="networking"/>, click **Organization VPCs**.
    1. On the **Virtual private clouds** page, select your organization VPC.
    1. On the **VPC details** page, go to the **Overview** section, and copy **ID**.
    </TabItem>
@@ -333,7 +333,7 @@ The Aiven application object authenticates with your Azure tenant to grant it ac
 
 1. Log in to the [Aiven Console](https://console.aiven.io/).
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. Click <ConsoleLabel name="networking"/> > **Organization VPCs**.
+1. In <ConsoleLabel name="networking"/>, click **Organization VPCs**.
 1. On the **Virtual private clouds** page, select an organization VPC to peer.
 1. On the **VPC details** page, go to the **VPC peering connections** section and
    click **Create peering request**.
