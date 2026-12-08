@@ -73,13 +73,13 @@ two engines get an even share, and when one is idle the other can use the spare 
   database where you
   [enable the `pg_lake` extension](/docs/products/postgresql/howto/enable-pg-analytics#enable-the-extension).
   Concurrent writes to different Iceberg tables can use one more, and PostgreSQL uses some
-  for its own operations. Aiven sets `max_worker_processes` to 10 plus the number of CPU
-  cores. The base of 10 covers two databases with the extension, and the CPU cores add
-  room for more. To enable the extension in more databases or run more pg_cron jobs at
-  once, raise
+  for its own operations. On these services, Aiven sets `max_worker_processes` to 10 plus
+  the number of CPU cores, in place of the default of 8 on other services. The base of 10
+  covers two databases with the extension, and the CPU cores add room for more. To enable
+  the extension in more databases or run more pg_cron jobs at once, raise
   [`pg.max_worker_processes`](/docs/products/postgresql/reference/advanced-params#pg_max_worker_processes)
-  by one for each extra database or job. A value below the default makes Iceberg
-  statements fail with `out of background worker slots`.
+  by one for each extra database or job. A value below 10 plus the number of CPU cores can
+  make Iceberg statements fail with `out of background worker slots`.
 - PostgreSQL for Analytics runs on PostgreSQL 17. Major version upgrades aren't available
   yet.
 - Forks, [point-in-time recovery](/docs/products/postgresql/howto/restore-backup), read
