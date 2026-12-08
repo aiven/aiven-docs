@@ -112,7 +112,11 @@ Replace the following:
 </TabItem>
 <TabItem value="api" label="API">
 
-Send a `PUT` request to the
+To list the available versions and the default version, send a `GET` request to the
+`/v1/project/PROJECT_NAME/service_types` endpoint and check the `kafka_connect` entry.
+The `default_version` field is the default for a new service.
+
+To upgrade the service, send a `PUT` request to the
 [service update](https://api.aiven.io/doc/#tag/Service/operation/ServiceUpdate) endpoint:
 
 ```bash
@@ -137,15 +141,21 @@ Replace the following:
 </TabItem>
 </Tabs>
 
+If you update the service and do not set `kafka_connect_version`, the service
+keeps its current version.
+
 ## What happens during an upgrade
 
-Aiven replaces the service nodes with nodes that run the version you select. The
-replacement starts when you confirm the upgrade, without waiting for your maintenance
-window.
+Aiven replaces the service nodes one at a time with nodes that run the version you
+select. The replacement starts when you confirm the upgrade, without waiting for your
+maintenance window.
+
+Connector tasks pause briefly on the node Aiven is replacing, then start again from
+their committed offsets. There is no data loss. You don't need to recreate your
+connectors.
 
 Kafka Connect stores connector configuration, offsets, and status in topics in your
 Apache Kafka service, so that configuration and those offsets carry over.
-You don't need to recreate them. Your connectors start again on the new nodes.
 
 ## Verify the upgrade
 
@@ -161,29 +171,36 @@ To confirm the version with the CLI, see
 
 ## Connector compatibility
 
-Connectors keep their own versions and run in the Kafka Connect runtime of your service.
+Connector versions are independent of the Kafka Connect version running on your service.
+All supported Kafka Connect versions include the same Aiven-managed connectors.
+
+Kafka Connect 3.9 runs on Java 17, and versions 4.2 and 4.3 run on Java 21.
+
 Before you upgrade:
 
 - If you
   [pin a connector version](/docs/products/kafka/kafka-connect/howto/manage-connector-versions#set-version)
-  with `plugin_versions`, confirm that the pinned version supports the Kafka Connect
-  version you upgrade to. If the pinned version does not support the target version, the
-  upgrade request fails. To continue, unpin the connector or pin a compatible version.
-- Kafka Connect 4.2 and later run on Java 21. If you use
-  [custom plugins](/docs/products/kafka/kafka-connect/concepts/custom-plugins), test them
-  on Java 21. Aiven can't check custom plugins for you.
-- Apache Kafka 4.0 removed some APIs. A connector that depends on a removed API can stop
-  working after you upgrade to version 4.x. Test your connectors on a non-production
-  service first.
+  using `plugin_versions`, make sure the pinned version is compatible with the target
+  Kafka Connect version. If the pinned version is known to be incompatible, the upgrade
+  request fails. Unpin the connector or pin a compatible version before upgrading.
+- If you use
+  [custom plugins](/docs/products/kafka/kafka-connect/concepts/custom-plugins),
+  test them with the Java version used by the target Kafka Connect version. Aiven
+  doesn't validate custom plugin compatibility.
+- Test your connectors on a non-production service before upgrading. Apache Kafka 4.0
+  removed some APIs. Connectors that rely on these APIs might stop working after an
+  upgrade to Kafka Connect 4.2 or 4.3.
 
-## Errors
+## Troubleshoot version upgrades
 
-The request fails with one of the following errors:
+A Kafka Connect upgrade request fails with HTTP status code `400` and one of the
+following errors.
 
-| Error | Cause |
-| ----- | ----- |
-| `Kafka Connect major version downgrade is not possible` | The requested version is older than the version the service runs. |
-| `Unsupported Kafka Connect version requested` | The requested version isn't available for Kafka Connect. |
+| Error message | Cause | Resolution |
+| ------------- | ----- | ---------- |
+| `Kafka Connect major version downgrade is not possible` | The requested version is earlier than the current Kafka Connect version. | Select a later supported version. |
+| `Unsupported Kafka Connect version requested` | The requested Kafka Connect version isn't supported. | Select a supported Kafka Connect version. |
+| `Version VERSION of plugin PLUGIN_NAME does not work on Kafka Connect KAFKA_CONNECT_VERSION. Unpin it or pin a compatible version first.` | A pinned connector version is incompatible with the requested Kafka Connect version. | Unpin the connector or pin a compatible version before upgrading. |
 
 ## Version lifecycle
 
@@ -192,8 +209,8 @@ matching Apache Kafka versions. For example, Kafka Connect 3.9 reaches end of li
 same date as Apache Kafka 3.9.
 
 Aiven notifies you before your service version reaches end of life. If you don't upgrade
-before the end-of-life date, Aiven automatically upgrades eligible services according to
-its version lifecycle policy.
+before the end-of-life date, Aiven automatically upgrades the service to the next
+supported version. Version 3.9 is upgraded to 4.2, and version 4.2 is upgraded to 4.3.
 
 For current lifecycle dates and more information about automatic upgrades, see
 [Aiven service and tool version lifecycle](/docs/platform/reference/eol-for-major-versions#aiven-for-kafka).

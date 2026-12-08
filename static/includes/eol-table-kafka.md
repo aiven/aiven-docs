@@ -6,7 +6,8 @@ Aiven for Apache Kafka versions. For more information, see
 [Upgrade the MirrorMaker 2 version](/docs/products/kafka/kafka-mirrormaker/howto/upgrade-version).
 
 Aiven for Apache Kafka® Connect versions have the same dates as the matching
-Aiven for Apache Kafka versions. For more information, see
+Aiven for Apache Kafka versions. Kafka Connect does not support every version in
+this table. For more information, see
 [Upgrade the Kafka Connect version](/docs/products/kafka/kafka-connect/howto/upgrade-version).
 
 | Version | Aiven EOL  | Service creation supported until | Service creation supported from |

@@ -12,18 +12,26 @@ technology by defining the endpoints.
 
 ## Version support
 
-You can select the Kafka Connect version when you create a service. The default version
-is 4.3.
+You can select the Kafka Connect version when you create a dedicated Kafka Connect
+service. The default version is 4.3.
 
-Kafka Connect uses the same version numbers as Apache Kafka. The Kafka Connect version
-can differ from the version of your Aiven for Apache Kafka service. It can also differ
-from the version of a connector, such as the Debezium or JDBC connector.
+Kafka Connect uses the same version numbers as Apache Kafka. Aiven recommends using the
+same version for your Kafka Connect and Apache Kafka services. However, Kafka Connect
+can work with an Apache Kafka service on another compatible version.
+For more information, see the
+[Apache Kafka compatibility documentation](https://kafka.apache.org/43/getting-started/compatibility/).
 
-Your service keeps its current version until you upgrade it or Aiven upgrades it. You
-can't downgrade.
+Connector plugin versions are independent of the Kafka Connect version.
 
-Kafka Connect versions have the same end-of-life dates as the corresponding Apache Kafka
-versions. For current dates, see
+Version selection applies only to dedicated Kafka Connect services. Kafka Connect
+enabled on an Aiven for Apache Kafka service uses that service's Kafka version.
+
+Your service keeps its current version until you upgrade it or Aiven upgrades it
+according to the version lifecycle policy. You can upgrade to a later supported version,
+but you can't downgrade.
+
+Kafka Connect versions have the same end-of-availability and end-of-life dates as the
+corresponding Apache Kafka versions. For current dates, see
 [Aiven service and tool version lifecycle](/docs/platform/reference/eol-for-major-versions#aiven-for-kafka).
 
 To upgrade an existing service, see
