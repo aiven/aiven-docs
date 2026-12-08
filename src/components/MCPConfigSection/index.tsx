@@ -5,7 +5,7 @@ import styles from './styles.module.css';
 
 type MCPConfigSectionProps = {
   baseUrl: string;
-  format: 'json' | 'bash';
+  format: 'json' | 'bash' | 'text';
   configTemplate: (url: string) => any;
 };
 
