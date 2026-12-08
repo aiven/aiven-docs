@@ -5,6 +5,10 @@ Aiven for Apache Kafka® MirrorMaker 2 versions have the same dates as the match
 Aiven for Apache Kafka versions. For more information, see
 [Upgrade the MirrorMaker 2 version](/docs/products/kafka/kafka-mirrormaker/howto/upgrade-version).
 
+Aiven for Apache Kafka® Connect versions have the same dates as the matching
+Aiven for Apache Kafka versions. For more information, see
+[Upgrade the Kafka Connect version](/docs/products/kafka/kafka-connect/howto/upgrade-version).
+
 | Version | Aiven EOL  | Service creation supported until | Service creation supported from |
 | ------- | ---------- | -------------------------------- | ------------------------------- |
 | 3.8.x   | 2026-09-30 | 2026-06-30                       | 2024-09-06                      |

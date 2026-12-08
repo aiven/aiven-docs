@@ -931,6 +931,7 @@ const sidebars: SidebarsConfig = {
           },
           items: [
             'products/kafka/kafka-connect/get-started',
+            'products/kafka/kafka-connect/howto/upgrade-version',
             'products/kafka/kafka-connect/howto/best-practices',
             {
               type: 'category',

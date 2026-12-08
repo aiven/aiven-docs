@@ -10,6 +10,25 @@ With an Apache Kafka Connect connector, you can source data from an
 existing technology into a topic or sink data from a topic to a target
 technology by defining the endpoints.
 
+## Version support
+
+You can select the Kafka Connect version when you create a service. The default version
+is 4.3.
+
+Kafka Connect uses the same version numbers as Apache Kafka. The Kafka Connect version
+can differ from the version of your Aiven for Apache Kafka service. It can also differ
+from the version of a connector, such as the Debezium or JDBC connector.
+
+Your service keeps its current version until you upgrade it or Aiven upgrades it. You
+can't downgrade.
+
+Kafka Connect versions have the same end-of-life dates as the corresponding Apache Kafka
+versions. For current dates, see
+[Aiven service and tool version lifecycle](/docs/platform/reference/eol-for-major-versions#aiven-for-kafka).
+
+To upgrade an existing service, see
+[Upgrade the Kafka Connect version](/docs/products/kafka/kafka-connect/howto/upgrade-version).
+
 ## Source connectors
 
 import DocCardList from '@theme/DocCardList';
