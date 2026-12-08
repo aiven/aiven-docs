@@ -15,7 +15,7 @@ can read the cataloged service metadata through MCP.
 
 ## Request access
 
-Aiven Context is a [limited availability feature](/docs/platform/concepts/service-and-feature-releases).
+Aiven Context is an [early availability feature](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 You can request access in the Aiven Console to enable it for your organization.
 
 <RequirementsPanel
@@ -28,5 +28,5 @@ You can request access in the Aiven Console to enable it for your organization.
 />
 
 1. In your organization, click **Admin**.
-1. In **Organization**, click **Context**.
+1. Click **Context**.
 1. Click **Request access**.

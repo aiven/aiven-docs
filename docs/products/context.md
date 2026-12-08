@@ -8,9 +8,12 @@ Aiven Context builds a metadata catalog for the services in your organization th
 
 ## Cataloged metadata
 
-Aiven Context catalogs metadata Aiven for all
-PostgreSQL®, Aiven for MySQL, and Aiven for Apache Kafka® services in your organization.
-Context catalogs the assets in each supported service once a day.
+Aiven Context catalogs metadata from these services in your organization:
+Aiven for PostgreSQL®, Aiven for MySQL, Aiven for ClickHouse®, Aiven for OpenSearch®,
+Aiven for Apache Kafka®, and Aiven for Apache Kafka® Connect.
+It updates the catalog once a day and skips services that are powered off.
+
+During limited availability, Aiven Context only catalogs services with up to 4,000 assets.
 
 ### PostgreSQL®
 
@@ -19,7 +22,7 @@ The following data is cataloged for PostgreSQL services.
 |               Level               |                                             What is stored                                              |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | Database                          | Name, owner, description, encoding, collation, character type, connection limit, size                   |
-| Table, view, or materialized view | Schema, name, kind, owner, description, estimated row count, and size for tables and materialized views |
+| Table, view, or materialized view | Schema, name, kind, owner, description, estimated row count and size for tables and materialized views, and SQL definition for views and materialized views |
 | Column                            | Name, type, nullability, default, whether it is part of the primary key, comment                        |
 | Foreign key                       | Constraint name and the source and target schema, table, and column                                     |
 
@@ -30,7 +33,7 @@ The following data is cataloged for MySQL services.
 |    Level    |                                                      What is stored                                                       |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------- |
 | Database    | Name                                                                                                                      |
-| Table       | Schema, name, type, engine, estimated row count, data length, index length, collation, created and updated times, comment |
+| Table or view | Schema, name, type, engine, estimated row count, data length, index length, collation, created and updated times, comment, and SQL definition for views |
 | Column      | Name, data type, full column type, nullability, auto-increment, default, character set, collation, comment                |
 | Primary key | Column names                                                                                                              |
 | Foreign key | Constraint name and the source and target schema, table, and column                                                       |
@@ -42,7 +45,45 @@ The following data is cataloged for Apache Kafka services.
 | Level | What is stored |
 | ----- | -------------- |
 | Topic | Name, partition count, replication factor, and topic settings that were set explicitly (retention, cleanup policy, compression, segment size, and the other settings exposed in the Aiven topic config) |
-| Schema Registry, when it is enabled | The latest version of each subject: subject name, schema id, version, schema type, and the schema text. Up to 600 subjects |
+| Schema Registry, when it is enabled | The latest version of each subject: subject name, schema id, version, schema type, and the schema text |
+
+If the Schema Registry has more than 600 subjects, Aiven Context does not catalog the Kafka service.
+
+### Apache Kafka® Connect
+
+The following data is cataloged for Apache Kafka Connect services.
+
+| Level | What is stored |
+| ----- | -------------- |
+| Connector | Name, type, selected configuration settings, and status |
+| Task | Task ID, state, and worker ID |
+| Topic | Names of the topics that each connector uses |
+| Plugin | Class, type, and version of each installed connector plugin |
+
+### ClickHouse®
+
+The following data is cataloged for ClickHouse services.
+
+| Level | What is stored |
+| ----- | -------------- |
+| Database | Name, engine, comment |
+| Table | Database, name, engine, row count, size, comment, and SQL definition |
+| Column | Database, table, name, type, default kind and expression, comment, and whether it is in the primary key or sorting key |
+
+If the service has more than 100 databases, it is not cataloged.
+
+### OpenSearch®
+
+The following data is cataloged for OpenSearch services.
+
+| Level | What is stored |
+| ----- | -------------- |
+| Cluster | Name |
+| Index | Name, health, status, UUID, primary and replica shard counts, document count, size, and mappings. Includes closed indices |
+| Data stream | Name, timestamp field, backing indices, generation, status, and template |
+| Alias | Name, indices, filter, and which index is the write index |
+
+OpenSearch 2.19 or later is required.
 
 ## Get started
 
