@@ -6,10 +6,11 @@ early: true
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import CliSetupNote from "@site/static/includes/ai-gateway-cli-setup-note.md";
 
 Connect Claude Code, Codex, Pi, OpenCode, or OMP to Aiven AI gateway with your API key.
-
-
 
 <RequirementsPanel
   items={[
@@ -27,24 +28,53 @@ Connect Claude Code, Codex, Pi, OpenCode, or OMP to Aiven AI gateway with your A
 
 ## Set up with the AI gateway CLI
 
-The `aiven-ai-gateway` launcher configures and starts Claude Code, Codex, Pi, OpenCode,
+The Aiven AI gateway launcher configures and starts Claude Code, Codex, Pi, OpenCode,
 and OMP with the AI gateway.
 
-1. Install `aiven-ai-gateway` with npm or Go.
+<Tabs groupId="install">
+<TabItem value="npm" label="npm" default>
 
-     To install with npm, run:
+1. To install with npm, run:
 
          ```bash
          npm install -g @aivenio/ai-gateway
          ```
 
-     To install with Go, run:
+1. Start the setup process by running:
+
+   ```bash
+   avn-aig setup
+   ```
+
+1. Enter your API key.
+
+1. Choose the coding tools to set up and defaults.
+
+   <CliSetupNote/>
+
+1. To start a session, run:
+   ```bash
+   avn-aig launch
+   ```
+
+   To launch a specific tool, add the name to the command, for example:
+
+   ```bash
+   avn-aig claude
+   ```
+
+1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
+
+</TabItem>
+<TabItem value="go" label="Go">
+
+1. To install with Go, run:
 
       ```bash
       go install github.com/aiven-open/ai-gateway-cli/cmd/aiven-ai-gateway@latest
       ```
 
-1. Start the setup by running:
+1. Start the setup process by running:
 
    ```bash
    aiven-ai-gateway setup
@@ -54,11 +84,7 @@ and OMP with the AI gateway.
 
 1. Choose the coding tools to set up and defaults.
 
-   :::note[Note]
-   The setup creates backups of modified files and keeps other providers intact.
-   It checks model access with one minimal request per API protocol the agent uses,
-   which can incur usage.
-   :::
+   <CliSetupNote/>
 
 1. To start a session, run:
 
@@ -66,39 +92,39 @@ and OMP with the AI gateway.
    aiven-ai-gateway launch
    ```
 
-   To launch a specific tool, add the name to the command, for example:
-
-   ```bash
-   aiven-ai-gateway launch claude
-   ```
-
 1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
 
+</TabItem>
+</Tabs>
+
 :::tip[Tip]
-   To pass native arguments to the coding agent, add them after `--`, for example
-   `aiven-ai-gateway launch codex -- resume`.
+   You can also pass native arguments to the coding agent, for example:
+   `avn-aig codex resume`.
 :::
 
 ## Set up with a prompt
 
 The Aiven Console provides a setup prompt for coding agents.
 
-1. Add an environment variable `AIVEN_AI_GATEWAY_KEY` with your API key.
+1. Save your API key in `~/.config/aiven/ai-gateway-key`.
 1. In your project, click **AI gateway**.
 1. Click **Quick connect**.
 1. Copy the setup prompt and paste it into your coding agent.
 
 ## Manually set up coding tools
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
-
 <Tabs groupId="group1">
 <TabItem value="claude" label="Claude Code" default>
 
 1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
 
-1. In the the `.claude/settings.local.json` file in your project, add the following
+1. Set the key file permissions to allow only your user account to read or modify it:
+
+   ```bash
+   chmod 600 ~/.config/aiven/ai-gateway-key
+   ```
+
+1. In the `.claude/settings.local.json` file in your project, add the following
    settings. To use the gateway across all projects on your machine,
   add them to `~/.claude/settings.json`.
 
@@ -110,16 +136,20 @@ import TabItem from '@theme/TabItem';
        "ANTHROPIC_AUTH_TOKEN": "",
        "ANTHROPIC_API_KEY": "",
        "CLAUDE_CODE_USE_BEDROCK": "",
+       "CLAUDE_CODE_USE_VERTEX": "",
+       "CLAUDE_CODE_USE_FOUNDRY": "",
        "AWS_BEARER_TOKEN_BEDROCK": "",
+       "ANTHROPIC_CUSTOM_HEADERS": "",
        "ANTHROPIC_MODEL": "claude-sonnet-5-5",
        "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
        "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
-       "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5"
+       "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5",
+       "ANTHROPIC_DEFAULT_FABLE_MODEL": ""
      }
    }
    ```
 
-   - `apiKeyHelper` reads your API keyfrom the file.
+   - `apiKeyHelper` reads your API key from the file.
    - The empty values for `ANTHROPIC_AUTH_TOKEN`, `ANTHROPIC_API_KEY`,
      `CLAUDE_CODE_USE_BEDROCK`, and `AWS_BEARER_TOKEN_BEDROCK` stop other
      credentials in your environment from overriding the gateway settings.
@@ -147,6 +177,12 @@ import TabItem from '@theme/TabItem';
 
 1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
 
+1. Set the key file permissions to allow only your user account to read or modify it:
+
+   ```bash
+   chmod 600 ~/.config/aiven/ai-gateway-key
+   ```
+
 1. In the `~/.codex/config.toml` file, add the `aiven` provider:
 
    ```toml
@@ -156,12 +192,8 @@ import TabItem from '@theme/TabItem';
    requires_openai_auth = false
 
    [model_providers.aiven.auth]
-   apiKey = "!cat ~/.config/aiven/ai-gateway-key"
-
-   [profile.aiven]
-   model_provider = "aiven"
-   model = "<your-model>"  # from AI gateway models list
-   web_search = "disabled"
+   command = "/bin/sh"
+   args = ["-c", "cat ~/.config/aiven/ai-gateway-key"]
    ```
 
 1. Create the `~/.codex/aiven.config.toml` profile file and add the following:
@@ -189,6 +221,12 @@ import TabItem from '@theme/TabItem';
 <TabItem value="pi" label="Pi">
 
 1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
+
+1. Set the key file permissions to allow only your user account to read or modify it:
+
+   ```bash
+   chmod 600 ~/.config/aiven/ai-gateway-key
+   ```
 
 1. In the `~/.pi/agent/models.json` file, add `aiven` in the `providers` :
 
@@ -226,8 +264,14 @@ import TabItem from '@theme/TabItem';
    ```
 
    - Pi reads the API key from the file at startup.
-   You can add other models in `models`. Model names and details are available in the
-   [model list](/docs/products/ai-gateway/model-catalog).
+   - You can add other models in `models`. Model names and details are available in the
+   [model list](/docs/products/ai-gateway/model-catalog). To add models:
+      - **Claude models**: Use `"api": "anthropic-messages"` and
+        `"baseUrl": "https://ai.aiven.io"`.
+      - **GPT models**: Use `"api": "openai-responses"` on `https://ai.aiven.io/v1`,
+        except for `gpt-oss*` models.
+      - **Other models**: Use the provider default `"openai-completions"`
+        on `https://ai.aiven.io/v1`.
 
 1. To start Pi with the gateway, run:
 
@@ -242,6 +286,12 @@ import TabItem from '@theme/TabItem';
 
 1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
 
+1. Set the key file permissions to allow only your user account to read or modify it:
+
+   ```bash
+   chmod 600 ~/.config/aiven/ai-gateway-key
+   ```
+
 1. In the `~/.config/opencode/opencode.json` file, add `aiven` in `provider` block:
 
    ```json
@@ -253,7 +303,7 @@ import TabItem from '@theme/TabItem';
          "name": "Aiven AI gateway",
          "options": {
            "baseURL": "https://ai.aiven.io/v1",
-           "apiKey": "apiKey": "{file:~/.config/aiven/ai-gateway-key}"
+           "apiKey": "{file:~/.config/aiven/ai-gateway-key}"
          },
          "models": {
            "claude-sonnet-5-5": {
