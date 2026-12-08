@@ -1,7 +1,7 @@
 ---
 title: Create connectors from custom Kafka Connect plugins
 sidebar_label: Create connectors from custom plugins
-description: Install custom plugins on an Aiven for Apache Kafka Connect service, create connectors from them, change plugin versions, and uninstall plugins.
+description: Install custom plugins on an Aiven for Apache Kafka Connect service to create connectors or use converters and transformations.
 limited: true
 keywords:
   [
@@ -16,23 +16,21 @@ keywords:
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Install a custom plugin on your Aiven for Apache Kafka® Connect service, and create connectors from the connector classes the plugin provides.
+Install a custom plugin on your Aiven for Apache Kafka® Connect service to create custom connectors or use custom converters and transformations.
 
-An organization admin uploads the plugin that provides the connector.
-You then install the plugin on your Kafka Connect service and create a connector from
-one of its connector classes.
+An organization admin uploads the plugin. You then install it on your Kafka Connect service.
 
-For definitions of plugin, plugin version, connector class, and connector, see
+For definitions of plugin, plugin version, plugin class, and connector, see
 [Key concepts for custom plugins](/docs/products/kafka/kafka-connect/concepts/custom-plugins#key-concepts).
 
 ## Required roles and permissions
 
-To install a plugin or create a connector, you need one of the following
+To manage plugins or create and configure connectors, you need one of the following
 [project roles or permissions](/docs/platform/concepts/permissions#project-roles-and-permissions):
 
 - **Install a plugin, change its version, or uninstall it:** Operator,
   Project admin, or the `project:services:write` permission.
-- **Create a connector:** Developer, Operator, Project admin, or the
+- **Create or configure a connector:** Developer, Operator, Project admin, or the
   `service:data:write` permission.
 
 If you don't have the required access, ask a project admin to change your role.
@@ -51,15 +49,16 @@ Before you begin, make sure that:
 - You have the configuration values and credentials required by the connector.
 
 :::note[Note]
-Your organization is responsible for the connectors it creates from custom plugins.
+Your organization is responsible for the custom plugins it uses and the connectors that use these plugins.
 For more information, see
 [Responsibility for custom plugins](/docs/products/kafka/kafka-connect/concepts/custom-plugins#responsibility-for-custom-plugins).
 :::
 
 ## Install a plugin
 
-Plugins uploaded by your organization appear on the **Custom plugins** tab. Install a
-plugin on the service to make its connector classes available for new connectors.
+Plugins uploaded by your organization appear on the **Custom plugins** tab.
+Install a plugin on the service to make its classes available to connectors on
+that service.
 
 :::warning[Warning]
 Installing a plugin version restarts Kafka Connect and its active connector
@@ -74,7 +73,7 @@ In your Kafka Connect service:
 1. Click **Install plugin** for the plugin to use.
 1. If the plugin has multiple versions, in **Version**, select the version to
    install. The default is the latest version.
-1. If the dialog shows plugin details and connector classes, review them.
+1. If the dialog shows plugin details and plugin classes, review them.
 1. Click **Install plugin** to confirm.
 
 The plugin status moves from **Ready for install** to **Installing** to
@@ -86,9 +85,27 @@ service, unless the service is set to **Always use latest version**.
 Otherwise, to use the new version,
 [change the plugin version](#change-the-plugin-version).
 
+## Use custom converters and transformations
+
+You can use custom converters and single message transformations (SMTs) with both
+Aiven-managed and custom connectors. The classes can be part of the same plugin
+as a custom connector or a separate plugin installed on the same Kafka Connect
+service.
+
+To configure a custom converter or SMT, reference its fully qualified class name
+in the connector configuration using one of the following:
+
+- [Aiven API](/docs/tools/api)
+- [Aiven CLI](/docs/tools/cli/service/connector): `avn service connector create` or
+  `avn service connector update`
+- [`aiven_kafka_connector`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_connector)
+  Terraform resource
+
+The Aiven Console doesn't support configuring custom converters and SMTs.
+
 ## Create a connector from an installed plugin
 
-Create a connector from a connector class in a plugin installed on your service.
+Create a connector from a source or sink connector class in a plugin installed on your service.
 If the plugin status isn't **Installed**, [install the plugin](#install-a-plugin)
 first.
 
@@ -139,6 +156,8 @@ In your Kafka Connect service:
    - **Resume connector**: Starts a paused or stopped connector.
    - **Restart connector**: Restarts the connector.
    - **Edit connector configuration**: Updates the connector configuration.
+     To configure a custom converter or SMT, see
+     [Use custom converters and transformations](#use-custom-converters-and-transformations).
    - **Delete connector**: Deletes the connector.
 
 :::warning[Warning]
@@ -178,7 +197,7 @@ In your Kafka Connect service:
    - **Always use latest version**. The service switches to the latest version that an
      organization admin has uploaded. The switch happens automatically after an upload,
      but not immediately, and restarts Kafka Connect.
-1. Review the upload date and connector classes for the selected version.
+1. Review the upload date and plugin classes for the selected version.
 1. Click **Change**.
 
 On the **Custom plugins** tab, confirm that the plugin shows the version you
@@ -210,13 +229,12 @@ In your Kafka Connect service:
 
 ## Troubleshoot
 
-### The plugin or connector class isn't listed
+### The plugin or plugin class isn't listed
 
 You might be viewing the **Aiven-managed** tab. Click the **Custom plugins** tab.
 
 If the plugin still isn't listed, ask your organization admin to confirm that
-the plugin version is uploaded and contains the required source or sink
-connector class.
+the plugin version is uploaded and contains a supported plugin class.
 
 ### You can't install, change, or uninstall a plugin
 
