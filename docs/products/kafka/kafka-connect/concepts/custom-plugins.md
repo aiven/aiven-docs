@@ -13,7 +13,6 @@ keywords:
   ]
 ---
 
-import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 
 Custom plugins let you upload your own Kafka Connect plugins and use the connector
@@ -54,11 +53,9 @@ To use a different version,
 [change the plugin version](/docs/products/kafka/kafka-connect/howto/create-connectors-from-custom-plugins#change-the-plugin-version)
 on the service. The change applies to every connector on that service that uses the plugin.
 
-In the Aiven Console, organization admins manage uploaded plugins on the
-**Kafka Connect plugins** page. To open it, go to the **Home** page, click
-<ConsoleLabel name="admin"/>, and in <ConsoleLabel name="kafkamanagement"/>, click
-**Kafka Connect plugins**. Installed plugins appear on the **Custom plugins** tab of a
-Kafka Connect service's **Connectors** page.
+In the Aiven Console, organization admins manage uploaded plugins under
+**Admin** > **Kafka Connect plugins**. Installed plugins appear on the
+**Custom plugins** tab of a Kafka Connect service's **Connectors** page.
 
 The **Custom plugins** tab shows only the installed version of each plugin. To see other
 uploaded versions, use **Change version** on the service. Organization admins can also

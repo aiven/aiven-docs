@@ -41,9 +41,8 @@ can manually select which services to govern through the Apache Kafka governance
 
 ## Enable governance
 
-1. Log in to the [Aiven Console](https://console.aiven.io/).
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka governance**.
+1. Access the [Aiven Console](https://console.aiven.io/) and click **Admin**.
+1. On the organization page, click <ConsoleLabel name="governance"/>.
 1. Click **Enable governance**.
 1. Select a user group to manage topics. This group is the default group and
    owns all topics in the organization.
@@ -73,8 +72,7 @@ Choose which Aiven for Apache Kafka services to include in governance. Topics fr
 these services will appear in the Topic Catalog, allowing users to claim ownership of
 existing topics.
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka governance**.
+1. On the **Administration** page, click <ConsoleLabel name="governance"/>.
 1. In the **Governed services** section, click **Change**.
 1. In the **Select services for governance** dialog, select the services.
 1. Click **Save**.
@@ -98,8 +96,7 @@ When using the Terraform method, all governance actions must be performed throug
 Aiven Terraform Provider. The Aiven Console provides an audit log of created requests.
 :::
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka governance**.
+1. On the **Administration** page, click <ConsoleLabel name="governance"/>.
 1. In the **Governance method** section, click **Change**.
 1. In the **Select governance method** dialog, choose either **Aiven Console** or
    **Terraform**.
@@ -115,8 +112,7 @@ Aiven Terraform Provider. The Aiven Console provides an audit log of created req
 
 To change the default user group after enabling governance:
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka governance**.
+1. On the **Administration** page, click <ConsoleLabel name="governance"/>.
 1. Click **Change** next to **Default user group**.
 1. Select a new user group from the list.
 1. If no suitable group exists, [create a group](/docs/platform/howto/manage-groups#create-a-group)
@@ -127,8 +123,7 @@ To change the default user group after enabling governance:
 
 To change global topic configurations after enabling governance:
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka governance**.
+1. On the **Administration** page, click <ConsoleLabel name="governance"/>.
 1. Click **Change** next to **Global default topic configurations**.
 1. Update the global default topic configurations as needed.
 1. Modify retention policies, partition strategies, or other settings.
@@ -136,8 +131,7 @@ To change global topic configurations after enabling governance:
 
 ## Disable governance
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka governance**.
+1. On the **Administration** page, click <ConsoleLabel name="governance"/>.
 1. Expand **Governance is enabled for your organization**.
 1. Click **Disable**.
 
