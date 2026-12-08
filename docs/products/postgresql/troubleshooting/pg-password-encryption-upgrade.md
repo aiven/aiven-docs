@@ -166,7 +166,6 @@ On a service that qualifies, Aiven skips an individual user in any of these case
 
 - You set the password yourself with SQL, for example `ALTER ROLE`, so Aiven no longer
   holds the current password.
-- The password contains characters outside printable ASCII.
 - The role cannot log in.
 
 Any user that Aiven does not re-hash stays on MD5, and the configuration change still
