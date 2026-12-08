@@ -1,7 +1,7 @@
 ---
 title: Use Aiven MCP with Context
 sidebar_label: Use MCP
-limited: true
+early: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

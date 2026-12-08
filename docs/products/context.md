@@ -1,7 +1,7 @@
 ---
 title: Aiven Context overview
 sidebar_label: Overview
-limited: true
+early: true
 ---
 
 Aiven Context builds a metadata catalog for the services in your organization that the Aiven MCP can search and annotate.

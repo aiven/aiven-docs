@@ -1,7 +1,7 @@
 ---
 title: Enable Aiven Context for an organization
 sidebar_label: Enable Context
-limited: true
+early: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
