@@ -114,4 +114,3 @@ different billing group first.
 
 - [Manage billing and shipping addresses](/docs/platform/howto/manage-billing-addresses)
 - [Manage credit cards](/docs/platform/howto/manage-payment-card)
-- [Use credits](/docs/platform/howto/credits)

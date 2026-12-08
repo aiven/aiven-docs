@@ -4,7 +4,6 @@ title: Discovered organizations
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 The discovered organizations feature lets organization admin identify other Aiven organizations that [managed users](/docs/platform/concepts/managed-users) have joined using the same email address associated with one of your verified domains.
 
@@ -30,9 +29,3 @@ comply with your internal security policies.
 
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. In <ConsoleLabel name="security"/>, click **Discovered organizations**.
-
-<RelatedPages/>
-
-- [Manage domains](/docs/platform/howto/manage-domains)
-- [Managed users](/docs/platform/concepts/managed-users)
-- [Manage organizations](/docs/platform/howto/manage-organizations)

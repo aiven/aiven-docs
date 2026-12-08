@@ -8,7 +8,6 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Application users give non-human users programmatic access to Aiven. You grant them access to organization resources using [roles and permissions](/docs/platform/concepts/permissions).
 
@@ -125,9 +124,3 @@ to check when one of the application user's tokens was last used.
     <ConsoleIcon name="delete"/> **Delete**.
 
     You can also select multiple users and click <ConsoleLabel name="delete"/>.
-
-<RelatedPages/>
-
-- [Application users](/docs/platform/concepts/application-users)
-- [Manage permissions](/docs/platform/howto/manage-permissions)
-- [Manage groups of users](/docs/platform/howto/manage-groups)

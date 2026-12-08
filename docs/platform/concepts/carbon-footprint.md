@@ -4,7 +4,6 @@ title: Track your carbon footprint
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 The carbon footprint page shows estimates of the greenhouse gas emissions associated with service usage in your organization to help you  monitor and reduce your emissions.
 
@@ -71,8 +70,3 @@ To reduce your carbon footprint, you can:
 - Choose greener regions powered by renewable energy.
 - Use tiered storage and more aggressive caching.
 - Use disk autoscaler to increase storage only when needed.
-
-<RelatedPages/>
-
-- [Scale disk storage automatically](/docs/platform/howto/disk-autoscaler)
-- [Available cloud regions](/docs/platform/reference/list_of_clouds)

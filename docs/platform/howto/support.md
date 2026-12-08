@@ -4,7 +4,6 @@ title: Support
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 All customers using paid services have access to the Basic support tier. Aiven also offers [paid support tiers](https://aiven.io/support-services) with faster response times, phone support, and other services. Custom [service level agreements](https://aiven.io/sla) are available for the Premium support tier.
 
@@ -160,8 +159,3 @@ in a HAR (HTTP Archive) file.
     -   Sensitive cookies or headers
 1.  Zip the sanitized file and add password protection to it.
 1.  Follow the support team's instructions to share the file and password with them.
-
-<RelatedPages/>
-
-- [Get resource IDs](/docs/platform/reference/get-resource-IDs)
-- [Organizations, units, and projects](/docs/platform/concepts/orgs-units-projects)

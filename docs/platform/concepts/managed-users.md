@@ -4,7 +4,6 @@ title: Managed users
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 The managed users feature lets you centrally manage your organization's users and helps you to secure your organization in Aiven.
 
@@ -58,10 +57,3 @@ Users in an organization with a verified domain automatically become managed use
    You can also select multiple users and click <ConsoleLabel name="deactivateuser"/>.
 
 You can follow the same process to reactivate the user.
-
-<RelatedPages/>
-
-- [Manage users in an organization](/docs/platform/howto/manage-org-users)
-- [Manage domains](/docs/platform/howto/manage-domains)
-- [SAML identity providers and verified
-  domains](/docs/platform/howto/list-identity-providers)

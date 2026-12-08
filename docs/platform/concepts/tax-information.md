@@ -67,5 +67,3 @@ It can take up to an hour for the new tax status to be visible on the invoice es
 <RelatedPages/>
 
 - [Manage billing groups](/docs/platform/howto/use-billing-groups)
-- [Manage billing and shipping addresses](/docs/platform/howto/manage-billing-addresses)
-- [Download invoices](/docs/platform/howto/download-invoices)

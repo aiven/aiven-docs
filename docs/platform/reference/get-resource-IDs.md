@@ -3,7 +3,6 @@ title: Get resource IDs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Resource IDs like organization ID or user ID can be useful for working with the developer tools. You can get the IDs for resources in the [Aiven Console](https://console.aiven.io/).
 
@@ -57,9 +56,3 @@ The ID is under the billing group names.
 1. Click <ConsoleLabel name="billingaddress"/>.
 
 The ID for each address is under the address name.
-
-<RelatedPages/>
-
-- [Manage users in an organization](/docs/platform/howto/manage-org-users)
-- [Manage application users](/docs/platform/howto/manage-application-users)
-- [Manage billing groups](/docs/platform/howto/use-billing-groups)

@@ -57,11 +57,12 @@ and replaced with new tokens.
 ### Delete unused users and tokens
 
 Regularly audit your list of application users to delete unused users. To view a list
-of your organization's application users and the last time they were used, go to the
-**Home** page, click <ConsoleLabel name="admin"/>, and in
-<ConsoleLabel name="usermanagement"/>, click **Application users**. Click
-<ConsoleLabel name="actions"/> > <ConsoleLabel name="view app user profile"/> to see a
-user's tokens.
+of your organization's application users and the last time they were used:
+
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="usermanagement"/>, click **Application users**.
+1. Find the user and click <ConsoleLabel name="actions"/> >
+   <ConsoleLabel name="view app user profile"/>.
 
 You can [delete unused users](/docs/platform/howto/manage-application-users#delete-an-application-user)
 and [revoke specific tokens](/docs/platform/howto/manage-application-users#revoke-a-token-for-an-application-user).
