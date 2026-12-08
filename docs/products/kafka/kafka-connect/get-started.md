@@ -27,12 +27,12 @@ not, [create one](/docs/products/kafka/get-started/create-kafka-service).
 <TabItem value="cli" label="CLI">
 
 - [Aiven CLI](https://github.com/aiven/aiven-client#installation) installed
-- A [personal token](/docs/platform/howto/create_authentication_token)
+- [A personal token](/docs/platform/howto/create_authentication_token)
 
 </TabItem>
 <TabItem value="api" label="API">
 
-- A [personal token](/docs/platform/howto/create_authentication_token)
+- [A personal token](/docs/platform/howto/create_authentication_token)
 
 </TabItem>
 <TabItem value="terraform" label="Terraform">
@@ -73,8 +73,10 @@ integration from the Kafka service.
       after creation.
    1. In **Service basics**, select a **Version**. The default version is preselected.
 1. Click **Create service**.
-1. After the service is created, return to the integration dialog and click **Enable**
-   to enable the Kafka Connect integration.
+1. To enable the integration, you need `project:integrations:write`,
+   `role:project:admin`, or `role:project:manager`. For more information, see
+   [Roles and permissions](/docs/platform/concepts/permissions).
+   After the service is created, return to the integration dialog and click **Enable**.
 
 After the integration is enabled, Kafka Connect appears as an integration on the Kafka
 service. Wait until the service status changes from **Rebuilding** to **Running** before
@@ -106,6 +108,10 @@ Replace the following:
 - `VERSION`: A supported Kafka Connect version.
 
 If you omit `-c kafka_connect_version`, the service uses the default version.
+
+To enable the integration, you need `project:integrations:write`,
+`role:project:admin`, or `role:project:manager`. For more information, see
+[Roles and permissions](/docs/platform/concepts/permissions).
 
 To integrate the Kafka Connect service with your Aiven for Apache Kafka service, run the
 [`avn service integration-create`](/docs/tools/cli/service/integration#avn_service_integration_create)
@@ -156,10 +162,14 @@ Replace the following:
 - `SERVICE_NAME`: The name of your Kafka Connect service.
 - `CLOUD_REGION`: The cloud region, for example `google-europe-west1`.
 - `PLAN`: The service plan.
-- `VERSION`: A supported Kafka Connect version. To list versions, run
-  [`avn service versions`](/docs/tools/cli/service-cli#avn-service-versions).
+- `VERSION`: A supported Kafka Connect version. To list versions, send a `GET` request
+  to `/v1/project/PROJECT_NAME/service_types` and check the `kafka_connect` entry.
 
 If you omit `kafka_connect_version` from `user_config`, the service uses the default version.
+
+To enable the integration, you need `project:integrations:write`,
+`role:project:admin`, or `role:project:manager`. For more information, see
+[Roles and permissions](/docs/platform/concepts/permissions).
 
 To integrate the Kafka Connect service with your Aiven for Apache Kafka service, send a
 `POST` request to the

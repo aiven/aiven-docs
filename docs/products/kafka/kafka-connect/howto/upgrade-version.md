@@ -150,9 +150,9 @@ Aiven replaces the service nodes one at a time with nodes that run the version y
 select. The replacement starts when you confirm the upgrade, without waiting for your
 maintenance window.
 
-Connector tasks pause briefly on the node Aiven is replacing, then start again from
-their committed offsets. There is no data loss. You don't need to recreate your
-connectors.
+Connector tasks pause briefly on the node Aiven is replacing, then resume from committed
+offsets. Ensure source retention covers the upgrade pause and catch-up period to avoid
+losing unread records. You don't need to recreate your connectors.
 
 Kafka Connect stores connector configuration, offsets, and status in topics in your
 Apache Kafka service, so that configuration and those offsets carry over.
@@ -208,11 +208,11 @@ Kafka Connect versions have the same end-of-availability and end-of-life dates a
 matching Apache Kafka versions. For example, Kafka Connect 3.9 reaches end of life on the
 same date as Apache Kafka 3.9.
 
-Aiven notifies you before your service version reaches end of life. If you don't upgrade
-before the end-of-life date, Aiven automatically upgrades the service to the next
-supported version. Version 3.9 is upgraded to 4.2, and version 4.2 is upgraded to 4.3.
+Aiven notifies you before your service version reaches end of life. After the
+end-of-life date, Aiven automatically upgrades a powered-on service to a supported
+version. A powered-off service is not upgraded.
 
-For current lifecycle dates and more information about automatic upgrades, see
+For current lifecycle dates, and for what happens to a powered-off service, see
 [Aiven service and tool version lifecycle](/docs/platform/reference/eol-for-major-versions#aiven-for-kafka).
 
 <RelatedPages/>
