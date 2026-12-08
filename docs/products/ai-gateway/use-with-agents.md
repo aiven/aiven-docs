@@ -5,6 +5,7 @@ early: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -107,7 +108,7 @@ and OMP with the AI gateway.
 The Aiven Console provides a setup prompt for coding agents.
 
 1. Save your API key in `~/.config/aiven/ai-gateway-key`.
-1. In your project, click **AI gateway**.
+1. In your project, click <ConsoleLabel name="AI gateway"/>.
 1. Click **Quick connect**.
 1. Copy the setup prompt and paste it into your coding agent.
 
@@ -334,7 +335,7 @@ The Aiven Console provides a setup prompt for coding agents.
 
 ## Verify requests in the Aiven Console
 
-1. In your project, click **AI gateway**.
+1. In your project, click <ConsoleLabel name="AI gateway"/>.
 1. To see the request, [view the usage metrics](/docs/products/ai-gateway/metrics)
    on the page for the API key you used.
    A new request can take about 15 minutes to appear.

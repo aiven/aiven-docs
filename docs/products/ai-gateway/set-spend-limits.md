@@ -40,7 +40,7 @@ a custom limit inherit their spend limit from the organization and project-level
 />
 
 1. In your organization click **Admin**.
-1. Click **AI gateway**.
+1. Click <ConsoleLabel name="AI gateway"/>.
 1. Click **Configure**.
 1. Enter the **Spend limit** for the organization, API keys, or users.
 1. Select the **Reset period**.
@@ -58,7 +58,7 @@ a custom limit inherit their spend limit from the organization and project-level
 />
 
 1. In your organization click **Admin**.
-1. Click **AI gateway**.
+1. Click <ConsoleLabel name="AI gateway"/>.
 1. Find the project and click <ConsoleLabel name="actions"/> > **Change spend limit**.
 1. Enter the **Spend limit**.
 1. In the **Daily spend limit** and **Monthly spend limit**,
@@ -83,7 +83,7 @@ for a specific key. Only users with the `role:organization:admin` role can set
 a spend limit that exceeds the organization-level setting.
 
 1. In your organization click **Admin**.
-1. Click **AI gateway**.
+1. Click <ConsoleLabel name="AI gateway"/>.
 1. Find the key and click <ConsoleLabel name="actions"/> > **Change spend limit**.
 1. Enter the **Spend limit**.
 1. In the **Daily spend limit** and **Monthly spend limit**,

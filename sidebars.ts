@@ -1548,9 +1548,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/grafana/backups-migration',
           },
-          items: [
-            'products/grafana/howto/track-restore-progress',
-          ],
+          items: ['products/grafana/howto/track-restore-progress'],
         },
         {
           type: 'category',
@@ -2383,9 +2381,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/valkey/get-started',
           },
-          items: [
-            'products/valkey/concepts/valkey-free-tier',
-          ],
+          items: ['products/valkey/concepts/valkey-free-tier'],
         },
         {
           type: 'category',
@@ -2836,6 +2832,15 @@ const sidebars: SidebarsConfig = {
         'products/ai-gateway',
         'products/ai-gateway/api-keys',
         'products/ai-gateway/model-catalog',
+        {
+          type: 'category',
+          label: 'Billing',
+          items: [
+            'products/ai-gateway/billing-overview',
+            'products/ai-gateway/add-credits',
+            'products/ai-gateway/bank-transfers',
+          ],
+        },
         {
           type: 'category',
           label: 'Use AI gateway',

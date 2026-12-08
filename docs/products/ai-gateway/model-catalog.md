@@ -4,6 +4,7 @@ sidebar_label: Model list
 early: true
 ---
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -23,7 +24,7 @@ You can view a list of all models available through the Aiven AI gateway.
 
 To view the model list:
 
-1. In your project click **AI gateway**.
+1. In your project click <ConsoleLabel name="AI gateway"/>.
 1. Click **Models**.
 
 </TabItem>
