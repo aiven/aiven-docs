@@ -61,27 +61,34 @@
 }
 
 .heroGrid {
-  display: block;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(300px, 32vw, 390px);
+  grid-template-areas:
+    'content prompt'
+    'form callout';
+  gap: 1.5rem 2rem;
+  align-items: center;
 }
 
 .heroContent {
+  grid-area: content;
+  align-self: start;
   max-width: 40rem;
   text-align: left;
 }
 
+.heroAgentPrompt {
+  grid-area: prompt;
+}
+
+/* On wide screens, the form and the callout join the hero grid directly. */
 .heroActionsRow {
-  margin-top: 1.9rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 2rem;
+  display: contents;
 }
 
 .heroAiCallout {
+  grid-area: callout;
   display: block;
-  flex: 0 0 auto;
-  width: clamp(300px, 32vw, 390px);
 }
 
 .heroTitle {
@@ -128,6 +135,7 @@
 }
 
 .askAIForm {
+  grid-area: form;
   display: flex;
   align-items: stretch;
   gap: 12px;
@@ -190,9 +198,19 @@
   }
 
   .heroActionsRow {
+    display: flex;
+    margin-top: 1.5rem;
     flex-direction: column;
     align-items: stretch;
     gap: 1.5rem;
+  }
+
+  .heroGrid {
+    display: block;
+  }
+
+  .heroAgentPrompt {
+    margin-top: 1.5rem;
   }
 
   .heroContent {

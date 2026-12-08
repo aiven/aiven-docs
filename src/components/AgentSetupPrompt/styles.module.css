@@ -1,0 +1,67 @@
+.box {
+  border: 1px solid var(--feature-border-color);
+  border-radius: var(--ifm-global-radius);
+  background-color: var(--aiven-bg-layer);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.5rem 0.5rem 1rem;
+  border-bottom: 1px solid var(--feature-border-color);
+}
+
+.title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--aiven-adm-title-color);
+}
+
+.copyButton {
+  border: 1px solid var(--aiven-button-primary-bg);
+  background-color: var(--aiven-button-primary-bg);
+  color: var(--nav-btn-primary-text-color);
+  border-radius: var(--aiven-radius);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copyButton:hover,
+.copyButton:focus-visible {
+  background-color: var(--aiven-button-primary-bg-hover);
+  border-color: var(--aiven-button-primary-bg-hover);
+  color: var(--nav-btn-primary-text-color-hover);
+}
+
+.prompt {
+  margin: 0;
+  padding: 1rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--aiven-adm-text-color);
+  overflow-wrap: anywhere;
+}
+
+.promptLink {
+  text-decoration: none;
+}
+
+.promptLink:hover {
+  text-decoration: underline;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

@@ -4,6 +4,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import {FormEvent, useState} from 'react';
 import Layout from '@theme/Layout';
 import HomepageFeatures, {Feature} from '@site/src/components/HomepageFeatures';
+import AgentSetupPrompt from '@site/src/components/AgentSetupPrompt';
 import Heading from '@theme/Heading';
 import Asterisk from '@site/static/images/Asterisk.svg';
 import CurlyBraceRight from '@site/static/images/Curly brace left.svg';
@@ -74,6 +75,9 @@ function HomepageHeader() {
               {siteConfig.title}
             </Heading>
             <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
+          </div>
+          <div className={styles.heroAgentPrompt}>
+            <AgentSetupPrompt />
           </div>
           <div className={styles.heroActionsRow}>
             <form className={styles.askAIForm} onSubmit={onAskAISubmit}>
