@@ -204,6 +204,10 @@ Valkey documentation.
 
 Manage users of your Aiven for Valkey service directly from the Aiven Console.
 
+You can reset the password for the default user. You can't edit the default user's
+ACL rules, duplicate the user, or delete the user. To configure custom ACL rules,
+[create a user](#create-user-and-configure-acls).
+
 ### Reset password
 
 1. Click **Users** from the left sidebar.
