@@ -9,7 +9,7 @@ import Card from "@site/src/components/Card";
 import GridContainer from "@site/src/components/GridContainer";
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Copy service backups to a secondary region for disaster recovery, and manage, fork from, or delete that secondary backup.
+Copy service backups to a secondary region for disaster recovery, and manage, fork from, or remove that secondary backup region.
 
 <BtarConcepts/>
 

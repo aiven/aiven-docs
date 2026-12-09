@@ -30,6 +30,10 @@ secondary region, including while your service is powered off. Powering off a se
 stops backup transfer charges, because the service creates no new backups, but storage
 charges continue.
 
+When you remove the secondary backup region or change it to another region, the backups
+already stored there stay until they reach the end of your service's backup retention
+period. Storage charges for those backups continue until they expire.
+
 Restoring from a secondary backup adds no transfer charge, because the restore runs in
 the region where the backup is stored.
 
