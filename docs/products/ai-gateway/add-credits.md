@@ -25,8 +25,7 @@ You can use the gateway credits for all projects in your organization.
 1. In the organization, click **Billing**.
 1. Click <ConsoleLabel name="AI gateway"/>.
 1. Click **Add credits**.
-1. On the Stripe payment page, enter an amount and your payment details.
-1. Complete the payment.
+1. On the payment page, enter an amount and your payment details, and complete the payment.
 
 <RelatedPages/>
 

@@ -23,3 +23,9 @@ for paid models.
 
 To control how fast credits are used,
 [set spend limits](/docs/products/ai-gateway/set-spend-limits).
+
+## Pay by bank transfer
+
+You can request to pay for AI gateway usage by bank transfer instead of purchasing
+credits. Invoices are generated at the end of the month based on actual usage.
+To request payment by bank transfer, [contact the sales team](https://aiven.io/contact).
