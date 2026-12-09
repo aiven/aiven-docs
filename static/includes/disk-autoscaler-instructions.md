@@ -14,7 +14,7 @@ Create an autoscaler endpoint:
 
 1. Log in to [Aiven Console](https://console.aiven.io/), and go to your organization
    and project.
-1. On the left sidebar, click <ConsoleLabel name="integration endpoints"/>.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Click **Add endpoint**.
 1. Click **Aiven Autoscaler**, and click **Next**.
 1. Set the endpoint name and the maximum total disk storage in GB, and click
@@ -22,8 +22,8 @@ Create an autoscaler endpoint:
 
 Enable the autoscaler on a service:
 
-1. On the left sidebar, click <ConsoleLabel name="services"/>, and open your service.
-1. On the left sidebar, click <ConsoleLabel name="integrations"/>.
+1. In the project, click <ConsoleLabel name="services"/>, and open your service.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In **Endpoint integrations**, click **Aiven Autoscaler**.
 1. Click the endpoint you created, and click **Enable**.
 
@@ -147,7 +147,8 @@ time.
 <Tabs groupId="disk-autoscaler">
 <TabItem value="console" label="Console" default>
 
-1. On the left sidebar, click <ConsoleLabel name="integration endpoints"/>.
+1. Go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Find your autoscaler endpoint, and click <ConsoleLabel name="actions"/> > **Edit**.
 1. Set a new maximum disk storage value, and save your changes.
 
@@ -203,14 +204,15 @@ can also delete the integration endpoint if you no longer need it.
 
 Disconnect the service from the autoscaler:
 
-1. On the left sidebar, click <ConsoleLabel name="services"/>, and open your service.
-1. On the left sidebar, click <ConsoleLabel name="integrations"/>.
+1. In the project, click <ConsoleLabel name="services"/>, and open your service.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In **Endpoint integrations**, find **Aiven Autoscaler**, click
    <ConsoleLabel name="actions"/>, and click the option to disconnect it.
 
 Delete the autoscaler endpoint, if you no longer need it:
 
-1. On the left sidebar, click <ConsoleLabel name="integration endpoints"/>.
+1. Go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Find your autoscaler endpoint, and click <ConsoleLabel name="actions"/> >
    **Delete**.
 

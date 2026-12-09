@@ -68,7 +68,7 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'projectsettings':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.cog} /> <b>Settings</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.cog} /> <b>Project settings</b>
         </>
       );
     case 'moveproject':
@@ -238,6 +238,84 @@ export default function ConsoleLabel({name}): ReactElement {
       return (
         <>
           <ConsoleIconWrapper icon={ConsoleIcons.database} /> <b>Data</b>
+        </>
+      );
+    case 'datamanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.database} /> <b>Data management</b>
+        </>
+      );
+    case 'streammanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.database02} /> <b>Stream management</b>
+        </>
+      );
+    case 'monitoring':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.timelineAreaChart} /> <b>Monitoring</b>
+        </>
+      );
+    case 'queriesandanalysis':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.queriesStatistics} /> <b>Queries and analysis</b>
+        </>
+      );
+    case 'backupsandrecovery':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.dbBackup} /> <b>Backups and recovery</b>
+        </>
+      );
+    case 'projectvpcs':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.cloud} /> <b>Project VPCs</b>
+        </>
+      );
+    case 'networking':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.globeNetwork} /> <b>Networking</b>
+        </>
+      );
+    case 'usermanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.user} /> <b>User management</b>
+        </>
+      );
+    case 'kafkamanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.kafkaTopic} /> <b>Kafka management</b>
+        </>
+      );
+    case 'security':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.shield} /> <b>Security</b>
+        </>
+      );
+    case 'admin':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.cog} /> <b>Admin</b>
+        </>
+      );
+    case 'servicetools':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.tools} /> <b>Service tools</b>
+        </>
+      );
+    case 'eventlogs':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.properties} /> <b>Event logs</b>
         </>
       );
     case 'overview':

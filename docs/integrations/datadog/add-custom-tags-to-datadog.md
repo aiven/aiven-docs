@@ -27,8 +27,8 @@ will be included in addition to these tags.
 
 To add tags to the endpoint:
 
-1.  In your project in the [Aiven Console](https://console.aiven.io/), click
-    <ConsoleLabel name="integration endpoints"/>.
+1.  Go to your project in the [Aiven Console](https://console.aiven.io/).
+1.  In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1.  Find your Datadog endpoint, and click <ConsoleLabel name="actions"/> > **Edit**.
 1.  Enter an **Endpoint tag** and, optionally, a **Comment**, and click **Add tag**.
 1.  Click **Save changes**.

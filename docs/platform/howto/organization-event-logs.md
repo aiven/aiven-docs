@@ -2,6 +2,7 @@
 title: Organization event logs
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
@@ -27,8 +28,8 @@ Logs are retained for 30 days.
 
 ## View organization event logs
 
-1. Click **Admin**.
-1. Click **Event logs**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="monitoring"/>, click **Event logs**.
 
 ## Export organization event logs
 
@@ -38,8 +39,8 @@ The filters you apply to the event logs are also applied to the downloaded file.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1. Click **Admin**.
-1. Click **Event logs**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="monitoring"/>, click **Event logs**.
 1. Click **Export logs**.
 
 </TabItem>

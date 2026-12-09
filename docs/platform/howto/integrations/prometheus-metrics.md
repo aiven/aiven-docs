@@ -28,10 +28,8 @@ in the same project. To check if Prometheus is supported on your
 service, verify if the project for this service has a
 Prometheus integration endpoint created:
 
-1. Log in to [Aiven Console](https://console.aiven.io/), go to
-   **Projects** in the top navigation bar, and select your project.
-1. On the **Services** page, select **Integration endpoints** from the
-   left sidebar.
+1. Log in to [Aiven Console](https://console.aiven.io/), and go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. On the **Integration endpoints** page, check if the list has a **Prometheus**
    endpoint.
 
@@ -44,11 +42,9 @@ Prometheus. If there's no Prometheus endpoint available, proceed to
 Aiven offers Prometheus endpoints for your services. To enable this
 feature:
 
-1. Log in to [Aiven Console](https://console.aiven.io/), go to
-   **Projects** in the top navigation bar, and select your project.
+1. Log in to [Aiven Console](https://console.aiven.io/), and go to your project.
 
-1. On the **Services** page, select **Integration endpoints** from the
-   left sidebar.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 
 1. On the **Integration endpoints** page, click **Add endpoint**.
 

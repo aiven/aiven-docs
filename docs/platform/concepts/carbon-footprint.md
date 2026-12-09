@@ -2,6 +2,7 @@
 title: Track your carbon footprint
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 
 The carbon footprint page shows estimates of the greenhouse gas emissions associated with service usage in your organization to help you  monitor and reduce your emissions.
@@ -43,8 +44,8 @@ contractual data protection terms between Aiven and OxygenIT.
   ]}
 />
 
-1. In your organization, click **Admin**.
-1. Click **Carbon footprint**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="monitoring"/>, click **Carbon footprint**.
 
 In the **Carbon emissions explorer**, you can filter the data by:
 

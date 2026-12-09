@@ -31,7 +31,7 @@ a tool of your choice:
 <TabItem value="console" label="Console" default>
 1. Log in to the [Aiven Console](https://console.aiven.io/), and go to your primary
    Aiven for PostgreSQL service.
-1. In the <ConsoleLabel name="backups"/> section, click **Disaster recovery**.
+1. Click <ConsoleLabel name="disasterrecovery"/>.
 1. On the **Cross region disaster recovery** page, click **Create recovery service**.
 1. In **Create recovery service** wizard:
    1. Provide a service name.

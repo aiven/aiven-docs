@@ -7,6 +7,7 @@ early: true
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 After you enable Data API, you can monitor it, expose more databases, and remove it for a database you no longer need.
 
@@ -15,8 +16,8 @@ Data API is in <EarlyBadge/>.
 :::
 
 To manage Data API, open your Aiven for PostgreSQL® service in the
-[Aiven Console](https://console.aiven.io/login) and click
-<ConsoleLabel name="connect"/> > **Data API**.
+[Aiven Console](https://console.aiven.io/login). In
+<ConsoleLabel name="datamanagement"/>, click **Data API**.
 
 ## Check the status
 
@@ -124,3 +125,12 @@ table can still succeed, but `POST`, `PATCH`, and `DELETE` requests to it fail w
 `404` error until you refresh the cache. To pick up new or changed tables, click
 **Refresh cache** on the **Data API** page. For more information, see
 [Refresh the schema cache](#refresh-the-schema-cache).
+
+<RelatedPages/>
+
+- [Enable Aiven for PostgreSQL® Data
+  API](/docs/products/postgresql/howto/data-api/get-started)
+- [Call the Aiven for PostgreSQL® Data API
+  endpoints](/docs/products/postgresql/howto/data-api/use-endpoints)
+- [Configure authentication for Aiven for PostgreSQL® Data
+  API](/docs/products/postgresql/howto/data-api/authentication)

@@ -154,7 +154,8 @@ BTAR:
 <TabItem value="gui" label="Aiven Console" default>
 
 To see the availability, the status, and the target region of a secondary (BTAR)
-backup, go to your service page > <ConsoleLabel name="backups"/> >
+backup, open your service,
+{props.backupsNav || <>click <ConsoleLabel name="backups"/></>}, and find
 **Secondary backup location**.
 
 </TabItem>
@@ -245,7 +246,7 @@ where this new service is hosted.
 
 1. Open the [Aiven Console](https://console.aiven.io/) and go to your service
    homepage.
-1. Click <ConsoleLabel name="backups"/>.
+1. On your service page, {props.backupsNav || <>click <ConsoleLabel name="backups"/></>}.
 1. On the **Backups** page, click **Fork service**.
 1. In the **New database fork** window:
 

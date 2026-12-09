@@ -31,8 +31,8 @@ Application users give non-human users programmatic access to Aiven. You grant t
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  Click **Admin**.
-1.  Click <ConsoleLabel name="application users"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Application users**.
 1.  Click **Create application user**.
 1.  Enter a name and click **Create application user**.
 
@@ -57,8 +57,8 @@ If you reach the limit of application users, you can request an increase by
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  Click **Admin**.
-1.  Click <ConsoleLabel name="application users"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Application users**.
 1.  Click the application user's name.
 1.  In the **Authentication tokens** section, click **Generate token**.
 1.  Optional: Enter a description and session duration.
@@ -89,7 +89,8 @@ More information on this resource and its configuration options are available in
 
 ## Revoke a token for an application user
 
-1.  Click **Admin** > <ConsoleLabel name="application users"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Application users**.
 1.  Click the name of the application user.
 1.  In the **Authentication tokens** section, click <ConsoleLabel name="actions"/>.
 1.  Select **Revoke**.
@@ -99,7 +100,8 @@ More information on this resource and its configuration options are available in
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  Click **Admin** > <ConsoleLabel name="application users"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Application users**.
 1.  Click the name of the application user.
 1.  To see the date and time that each application token was last used,
    go to the **Authentication tokens** section.
@@ -116,7 +118,8 @@ to check when one of the application user's tokens was last used.
 
 ## Delete an application user
 
-1.  Click **Admin** > <ConsoleLabel name="application users"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Application users**.
 1.  Find the user and click <ConsoleLabel name="actions"/> >
     <ConsoleIcon name="delete"/> **Delete**.
 

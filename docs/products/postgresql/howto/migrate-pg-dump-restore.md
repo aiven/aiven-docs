@@ -1,9 +1,10 @@
 ---
-title: Migrate PostgreSQL® databases to Aiven using pg_dump and pg_restore
+title: Migrate databases to Aiven for PostgreSQL® using pg_dump and pg_restore
 sidebar_label: pg_dump & pg_restore
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven for PostgreSQL® supports the same tools as a regular PostgreSQL database, so you can migrate using the standard `pg_dump` and `pg_restore` tools.
 
@@ -103,8 +104,8 @@ You can use the following variables in the code samples provided:
 
     :::warning
     The user passwords are different from those on the server that you
-    migrated from. In the <ConsoleLabel name="connect"/> section, go to **Users** in the
-    Aiven Console to check the new passwords.
+    migrated from. To check the new passwords, click <ConsoleLabel name="serviceusers"/>
+    in your service in the Aiven Console.
     :::
 
 1.  Connect to the target database via `psql`:
@@ -168,3 +169,12 @@ statistics are up-to-date.
 For more information about `ANALYZE`, you may see the official [SQL
 analyze](https://www.postgresql.org/docs/current/sql-analyze.html)
 documentation.
+
+<RelatedPages/>
+
+- [Prepare for migrating PostgreSQL® to Aiven using
+  aiven-db-migrate](/docs/products/postgresql/concepts/aiven-db-migrate)
+- [Migrate PostgreSQL® databases to Aiven using the Aiven
+  Console](/docs/products/postgresql/howto/migrate-db-to-aiven-via-console)
+- [Migrate PostgreSQL® databases to Aiven using
+  Bucardo](/docs/products/postgresql/howto/migrate-using-bucardo)

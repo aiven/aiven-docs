@@ -10,6 +10,7 @@ import AcceptPeeringGoogle from "@site/static/includes/vpc/accept-peering-google
 import DeleteOrgPeering from "@site/static/includes/vpc/delete-org-peering.md";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Set up a peering connection between your Aiven organization VPC and a Google Cloud VPC.
 
@@ -52,9 +53,9 @@ create an organization VPC peering connection using a tool of your choice:
 <Tabs groupId="group1">
 <TabItem value="console" label="Aiven Console" default>
 
-1. Log in to the [Aiven Console](https://console.aiven.io/), and click **Admin** in the
-   top navigation bar.
-1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+1. Log in to the [Aiven Console](https://console.aiven.io/).
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="networking"/>, click **Organization VPCs**.
 1. On the **Virtual private clouds** page, select an organization VPC to peer.
 1. On the **VPC details** page, go to the **VPC peering connections** section and
    click **Create peering request**.
@@ -142,3 +143,10 @@ see the [Google Cloud documentation](https://cloud.google.com/vpc/docs/quota).
 ## Delete the peering
 
 <DeleteOrgPeering/>
+
+<RelatedPages/>
+
+- [Manage organization virtual private clouds (VPCs) in
+  Aiven](/docs/platform/howto/manage-organization-vpc)
+- [Set up an organization VPC peering](/docs/platform/howto/list-organization-vpc-peering)
+- [Manage a project VPC peering with Google Cloud](/docs/platform/howto/vpc-peering-gcp)

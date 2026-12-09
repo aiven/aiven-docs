@@ -18,7 +18,8 @@ integrate.
 <!-- vale on -->
 To add the endpoint in the [Aiven Console](https://console.aiven.io/):
 
-1. In your project, click <ConsoleLabel name="integration endpoints"/>.
+1. Go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Click **Add endpoint**.
 1. Click **Syslog**, and click **Next**.
 1. Enter an **Endpoint name** and the remote syslog server details, and click

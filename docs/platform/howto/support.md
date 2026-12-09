@@ -2,6 +2,7 @@
 title: Support
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 
 All customers using paid services have access to the Basic support tier. Aiven also offers [paid support tiers](https://aiven.io/support-services) with faster response times, phone support, and other services. Custom [service level agreements](https://aiven.io/sla) are available for the Premium support tier.
@@ -23,7 +24,7 @@ Customers who use only free services do not have access to support services.
   ]}
 />
 
-1.  In the organization, click **Admin**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
 
 1.  In the **Support tier** section, click **View details or change tier**.
 

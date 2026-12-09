@@ -27,8 +27,8 @@ Before creating the integration, you will need to generate a Loggly
 To create a Loggly integration using the [Aiven
 Console](https://console.aiven.io):
 
-1.  In the project where you want to define the integration, click
-    <ConsoleLabel name="integration endpoints"/>.
+1.  Go to the project where you want to define the integration.
+1.  In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1.  Click **Add endpoint**.
 1.  Click **Syslog**, and click **Next**.
 1.  Enter the following parameters:

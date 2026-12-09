@@ -4,6 +4,7 @@ title: Manage users in an organization
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Adding users to your organization lets you give them access to specific projects and services within that organization.
 
@@ -26,7 +27,8 @@ preventing conflicts and simplifying administration.
 
 To add users to your organization, send them an invite:
 
-1.  Click **Admin** > **Users**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Users**.
 1.  Click **Invite users**.
 1.  Enter the email addresses of the people to invite.
 1.  Click **Invite users**.
@@ -41,7 +43,8 @@ in the organization.
 
 To remove a user from an organization:
 
-1.  Click **Admin** > **Users**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Users**.
 1.  Find the user to remove and click
     <ConsoleLabel name="actions"/> > **Remove** and confirm.
 
@@ -51,7 +54,8 @@ To remove a user from an organization:
 
 To resend an invite to a user:
 
-1.  Click **Admin** > **Users**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="usermanagement"/>, click **Users**.
 1.  Find the email address to resend an invite to and click
     <ConsoleLabel name="actions"/> > **Resend invite**.
 
@@ -59,3 +63,9 @@ To resend an invite to a user:
 
 The users receive a new email with instructions for signing up or accepting the
 invite.
+
+<RelatedPages/>
+
+- [Manage groups of users](/docs/platform/howto/manage-groups)
+- [Manage permissions](/docs/platform/howto/manage-permissions)
+- [Managed users](/docs/platform/concepts/managed-users)

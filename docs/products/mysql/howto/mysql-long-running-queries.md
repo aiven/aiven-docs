@@ -4,6 +4,7 @@ sidebar_label: Handle long-running queries
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven does not terminate any customer queries even if they run
 indefinitely, but long-running queries can cause issues by locking
@@ -20,8 +21,7 @@ either:
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
 2.  From the **Services** page, select your Aiven for MySQL® service.
-3.  In your service's page, in the <ConsoleLabel name="observe"/> section, click
-    **Current queries**.
+3.  In <ConsoleLabel name="queriesandanalysis"/>, click **Current queries**.
 4.  In the **Current queries** page, you can check the query duration
     and select **Terminate** to stop any long-running queries.
 
@@ -50,3 +50,10 @@ command above.
 
 You can learn more about the `KILL QUERY` command from the [MySQL KILL
 documentation](https://dev.mysql.com/doc/refman/8.4/en/kill.html).
+
+<RelatedPages/>
+
+- [Enable slow query logging for Aiven for
+  MySQL®](/docs/products/mysql/howto/enable-slow-queries)
+- [AI database optimizer for Aiven for MySQL®](/docs/products/mysql/howto/ai-insights)
+- [SQL query optimizer for Aiven for MySQL®](/docs/products/mysql/howto/query-optimizer)

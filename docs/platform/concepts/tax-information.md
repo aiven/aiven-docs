@@ -4,6 +4,7 @@ title: Tax information for Aiven services
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven services are provided by Aiven Ltd, a private limited company incorporated in Finland, but operating in various countries. None of Aiven's marketed prices include value-added or other taxes.
 
@@ -54,7 +55,7 @@ sales taxes, depending on the local tax legislation of the customer.
 	]}
 />
 
-1.  Click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billinggroups"/>.
 1.  Find the billing group to update and click **Details**.
 1.  Click **Billing details**.
@@ -62,3 +63,7 @@ sales taxes, depending on the local tax legislation of the customer.
 1.  Enter your **VAT ID** and click **Save changes**.
 
 It can take up to an hour for the new tax status to be visible on the invoice estimates.
+
+<RelatedPages/>
+
+- [Manage billing groups](/docs/platform/howto/use-billing-groups)

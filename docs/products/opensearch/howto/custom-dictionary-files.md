@@ -56,7 +56,7 @@ Upload new custom files to your OpenSearch service.
 
 1. Log in to the [Aiven Console](https://console.aiven.io), select your project,
    and select your Aiven for OpenSearch service.
-1. Click <ConsoleLabel name="data"/> > <ConsoleLabel name="opensearchindexes"/>.
+1. Click <ConsoleLabel name="opensearchindexes"/>.
 1. In the **Custom files** section, click **Upload file**.
 1. In the **Upload a custom file** window:
    - Select a **File type**: **Synonyms**, **Stopwords**, **WordNet**, or
@@ -133,7 +133,7 @@ filename, and the reference location stays the same.
 
 1. Log in to the [Aiven Console](https://console.aiven.io), select your project,
    and select your Aiven for OpenSearch service.
-1. Click <ConsoleLabel name="data"/> > <ConsoleLabel name="opensearchindexes"/>.
+1. Click <ConsoleLabel name="opensearchindexes"/>.
 1. In the **Custom files** section, locate the file to replace.
 1. Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="replace file"/>.
 1. Choose the new file from your system and click **Upload**.
@@ -169,7 +169,7 @@ Download a custom file to your local system.
 
 1. Log in to the [Aiven Console](https://console.aiven.io), select your project,
    and select your Aiven for OpenSearch service.
-1. Click <ConsoleLabel name="data"/> > <ConsoleLabel name="opensearchindexes"/>.
+1. Click <ConsoleLabel name="opensearchindexes"/>.
 1. In the **Custom files** section, locate the file to download.
 1. Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="download file"/>.
 1. Choose your location and click **Save**.
