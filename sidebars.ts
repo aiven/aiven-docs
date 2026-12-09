@@ -2838,7 +2838,6 @@ const sidebars: SidebarsConfig = {
           items: [
             'products/ai-gateway/billing-overview',
             'products/ai-gateway/add-credits',
-            'products/ai-gateway/bank-transfers',
           ],
         },
         {
