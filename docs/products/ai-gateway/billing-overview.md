@@ -1,6 +1,6 @@
 ---
 title: AI gateway billing overview
-sidebar_label: Billing overview
+sidebar_label: Overview
 early: true
 ---
 
