@@ -130,6 +130,10 @@ different region. In the Aiven Console, the action is called **Edit secondary ba
 location** once the service already has a secondary location. To apply the new region,
 click **Save backup region**.
 
+Backups already stored in the previous region stay there until the end of the backup
+retention period, and you're charged for their storage until they expire. See
+[Charges](#charges).
+
 :::important
 Changing the secondary backup region starts a new base backup. You can fork your service
 from the new region only after that backup finishes.
@@ -382,11 +386,14 @@ When you migrate your service, locations of service backups, both primary and se
 ones, do not change.
 :::
 
-## Delete a cross-region backup
+## Remove the secondary backup region {#delete-a-cross-region-backup}
 
-Delete an additional service backup created in a region different from your primary backup
-region. When you delete the additional cross-region backup, you still have the default
-backup located in the primary, service-hosting region.
+Remove the secondary backup region to stop copying new backups to it. Your service keeps
+its backups in the primary backup region.
+
+Backups already copied to the secondary region stay there until the end of the backup
+retention period, and you're charged for their storage until they expire. See
+[Charges](#charges).
 
 <Tabs groupId="btar-tools">
 <TabItem value="gui" label="Aiven Console" default>
@@ -400,13 +407,13 @@ backup located in the primary, service-hosting region.
    **Secondary backup location enabled**.
 1. Click **Save**.
 
-Your additional service backup is no longer visible on your service's **Backups** page in
-the **Secondary backup location** column.
+The **Secondary backup location** column on your service's **Backups** page no longer
+shows a region.
 
 </TabItem>
 <TabItem value="cli" label="Aiven CLI">
 
-To remove the secondary backup for your service, use the
+To remove the secondary backup region for your service, use the
 [avn service update](/docs/tools/cli/service-cli) command to remove the target region from
 the `additional_backup_regions` array.
 
@@ -419,8 +426,9 @@ avn service update SERVICE_NAME       \
 </TabItem>
 <TabItem value="api" label="Aiven API">
 
-To remove the secondary backup for your service, update the service configuration. Use
-the [ServiceUpdate](https://api.aiven.io/doc/#tag/Service/operation/ServiceUpdate)
+To remove the secondary backup region for your service, update the service
+configuration. Use the
+[ServiceUpdate](https://api.aiven.io/doc/#tag/Service/operation/ServiceUpdate)
 endpoint to remove the target region from the `additional_backup_regions` array.
 
 ```bash
