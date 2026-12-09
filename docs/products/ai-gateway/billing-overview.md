@@ -32,7 +32,7 @@ You cannot use trial or other Aiven credits for the AI gateway.
 ## Pay by bank transfer
 
 You can request to pay for AI gateway usage by bank transfer instead of purchasing
-credits. Invoices are generated at the end of the month based on actual usage.
+credits.
 To request payment by bank transfer, [contact the sales team](https://aiven.io/contact).
 
 <RelatedPages/>
