@@ -92,9 +92,9 @@ not all cloud providers support it yet. You're eligible for BYOC if:
 -   Your cloud providers are:
     - AWS, GCP, or Microsoft Azure:
       [BYOC self-service](/docs/platform/howto/byoc/enable-byoc)
-    - OCI: BYOC on request
-      ([limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-)).
-      [Contact Aiven](https://aiven.io/contact) for access.
+    - OCI: [BYOC self-service](/docs/platform/howto/byoc/create-cloud/create-oracle-custom-cloud)
+      in limited availability. To have it enabled for your organization,
+      [contact Aiven](https://aiven.io/contact).
 -   You have a commitment deal with Aiven.
 -   You have the [Advanced or Premium support tier](/docs/platform/howto/support).
 

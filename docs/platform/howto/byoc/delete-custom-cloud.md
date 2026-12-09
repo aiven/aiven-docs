@@ -104,6 +104,11 @@ Since running `terraform destroy` requires specifying the variables file, add
 `-var-file=FILE_NAME.tfvars` as an option.
 :::
 
+:::note
+For an Oracle Cloud Infrastructure (OCI) custom cloud, run **Destroy** on the stack in
+Oracle Resource Manager instead. Run it only after the custom cloud is deleted in Aiven.
+:::
+
 <RelatedPages/>
 
 -   [View the status of a custom cloud](/docs/platform/howto/byoc/view-custom-cloud-status)
