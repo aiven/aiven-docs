@@ -21,7 +21,7 @@ It updates the catalog once a day and skips services that are powered off.
 
 ## Limitations
 
-- During limited availability, Aiven Context only catalogs services with up to 4,000 assets.
+- During early availability, Aiven Context only catalogs services with up to 4,000 assets.
 - ClickHouse services with more than 100 databases are not cataloged.
 - An Aiven for Apache Kafka® Schema Registry with more than 600 subjects is not cataloged.
 
