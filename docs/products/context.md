@@ -22,7 +22,7 @@ It updates the catalog once a day and skips services that are powered off.
 ## Limitations
 
 - During limited availability, Aiven Context only catalogs services with up to 4,000 assets.
-- ClickHouse services with more than 100 databases are not cataloged.
+- PostgreSQL, MySQL, andClickHouse services with more than 100 databases are not cataloged.
 - An Aiven for Apache Kafka® Schema Registry with more than 600 subjects is not cataloged.
 
 
@@ -45,8 +45,7 @@ The following data is cataloged for MySQL services.
 | ----------- | ------------------------------------------------------------------------------------------------------------------------- |
 | Database    | Name                                                                                                                      |
 | Table or view | Schema, name, type, engine, estimated row count, data length, index length, collation, created and updated times, comment, and SQL definition for views |
-| Column      | Name, data type, full column type, nullability, auto-increment, default, character set, collation, comment                |
-| Primary key | Column names                                                                                                              |
+| Column      | Name, data type, full column type, nullability, auto-increment, default, character set, collation, whether it is part of the primary key, comment                |
 | Foreign key | Constraint name and the source and target schema, table, and column                                                       |
 
 ### Apache Kafka®
