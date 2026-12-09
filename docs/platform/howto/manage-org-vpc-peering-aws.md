@@ -76,9 +76,9 @@ avn organization vpc peering-connection create    \
 ```
 
 Replace `AIVEN_ORGANIZATION_ID`, `AIVEN_ORGANIZATION_VPC_ID`, `AWS_ACCOUNT_ID`, and
-`AWS_VPC_ID` as needed. Set `AWS_VPC_REGION` to the region of your AWS VPC, for example
-`aws-us-east-2`. You can omit `--peer-region` when your AWS VPC is in the same region as
-your Aiven organization VPC.
+`AWS_VPC_ID` as needed. Set `AWS_VPC_REGION` to the AWS region of your AWS VPC, for
+example `us-east-2`. You can omit `--peer-region` when your AWS VPC is in the same region
+as your Aiven organization VPC.
 
 </TabItem>
 <TabItem value="api" label="Aiven API">
@@ -108,7 +108,7 @@ Replace the following placeholders with meaningful data:
 - `BEARER_TOKEN`
 - `AWS_ACCOUNT_ID`
 - `AWS_VPC_ID`
-- `AWS_VPC_REGION`: the region of your AWS VPC, for example `aws-us-east-2`. Omit
+- `AWS_VPC_REGION`: the AWS region of your AWS VPC, for example `us-east-2`. Omit
   `peer_region` when your AWS VPC is in the same region as your Aiven organization VPC.
 
 </TabItem>
