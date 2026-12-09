@@ -542,8 +542,8 @@ select which groups of tools are available to your AI assistant.
 :::note[Note]
 Aiven Context is in
 [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
-To use the `context` scope, your organization must have Aiven Context enabled.
-Contact your Aiven account team to request access.
+To use the `context` scope, [enable Aiven Context](/docs/products/context/enable)
+for your organization.
 :::
 
 When configuring service scopes:
