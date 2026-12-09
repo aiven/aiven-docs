@@ -21,8 +21,8 @@ You can view model costs on the [model list](/docs/products/ai-gateway/model-cat
 When your organization has no credits left, the AI gateway refuses new requests
 for paid models.
 
-Organization admin can [track usage and spend](/docs/products/ai-gateway/metrics).
-and
+You can [track usage and spend](/docs/products/ai-gateway/metrics)
+and organization admin can
 [set spend limits](/docs/products/ai-gateway/set-spend-limits).
 
 :::note[Note]
