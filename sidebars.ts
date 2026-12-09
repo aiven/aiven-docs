@@ -2870,6 +2870,14 @@ const sidebars: SidebarsConfig = {
         'products/ai-gateway/model-catalog',
         {
           type: 'category',
+          label: 'Billing',
+          items: [
+            'products/ai-gateway/billing-overview',
+            'products/ai-gateway/add-credits',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Use AI gateway',
           items: [
             'products/ai-gateway/use-with-agents',

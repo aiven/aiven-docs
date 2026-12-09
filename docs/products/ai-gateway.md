@@ -23,6 +23,6 @@ AI gateway lets you access multiple AI models through one endpoint.
 1. In the Aiven Console, go to your project and click **AI gateway**.
 1. Click **Request access**.
 
-After you get access,
+After you get access, [add credits](/docs/products/ai-gateway/add-credits) and
 [create an API key](/docs/products/ai-gateway/api-keys)
 to start using AI gateway models.
