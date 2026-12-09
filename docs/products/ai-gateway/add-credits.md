@@ -9,7 +9,7 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
 
 Add prepaid AI gateway credits to your organization using a credit card.
-You can use the gateway credits for all projects in your organization.
+Gateway credits are used for all projects in your organization.
 
 <RequirementsPanel
   items={[

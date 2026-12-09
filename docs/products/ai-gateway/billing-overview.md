@@ -6,7 +6,7 @@ early: true
 
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Pay for AI gateway usage with prepaid credits that all projects in your organization share.
+By default, you pay for AI gateway usage with prepaid credits that all projects in your organization share.
 You can also request to pay by bank transfer.
 
 ## Prepaid credits
@@ -21,7 +21,8 @@ You can view model costs on the [model list](/docs/products/ai-gateway/model-cat
 When your organization has no credits left, the AI gateway refuses new requests
 for paid models.
 
-To control how fast credits are used,
+Organization admin can [track usage and spend](/docs/products/ai-gateway/metrics).
+and
 [set spend limits](/docs/products/ai-gateway/set-spend-limits).
 
 ## Pay by bank transfer
