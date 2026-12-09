@@ -368,6 +368,9 @@ Each VNet has its own **NAT gateway** for outbound internet access.
 **Azure Blob Storage** accounts (Premium LRS and Standard LRS) are provisioned in your
 Azure subscription for service backups.
 
+Aiven manages these resources through the Aiven CCE enterprise application in your
+Microsoft Entra tenant, which has role assignments on the BYOC resource group.
+
 :::note
 Although the bastion host and the service nodes reside in the VNets under your
 management, they are not accessible (for example, via SSH) to anyone outside Aiven.
@@ -396,6 +399,9 @@ organization's policies and regulations.
 
 **Azure Blob Storage** accounts (Premium LRS and Standard LRS) are provisioned in your
 Azure subscription for service backups.
+
+Aiven manages these resources through the Aiven CCE enterprise application in your
+Microsoft Entra tenant, which has role assignments on the BYOC resource group.
 
 :::note
 The service endpoint has two hostnames. The public hostname is derived from the
