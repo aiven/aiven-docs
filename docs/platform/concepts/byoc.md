@@ -16,6 +16,7 @@ import byocGcpPrivate from "@site/static/images/content/figma/byoc-gcp-private.p
 import byocGcpPublic from "@site/static/images/content/figma/byoc-gcp-public.png";
 import byocAzurePrivate from "@site/static/images/content/figma/byoc-azure-private.png";
 import byocAzurePublic from "@site/static/images/content/figma/byoc-azure-public.png";
+import byocOciPrivate from "@site/static/images/content/figma/byoc-oci-private.png";
 import byocHowItWorks from "@site/static/images/content/figma/byoc-how-it-works.png";
 import RelatedPages from "@site/src/components/RelatedPages";
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
@@ -402,6 +403,31 @@ The service endpoint has two hostnames. The public hostname is derived from the
 private hostname by adding a `public-` prefix to it. The Service URI shown by the
 Aiven Console displays only the private hostname.
 :::
+
+</TabItem>
+<TabItem value="11" label="OCI BYOC private">
+
+<img src={byocOciPrivate} className="centered zoomable" alt="BYOC OCI private architecture" width="100%" />
+
+In the OCI private deployment model, an Oracle Resource Manager stack creates a
+compartment for the custom cloud in your OCI tenancy. The compartment holds a virtual
+cloud network (VCN) in a particular cloud region, with two subnets:
+
+- **Bastion subnet**: Contains the bastion host (**Bastion node**).
+- **Workload subnet**: Contains the workload nodes (your Aiven services). The workload
+  nodes have no public IP addresses.
+
+The Aiven management plane reaches the **Bastion node** from Aiven management address
+ranges through an **Internet gateway**. The bastion proxies management traffic to the
+workload nodes, which are not accessible from the internet.
+
+The workload nodes send outbound internet traffic through a **NAT gateway**, and reach
+**Object Storage** through a **Service gateway**. Two private Object Storage buckets in
+the compartment hold service backups and tiered storage data.
+
+Aiven gets access only through the policies that the stack creates. Aiven can run
+instances in the compartment, and the instances can use the buckets. Aiven gets no
+permission to manage the network.
 
 </TabItem>
 </Tabs>

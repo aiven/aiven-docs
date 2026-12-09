@@ -66,7 +66,8 @@ The stack creates the following resources in your tenancy:
 - **Dynamic group and policies**: Let Aiven run the service instances in the compartment,
   and let the instances use the buckets.
 
-Aiven gets no permission to manage the network.
+Aiven gets no permission to manage the network. For a diagram of these resources, see
+[BYOC architecture](/docs/platform/concepts/byoc#byoc-architecture).
 
 ## Create a custom cloud
 
