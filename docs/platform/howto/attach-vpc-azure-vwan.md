@@ -33,7 +33,8 @@ tenant:
 1. You create the Virtual WAN, the hub, and the hub connections for your own spokes.
 1. You create a service principal for the Aiven application in your tenant, and allow it
    to manage virtual network connections on your hub.
-1. You request the connection with the Aiven API, and Aiven creates it on your hub.
+1. You request the connection with the Aiven CLI or the Aiven API, and Aiven creates it
+   on your hub.
 1. You confirm the connection and test reachability from one of your spokes.
 
 Each Aiven VPC connects to one Virtual WAN hub.
@@ -47,12 +48,11 @@ Each Aiven VPC connects to one Virtual WAN hub.
 - Permissions to create Virtual WAN resources in your Azure subscription
 - Permissions to create service principals in your Microsoft Entra tenant and to assign
   roles on the resource group of your hub
-- An [Aiven API token](/docs/platform/howto/create_authentication_token)
 - Tools:
   - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) with the `virtual-wan`
     extension
-  - [Aiven API](/docs/tools/api)
-  - [Aiven Console](https://console.aiven.io/) or [Aiven CLI](/docs/tools/cli)
+  - [Aiven CLI](/docs/tools/cli), or the [Aiven API](/docs/tools/api) with an
+    [API token](/docs/platform/howto/create_authentication_token)
 
 :::note
 Virtual WAN is not available in every Azure region on every subscription. Before you
@@ -185,24 +185,53 @@ region.
 
 ## Connect the Aiven VPC to your hub
 
+Request the hub connection with a tool of your choice:
+
+<Tabs groupId="tool">
+<TabItem value="cli" label="Aiven CLI" default>
+
+- For a project VPC:
+
+  ```bash
+  avn vpc azure-virtual-hub-connection create        \
+    --project PROJECT_NAME                           \
+    --project-vpc-id VPC_ID                          \
+    --hub-tenant-id USER_TENANT_ID                   \
+    --hub-subscription-id USER_SUBSCRIPTION_ID       \
+    --hub-resource-group-name USER_RESOURCE_GROUP    \
+    --virtual-hub-name USER_HUB_NAME                 \
+    --connection-name CONNECTION_NAME
+  ```
+
+- For an organization VPC:
+
+  ```bash
+  avn organization vpc azure-virtual-hub-connection create \
+    --organization-id ORG_ID                               \
+    --organization-vpc-id VPC_ID                           \
+    --hub-tenant-id USER_TENANT_ID                         \
+    --hub-subscription-id USER_SUBSCRIPTION_ID             \
+    --hub-resource-group-name USER_RESOURCE_GROUP          \
+    --virtual-hub-name USER_HUB_NAME                       \
+    --connection-name CONNECTION_NAME
+  ```
+
+</TabItem>
+<TabItem value="api" label="Aiven API">
+
 1. Set the endpoint URL for your type of Aiven VPC:
 
-   <Tabs groupId="group1">
-   <TabItem value="pj-vpc" label="Project VPC" default>
+   - For a project VPC:
 
-   ```bash
-   URL="https://api.aiven.io/v1/project/PROJECT_NAME/vpcs/VPC_ID/azure-virtual-hub-connection"
-   ```
+     ```bash
+     URL="https://api.aiven.io/v1/project/PROJECT_NAME/vpcs/VPC_ID/azure-virtual-hub-connection"
+     ```
 
-   </TabItem>
-   <TabItem value="org-vpc" label="Organization VPC">
+   - For an organization VPC:
 
-   ```bash
-   URL="https://api.aiven.io/v1/organization/ORG_ID/vpc/VPC_ID/azure-virtual-hub-connection"
-   ```
-
-   </TabItem>
-   </Tabs>
+     ```bash
+     URL="https://api.aiven.io/v1/organization/ORG_ID/vpc/VPC_ID/azure-virtual-hub-connection"
+     ```
 
 1. Request the connection:
 
@@ -219,28 +248,62 @@ region.
      }'
    ```
 
-   `connection_name` is optional. It sets the name of the hub connection on your hub, and
-   can contain up to 80 letters, digits, and hyphens.
+</TabItem>
+</Tabs>
+
+The connection name is optional. It sets the name of the hub connection on your hub, and
+can contain up to 80 letters, digits, and hyphens.
 
 Aiven creates the hub connection between your hub and the Aiven virtual network, which
 takes a few minutes.
 
 ## Check the connection status
 
-Get the connection:
+Get the connection with a tool of your choice:
+
+<Tabs groupId="tool">
+<TabItem value="cli" label="Aiven CLI" default>
+
+- For a project VPC:
+
+  ```bash
+  avn vpc azure-virtual-hub-connection get --project PROJECT_NAME --project-vpc-id VPC_ID
+  ```
+
+- For an organization VPC:
+
+  ```bash
+  avn organization vpc azure-virtual-hub-connection get \
+    --organization-id ORG_ID                            \
+    --organization-vpc-id VPC_ID
+  ```
+
+</TabItem>
+<TabItem value="api" label="Aiven API">
 
 ```bash
 curl --request GET "$URL"                         \
   --header "Authorization: Bearer API_TOKEN"
 ```
 
+</TabItem>
+</Tabs>
+
 The `state` field shows the progress of the connection:
 
 - `PENDING_PEER`: Azure is provisioning the hub connection.
 - `ACTIVE`: The hub connection is ready.
-- `INVALID_SPECIFICATION`: Aiven can't create the hub connection. The `state_info`
-  message describes the cause, for example a hub that doesn't exist in the given
-  subscription and resource group.
+- `DELETING`: Aiven is removing the hub connection from your hub.
+- `REJECTED_BY_PEER`: Azure rejected the request. Check that the tenant ID is correct, and
+  that the service principal of the Aiven application exists in your tenant and has its
+  role on the resource group of your hub.
+- `INVALID_SPECIFICATION`: The hub details don't match a hub, for example a hub that
+  doesn't exist in the given subscription and resource group.
+- `ERROR`: Aiven couldn't complete the operation.
+
+For `REJECTED_BY_PEER`, `INVALID_SPECIFICATION`, and `ERROR`, the `state_info` message
+describes the cause. Fix the cause, then [delete the connection](#detach-the-vpc) and
+create it again.
 
 ## Verify the attachment
 
@@ -276,16 +339,44 @@ the Aiven VPC address space in the network security groups of your spokes.
 
 ## Detach the VPC
 
-To remove the attachment, delete the hub connection:
+Delete the hub connection with a tool of your choice:
+
+<Tabs groupId="tool">
+<TabItem value="cli" label="Aiven CLI" default>
+
+- For a project VPC:
+
+  ```bash
+  avn vpc azure-virtual-hub-connection delete --project PROJECT_NAME --project-vpc-id VPC_ID
+  ```
+
+- For an organization VPC:
+
+  ```bash
+  avn organization vpc azure-virtual-hub-connection delete \
+    --organization-id ORG_ID                               \
+    --organization-vpc-id VPC_ID
+  ```
+
+</TabItem>
+<TabItem value="api" label="Aiven API">
 
 ```bash
 curl --request DELETE "$URL"                      \
   --header "Authorization: Bearer API_TOKEN"
 ```
 
-After Aiven removes the connection, you can delete the role assignment of the Aiven service
-principal on the resource group of your hub. Keep the service principal if you peer other
-virtual networks with Aiven.
+</TabItem>
+</Tabs>
+
+The connection state changes to `DELETING`. Deletion is complete when getting the
+connection returns a not-found error. Wait for this before you create a new hub connection
+for the same VPC.
+
+Keep the role assignment of the Aiven service principal until deletion is complete,
+because Aiven uses it to remove the connection from your hub. After that, you can delete
+the role assignment on the resource group of your hub. Keep the service principal if you
+peer other virtual networks with Aiven.
 
 <RelatedPages/>
 
