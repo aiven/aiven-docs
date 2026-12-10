@@ -2,34 +2,33 @@
 title: Service and feature releases
 ---
 
-import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
+import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 
 New services and features follow a release lifecycle that promotes quality by giving customers the chance to test them and provide feedback.
 
 The release stages and labels for new services and features vary across the Aiven Console
 and other interfaces like the Aiven API and Aiven Terraform Provider.
 
-
 ## Aiven Console
 
 The release stages for features in the Aiven Console are:
 
-1. Limited availability
 1. Early availability
+1. Limited availability
 1. General availability
 
-### Limited availability <LimitedBadge/>
+### Early availability <EarlyBadge/>
 
-The limited availability stage is an initial release of a
+The early availability stage is an initial release of a
 new feature or service that you can try out by invitation only.
 
 To try a service or feature in this stage, contact the
 [sales team](https://aiven.io/contact).
 
-### Early availability <EarlyBadge/>
+### Limited availability <LimitedBadge/>
 
-Features and services in the early availability stage are
+Features and services in the limited availability stage are
 released to all users for testing and feedback. There are some
 restrictions on the functionality and [service level agreement](https://aiven.io/sla).
 
@@ -38,12 +37,12 @@ production-like workloads to gauge their behavior under heavy load. Support tick
 for these services and features are considered
 [low severity](https://aiven.io/support-services).
 
-You can enable most early availability features yourself on the
+You can enable most limited availability features yourself on the
 [feature preview page](/docs/platform/howto/feature-preview) in the user profile.
 
 :::note
-Using an early availability means that you consent to Aiven contacting
-you to request feedback that helps shape the products.
+By using a limited availability feature or service, you agree that Aiven may contact you
+to request feedback that helps shape our products.
 :::
 
 ### General availability
@@ -53,9 +52,9 @@ for production use at scale. The duration of the early and limited
 availability stages depends on customer adoption and the time it takes
 to address any issues discovered during testing.
 
-### Billing for limited and early availability services
+### Billing for early and limited availability services
 
-Aiven provides credits for customers to try out limited and early availability
+Aiven provides credits for customers to try out early and limited availability
 services. After the credit code expires or after you have used the
 credits, you are charged for the service at the usual rate.
 
