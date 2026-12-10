@@ -29,10 +29,10 @@ This page uses the following terms:
 
 With a hub connection, services in the Aiven VPC and clients in your spokes can reach each
 other. The same applies to your networks that connect to the hub over ExpressRoute or VPN.
-Use a hub connection when your services need to reach more than one of your networks.
-Virtual network peering links only two virtual networks and isn't transitive, so a peering
-between the Aiven VPC and one of your virtual networks doesn't carry routes to the
-networks behind it.
+Use a hub connection when your services need to reach more than one of your networks. The
+hub routes traffic between every network connected to it, and to networks connected to
+other hubs in the same Virtual WAN, so you don't need to peer the Aiven VPC with each of
+your spokes.
 
 ## How the hub connection works
 
