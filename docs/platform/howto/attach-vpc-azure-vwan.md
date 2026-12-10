@@ -12,7 +12,9 @@ import TabItem from '@theme/TabItem';
 Attach an Aiven VPC to your [Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about) hub so that services in the VPC reach every spoke connected to the hub.
 
 :::important
-This feature is in early access. [Contact us](https://aiven.io/contact) to request access.
+This feature is in early access. To enable it for your project or organization,
+[contact Aiven](https://aiven.io/contact). During early access, the commands and API
+endpoints can change.
 :::
 
 An Azure Virtual WAN hub routes traffic between every network connected to it. Attaching
@@ -254,8 +256,19 @@ Request the hub connection with a tool of your choice:
 The connection name is optional. It sets the name of the hub connection on your hub, and
 can contain up to 80 letters, digits, and hyphens.
 
+To route internet-bound traffic from the Aiven VPC through the security provider of your
+secured hub, add `--enable-internet-security` to the command, or set
+`"enable_internet_security": true` in the request body.
+
 Aiven creates the hub connection between your hub and the Aiven virtual network, which
-takes a few minutes.
+takes a few minutes. The connection uses the default routing of your hub. It's associated
+with the default route table and propagates its routes to that table.
+
+:::note
+A hub connection keeps the settings it had when Aiven created it. To change them,
+[delete the connection](#detach-the-vpc) and create it again. Traffic between your spokes
+and the Aiven VPC stops until the new connection is `ACTIVE`.
+:::
 
 ## Check the connection status
 
