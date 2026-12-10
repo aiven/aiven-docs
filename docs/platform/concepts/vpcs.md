@@ -72,8 +72,7 @@ An organization VPC is a VPC that spans multiple Aiven projects within your Aive
 organization. An organization-wide VPC allows different projects to share a centralized
 network infrastructure while maintaining isolation and control.
 
-To use organization VPCs, [contact Aiven](https://aiven.io/contact) to enable them for
-your organization.
+Organization VPCs are available to all Aiven organizations at no additional cost.
 
 Learn how to
 [create and manage organization VPCs in Aiven](/docs/platform/howto/manage-organization-vpc).
