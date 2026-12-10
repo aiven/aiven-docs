@@ -186,6 +186,18 @@ const sidebars: SidebarsConfig = {
       items: [
         'ai-features',
         {
+          type: 'category',
+          label: 'Build with AI agents',
+          collapsed: false,
+          link: {
+            type: 'doc',
+            id: 'ai-features/agent-setup',
+          },
+          items: [
+            'ai-features/claimable-postgresql',
+          ],
+        },
+        {
           type: 'link',
           label: 'Managed Agents',
           href: '/docs/tools/agents',

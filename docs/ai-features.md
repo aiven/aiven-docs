@@ -1,7 +1,9 @@
 ---
 title: AI tools on Aiven
 sidebar_label: Overview
-description: Connect AI coding assistants and agents to Aiven services with MCP servers and Skills, access AI models through AI gateway, and find AI capabilities built into Aiven services.
+description: Discover AI tools on Aiven to build applications with AI coding
+  agents, run managed agents, access AI models, and use AI capabilities
+  built into Aiven services.
 ---
 
 import Card from "@site/src/components/Card";
@@ -9,90 +11,71 @@ import GridContainer from "@site/src/components/GridContainer";
 import RelatedPages from "@site/src/components/RelatedPages";
 import Link from "@docusaurus/Link";
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import AI from "@site/static/images/logos/star-ai.svg";
 
-Aiven provides tools that connect your AI agents to Aiven services, metadata, and data,
-and gives you access to AI models through a single endpoint. It also builds AI
-capabilities directly into its managed services, from vector search to AI assistants. Use
-the following sections to find the right starting point for your use case.
+Aiven provides tools to build applications with AI coding agents,
+run agents on the Aiven Platform, and access AI models through a
+single endpoint. Aiven services also include built-in AI capabilities
+such as vector search, query optimization, and SQL generation.
 
 ## Choose your path
 
 <GridContainer columns={2}>
   <Card
+    to="/docs/ai-features/agent-setup"
+    iconComponent={AI}
+    titleHighlight="var(--aiven-brand-teal)"
+    title="Build with AI agents"
+    description="Build applications and manage Aiven services using your AI coding agent."
+  />
+  <Card
     to="/docs/tools/agents"
     iconComponent={AI}
     titleHighlight="var(--aiven-brand-teal)"
     title="Managed Agents"
-    description="Create and run agents on the Aiven Platform."
+    description="Create agents, connect them to MCP integrations, and run them on demand or on a schedule."
   />
   <Card
     to="/docs/products/ai-gateway"
     iconComponent={AI}
     titleHighlight="var(--aiven-brand-teal)"
     title="AI gateway"
-    description="Access multiple AI models through one endpoint."
-  />
-  <Card
-    to="#connect-ai-agents-and-tools-to-aiven"
-    iconComponent={AI}
-    titleHighlight="var(--aiven-brand-teal)"
-    title="Connect AI agents and tools to Aiven"
-    description="Connect AI assistants and agents to Aiven services, metadata, and data."
+    description="Access multiple models through one endpoint and track estimated costs."
   />
   <Card
     to="#ai-built-into-aiven-services"
     iconComponent={AI}
     titleHighlight="var(--aiven-brand-teal)"
     title="AI built into Aiven services"
-    description="Use vector search, query optimization, and SQL generation built into supported Aiven services."
+    description="Use AI capabilities built into supported Aiven services."
   />
 </GridContainer>
 
-## Run agents on Aiven
-
-Create agents on the Aiven Platform, connect the tools they need, and run them on demand
-or on a schedule.
-
-| Tool | What you can do | Get started |
-| --- | --- | --- |
-| Managed Agents <LimitedBadge/> | Create agents, connect MCP integrations, and run agents on demand or on a schedule | [Managed Agents](/docs/tools/agents) |
-
-## Access AI models
-
-Reach multiple AI models through one endpoint, control access with API keys, and track
-usage and estimated costs.
-
-| Tool | What you can do | Get started |
-| --- | --- | --- |
-| AI gateway <EarlyBadge/> | Browse the model catalog, manage API keys, and monitor usage and estimated spend across models | [AI gateway](/docs/products/ai-gateway) |
-
 ## Connect AI agents and tools to Aiven
 
-Connect AI assistants and agents to Aiven to manage services, explore metadata, and work
-with data using MCP servers and Skills. For example, connect an agent to Aiven for
-Apache Kafka® instead of running manual commands.
+Use MCP servers and skills to manage services, explore metadata,
+and work with data.
 
 | Tool | What you can do | Get started |
 | --- | --- | --- |
-| Aiven MCP server | Create and manage services, plans, metrics, logs, and configuration from Cursor, Claude Code, and other MCP clients | [Set up Aiven MCP](/docs/tools/mcp-server) |
-| DataHub MCP server <LimitedBadge/> | Give AI agents natural language search, lineage tracking, and context-aware SQL generation over your data ecosystem | [Use the DataHub MCP server](/docs/products/datahub/datahub-mcp-server) |
-| Kafka Skills | Create and configure a Kafka service, topics, ACLs, and Schema Registry from the command line | [Set up using Skills](/docs/products/kafka/howto/set-up-kafka-with-skills) |
+| Aiven MCP server | Create and manage services, access metrics and logs, and work with data. Search documentation using the hosted server. | [Set up Aiven MCP](/docs/tools/mcp-server) |
+| Kafka Skills | Create and configure a Kafka service, topics, ACLs, and Schema Registry from the command line | [Set up Kafka using skills](/docs/products/kafka/howto/set-up-kafka-with-skills) |
+| DataHub MCP server <LimitedBadge/> | Search metadata, explore data lineage, and generate context-aware SQL across your data ecosystem | [Use the DataHub MCP server](/docs/products/datahub/datahub-mcp-server) |
 
 ## Use Aiven documentation with an AI assistant
 
-The public documentation doesn't require an Aiven account. To help an AI assistant find
-accurate answers, give it the [Aiven docs index](https://aiven.io/docs/llms.txt). Every
-page is also available as Markdown by adding `.md` to its URL.
+The public documentation doesn't require an Aiven account.
+To help your AI assistant find relevant documentation, provide
+the [Aiven docs index](https://aiven.io/docs/llms.txt).
+You can also access documentation in Markdown format by adding
+`.md` to the page URL.
 
-If Aiven MCP is already connected, the assistant can also use it to search the
-documentation. You don't need to connect MCP to read the public docs.
+If your assistant is connected to the hosted Aiven MCP server,
+it can also search the documentation.
 
 ## AI built into Aiven services
 
-These aren't separate products. They're capabilities built into the services you're
-already using.
+Explore AI capabilities available directly in Aiven services.
 
 <div className="ai-capability-box">
   <div className="ai-capability-row">
@@ -105,9 +88,9 @@ already using.
     </span>
   </div>
   <div className="ai-capability-row">
-    <span className="ai-capability-label">Agentic AI</span>
+    <span className="ai-capability-label">Agentic search</span>
     <span className="ai-capability-pills">
-      <Link className="ai-capability-pill" to="/docs/products/opensearch/use-cases#agentic-ai">OpenSearch</Link>
+      <Link className="ai-capability-pill" to="/docs/products/opensearch/use-cases#agentic-search">OpenSearch</Link>
     </span>
   </div>
   <div className="ai-capability-row">
@@ -127,5 +110,6 @@ already using.
 
 <RelatedPages/>
 
+- [Create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql)
 - [Get started with Aiven](/docs/get-started)
 - [Aiven dev tools](/docs/tools)
