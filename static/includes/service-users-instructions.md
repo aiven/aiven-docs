@@ -5,7 +5,7 @@ import TabItem from '@theme/TabItem';
 
 1.  In your service, {props.sectionName
       ? <>in the <ConsoleLabel name={props.sectionName}/> section, click <b>Users</b></>
-      : <><ConsoleLabel name="serviceusers"/></>
+      : <>click <ConsoleLabel name="serviceusers"/></>
     }.
 1.  Click **Add service user** or **Create user**.
 1.  Enter a name for your service user.
