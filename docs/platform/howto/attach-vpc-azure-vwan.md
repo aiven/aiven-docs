@@ -9,7 +9,7 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-Connect an Aiven VPC to your [Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about) hub so that services in the Aiven VPC reach every spoke connected to the hub.
+Connect an Aiven VPC to your [Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about) hub so that services in the Aiven VPC and clients in every spoke connected to the hub can reach each other.
 
 :::important
 This feature is in early access. To enable it for your project or organization,
@@ -20,18 +20,19 @@ endpoints can change.
 This page uses the following terms:
 
 - _Virtual WAN hub_, or _hub_: the Azure resource that routes traffic between every
-  network connected to it.
+  network connected to it. You own and maintain the hub in your Azure subscription.
 - _Hub connection_: what Azure calls a hub virtual network connection. It links one
   virtual network to the hub.
 - _Spokes_: your own virtual networks that have a hub connection to the hub.
 - _Aiven VPC_: in Azure, an Aiven VPC is a virtual network (VNet) in a subscription owned
   by Aiven.
 
-With a hub connection, services in the Aiven VPC reach your spokes and any ExpressRoute or
-VPN connection that terminates on the hub. Use a hub connection when your services need
-to reach more than one of your networks. Virtual network peering links only two virtual
-networks and isn't transitive, so a peering between the Aiven VPC and one of your virtual
-networks doesn't carry routes to the networks behind it.
+With a hub connection, services in the Aiven VPC and clients in your spokes can reach each
+other. The same applies to your networks that connect to the hub over ExpressRoute or VPN.
+Use a hub connection when your services need to reach more than one of your networks.
+Virtual network peering links only two virtual networks and isn't transitive, so a peering
+between the Aiven VPC and one of your virtual networks doesn't carry routes to the
+networks behind it.
 
 ## How the hub connection works
 
