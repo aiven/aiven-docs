@@ -265,7 +265,7 @@ takes a few minutes. The connection uses the default routing of your hub. It's a
 with the default route table and propagates its routes to that table.
 
 :::note
-A hub connection keeps the settings it had when Aiven created it. To change them,
+Aiven sets the hub connection settings only when it creates the connection. To change them,
 [delete the connection](#detach-the-vpc) and create it again. Traffic between your spokes
 and the Aiven VPC stops until the new connection is `ACTIVE`.
 :::
