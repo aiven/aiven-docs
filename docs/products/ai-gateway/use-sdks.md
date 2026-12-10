@@ -1,7 +1,7 @@
 ---
 title: Use AI gateway with SDKs
 sidebar_label: Use with SDKs
-early: true
+limited: true
 ---
 
 import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";

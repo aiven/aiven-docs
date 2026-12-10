@@ -1,7 +1,7 @@
 ---
 title: AI gateway billing overview
 sidebar_label: Overview
-early: true
+limited: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

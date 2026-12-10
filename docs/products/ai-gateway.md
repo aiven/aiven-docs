@@ -1,7 +1,7 @@
 ---
 title: AI gateway overview
 sidebar_label: Overview
-early: true
+limited: true
 ---
 
 AI gateway lets you access multiple AI models through one endpoint.

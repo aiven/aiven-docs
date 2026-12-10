@@ -1,6 +1,6 @@
 ---
 title: Set spend limits
-early: true
+limited: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

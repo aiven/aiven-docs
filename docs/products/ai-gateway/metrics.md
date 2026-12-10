@@ -1,6 +1,6 @@
 ---
 title: Track usage and spend
-early: true
+limited: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
