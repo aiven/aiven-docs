@@ -22,7 +22,10 @@ The supported modules and the default list depend on your Valkey version:
 | 8.1            | `json`                    | `["json"]`                    |
 | 9 and later    | `json`, `bloom`, `search` | `["json", "bloom", "search"]` |
 
-The default list applies to services created on that version.
+The default list applies when you create a service on that version with forkless save off.
+If you [enable forkless save](/docs/products/valkey/howto/configure-forkless-save#enable-forkless-save)
+when you create a service, the default module list is empty (`[]`).
+
 Upgrading a service doesn't change the enabled modules.
 If you upgrade from Valkey 8.1, add `bloom` and `search` to `valkey_modules_enabled`.
 
@@ -60,7 +63,7 @@ For complete documentation on Valkey Bloom commands and usage, see the
 
 Valkey JSON provides native JSON document storage and manipulation capabilities within Valkey.
 
-Valkey JSON is enabled by default.
+New services enable Valkey JSON by default unless you turn on forkless save at creation.
 If you disable the module, JSON commands (`JSON.*`) return an unknown command error.
 
 ### Capabilities

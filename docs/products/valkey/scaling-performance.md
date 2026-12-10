@@ -18,4 +18,5 @@ memory to keep it running efficiently as it grows.
 
 - [Aiven for Valkey clustering](/docs/products/valkey/concepts/valkey-cluster)
 - [Memory usage](/docs/products/valkey/concepts/memory-usage)
+- [Configure forkless save](/docs/products/valkey/howto/configure-forkless-save)
 - [Overcommit memory warning](/docs/products/valkey/troubleshooting/warning-overcommit_memory)
