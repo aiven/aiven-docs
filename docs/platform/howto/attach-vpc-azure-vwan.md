@@ -47,7 +47,8 @@ through the Aiven application, which you authorize in your tenant:
    it on your hub.
 1. You check the hub connection and test reachability from one of your spokes.
 
-Each Aiven VPC can have one hub connection.
+Each Aiven VPC can have one hub connection. The same Aiven VPC can also have any number of
+[peering connections](/docs/platform/howto/vnet-peering-azure) at the same time.
 
 ## Prerequisites
 
@@ -61,7 +62,8 @@ Each Aiven VPC can have one hub connection.
 - Tools:
   - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) with the `virtual-wan`
     extension
-  - [Aiven CLI](/docs/tools/cli), or the [Aiven API](/docs/tools/api) with an
+  - [Aiven CLI](/docs/tools/cli) version 4.20.0 or later, or the
+    [Aiven API](/docs/tools/api) with an
     [API token](/docs/platform/howto/create_authentication_token)
 
 :::note
@@ -111,11 +113,12 @@ region.
 
    The tenant ID is referred to as `USER_TENANT_ID`.
 
-1. Note your Azure subscription ID, the resource group for the hub, and the names you
-   give your Virtual WAN and hub.
+1. Note your Azure subscription ID, the resource group for the hub, the names you give
+   your Virtual WAN and hub, and the Azure region of your Aiven VPC, for example
+   `westeurope`.
 
    These are referred to as `USER_SUBSCRIPTION_ID`, `USER_RESOURCE_GROUP`,
-   `USER_VWAN_NAME`, and `USER_HUB_NAME`.
+   `USER_VWAN_NAME`, `USER_HUB_NAME`, and `USER_REGION`.
 
 1. Identify the owner of your Aiven VPC:
 
@@ -183,8 +186,17 @@ region.
    run `az ad sp show --id 55f300d4-fc50-4c5e-9222-e90a6e2187fb`.
    :::
 
-1. Assign the service principal a role that allows it to manage hub connections
-   on your hub, scoped to the resource group of the hub:
+1. Assign the service principal a role scoped to the resource group of the hub. The role
+   needs at least the following permissions:
+
+   - `Microsoft.Network/virtualHubs/read`
+   - `Microsoft.Network/virtualHubs/hubVirtualNetworkConnections/read`
+   - `Microsoft.Network/virtualHubs/hubVirtualNetworkConnections/write`
+   - `Microsoft.Network/virtualHubs/hubVirtualNetworkConnections/delete`
+   - `Microsoft.Network/virtualHubs/hubRouteTables/read`
+
+   To limit the role to these permissions, create an
+   [Azure custom role](https://learn.microsoft.com/en-us/azure/role-based-access-control/custom-roles).
 
    ```bash
    az role assignment create                     \
@@ -269,8 +281,7 @@ secured hub, add `--enable-internet-security` to the command, or set
 `"enable_internet_security": true` in the request body.
 
 Aiven creates the hub connection between your hub and the Aiven VPC, which takes a few
-minutes. The hub connection uses the default routing of your hub. It's associated with the
-default route table and propagates its routes to that table.
+minutes. The hub connection uses the default routing of your hub.
 
 :::note
 Aiven sets the hub connection settings only when it creates the hub connection. To change
@@ -312,7 +323,7 @@ curl --request GET "$URL"                         \
 
 The `state` field shows the progress of the hub connection:
 
-- `PENDING_PEER`: Azure is provisioning the hub connection.
+- `APPROVED` or `PENDING_PEER`: Azure is provisioning the hub connection.
 - `ACTIVE`: The hub connection is ready.
 - `DELETING`: Aiven is removing the hub connection from your hub.
 - `REJECTED_BY_PEER`: Azure rejected the request. Check that the tenant ID is correct, and
