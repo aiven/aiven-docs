@@ -10,6 +10,10 @@ import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import CliSetupNote from "@site/static/includes/ai-gateway-cli-setup-note.md";
+import ModelResidencyClaude from "@site/static/includes/ai-gateway-model-residency-claude.md";
+import ModelResidencyCodex from "@site/static/includes/ai-gateway-model-residency-codex.md";
+import ModelResidencyPi from "@site/static/includes/ai-gateway-model-residency-pi.md";
+import ModelResidencyOpenCode from "@site/static/includes/ai-gateway-model-residency-opencode.md";
 
 Connect Claude Code, Codex, Pi, OpenCode, or OMP to Aiven AI gateway with your API key.
 
@@ -163,6 +167,8 @@ The Aiven Console provides a setup prompt for coding agents.
        models available in your project. Models like `deepseek-v4.1-flash-1017`, `qwen3.8-max`,
        and `glm-5.4` are well-suited for agentic coding tasks.
 
+1. <ModelResidencyClaude optional/>
+
 1. To start Claude Code with the gateway, run:
 
     ```bash
@@ -211,6 +217,8 @@ The Aiven Console provides a setup prompt for coding agents.
 
     - <AIGatewayModelInfo variable="model" />
 
+1. <ModelResidencyCodex optional/>
+
 1. To start Codex with the gateway, run:
 
     ```bash
@@ -248,6 +256,8 @@ The Aiven Console provides a setup prompt for coding agents.
    - Pi reads the API key from the file at startup.
    - You can add other models in `models`. Model names and details are available in the
    [model list](/docs/products/ai-gateway/model-catalog).
+
+1. <ModelResidencyPi optional/>
 
 1. To start Pi with the gateway, run:
 
@@ -289,6 +299,8 @@ The Aiven Console provides a setup prompt for coding agents.
 
    You can add other models in `models`. Model names are available in the
    [model list](/docs/products/ai-gateway/model-catalog).
+
+1. <ModelResidencyOpenCode optional/>
 
 1. To start OpenCode with the gateway, run:
 
