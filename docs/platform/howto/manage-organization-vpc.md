@@ -11,8 +11,6 @@ import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
 
 Set up or delete an organization-wide VPC on the Aiven Platform.
 
-Organization VPCs are available to all Aiven organizations at no additional cost.
-
 ## Prerequisites
 
 - [Manage organization networking](/docs/platform/concepts/permissions#organization-permissions)
