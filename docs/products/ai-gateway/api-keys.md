@@ -1,7 +1,7 @@
 ---
 title: Manage AI gateway API keys
 sidebar_label: Manage API keys
-early: true
+limited: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

@@ -1,7 +1,7 @@
 ---
 title: Permissions for AI gateway
 sidebar_label: Permissions
-early: true
+limited: true
 ---
 
 The following roles and permissions are required for specific AI gateway features.

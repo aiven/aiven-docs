@@ -1,7 +1,7 @@
 ---
 title: AI gateway model list
 sidebar_label: Model list
-early: true
+limited: true
 ---
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

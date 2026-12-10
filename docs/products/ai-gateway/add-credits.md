@@ -1,7 +1,7 @@
 ---
 title: Add AI gateway credits
 sidebar_label: Add credits
-early: true
+limited: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

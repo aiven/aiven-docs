@@ -1,7 +1,7 @@
 ---
 title: Use AI gateway with coding agents
 sidebar_label: Use with coding agents
-early: true
+limited: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
