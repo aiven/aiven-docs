@@ -2694,6 +2694,7 @@ const sidebars: SidebarsConfig = {
                 'platform/howto/google-cloud-functions',
                 'platform/howto/public-access-in-vpc',
                 'platform/howto/attach-vpc-aws-tgw',
+                'platform/howto/attach-vpc-gcp-ncc',
                 {
                   type: 'category',
                   label: 'Private link',
