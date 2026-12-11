@@ -1,6 +1,7 @@
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import ShowIf from "@site/src/components/ShowIf";
 
 With backup to another region (BTAR), you can add or change a secondary backup region,
 check the secondary backup status, monitor the replication lag, fork and restore using the
@@ -79,9 +80,15 @@ Replace the following:
 </TabItem>
 <TabItem value="terraform" label="Terraform">
 
-Set `additional_backup_regions` in the service's user configuration block. The example
-uses Aiven for PostgreSQL®; for Aiven for OpenSearch®, use `aiven_opensearch` and
-`opensearch_user_config`.
+Set `additional_backup_regions` in the service's user configuration block.
+
+<ShowIf when={!props.service}>
+
+The example uses Aiven for PostgreSQL®. For Aiven for OpenSearch®, use `aiven_opensearch`
+and `opensearch_user_config`.
+
+</ShowIf>
+<ShowIf when={props.service !== 'opensearch'}>
 
 ```hcl
 resource "aiven_pg" "example" {
@@ -96,11 +103,36 @@ resource "aiven_pg" "example" {
 }
 ```
 
+</ShowIf>
+<ShowIf when={props.service === 'opensearch'}>
+
+```hcl
+resource "aiven_opensearch" "example" {
+  project      = var.project_name
+  service_name = "example-service"
+  cloud_name   = "google-europe-west1"
+  plan         = "business-4"
+
+  opensearch_user_config {
+    additional_backup_regions = ["google-europe-north1"]
+  }
+}
+```
+
+</ShowIf>
+
 </TabItem>
 <TabItem value="kubernetes" label="Kubernetes">
 
-Set `additional_backup_regions` under `spec.userConfig`. The example uses the `PostgreSQL`
-kind; for Aiven for OpenSearch®, use the `OpenSearch` kind.
+Set `additional_backup_regions` under `spec.userConfig`.
+
+<ShowIf when={!props.service}>
+
+The example uses the `PostgreSQL` kind. For Aiven for OpenSearch®, use the `OpenSearch`
+kind.
+
+</ShowIf>
+<ShowIf when={props.service !== 'opensearch'}>
 
 ```yaml
 apiVersion: aiven.io/v1alpha1
@@ -115,6 +147,25 @@ spec:
     additional_backup_regions:
       - google-europe-north1
 ```
+
+</ShowIf>
+<ShowIf when={props.service === 'opensearch'}>
+
+```yaml
+apiVersion: aiven.io/v1alpha1
+kind: OpenSearch
+metadata:
+  name: example-service
+spec:
+  project: PROJECT_NAME
+  cloudName: google-europe-west1
+  plan: business-4
+  userConfig:
+    additional_backup_regions:
+      - google-europe-north1
+```
+
+</ShowIf>
 
 </TabItem>
 </Tabs>
@@ -191,19 +242,42 @@ curl --request GET                                                              
 
 Read the attribute from the Terraform state.
 
+<ShowIf when={props.service !== 'opensearch'}>
+
 ```bash
 terraform state show aiven_pg.example
 ```
+
+</ShowIf>
+<ShowIf when={props.service === 'opensearch'}>
+
+```bash
+terraform state show aiven_opensearch.example
+```
+
+</ShowIf>
 
 </TabItem>
 <TabItem value="kubernetes" label="Kubernetes">
 
 Read the field from the service manifest.
 
+<ShowIf when={props.service !== 'opensearch'}>
+
 ```bash
 kubectl get postgresql example-service \
     -o jsonpath='{.spec.userConfig.additional_backup_regions}'
 ```
+
+</ShowIf>
+<ShowIf when={props.service === 'opensearch'}>
+
+```bash
+kubectl get opensearch example-service \
+    -o jsonpath='{.spec.userConfig.additional_backup_regions}'
+```
+
+</ShowIf>
 
 </TabItem>
 </Tabs>
@@ -239,10 +313,17 @@ where the secondary backup resides.
 
 :::note
 When you fork and restore from the secondary backup, your new fork service is created in
-the cloud and region where the secondary backup is located. The fork service gets the same
-plan that the primary service uses. Backups of the fork service are located in the region
-where this new service is hosted.
+the cloud and region where the secondary backup is located. Backups of the fork service
+are located in the region where this new service is hosted.
+
+<ShowIf when={props.service !== 'opensearch'}>
+
+The fork service gets the same plan that the primary service uses.
+
+</ShowIf>
 :::
+
+<ShowIf when={props.service === 'postgresql'}>
 
 <Tabs groupId="btar-tools">
 <TabItem value="gui" label="Aiven Console" default>
@@ -333,9 +414,7 @@ Replace the following with meaningful data:
 
 Create a new service in the secondary backup region, with `service_to_fork_from` and
 `recovery_target_time` set in its user configuration block. Set `recovery_target_time` to
-no earlier than the time of taking the oldest replicated base backup. The example uses
-Aiven for PostgreSQL®; for Aiven for OpenSearch®, use `aiven_opensearch` and
-`opensearch_user_config`.
+no earlier than the time of taking the oldest replicated base backup.
 
 ```hcl
 resource "aiven_pg" "fork" {
@@ -356,8 +435,7 @@ resource "aiven_pg" "fork" {
 
 Create a new service in the secondary backup region, with `service_to_fork_from` and
 `recovery_target_time` set under `spec.userConfig`. Set `recovery_target_time` to no
-earlier than the time of taking the oldest replicated base backup. The example uses the
-`PostgreSQL` kind; for Aiven for OpenSearch®, use the `OpenSearch` kind.
+earlier than the time of taking the oldest replicated base backup.
 
 ```yaml
 apiVersion: aiven.io/v1alpha1
@@ -375,6 +453,152 @@ spec:
 
 </TabItem>
 </Tabs>
+
+</ShowIf>
+<ShowIf when={props.service === 'opensearch'}>
+
+The fork restores from the secondary backup when you create it in the secondary backup
+region. Choose a backup that's already copied to that region: if it isn't copied yet, the
+fork fails. Wait until the backup is copied, or choose an earlier backup.
+
+<Tabs groupId="btar-tools">
+<TabItem value="gui" label="Aiven Console" default>
+
+1. Open the [Aiven Console](https://console.aiven.io/) and go to your service
+   homepage.
+1. On your service page, {props.backupsNav || <>click <ConsoleLabel name="backups"/></>}.
+1. Click **Fork service**.
+1. In the **New database fork** window:
+
+   1. In **Select backup to fork from**, select the backup to restore.
+   1. Specify a name for the new fork service.
+   1. Select the cloud and region where the secondary backup is located, and select a
+      plan.
+   1. Select **Create fork**.
+
+</TabItem>
+<TabItem value="cli" label="Aiven CLI">
+
+Run the [avn service create](/docs/tools/cli/service-cli#avn-cli-service-create) command
+with the `--service-to-fork-from` option, and set `--cloud` to the secondary backup
+region. To choose the backup to restore, set `recovery_basebackup_name` with the `-c`
+option. Without it, the fork uses the latest backup, which might not be copied to the
+secondary region yet.
+
+```bash
+avn service create FORK_SERVICE_NAME          \
+  --project PROJECT_NAME                      \
+  --service-type opensearch                   \
+  --plan SERVICE_PLAN                         \
+  --cloud SECONDARY_BACKUP_REGION             \
+  --service-to-fork-from PRIMARY_SERVICE_NAME \
+  -c recovery_basebackup_name=BACKUP_NAME
+```
+
+Replace the following with meaningful data:
+
+- `FORK_SERVICE_NAME`
+- `PROJECT_NAME`
+- `SERVICE_PLAN`
+- `SECONDARY_BACKUP_REGION`
+- `PRIMARY_SERVICE_NAME`
+- `BACKUP_NAME`: the name of the backup to restore. To list the backups of your service,
+  run `avn service backup-list PRIMARY_SERVICE_NAME --project PROJECT_NAME --json`. The
+  `additional_regions` field of a backup lists the regions it's copied to.
+
+</TabItem>
+<TabItem value="api" label="Aiven API">
+
+Use the [ServiceCreate](https://api.aiven.io/doc/#tag/Service/operation/ServiceCreate) API
+to create a fork service in the secondary backup region. Add the `user_config` object to
+the request body and nest the `service_to_fork_from` field and the
+`recovery_basebackup_name` field inside. Without `recovery_basebackup_name`, the fork uses
+the latest backup, which might not be copied to the secondary region yet.
+
+```bash
+curl --request POST                                                    \
+    --url https://api.aiven.io/v1/project/PROJECT_NAME/service         \
+    --header 'Authorization: Bearer BEARER_TOKEN'                      \
+    --header 'content-type: application/json'                          \
+    --data
+        '{
+        "cloud": "SECONDARY_BACKUP_REGION",
+        "plan": "SERVICE_PLAN",
+        "service_name": "FORK_SERVICE_NAME",
+        "service_type": "opensearch",
+        "user_config": {
+            "service_to_fork_from": "PRIMARY_SERVICE_NAME",
+            "recovery_basebackup_name": "BACKUP_NAME"
+        }
+    }'
+```
+
+Replace the following with meaningful data:
+
+- `FORK_SERVICE_NAME`
+- `SERVICE_PLAN`
+- `PROJECT_NAME`
+- `SECONDARY_BACKUP_REGION`
+- `PRIMARY_SERVICE_NAME`
+- `BACKUP_NAME`: the name of the backup to restore. To list the backups of your service,
+  call the
+  [ServiceBackupsGet](https://api.aiven.io/doc/#tag/Service/operation/ServiceBackupsGet)
+  endpoint. The `additional_regions` field of a backup lists the regions it's copied to.
+
+</TabItem>
+<TabItem value="terraform" label="Terraform">
+
+Create a fork service in the secondary backup region, with `service_to_fork_from` and
+`recovery_basebackup_name` set in its `opensearch_user_config` block.
+
+```hcl
+resource "aiven_opensearch" "fork" {
+  project      = var.project_name
+  service_name = "example-fork"
+  cloud_name   = "google-europe-north1"
+  plan         = "business-4"
+
+  opensearch_user_config {
+    service_to_fork_from     = "example-service"
+    recovery_basebackup_name = "BACKUP_NAME"
+  }
+}
+```
+
+</TabItem>
+<TabItem value="kubernetes" label="Kubernetes">
+
+Create a fork service in the secondary backup region, with `service_to_fork_from` and
+`recovery_basebackup_name` set under `spec.userConfig`.
+
+```yaml
+apiVersion: aiven.io/v1alpha1
+kind: OpenSearch
+metadata:
+  name: example-fork
+spec:
+  project: PROJECT_NAME
+  cloudName: google-europe-north1
+  plan: business-4
+  userConfig:
+    service_to_fork_from: example-service
+    recovery_basebackup_name: BACKUP_NAME
+```
+
+</TabItem>
+</Tabs>
+
+</ShowIf>
+<ShowIf when={!props.service}>
+
+The steps depend on the service:
+
+- [Fork and restore an Aiven for PostgreSQL® service
+  with BTAR](/docs/products/postgresql/howto/backup-to-another-region#fork-and-restore)
+- [Fork and restore an Aiven for OpenSearch® service
+  with BTAR](/docs/products/opensearch/howto/backup-to-another-region#fork-and-restore)
+
+</ShowIf>
 
 ## Migrate a service with BTAR
 
@@ -444,11 +668,24 @@ curl --request PUT                                                              
 
 Set `additional_backup_regions` to an empty list, then apply the change.
 
+<ShowIf when={props.service !== 'opensearch'}>
+
 ```hcl
   pg_user_config {
     additional_backup_regions = []
   }
 ```
+
+</ShowIf>
+<ShowIf when={props.service === 'opensearch'}>
+
+```hcl
+  opensearch_user_config {
+    additional_backup_regions = []
+  }
+```
+
+</ShowIf>
 
 </TabItem>
 <TabItem value="kubernetes" label="Kubernetes">

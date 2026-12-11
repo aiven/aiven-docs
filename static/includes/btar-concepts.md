@@ -1,3 +1,5 @@
+import Link from "@docusaurus/Link";
+
 In addition to the primary service backup, you can keep a secondary backup in another
 region.
 
@@ -9,9 +11,9 @@ backup copy stored in the secondary region.
 
 BTAR is not a live replica of your database. It replicates backup files asynchronously,
 so recovery means forking or restoring from those files rather than failing over to a
-running standby. For a live standby with managed failover, use
-[cross-region disaster recovery](/docs/products/postgresql/crdr/crdr-overview) on
-Aiven for PostgreSQL® instead.
+running standby.{props.showCrdr && <> For a live standby with managed failover, use <Link
+to="/docs/products/postgresql/crdr/crdr-overview">cross-region disaster recovery</Link> on
+Aiven for PostgreSQL® instead.</>}
 
 ## Charges
 
