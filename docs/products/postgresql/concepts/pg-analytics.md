@@ -62,7 +62,8 @@ two engines get an even share, and when one is idle the other can use the spare 
 ### Service and plan
 
 - PostgreSQL for Analytics is set when the service is created, so you enable it on a new
-  service. See
+  service. To start from existing data, fork an Aiven for PostgreSQL service into a new
+  PostgreSQL for Analytics service. See
   [Create your service](/docs/products/postgresql/howto/enable-pg-analytics#create-your-service).
 - PostgreSQL gets roughly half of the service's memory because it shares the service
   with DuckDB, so its connection limit is lower than on a regular service with the same
@@ -82,7 +83,8 @@ two engines get an even share, and when one is idle the other can use the spare 
   make Iceberg statements fail with `out of background worker slots`.
 - PostgreSQL for Analytics runs on PostgreSQL 17. Major version upgrades aren't available
   yet.
-- Forks, [point-in-time recovery](/docs/products/postgresql/howto/restore-backup), read
+- You can't fork a PostgreSQL for Analytics service, and
+  [point-in-time recovery](/docs/products/postgresql/howto/restore-backup), read
   replicas, [cross-region disaster recovery](/docs/products/postgresql/crdr/crdr-overview),
   and [backup to another region](/docs/products/postgresql/howto/backup-to-another-region)
   aren't available for these services. You can power the service off.

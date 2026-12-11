@@ -16,6 +16,10 @@ debugging, or development without affecting the original service.
 When you fork a service, its configuration, databases, service users, and connection
 pools are copied to the new service.
 
+To analyze a service's data in Iceberg tables, you can fork it into a
+[PostgreSQL for Analytics](/docs/products/postgresql/concepts/pg-analytics) service. See
+[Fork an existing service](/docs/products/postgresql/howto/enable-pg-analytics#fork-an-existing-service).
+
 ## Limitations
 
 - You can only fork services that have at least one
@@ -31,3 +35,4 @@ pools are copied to the new service.
 
 - [Aiven for PostgreSQL® backups](/docs/products/postgresql/concepts/pg-backups)
 - [Rename your Aiven for PostgreSQL® service](/docs/products/postgresql/howto/rename-service)
+- [Enable PostgreSQL for Analytics](/docs/products/postgresql/howto/enable-pg-analytics)
