@@ -25,7 +25,7 @@ Forkless save lets Aiven for Valkey™ create snapshots and perform full replica
 
 Before you turn on forkless save, make sure your service meets these requirements:
 
-- Your service runs Valkey 9.2.
+- Your service runs Valkey 9.2 or later.
 - All configurable Valkey modules are off. Before you turn off a module,
   [remove its data or indexes](/docs/products/valkey/howto/configure-modules#before-you-disable-a-module).
 
