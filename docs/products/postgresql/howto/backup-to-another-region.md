@@ -1,7 +1,6 @@
 ---
 title: Back up your Aiven for PostgreSQL® service to another region
 sidebar_label: Backup to another region
-published_url: https://aiven.io/docs/products/postgresql/howto/backup-to-another-region
 ---
 
 import BtarConcepts from "@site/static/includes/btar-concepts.md";
@@ -12,7 +11,7 @@ Copy your Aiven for PostgreSQL® service backups to a secondary region for disas
 
 <BtarConcepts showCrdr/>
 
-<BtarInstructions/>
+<BtarInstructions service="postgresql"/>
 
 <RelatedPages/>
 
