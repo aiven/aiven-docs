@@ -13,8 +13,11 @@ import Link from "@docusaurus/Link";
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import AI from "@site/static/images/logos/star-ai.svg";
 
-Use AI coding agents to build applications and manage Aiven services, run AI agents on the Aiven Platform, and access AI models through a single endpoint.
-Aiven services also include capabilities such as
+Use AI coding agents to build applications and manage Aiven services.
+Create and run managed AI agents on the Aiven Platform, and access
+multiple AI models through a single endpoint.
+
+Aiven services also include capabilities for AI applications, such as
 vector search, AI-assisted query optimization, and SQL generation.
 
 ## Choose your path
@@ -25,7 +28,7 @@ vector search, AI-assisted query optimization, and SQL generation.
     iconComponent={AI}
     titleHighlight="var(--aiven-brand-teal)"
     title="Build with AI agents"
-    description="Create a managed PostgreSQL database on Aiven without signing up, build applications, and manage services with your AI coding agent."
+    description="Create a PostgreSQL database without signing up, or connect your AI coding agent to Aiven to create and manage services."
   />
   <Card
     to="/docs/tools/agents"
@@ -58,24 +61,29 @@ Aiven-specific tasks.
 
 | Tool | What you can do | Get started |
 | --- | --- | --- |
-| Aiven plugin | Install Aiven MCP and Aiven agent skills in Claude Code, ChatGPT, Codex, and Antigravity with one plugin. | [Install the Aiven plugin](/docs/ai-features/aiven-plugin) |
-| Aiven MCP server | Create and manage services, access metrics and logs, and work with data. Search documentation using the hosted server. | [Set up Aiven MCP](/docs/tools/mcp-server) |
-| Kafka Skills | Create and configure Kafka services, topics, access control lists (ACLs), and Karapace Schema Registry. | [Set up Kafka using skills](/docs/products/kafka/howto/set-up-kafka-with-skills) |
+| Aiven plugin | Install Aiven MCP and Aiven agent skills together in Claude Code, ChatGPT, Codex, and Antigravity. | [Install the Aiven plugin](/docs/ai-features/aiven-plugin) |
+| Aiven MCP server | Create and manage services, access metrics and logs, and work with data. Use the hosted server to search Aiven documentation. | [Set up Aiven MCP](/docs/tools/mcp-server) |
+| Kafka agent skills | Create and configure Aiven for Apache Kafka® services, topics, access control lists (ACLs), and Karapace Schema Registry. | [Set up Kafka using skills](/docs/products/kafka/howto/set-up-kafka-with-skills) |
 | DataHub MCP server <LimitedBadge/> | Search metadata, explore data lineage, and generate context-aware SQL. | [Use the DataHub MCP server](/docs/products/datahub/datahub-mcp-server) |
 
 ## Use Aiven documentation with an AI assistant
 
 Aiven documentation is publicly accessible and doesn't require an
-Aiven account. To help your AI assistant find relevant documentation:
+Aiven account. Use any of the following methods to help your AI
+assistant find relevant documentation:
 
-- Give your AI assistant the URL of the
+- **Documentation index:** Give your AI assistant the URL of the
   [Aiven documentation index](https://aiven.io/docs/llms.txt).
-- Access a documentation page in Markdown format by adding `.md`
-  to its URL.
-- Use the hosted [Aiven MCP server](/docs/tools/mcp-server) to search
-  the documentation if your assistant is already connected to it.
+- **Markdown pages:** Add `.md` to a documentation page URL and
+  give the resulting URL to your AI assistant.
+- **Aiven MCP server:** If your assistant is connected to the hosted
+  [Aiven MCP server](/docs/tools/mcp-server), ask it to search
+  Aiven documentation.
 
 ## AI capabilities in Aiven services
+
+Use the following capabilities to build AI applications, implement
+search, optimize database queries, and generate SQL.
 
 <div className="ai-capability-box">
   <div className="ai-capability-row">

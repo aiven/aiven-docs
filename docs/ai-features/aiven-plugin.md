@@ -65,6 +65,13 @@ temporary PostgreSQL project.
 
 ## Install the plugin
 
+Each tab also shows how to connect your Aiven account to the plugin.
+If you don't have an account, skip that step and
+[create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql).
+
+{/* TODO: Confirm that users can skip MCP authentication and still create
+   a claimable PostgreSQL project in every supported plugin client. */}
+
 <Tabs groupId="client">
 <TabItem value="claude-code" label={<McpClientTabLabel icon={ClaudeCodeIcon} label="Claude Code" />} default>
 

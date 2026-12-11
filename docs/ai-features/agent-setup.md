@@ -25,13 +25,23 @@ Use your AI coding agent to create databases, manage Aiven services, and build a
 
 The Aiven CLI and the hosted Aiven MCP server give your AI coding
 agent access to your Aiven resources. You can ask your agent to
-set up these tools for you.
+set up these tools for you, or use the
+[Aiven plugin](/docs/ai-features/aiven-plugin)
+to install Aiven MCP and Aiven agent skills together.
+
+The plugin doesn't install the Aiven CLI.
 
 If your agent is already connected to Aiven,
 [verify your setup](#verify-your-setup).
 
-To use the hosted Aiven MCP server, your organization must have
-MCP connections enabled. See the [Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
+### Prerequisites
+
+- An [Aiven account](https://console.aiven.io/signup).
+- To use the hosted Aiven MCP server, MCP connections enabled for your
+  organization. See the
+  [Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
+
+### Set up access with your agent
 
 {/* TODO: Once https://aiven.io/prompts/agent-setup.md is live, test it in supported
    agents, including after a claim, before replacing the two documentation URLs. */}
@@ -48,28 +58,40 @@ MCP connections enabled. See the [Aiven MCP prerequisites](/docs/tools/mcp-serve
    If you support MCP, configure the hosted Aiven MCP server
    using https://aiven.io/docs/tools/mcp-server.md.
 
+   Reuse any existing authenticated Aiven tools.
    Tell me when I need to sign in or complete a step manually.
+   Don't ask me to share passwords or authentication tokens in the chat.
    ```
 
    If your agent can't complete the setup,
    [set up the Aiven tools manually](#set-up-aiven-tools-manually).
 
-1. Follow your agent's instructions to authenticate with Aiven.
+1. Follow your agent's instructions to authenticate with Aiven:
 
-   If you've claimed a project, sign in with the Aiven account
-   you used to claim it.
+   - **Aiven MCP server:** Sign in to Aiven in your browser and
+     authorize access when prompted.
+   - **Aiven CLI:** Follow the
+     [CLI authentication instructions](/docs/tools/cli#authenticate-with-the-aiven-cli)
+     to authenticate in your terminal.
+
+   Don't share passwords or authentication tokens in your agent's chat.
+
+   If you created your database without signing up, sign in with the
+   Aiven account you used to
+   [claim the project](/docs/ai-features/claimable-postgresql#claim-your-project).
 
 ### Set up Aiven tools manually
 
 Set up one or both of the following tools, depending on what your
 AI coding agent supports:
 
-- [Connect to the Aiven MCP server](/docs/tools/mcp-server): Use an
-  agent that supports the Model Context Protocol (MCP) to manage
+- **Agent supports MCP:**
+  [Connect to the Aiven MCP server](/docs/tools/mcp-server) to manage
   Aiven resources and work with data. The hosted MCP server also
   supports documentation search.
-- [Install and authenticate the Aiven CLI](/docs/tools/cli): Manage
-  Aiven resources using an agent that can run shell commands.
+- **Agent can run shell commands:**
+  [Install and authenticate the Aiven CLI](/docs/tools/cli) to manage
+  Aiven resources.
 
 ## Verify your setup
 
@@ -96,17 +118,21 @@ prompts to perform tasks such as:
 - Create an Aiven service.
 - Inspect service status and configuration.
 - Connect an application to a database.
-- Query PostgreSQL data with the Aiven MCP server.
 - Review service logs to troubleshoot issues.
 
-Available operations depend on the tools you configure and your
-access permissions.
+Available operations depend on the tools you configure, your
+Aiven permissions, and your organization's access policies.
 
-For example prompts and supported operations, see
+For Aiven MCP, you can also restrict access using
+[read-only mode](/docs/tools/mcp-server#read-only-mode) and
+[service scopes](/docs/tools/mcp-server#limit-tool-access).
+
+For supported operations, see
+[Aiven MCP tools](/docs/tools/mcp-server/available-tools) and the
+[Aiven CLI](/docs/tools/cli) documentation.
+
+For example prompts, see
 [Aiven MCP example prompts](/docs/tools/mcp-server/example-prompts).
-
-To install Aiven MCP and Aiven agent skills in one step, see
-[Aiven plugin for AI coding agents](/docs/ai-features/aiven-plugin).
 
 <RelatedPages/>
 
