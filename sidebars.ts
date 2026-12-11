@@ -2457,6 +2457,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'products/valkey/howto/change-service-plan',
             'products/valkey/concepts/memory-usage',
+            'products/valkey/howto/configure-forkless-save',
             'products/valkey/troubleshooting/warning-overcommit_memory',
             'products/valkey/howto/prepare-for-high-load',
             'products/valkey/concepts/valkey-cluster',
