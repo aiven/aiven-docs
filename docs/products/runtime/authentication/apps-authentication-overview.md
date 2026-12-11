@@ -1,6 +1,7 @@
 ---
 title: Authentication for Aiven Runtime applications
 sidebar_label: Overview
+published_url: https://aiven.io/docs/products/runtime/authentication/apps-authentication-overview
 ---
 
 When you deploy an application, it's publicly accessible, meaning anyone who knows

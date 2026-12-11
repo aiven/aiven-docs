@@ -2,6 +2,7 @@
 title: Aiven for Apache Kafka® Professional tier
 sidebar_label: Professional tier
 keywords: [kafka professional tier, kafka production, kafka byoc]
+published_url: https://aiven.io/docs/products/kafka/get-started/professional-tier
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

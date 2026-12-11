@@ -1,6 +1,7 @@
 ---
 title: Create materialized views in ClickHouse®
 sidebar_label: Create materialized views
+published_url: https://aiven.io/docs/products/clickhouse/howto/materialized-views
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

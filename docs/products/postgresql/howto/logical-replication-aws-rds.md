@@ -1,6 +1,7 @@
 ---
 title: Enable logical replication on Amazon RDS PostgreSQL®
 sidebar_label: LR on Amazon RDS PostgreSQL®
+published_url: https://aiven.io/docs/products/postgresql/howto/logical-replication-aws-rds
 ---
 
 If you have not enabled logical replication on RDS already, the

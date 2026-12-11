@@ -1,6 +1,7 @@
 ---
 title: Configure permissions for MirrorMaker 2 with external Kafka clusters
 sidebar_label: Permissions and internal topics
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/concepts/permissions-internal-topics
 ---
 
 By default, Apache Kafka® MirrorMaker 2 creates internal topics to store metadata,

@@ -1,6 +1,7 @@
 ---
 title: Prepare your Aiven for Metrics service for high load
 sidebar_label: Prepare for high load
+published_url: https://aiven.io/docs/products/metrics/howto/prepare-for-high-load
 ---
 
 import PrepareHighLoad from "@site/static/includes/prepare-for-high-load.md";

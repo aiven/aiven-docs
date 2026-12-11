@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with C#
 sidebar_label: Connect with C#
 keywords: [kafka, csharp, c#, dotnet, .net, quick connect, producer, consumer, mtls, sasl]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-csharp
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

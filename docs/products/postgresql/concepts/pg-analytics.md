@@ -2,6 +2,7 @@
 title: PostgreSQL for Analytics on Aiven for PostgreSQL®
 sidebar_label: PostgreSQL for Analytics
 early: true
+published_url: https://aiven.io/docs/products/postgresql/concepts/pg-analytics
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

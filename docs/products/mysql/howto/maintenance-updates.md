@@ -1,6 +1,7 @@
 ---
 title: Maintenance and updates for your Aiven for MySQL® service
 sidebar_label: Maintenance and updates
+published_url: https://aiven.io/docs/products/mysql/howto/maintenance-updates
 ---
 
 import MaintenanceUpdates from "@site/static/includes/maintenance-updates.md";

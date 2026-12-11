@@ -1,6 +1,7 @@
 ---
 title: Memory management and persistence in Aiven for Valkey™
 sidebar_label: Memory management
+published_url: https://aiven.io/docs/products/valkey/concepts/memory-usage
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® shared buffers
 sidebar_label: Shared buffers
+published_url: https://aiven.io/docs/products/postgresql/concepts/pg-shared-buffers
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

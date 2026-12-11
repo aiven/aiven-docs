@@ -1,6 +1,7 @@
 ---
 title: Add JumpCloud as an identity provider
 sidebar_label: JumpCloud
+published_url: https://aiven.io/docs/platform/howto/saml/add-jumpcloud-idp
 ---
 <!-- vale off -->
 import IdPStep1 from "@site/static/includes/idp-step1.md";

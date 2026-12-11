@@ -1,6 +1,7 @@
 ---
 title: Restrict network access to services
 sidebar_label: Restrict access
+published_url: https://aiven.io/docs/platform/howto/restrict-access
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

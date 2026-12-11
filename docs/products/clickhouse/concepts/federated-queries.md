@@ -1,6 +1,7 @@
 ---
 title: Querying external data in Aiven for ClickHouse®
 sidebar_label: Federated queries
+published_url: https://aiven.io/docs/products/clickhouse/concepts/federated-queries
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

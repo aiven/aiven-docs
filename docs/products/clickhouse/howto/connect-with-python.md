@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for ClickHouse® with Python
 sidebar_label: Python
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-python
 ---
 
 To connect to your Aiven for ClickHouse® service with Python, you can use either the native protocol or the HTTPS protocol.

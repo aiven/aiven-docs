@@ -4,6 +4,7 @@ sidebar_label: Managed Agents
 description: Create and run AI agents on the Aiven Platform with built-in tools and MCP integrations.
 limited: true
 keywords: [Managed Agents, Agents, MCP, Model Context Protocol]
+published_url: https://aiven.io/docs/tools/agents
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

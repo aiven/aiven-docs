@@ -1,5 +1,6 @@
 ---
 title: Metrics, logs, and alerts
+published_url: https://aiven.io/docs/platform/howto/list-monitoring
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

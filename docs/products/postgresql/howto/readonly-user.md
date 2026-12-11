@@ -1,6 +1,7 @@
 ---
 title: Restrict access to databases or tables in Aiven for PostgreSQL®
 sidebar_label: DBs  & table access control
+published_url: https://aiven.io/docs/products/postgresql/howto/readonly-user
 ---
 
 You can restrict access to Aiven for PostgreSQL® databases and tables by

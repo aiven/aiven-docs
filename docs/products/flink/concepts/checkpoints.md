@@ -1,5 +1,6 @@
 ---
 title: Checkpoints
+published_url: https://aiven.io/docs/products/flink/concepts/checkpoints
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,5 +1,6 @@
 ---
 title: Rename a service
+published_url: https://aiven.io/docs/platform/concepts/rename-services
 ---
 
 import RenameService from "@site/static/includes/rename-service-instructions.md";

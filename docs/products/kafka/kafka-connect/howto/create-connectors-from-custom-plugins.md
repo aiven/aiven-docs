@@ -11,6 +11,7 @@ keywords:
     change plugin version,
     uninstall plugin,
   ]
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/create-connectors-from-custom-plugins
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

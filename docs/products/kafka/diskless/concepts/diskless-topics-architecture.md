@@ -1,6 +1,7 @@
 ---
 title: Diskless topics architecture
 sidebar_label: Architecture
+published_url: https://aiven.io/docs/products/kafka/diskless/concepts/diskless-topics-architecture
 ---
 import schemaProducerConsumer from "@site/static/images/content/figma/schema-producer-consumer.png";
 

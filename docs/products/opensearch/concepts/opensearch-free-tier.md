@@ -1,6 +1,7 @@
 ---
 title: Aiven for OpenSearch® free tier
 sidebar_label: Free tier overview
+published_url: https://aiven.io/docs/products/opensearch/concepts/opensearch-free-tier
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

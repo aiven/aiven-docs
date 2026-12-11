@@ -1,5 +1,6 @@
 ---
 title: Default service IP address and hostname
+published_url: https://aiven.io/docs/platform/reference/service-ip-address
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

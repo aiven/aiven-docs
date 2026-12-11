@@ -1,5 +1,6 @@
 ---
 title: Service memory limits
+published_url: https://aiven.io/docs/platform/concepts/service-memory-limits
 ---
 
 import ServiceMemoryLimits from "@site/static/includes/service-memory-limits.md";

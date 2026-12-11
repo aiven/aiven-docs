@@ -2,6 +2,7 @@
 title: Use your private DNS with Aiven services
 sidebar_label: Private DNS
 early: true
+published_url: https://aiven.io/docs/platform/howto/use-private-dns
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

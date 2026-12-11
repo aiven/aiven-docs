@@ -1,5 +1,6 @@
 ---
 title: Service and feature releases
+published_url: https://aiven.io/docs/platform/concepts/service-and-feature-releases
 ---
 
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";

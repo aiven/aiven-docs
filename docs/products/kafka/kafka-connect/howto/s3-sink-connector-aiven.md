@@ -1,6 +1,7 @@
 ---
 title: Create an Amazon S3 sink connector for Aiven from Apache Kafka®
 sidebar_label: Aiven S3 sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/s3-sink-connector-aiven
 ---
 
 import Tabs from '@theme/Tabs';

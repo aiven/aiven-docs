@@ -1,6 +1,7 @@
 ---
 title: Scale disk storage automatically for your Aiven for PostgreSQL® service
 sidebar_label: Disk autoscaler
+published_url: https://aiven.io/docs/products/postgresql/howto/disk-autoscaler
 ---
 
 import DiskAutoscalerConcepts from "@site/static/includes/disk-autoscaler-concepts.md";

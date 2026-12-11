@@ -1,6 +1,7 @@
 ---
 title: Diskless topics for Apache Kafka®
 description: A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
+published_url: https://aiven.io/docs/products/kafka/diskless/concepts/diskless-topic-overview
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

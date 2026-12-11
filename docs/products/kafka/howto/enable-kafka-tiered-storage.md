@@ -1,6 +1,7 @@
 ---
 title: Enable tiered storage for Aiven for Apache Kafka®
 sidebar_label: Enable tiered storage
+published_url: https://aiven.io/docs/products/kafka/howto/enable-kafka-tiered-storage
 ---
 
 import Tabs from '@theme/Tabs';

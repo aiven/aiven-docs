@@ -3,6 +3,7 @@ title: Configure AZ-aware listeners for diskless topics
 sidebar_label: Configure AZ-aware listeners
 description: Configure availability zone (AZ)-aware listeners to reduce cross-AZ traffic for producers and consumers of diskless topics.
 keywords: [kafka, diskless, availability zones, az-aware listeners]
+published_url: https://aiven.io/docs/products/kafka/howto/configure-az-aware-listeners
 ---
 
 import Tabs from '@theme/Tabs';

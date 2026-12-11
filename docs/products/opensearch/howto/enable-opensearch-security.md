@@ -1,6 +1,7 @@
 ---
 title: Enable OpenSearch Security management for Aiven for OpenSearch®
 sidebar_label: Enable OS Security
+published_url: https://aiven.io/docs/products/opensearch/howto/enable-opensearch-security
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Create an Azure Blob Storage sink connector for Aiven for Apache Kafka®
 sidebar_label: Azure Blob sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/azure-blob-sink
 ---
 
 import Tabs from '@theme/Tabs';

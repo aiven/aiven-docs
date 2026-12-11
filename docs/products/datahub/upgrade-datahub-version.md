@@ -1,6 +1,7 @@
 ---
 title: Upgrade Aiven for DataHub
 sidebar_label: Upgrade DataHub
+published_url: https://aiven.io/docs/products/datahub/upgrade-datahub-version
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

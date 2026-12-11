@@ -4,6 +4,7 @@ sidebar_label: Schedule an agent
 description: Create scheduled tasks so an agent runs automatically.
 limited: true
 keywords: [Managed Agents, schedule, automation, recurring tasks]
+published_url: https://aiven.io/docs/tools/agents/schedule-agent
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

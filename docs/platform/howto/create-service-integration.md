@@ -1,5 +1,6 @@
 ---
 title: Create service integrations
+published_url: https://aiven.io/docs/platform/howto/create-service-integration
 ---
 
 import TerraformPrereqs from "@site/static/includes/terraform-get-started-prerequisites.md";

@@ -1,6 +1,7 @@
 ---
 title: Manage organization virtual private clouds (VPCs) in Aiven
 sidebar_label: Manage organization VPCs
+published_url: https://aiven.io/docs/platform/howto/manage-organization-vpc
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

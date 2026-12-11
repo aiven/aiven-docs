@@ -1,5 +1,6 @@
 ---
 title: Set up marketplace subscriptions
+published_url: https://aiven.io/docs/marketplace-setup
 ---
 
 import Tabs from '@theme/Tabs';

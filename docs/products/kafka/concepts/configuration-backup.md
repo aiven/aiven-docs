@@ -1,6 +1,7 @@
 ---
 title: Configuration backups for Aiven for Apache Kafka®
 sidebar_label: Configuration backups
+published_url: https://aiven.io/docs/products/kafka/concepts/configuration-backup
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

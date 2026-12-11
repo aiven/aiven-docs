@@ -3,6 +3,7 @@ title: Cross-region disaster recovery in Aiven for PostgreSQL®
 sidebar_label: CRDR overview
 limited: true
 keywords: [recovery, primary, outage, failure, failover]
+published_url: https://aiven.io/docs/products/postgresql/crdr/crdr-overview
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

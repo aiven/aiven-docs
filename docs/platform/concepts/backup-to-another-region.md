@@ -1,6 +1,7 @@
 ---
 title: Backup to another region for Aiven services
 sidebar_label: Backup to another region
+published_url: https://aiven.io/docs/platform/concepts/backup-to-another-region
 ---
 
 import BtarConcepts from "@site/static/includes/btar-concepts.md";

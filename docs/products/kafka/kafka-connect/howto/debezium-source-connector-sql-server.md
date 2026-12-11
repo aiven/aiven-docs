@@ -1,6 +1,7 @@
 ---
 title: Create a Debezium source connector from SQL Server to Apache Kafka® with CDC
 sidebar_label: Debezium SQL Server CDC source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/debezium-source-connector-sql-server
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

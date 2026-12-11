@@ -1,5 +1,6 @@
 ---
 title: Password policy
+published_url: https://aiven.io/docs/platform/reference/password-policy
 ---
 
 import PasswordPolicy from "@site/static/includes/password-policy.md";

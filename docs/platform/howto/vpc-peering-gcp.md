@@ -1,6 +1,7 @@
 ---
 title: Manage a project VPC peering with Google Cloud
 sidebar_label: Google Cloud peering
+published_url: https://aiven.io/docs/platform/howto/vpc-peering-gcp
 ---
 
 import CollectDataGoogle from "@site/static/includes/vpc/collect-data-google.md";

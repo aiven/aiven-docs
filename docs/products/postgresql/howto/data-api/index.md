@@ -3,6 +3,7 @@ title: Data API for Aiven for PostgreSQL®
 sidebar_label: Data API
 keywords: ["Data API", "REST API", "PostgREST", "REST endpoints", "JWT", "JWKS", "identity provider"]
 early: true
+published_url: https://aiven.io/docs/products/postgresql/howto/data-api
 ---
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";

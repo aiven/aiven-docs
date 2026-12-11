@@ -1,6 +1,7 @@
 ---
 title: Static IP addresses
 sidebar_label: Static IP
+published_url: https://aiven.io/docs/platform/concepts/static-ips
 ---
 
 import StaticIp from "@site/static/includes/static-ip-cost-warning.md";

@@ -1,6 +1,7 @@
 ---
 title: Migrate Elasticsearch data to Aiven for OpenSearch®
 sidebar_label: Migrate ES data to Aiven
+published_url: https://aiven.io/docs/products/opensearch/howto/migrating_elasticsearch_data_to_aiven
 ---
 
 import Tabs from '@theme/Tabs';

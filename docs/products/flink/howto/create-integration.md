@@ -1,5 +1,6 @@
 ---
 title: Create Apache Flink® data service integrations
+published_url: https://aiven.io/docs/products/flink/howto/create-integration
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import ConsoleIcon from "@site/src/components/ConsoleIcons"

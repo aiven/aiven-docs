@@ -1,6 +1,7 @@
 ---
 title: Custom files for Aiven for OpenSearch®
 sidebar_label: Custom files
+published_url: https://aiven.io/docs/products/opensearch/howto/custom-dictionary-files
 ---
 
 import Tabs from '@theme/Tabs';

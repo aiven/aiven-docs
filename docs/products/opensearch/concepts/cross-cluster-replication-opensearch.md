@@ -2,6 +2,7 @@
 title: OpenSearch® cross-cluster replication
 limited: true
 sidebar_label: Cross-cluster replication
+published_url: https://aiven.io/docs/products/opensearch/concepts/cross-cluster-replication-opensearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

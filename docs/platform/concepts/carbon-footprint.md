@@ -1,5 +1,6 @@
 ---
 title: Track your carbon footprint
+published_url: https://aiven.io/docs/platform/concepts/carbon-footprint
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

@@ -1,6 +1,7 @@
 ---
 title: Follower fetching in Aiven for Apache Kafka®
 sidebar_label: Follower fetching
+published_url: https://aiven.io/docs/products/kafka/concepts/follower-fetching
 ---
 
 import Followerfetching from "@site/static/images/content/figma/follower-fetching.png";

@@ -1,5 +1,6 @@
 ---
 title: Manage quotas in Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/howto/manage-quotas
 ---
 
 import Tabs from '@theme/Tabs';

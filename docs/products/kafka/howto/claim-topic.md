@@ -1,6 +1,7 @@
 ---
 title: Claim topic ownership
 limited: true
+published_url: https://aiven.io/docs/products/kafka/howto/claim-topic
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";

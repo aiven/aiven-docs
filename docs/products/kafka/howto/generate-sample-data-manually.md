@@ -1,5 +1,6 @@
 ---
 title: Generate sample data with Docker
+published_url: https://aiven.io/docs/products/kafka/howto/generate-sample-data-manually
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";

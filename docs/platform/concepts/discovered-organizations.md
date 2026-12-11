@@ -1,5 +1,6 @@
 ---
 title: Discovered organizations
+published_url: https://aiven.io/docs/platform/concepts/discovered-organizations
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

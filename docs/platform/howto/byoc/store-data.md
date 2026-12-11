@@ -2,6 +2,7 @@
 title: Use tiered storage for AWS BYOC services
 sidebar_label: AWS BYOC tiered storage
 limited: true
+published_url: https://aiven.io/docs/platform/howto/byoc/store-data
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

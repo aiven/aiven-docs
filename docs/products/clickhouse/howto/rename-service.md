@@ -1,6 +1,7 @@
 ---
 title: Rename your Aiven for ClickHouse® service
 sidebar_label: Rename a service
+published_url: https://aiven.io/docs/products/clickhouse/howto/rename-service
 ---
 
 import RenameService from "@site/static/includes/rename-service-instructions.md";

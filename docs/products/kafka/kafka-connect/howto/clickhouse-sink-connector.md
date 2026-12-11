@@ -1,6 +1,7 @@
 ---
 title: Create a ClickHouse sink connector for Aiven for Apache Kafka®
 sidebar_label: ClickHouse sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/clickhouse-sink-connector
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

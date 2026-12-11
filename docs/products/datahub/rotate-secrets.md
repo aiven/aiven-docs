@@ -1,6 +1,7 @@
 ---
 title: Rotate Aiven for DataHub secrets
 sidebar_label: Rotate secrets
+published_url: https://aiven.io/docs/products/datahub/rotate-secrets
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

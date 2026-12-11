@@ -1,5 +1,6 @@
 ---
 title: Use the DataHub MCP server
+published_url: https://aiven.io/docs/products/datahub/datahub-mcp-server
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® services
 sidebar_label: Connect to PG services
+published_url: https://aiven.io/docs/products/postgresql/howto/list-code-samples
 ---
 
 import DocCardList from '@theme/DocCardList';

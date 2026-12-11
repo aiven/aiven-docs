@@ -1,5 +1,6 @@
 ---
 title: Failover & failback
+published_url: https://aiven.io/docs/products/postgresql/crdr/failover/list-failover
 ---
 
 import DocCardList from '@theme/DocCardList';

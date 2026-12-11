@@ -1,6 +1,7 @@
 ---
 title: Create a JAR application
 limited: true
+published_url: https://aiven.io/docs/products/flink/howto/create-jar-application
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

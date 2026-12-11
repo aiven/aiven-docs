@@ -1,5 +1,6 @@
 ---
 title: Send logs to AWS CloudWatch from Aiven client
+published_url: https://aiven.io/docs/integrations/cloudwatch/cloudwatch-logs-cli
 ---
 
 Send logs from your Aiven service to the AWS CloudWatch using the [Aiven client](/docs/tools/cli).

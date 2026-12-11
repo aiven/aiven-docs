@@ -1,6 +1,7 @@
 ---
 title: Connection limits per plan for Aiven for PostgreSQL®
 sidebar_label: Connection limits per plan
+published_url: https://aiven.io/docs/products/postgresql/reference/pg-connection-limits
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

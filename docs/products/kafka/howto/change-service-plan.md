@@ -1,6 +1,7 @@
 ---
 title: Change the plan for your Aiven for Apache Kafka® service
 sidebar_label: Change Classic Kafka plan
+published_url: https://aiven.io/docs/products/kafka/howto/change-service-plan
 ---
 
 import ChangePlan from "@site/static/includes/change-service-plan.md";

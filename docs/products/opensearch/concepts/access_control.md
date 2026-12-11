@@ -1,6 +1,7 @@
 ---
 title: Access control in Aiven for OpenSearch®
 sidebar_label: Control access to services
+published_url: https://aiven.io/docs/products/opensearch/concepts/access_control
 ---
 
 Access control is a crucial security measure that allows you to control who can access your data and resources. By setting up access control rules, you can restrict access to sensitive data and prevent unauthorized changes or deletions.

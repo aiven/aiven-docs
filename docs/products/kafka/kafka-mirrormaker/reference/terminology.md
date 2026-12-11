@@ -1,6 +1,7 @@
 ---
 title: Terminology for Aiven for Apache Kafka® MirrorMaker 2
 sidebar_label: Terminology
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/reference/terminology
 ---
 
 -   **Cluster alias**: The name alias defined in MirrorMaker 2 for a

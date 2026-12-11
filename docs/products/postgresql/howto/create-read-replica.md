@@ -1,6 +1,7 @@
 ---
 title: Create and use Aiven for PostgreSQL® read-only replicas
 sidebar_label: Use read replicas
+published_url: https://aiven.io/docs/products/postgresql/howto/create-read-replica
 ---
 
 import Tabs from '@theme/Tabs';

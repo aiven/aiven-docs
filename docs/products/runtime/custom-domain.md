@@ -1,6 +1,7 @@
 ---
 title: Connect a custom domain to an Aiven Runtime application
 sidebar_label: Connect a custom domain
+published_url: https://aiven.io/docs/products/runtime/custom-domain
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,5 +1,6 @@
 ---
 title: Create a PostgreSQL® CDC connector-based Apache Flink®
+published_url: https://aiven.io/docs/products/flink/howto/pg-cdc-connector
 ---
 
 Change Data Capture (CDC) is a technique that enables the tracking and capturing of changes made to data within a PostgreSQL® database.

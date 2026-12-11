@@ -2,6 +2,7 @@
 title: Connect Aiven VPCs to Azure Virtual WAN
 sidebar_label: Connect VPCs to Azure vWAN
 early: true
+published_url: https://aiven.io/docs/platform/howto/attach-vpc-azure-vwan
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

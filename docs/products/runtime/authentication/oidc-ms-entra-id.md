@@ -1,6 +1,7 @@
 ---
 title: Add Microsoft Entra ID as an identity provider to an Aiven Runtime application
 sidebar_label: Add Microsoft Entra ID
+published_url: https://aiven.io/docs/products/runtime/authentication/oidc-ms-entra-id
 ---
 
 import Permissions from "@site/static/includes/oidc-idp-apps-permissions.md";

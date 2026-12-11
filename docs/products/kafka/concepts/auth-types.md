@@ -1,5 +1,6 @@
 ---
 title: Authentication types
+published_url: https://aiven.io/docs/products/kafka/concepts/auth-types
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

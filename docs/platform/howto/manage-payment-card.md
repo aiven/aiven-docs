@@ -1,5 +1,6 @@
 ---
 title: Manage credit cards
+published_url: https://aiven.io/docs/platform/howto/manage-payment-card
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

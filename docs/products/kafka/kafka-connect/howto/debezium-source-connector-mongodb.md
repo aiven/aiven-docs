@@ -1,6 +1,7 @@
 ---
 title: Create a Debezium source connector from MongoDB to Apache Kafka®
 sidebar_label: Debezium MongoDB source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/debezium-source-connector-mongodb
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

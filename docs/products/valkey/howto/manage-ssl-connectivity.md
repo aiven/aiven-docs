@@ -1,6 +1,7 @@
 ---
 title: Manage SSL connectivity in Aiven for Valkey™
 sidebar_label: Manage SSL connectivity
+published_url: https://aiven.io/docs/products/valkey/howto/manage-ssl-connectivity
 ---
 
 import Tabs from '@theme/Tabs';

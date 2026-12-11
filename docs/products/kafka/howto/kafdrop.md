@@ -1,5 +1,6 @@
 ---
 title: Use Kafdrop Web UI with Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/howto/kafdrop
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

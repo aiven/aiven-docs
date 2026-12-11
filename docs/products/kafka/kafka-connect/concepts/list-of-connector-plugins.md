@@ -1,6 +1,7 @@
 ---
 title: Available Apache Kafka® Connect connectors
 sidebar_label: Available connectors
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/concepts/list-of-connector-plugins
 ---
 
 Discover a variety of connectors available for use with any Aiven for Apache Kafka® service with [Apache Kafka® Connect enabled](/docs/products/kafka/kafka-connect/howto/enable-connect).

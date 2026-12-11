@@ -1,5 +1,6 @@
 ---
 title: avn vpc
+published_url: https://aiven.io/docs/tools/cli/vpc
 ---
 
 import Tabs from '@theme/Tabs';

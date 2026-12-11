@@ -1,6 +1,7 @@
 ---
 title: Configure audit logging for Aiven for Apache Kafka®
 sidebar_label: Configure audit logging
+published_url: https://aiven.io/docs/products/kafka/howto/configure-audit-logging
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Prepare AWS for Amazon S3 sink
 sidebar_label: Prepare AWS for S3 sink
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/s3-sink-prepare
 ---
 
 Set up AWS to allow the S3 sink connector to write data from Apache Kafka® to Amazon S3.

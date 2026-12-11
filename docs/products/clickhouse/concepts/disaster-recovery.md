@@ -1,6 +1,7 @@
 ---
 title: Disaster recovery in Aiven for ClickHouse®
 sidebar_label: Disaster recovery
+published_url: https://aiven.io/docs/products/clickhouse/concepts/disaster-recovery
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

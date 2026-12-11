@@ -1,6 +1,7 @@
 ---
 title: Tiered storage in Aiven for ClickHouse®
 sidebar_label: Tiered storage
+published_url: https://aiven.io/docs/products/clickhouse/concepts/clickhouse-tiered-storage
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

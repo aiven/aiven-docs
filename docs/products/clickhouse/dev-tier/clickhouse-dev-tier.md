@@ -3,6 +3,7 @@ title: Aiven for ClickHouse® Developer tier
 sidebar_label: Developer tier overview
 description: Learn about the Aiven for ClickHouse Developer tier, including features, specifications, limitations, and upgrade options.
 keywords: [clickhouse developer tier, clickhouse dev tier, clickhouse prototype, developer-4]
+published_url: https://aiven.io/docs/products/clickhouse/dev-tier/clickhouse-dev-tier
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

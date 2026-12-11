@@ -1,5 +1,6 @@
 ---
 title: Get started with tiered storage
+published_url: https://aiven.io/docs/products/kafka/howto/kafka-tiered-storage-get-started
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"

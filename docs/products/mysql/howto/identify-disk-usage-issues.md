@@ -1,6 +1,7 @@
 ---
 title: Identify disk usage issues
 sidebar_label: Disk usage issues
+published_url: https://aiven.io/docs/products/mysql/howto/identify-disk-usage-issues
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

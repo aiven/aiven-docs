@@ -1,6 +1,7 @@
 ---
 title: Connect services to Aiven Runtime
 sidebar_label: Connect services
+published_url: https://aiven.io/docs/products/runtime/connect-services-to-apps
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

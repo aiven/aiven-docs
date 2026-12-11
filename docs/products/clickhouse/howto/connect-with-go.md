@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for ClickHouse® with Go
 sidebar_label: Go
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-go
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Manage an organization VPC peering with Microsoft Azure
 sidebar_label: Azure peering
+published_url: https://aiven.io/docs/platform/howto/manage-org-vpc-peering-azure
 ---
 
 import DeleteOrgPeering from "@site/static/includes/vpc/delete-org-peering.md";

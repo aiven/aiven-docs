@@ -1,5 +1,6 @@
 ---
 title: Create a PostgreSQL®-based Apache Flink® table
+published_url: https://aiven.io/docs/products/flink/howto/connect-pg
 ---
 
 To build data pipelines, Apache Flink® requires source and target data

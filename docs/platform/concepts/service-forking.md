@@ -1,5 +1,6 @@
 ---
 title: Fork a service
+published_url: https://aiven.io/docs/platform/concepts/service-forking
 ---
 
 import ForkConcepts from "@site/static/includes/fork-service-concepts.md";

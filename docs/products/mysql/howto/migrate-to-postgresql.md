@@ -1,6 +1,7 @@
 ---
 title: Migrate from Aiven for MySQL® to Aiven for PostgreSQL®
 sidebar_label: Migrate to PostgreSQL
+published_url: https://aiven.io/docs/products/mysql/howto/migrate-to-postgresql
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

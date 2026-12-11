@@ -1,6 +1,7 @@
 ---
 title: Track service restore progress using the API
 sidebar_label: Service restore progress (API)
+published_url: https://aiven.io/docs/platform/howto/restore_progress_updates
 ---
 
 import RestoreProgress from "@site/static/includes/restore-progress-tracking.md";

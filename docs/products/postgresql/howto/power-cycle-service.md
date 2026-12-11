@@ -1,6 +1,7 @@
 ---
 title: Power on/off and delete your Aiven for PostgreSQL® service
 sidebar_label: Power on/off and delete
+published_url: https://aiven.io/docs/products/postgresql/howto/power-cycle-service
 ---
 
 import PowerService from "@site/static/includes/power-off-services.md";

@@ -1,5 +1,6 @@
 ---
 title: Manage connection pooling
+published_url: https://aiven.io/docs/products/postgresql/howto/manage-pool
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

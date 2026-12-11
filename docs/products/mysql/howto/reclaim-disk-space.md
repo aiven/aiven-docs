@@ -1,5 +1,6 @@
 ---
 title: Reclaim disk space
+published_url: https://aiven.io/docs/products/mysql/howto/reclaim-disk-space
 ---
 
 You can configure InnoDB to release disk space back to the operating system by running the `OPTIMIZE TABLE` command.

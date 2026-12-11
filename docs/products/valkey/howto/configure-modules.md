@@ -1,6 +1,7 @@
 ---
 title: Configure Aiven for Valkey™ modules
 sidebar_label: Configure modules
+published_url: https://aiven.io/docs/products/valkey/howto/configure-modules
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

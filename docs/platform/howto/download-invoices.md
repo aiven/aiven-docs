@@ -1,5 +1,6 @@
 ---
 title: Download invoices
+published_url: https://aiven.io/docs/platform/howto/download-invoices
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

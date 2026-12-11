@@ -1,6 +1,7 @@
 ---
 title: Send emails from Aiven for Grafana®
 sidebar_label: Emails from Grafana
+published_url: https://aiven.io/docs/products/grafana/howto/send-emails
 ---
 
 Use the Aiven API or the Aiven client to configure the Simple Mail Transfer Protocol (SMTP) server settings and send the following emails from Aiven for Grafana: invite emails, reset password emails, and alert messages.

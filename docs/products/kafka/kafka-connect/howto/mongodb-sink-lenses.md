@@ -1,6 +1,7 @@
 ---
 title: Create a Lenses.io MongoDB sink connector for Aiven for Apache Kafka®
 sidebar_label: Lenses.io MongoDB sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/mongodb-sink-lenses
 ---
 
 import Tabs from '@theme/Tabs';

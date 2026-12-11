@@ -1,5 +1,6 @@
 ---
 title: Aiven for Apache Kafka® Connect
+published_url: https://aiven.io/docs/products/kafka/kafka-connect
 ---
 
 Aiven for Apache Kafka® Connect is a fully managed **distributed Apache Kafka® integration component**, deployable in the cloud of your choice.

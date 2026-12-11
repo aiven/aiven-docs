@@ -3,6 +3,7 @@ title: SQL query optimizer for Aiven for MySQL®
 sidebar_label: SQL query optimizer
 keywords: ["AI", "Artificial intelligence", "Aiven AI Database Optimizer"]
 description: "Get AI-powered query optimization recommendations for an ad-hoc Aiven for MySQL® query."
+published_url: https://aiven.io/docs/products/mysql/howto/query-optimizer
 ---
 
 import QueryOptimizer from "@site/static/includes/query-optimizer.md"

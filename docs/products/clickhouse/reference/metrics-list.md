@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® monitoring dashboard metrics shown in Grafana®
 sidebar_label: Grafana dashboard metrics
+published_url: https://aiven.io/docs/products/clickhouse/reference/metrics-list
 ---
 
 Browse the Aiven for ClickHouse® service metrics shown in the Grafana® monitoring dashboard.

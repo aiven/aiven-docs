@@ -1,5 +1,6 @@
 ---
 title: Power on/off a service
+published_url: https://aiven.io/docs/platform/concepts/service-power-cycle
 ---
 
 import PowerService from "@site/static/includes/power-off-services.md";

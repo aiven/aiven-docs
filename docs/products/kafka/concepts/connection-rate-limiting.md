@@ -1,6 +1,7 @@
 ---
 title: Connection rate limiting
 sidebar_label: Connection rate limiting
+published_url: https://aiven.io/docs/products/kafka/concepts/connection-rate-limiting
 ---
 
 Aiven for Apache Kafka® limits the rate at which brokers accept new client connections.

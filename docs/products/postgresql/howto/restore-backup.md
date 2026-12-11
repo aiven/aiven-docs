@@ -1,6 +1,7 @@
 ---
 title: Restore PostgreSQL® from a backup
 sidebar_label: Restore from backups
+published_url: https://aiven.io/docs/products/postgresql/howto/restore-backup
 ---
 
 import ForkService from "@site/static/includes/fork-service-console.md";

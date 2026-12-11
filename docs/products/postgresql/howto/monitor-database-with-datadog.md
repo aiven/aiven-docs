@@ -1,6 +1,7 @@
 ---
 title: Monitor Aiven for PostgreSQL® with Datadog Database Monitoring
 sidebar_label: Monitor metrics in Datadog
+published_url: https://aiven.io/docs/products/postgresql/howto/monitor-database-with-datadog
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

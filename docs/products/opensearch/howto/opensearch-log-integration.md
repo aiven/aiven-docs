@@ -1,6 +1,7 @@
 ---
 title: Manage OpenSearch® log integration
 sidebar_label: Send logs to OS
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-log-integration
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

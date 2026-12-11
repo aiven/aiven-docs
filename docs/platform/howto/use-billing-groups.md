@@ -1,5 +1,6 @@
 ---
 title: Manage billing groups
+published_url: https://aiven.io/docs/platform/howto/use-billing-groups
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

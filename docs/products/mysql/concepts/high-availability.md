@@ -1,6 +1,7 @@
 ---
 title: High availability of Aiven for MySQL®
 sidebar_label: High availability
+published_url: https://aiven.io/docs/products/mysql/concepts/high-availability
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

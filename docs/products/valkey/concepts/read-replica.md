@@ -2,6 +2,7 @@
 title: Aiven for Valkey™ read replica
 sidebar_label: Read replica overview
 early: true
+published_url: https://aiven.io/docs/products/valkey/concepts/read-replica
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

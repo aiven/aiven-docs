@@ -1,6 +1,7 @@
 ---
 title: Create alerts with OpenSearch® API
 sidebar_label: Create alerts in OS API
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-alerting-api
 ---
 
 OpenSearch® alerting feature sends notifications when data from one or more indices meets certain conditions that can be customized.

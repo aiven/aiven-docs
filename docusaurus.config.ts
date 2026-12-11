@@ -213,6 +213,10 @@ const config: Config = {
   ],
   plugins: [
     './src/plugins/svg-fix/index.ts',
+    [
+      './src/plugins/published-url/index.ts',
+      {publishedBaseUrl: 'https://aiven.io/docs'},
+    ],
     'docusaurus-plugin-image-zoom',
     posthogPlugin,
     [

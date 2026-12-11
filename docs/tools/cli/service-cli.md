@@ -1,5 +1,6 @@
 ---
 title: avn service
+published_url: https://aiven.io/docs/tools/cli/service-cli
 ---
 
 Full list of commands for `avn service`.

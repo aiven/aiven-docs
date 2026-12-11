@@ -1,6 +1,7 @@
 ---
 title: Scaling and performance in Aiven for PostgreSQL®
 sidebar_label: Scaling and performance
+published_url: https://aiven.io/docs/products/postgresql/scaling-performance
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

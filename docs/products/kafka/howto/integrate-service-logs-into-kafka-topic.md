@@ -1,5 +1,6 @@
 ---
 title: Integration of logs into Apache Kafka® topic
+published_url: https://aiven.io/docs/products/kafka/howto/integrate-service-logs-into-kafka-topic
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

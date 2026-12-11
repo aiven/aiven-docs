@@ -1,5 +1,6 @@
 ---
 title: Create missing primary keys
+published_url: https://aiven.io/docs/products/mysql/howto/create-missing-primary-keys
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Backup and restore Aiven for MySQL® with mysqldump or mydumper
 sidebar_label: Backup and restore
+published_url: https://aiven.io/docs/products/mysql/howto/migrate-database-mysqldump
 ---
 
 import MysqlMigrationFreeze from "@site/static/includes/mysql-migration-freeze.md";

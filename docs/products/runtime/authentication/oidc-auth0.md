@@ -1,6 +1,7 @@
 ---
 title: Add Auth0 as an identity provider to an Aiven Runtime application
 sidebar_label: Add Auth0
+published_url: https://aiven.io/docs/products/runtime/authentication/oidc-auth0
 ---
 
 import Permissions from "@site/static/includes/oidc-idp-apps-permissions.md";

@@ -1,5 +1,6 @@
 ---
 title: avn service connector
+published_url: https://aiven.io/docs/tools/cli/service/connector
 ---
 
 Full list of commands for `avn service connector`.

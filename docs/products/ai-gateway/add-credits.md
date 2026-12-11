@@ -2,6 +2,7 @@
 title: Add AI gateway credits
 sidebar_label: Add credits
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/add-credits
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

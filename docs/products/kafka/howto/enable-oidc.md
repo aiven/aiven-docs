@@ -1,6 +1,7 @@
 ---
 title: Enable OAuth 2.0/OIDC authentication for Apache Kafka®
 sidebar_label: Enable OAuth 2.0/OIDC authentication
+published_url: https://aiven.io/docs/products/kafka/howto/enable-oidc
 ---
 
 import Tabs from '@theme/Tabs';

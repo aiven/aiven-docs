@@ -2,6 +2,7 @@
 title: Create an AMQP source connector for Aiven for Apache Kafka®
 early: true
 sidebar_label: AMQP source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/amqp-source-connector
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,5 +1,6 @@
 ---
 title: Configure Azure Key Vault
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/configure-azure-key-vault
 ---
 
 import Tabs from '@theme/Tabs';

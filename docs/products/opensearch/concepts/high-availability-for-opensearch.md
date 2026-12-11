@@ -1,6 +1,7 @@
 ---
 title: High availability in Aiven for OpenSearch®
 sidebar_label: High availability
+published_url: https://aiven.io/docs/products/opensearch/concepts/high-availability-for-opensearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

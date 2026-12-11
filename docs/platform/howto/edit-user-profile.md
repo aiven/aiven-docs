@@ -1,5 +1,6 @@
 ---
 title: Edit your user profile
+published_url: https://aiven.io/docs/platform/howto/edit-user-profile
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"

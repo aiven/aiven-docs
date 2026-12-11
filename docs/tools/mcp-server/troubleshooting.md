@@ -4,6 +4,7 @@ sidebar_label: Troubleshooting
 description: >-
   Troubleshoot Aiven MCP connection and authentication issues, service plan
   lookup, missing tools, permission errors, and PostgreSQL queries.
+published_url: https://aiven.io/docs/tools/mcp-server/troubleshooting
 ---
 
 To check your connection to Aiven MCP, send the following prompt to your AI assistant:

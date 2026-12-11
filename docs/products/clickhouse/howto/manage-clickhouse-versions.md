@@ -1,6 +1,7 @@
 ---
 title: Manage versions in Aiven for ClickHouse®
 sidebar_label: Manage versions
+published_url: https://aiven.io/docs/products/clickhouse/howto/manage-clickhouse-versions
 ---
 
 import Tabs from '@theme/Tabs';

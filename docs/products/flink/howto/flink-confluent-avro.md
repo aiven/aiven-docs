@@ -1,5 +1,6 @@
 ---
 title: Create Confluent Avro-based Apache Flink® table
+published_url: https://aiven.io/docs/products/flink/howto/flink-confluent-avro
 ---
 
 [Confluent Avro](https://nightlies.apache.org/flink/flink-docs-release-1.16/docs/connectors/table/formats/avro-confluent/) is a serialization format that requires integrating with a schema registry.

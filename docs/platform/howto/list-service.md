@@ -1,6 +1,7 @@
 ---
 title: Service management
 sidebar_label: Overview
+published_url: https://aiven.io/docs/platform/howto/list-service
 ---
 
 import DocCardList from '@theme/DocCardList';

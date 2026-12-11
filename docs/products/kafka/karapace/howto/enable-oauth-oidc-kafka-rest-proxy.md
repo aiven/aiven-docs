@@ -1,6 +1,7 @@
 ---
 title: Enable OAuth 2.0/OIDC support for Apache Kafka® REST proxy
 sidebar_label: Enable OAuth 2.0/OIDC
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/enable-oauth-oidc-kafka-rest-proxy
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Fork your Aiven for Valkey™ service
 sidebar_label: Fork a service
+published_url: https://aiven.io/docs/products/valkey/howto/fork-service
 ---
 
 import ForkConcepts from "@site/static/includes/fork-service-concepts.md";

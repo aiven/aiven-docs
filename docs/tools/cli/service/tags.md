@@ -1,5 +1,6 @@
 ---
 title: avn service tags
+published_url: https://aiven.io/docs/tools/cli/service/tags
 ---
 
 Full list of commands for `avn service tags`.

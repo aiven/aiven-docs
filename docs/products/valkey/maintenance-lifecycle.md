@@ -1,6 +1,7 @@
 ---
 title: Maintenance and lifecycle in Aiven for Valkey™
 sidebar_label: Maintenance and lifecycle
+published_url: https://aiven.io/docs/products/valkey/maintenance-lifecycle
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

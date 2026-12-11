@@ -4,6 +4,7 @@ sidebar_label: Connect Slack
 description: Configure a Slack app and connect it to Managed Agents.
 limited: true
 keywords: [Managed Agents, Slack, MCP, integration]
+published_url: https://aiven.io/docs/tools/agents/connect-slack-to-agents
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Connect PostgreSQL® to Aiven for ClickHouse®
 sidebar_label: Connect with PostgreSQL
+published_url: https://aiven.io/docs/products/clickhouse/howto/integrate-postgresql
 ---
 
 You can integrate Aiven for ClickHouse® with either *Aiven for PostgreSQL* service located in the same project, or *an external PostgreSQL endpoint*.

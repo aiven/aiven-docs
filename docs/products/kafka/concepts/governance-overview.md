@@ -2,6 +2,7 @@
 title: Aiven for Apache Kafka® governance
 sidebar_label: Governance
 limited: true
+published_url: https://aiven.io/docs/products/kafka/concepts/governance-overview
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

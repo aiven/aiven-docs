@@ -1,5 +1,6 @@
 ---
 title: Event and processing times
+published_url: https://aiven.io/docs/products/flink/concepts/event-processing-time
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,5 +1,6 @@
 ---
 title: Use credits
+published_url: https://aiven.io/docs/platform/howto/credits
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

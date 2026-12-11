@@ -1,6 +1,7 @@
 ---
 title: Create a source connector from Couchbase to Apache Kafka®
 sidebar_label: Couchbase source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/couchbase-source
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

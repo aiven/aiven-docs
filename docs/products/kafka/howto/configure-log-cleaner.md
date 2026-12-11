@@ -3,6 +3,7 @@ title: Configure the log cleaner for topic compaction
 sidebar_label: Configure log compaction
 description: Configure log compaction for an Aiven for Apache Kafka service or topic
   in the Aiven Console or with Terraform.
+published_url: https://aiven.io/docs/products/kafka/howto/configure-log-cleaner
 ---
 
 import Tabs from '@theme/Tabs';

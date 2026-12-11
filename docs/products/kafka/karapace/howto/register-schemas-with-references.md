@@ -1,6 +1,7 @@
 ---
 title: Register schemas with references in Karapace
 sidebar_label: Register schemas with references
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/register-schemas-with-references
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Change cloud for Aiven for DataHub
 sidebar_label: Change cloud
+published_url: https://aiven.io/docs/products/datahub/change-cloud
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

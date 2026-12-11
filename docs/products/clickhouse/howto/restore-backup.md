@@ -1,6 +1,7 @@
 ---
 title: Restore an Aiven for ClickHouse® backup
 sidebar_label: Restore a backup
+published_url: https://aiven.io/docs/products/clickhouse/howto/restore-backup
 ---
 
 import ForkService from "@site/static/includes/fork-service-console.md";

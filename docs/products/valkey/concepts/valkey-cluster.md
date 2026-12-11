@@ -1,6 +1,7 @@
 ---
 title: Aiven for Valkey™ clustering
 sidebar_label: Clustering
+published_url: https://aiven.io/docs/products/valkey/concepts/valkey-cluster
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

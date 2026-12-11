@@ -1,5 +1,6 @@
 ---
 title: Aiven CLI
+published_url: https://aiven.io/docs/tools/cli
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

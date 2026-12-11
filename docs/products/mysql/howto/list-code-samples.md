@@ -1,5 +1,6 @@
 ---
 title: Connect to Aiven for MySQL®
+published_url: https://aiven.io/docs/products/mysql/howto/list-code-samples
 ---
 
 import DocCardList from '@theme/DocCardList';

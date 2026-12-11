@@ -1,5 +1,6 @@
 ---
 title: Aiven for ClickHouse®
+published_url: https://aiven.io/docs/products/clickhouse
 ---
 
 import DocCardList from '@theme/DocCardList';

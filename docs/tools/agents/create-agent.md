@@ -4,6 +4,7 @@ sidebar_label: Create an agent
 description: Create an agent from a template, by describing a task, or by configuring it manually.
 limited: true
 keywords: [Managed Agents, create agent, template, Aiven Data Agents, AI model, system instructions]
+published_url: https://aiven.io/docs/tools/agents/create-agent
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

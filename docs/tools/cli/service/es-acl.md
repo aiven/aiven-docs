@@ -1,5 +1,6 @@
 ---
 title: avn service es-acl
+published_url: https://aiven.io/docs/tools/cli/service/es-acl
 ---
 
 Full list of commands for `avn service es-acl`.

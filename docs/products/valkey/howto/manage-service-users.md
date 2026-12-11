@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for Valkey™ service users
 sidebar_label: Service users
+published_url: https://aiven.io/docs/products/valkey/howto/manage-service-users
 ---
 
 import Tabs from '@theme/Tabs';

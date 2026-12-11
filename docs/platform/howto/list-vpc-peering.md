@@ -1,6 +1,7 @@
 ---
 title: Virtual private cloud (VPC) peering in Aiven
 sidebar_label: VPC peering
+published_url: https://aiven.io/docs/platform/howto/list-vpc-peering
 ---
 
 import DocCardList from '@theme/DocCardList';

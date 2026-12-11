@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for OpenSearch® with cURL
 sidebar_label: cURL
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-with-curl
 ---
 
 Connect to your Aiven for OpenSearch® service with [cURL](https://curl.se/).

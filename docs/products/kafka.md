@@ -1,5 +1,6 @@
 ---
 title: Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka
 ---
 
 Aiven for Apache Kafka® is a fully managed Apache Kafka service for building event-driven applications, data pipelines, and stream processing systems.

@@ -1,6 +1,7 @@
 ---
 title: Connect two PostgreSQL® services via datasource integration
 sidebar_label: Connect two PG services
+published_url: https://aiven.io/docs/products/postgresql/howto/datasource-integration
 ---
 
 There are two types of datasource integrations you can use with Aiven for PostgreSQL®:

@@ -1,6 +1,7 @@
 ---
 title: Advanced parameters for Aiven for Apache Kafka®
 sidebar_label: Advanced parameters
+published_url: https://aiven.io/docs/products/kafka/reference/advanced-params-index
 ---
 
 Advanced parameters let you customize your Aiven for Apache Kafka® service

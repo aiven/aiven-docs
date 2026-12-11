@@ -1,5 +1,6 @@
 ---
 title: Manage groups of users
+published_url: https://aiven.io/docs/platform/howto/manage-groups
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

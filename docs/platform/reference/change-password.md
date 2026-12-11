@@ -1,5 +1,6 @@
 ---
 title: Change your password
+published_url: https://aiven.io/docs/platform/reference/change-password
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"

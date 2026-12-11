@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® to Couchbase
 sidebar_label: Couchbase sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/couchbase-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

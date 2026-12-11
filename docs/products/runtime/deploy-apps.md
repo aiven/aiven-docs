@@ -1,5 +1,6 @@
 ---
 title: Deploy an application
+published_url: https://aiven.io/docs/products/runtime/deploy-apps
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons";

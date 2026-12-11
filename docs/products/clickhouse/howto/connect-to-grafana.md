@@ -1,6 +1,7 @@
 ---
 title: Visualize ClickHouse® data with Grafana®
 sidebar_label: Visualize data with Grafana
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-to-grafana
 ---
 
 You can visualise your ClickHouse® data using Grafana® and Aiven can help you connect the two services.

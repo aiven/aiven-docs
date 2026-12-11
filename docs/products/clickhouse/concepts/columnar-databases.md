@@ -1,6 +1,7 @@
 ---
 title: ClickHouse® as a columnar database
 sidebar_label: Columnar databases
+published_url: https://aiven.io/docs/products/clickhouse/concepts/columnar-databases
 ---
 
 ClickHouse® is a columnar databases that handles data with specific benefits.

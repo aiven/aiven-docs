@@ -1,6 +1,7 @@
 ---
 title: Pricing for Aiven for Apache Kafka®
 sidebar_label: Pricing
+published_url: https://aiven.io/docs/products/kafka/concepts/kafka-pricing
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

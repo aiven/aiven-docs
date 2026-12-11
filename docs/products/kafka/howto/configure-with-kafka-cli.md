@@ -1,6 +1,7 @@
 ---
 title: Manage configurations with Apache Kafka® CLI tools
 sidebar_label: Manage configurations with Kafka CLI
+published_url: https://aiven.io/docs/products/kafka/howto/configure-with-kafka-cli
 ---
 
 Aiven for Apache Kafka® services are fully manageable and customizable via the [Aiven CLI](/docs/tools/cli).

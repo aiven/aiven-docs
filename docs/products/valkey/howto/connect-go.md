@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for Valkey™ with Go
 sidebar_label: Go
+published_url: https://aiven.io/docs/products/valkey/howto/connect-go
 ---
 import CodeBlock from '@theme/CodeBlock';
 import MyComponentSource1 from '!!raw-loader!/code/products/valkey/connect.go';

@@ -1,6 +1,7 @@
 ---
 title: Enable slow query logging for Aiven for MySQL®
 sidebar_label: Slow query logging
+published_url: https://aiven.io/docs/products/mysql/howto/enable-slow-queries
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

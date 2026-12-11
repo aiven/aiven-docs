@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for ClickHouse® with Node.js
 sidebar_label: Node.js
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-nodejs
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® to Splunk
 sidebar_label: Splunk sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/splunk-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

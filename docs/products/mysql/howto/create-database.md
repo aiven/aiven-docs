@@ -1,6 +1,7 @@
 ---
 title: Create Aiven for MySQL® databases
 sidebar_label: Create databases
+published_url: https://aiven.io/docs/products/mysql/howto/create-database
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

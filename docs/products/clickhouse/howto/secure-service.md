@@ -1,6 +1,7 @@
 ---
 title: Secure a managed ClickHouse® service
 sidebar_label: Secure a managed service
+published_url: https://aiven.io/docs/products/clickhouse/howto/secure-service
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

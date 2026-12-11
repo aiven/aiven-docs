@@ -1,6 +1,7 @@
 ---
 title: Copy data between Aiven for ClickHouse® services
 sidebar_label: Copy data between services
+published_url: https://aiven.io/docs/products/clickhouse/howto/copy-data-across-instances
 ---
 
 You can copy data from one ClickHouse® server to another using the `remoteSecure()` function.

@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with Node.js
 sidebar_label: Connect with Node.js
 keywords: [kafka, nodejs, node, quick connect, producer, consumer, mtls, sasl]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-nodejs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

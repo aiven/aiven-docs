@@ -1,5 +1,6 @@
 ---
 title: Reactivate suspended accounts
+published_url: https://aiven.io/docs/platform/howto/reactivate-suspended-project
 ---
 
 If you have bills past due and didn't set up a payment method, your account may be suspended.

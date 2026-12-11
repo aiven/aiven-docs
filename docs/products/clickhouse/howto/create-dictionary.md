@@ -1,6 +1,7 @@
 ---
 title: Create dictionaries in Aiven for ClickHouse®
 sidebar_label: Create dictionaries
+published_url: https://aiven.io/docs/products/clickhouse/howto/create-dictionary
 ---
 
 Create dictionaries in Aiven for ClickHouse® to accelerate queries for better efficiency and performance.

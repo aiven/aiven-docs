@@ -1,6 +1,7 @@
 ---
 title: Manage service users in Aiven for Apache Kafka®
 sidebar_label: Manage service users
+published_url: https://aiven.io/docs/products/kafka/howto/add-manage-service-users
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import Tabs from '@theme/Tabs';

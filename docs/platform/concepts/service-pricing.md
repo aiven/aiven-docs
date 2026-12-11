@@ -1,5 +1,6 @@
 ---
 title: Service pricing
+published_url: https://aiven.io/docs/platform/concepts/service-pricing
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

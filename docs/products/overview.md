@@ -1,5 +1,6 @@
 ---
 title: Products
+published_url: https://aiven.io/docs/products/overview
 ---
 
 import Card from "@site/src/components/Card";

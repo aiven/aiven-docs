@@ -1,6 +1,7 @@
 ---
 title: Backups and migration in Aiven for Valkey™
 sidebar_label: Backups and migration
+published_url: https://aiven.io/docs/products/valkey/backups-migration
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

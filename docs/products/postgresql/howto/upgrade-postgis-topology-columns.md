@@ -1,6 +1,7 @@
 ---
 title: Troubleshoot PostGIS® upgrade issues
 sidebar_label: PostGIS upgrade
+published_url: https://aiven.io/docs/products/postgresql/howto/upgrade-postgis-topology-columns
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

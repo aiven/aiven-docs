@@ -2,6 +2,7 @@
 title: Configure forkless save in Aiven for Valkey™
 sidebar_label: Configure forkless save
 description: Turn forkless save on or off in Aiven for Valkey 9.2 using the Console, CLI, or API. Check memory requirements before turning it off.
+published_url: https://aiven.io/docs/products/valkey/howto/configure-forkless-save
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Connect Aiven for ClickHouse® to external databases via JDBC
 sidebar_label: Connect with JDBC
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-jdbc
 ---
 
 You can use [ClickHouse JDBC driver](https://github.com/ClickHouse/clickhouse-jdbc/tree/master/clickhouse-jdbc) to connect external sources to your Aiven for ClickHouse database.

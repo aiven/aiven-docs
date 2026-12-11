@@ -2,6 +2,7 @@
 title: Bring your own key (BYOK)
 sidebar_label: Bring your own key
 keywords: [BYOK, bring your own key, customer managed key, CMK, encryption at rest, envelope encryption, KMS, key management service, AWS KMS, Google Cloud KMS, OCI Vault, Azure Key Vault, key rotation, key revocation]
+published_url: https://aiven.io/docs/platform/howto/bring-your-own-key
 ---
 
 import Tabs from '@theme/Tabs';

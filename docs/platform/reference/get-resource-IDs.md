@@ -1,5 +1,6 @@
 ---
 title: Get resource IDs
+published_url: https://aiven.io/docs/platform/reference/get-resource-IDs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

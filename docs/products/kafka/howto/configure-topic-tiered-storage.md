@@ -1,5 +1,6 @@
 ---
 title: Enable and configure tiered storage for topics
+published_url: https://aiven.io/docs/products/kafka/howto/configure-topic-tiered-storage
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Dedicated node roles in Aiven for OpenSearch®
 sidebar_label: Dedicated node roles
+published_url: https://aiven.io/docs/products/opensearch/concepts/dedicated-node-roles
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

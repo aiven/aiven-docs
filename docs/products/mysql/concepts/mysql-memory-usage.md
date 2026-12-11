@@ -1,6 +1,7 @@
 ---
 title: Understand MySQL memory usage
 sidebar_label: Memory usage
+published_url: https://aiven.io/docs/products/mysql/concepts/mysql-memory-usage
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

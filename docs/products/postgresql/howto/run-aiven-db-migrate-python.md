@@ -1,6 +1,7 @@
 ---
 title: Migrate between PostgreSQL® instances using aiven-db-migrate in Python
 sidebar_label: aiven-db-migrate in Python
+published_url: https://aiven.io/docs/products/postgresql/howto/run-aiven-db-migrate-python
 ---
 
 The `aiven-db-migrate` tool is an open source project available on

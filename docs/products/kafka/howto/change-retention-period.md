@@ -1,5 +1,6 @@
 ---
 title: Change data retention period
+published_url: https://aiven.io/docs/products/kafka/howto/change-retention-period
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

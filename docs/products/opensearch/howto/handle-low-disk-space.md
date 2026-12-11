@@ -1,6 +1,7 @@
 ---
 title: Handle low disk space in Aiven for OpenSearch®
 sidebar_label: Handle low disk space
+published_url: https://aiven.io/docs/products/opensearch/howto/handle-low-disk-space
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

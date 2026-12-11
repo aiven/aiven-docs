@@ -1,6 +1,7 @@
 ---
 title: Key considerations and system adaptation for OpenSearch® Security management
 sidebar_label: Prepare for OS Security
+published_url: https://aiven.io/docs/products/opensearch/concepts/opensearch-security-considerations
 ---
 
 Before enabling OpenSearch Security management for Aiven for OpenSearch service, understand its impact on your current system and adapt your infrastructure accordingly.

@@ -1,5 +1,6 @@
 ---
 title: Use Azure Private Link with Aiven services
+published_url: https://aiven.io/docs/platform/howto/use-azure-privatelink
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

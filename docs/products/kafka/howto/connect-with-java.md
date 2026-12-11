@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with Java
 sidebar_label: Connect with Java
 keywords: [kafka, java, quick connect, producer, consumer, mtls, sasl]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-java
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

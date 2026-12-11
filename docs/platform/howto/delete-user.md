@@ -1,5 +1,6 @@
 ---
 title: Delete user account
+published_url: https://aiven.io/docs/platform/howto/delete-user
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

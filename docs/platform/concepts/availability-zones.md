@@ -1,5 +1,6 @@
 ---
 title: Availability zones
+published_url: https://aiven.io/docs/platform/concepts/availability-zones
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

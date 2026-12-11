@@ -1,5 +1,6 @@
 ---
 title: Disaster recovery testing
+published_url: https://aiven.io/docs/platform/concepts/disaster-recovery-test-scenarios
 ---
 
 Aiven provides disaster recovery testing services to help you plan for data center or service outages.

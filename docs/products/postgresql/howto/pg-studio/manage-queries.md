@@ -2,6 +2,7 @@
 title: Manage queries in PG Studio
 sidebar_label: Manage queries
 description: Save and organize your queries for reuse.
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio/manage-queries
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

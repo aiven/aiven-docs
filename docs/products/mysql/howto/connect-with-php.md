@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® with PHP
 sidebar_label: PHP
+published_url: https://aiven.io/docs/products/mysql/howto/connect-with-php
 ---
 
 import CodeBlock from '@theme/CodeBlock';

@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with C++
 sidebar_label: Connect with C++
 keywords: [kafka, cpp, c++, quick connect, producer, consumer, mtls, sasl, librdkafka]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-cpp
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

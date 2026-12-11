@@ -1,5 +1,6 @@
 ---
 title: Amazon S3 sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/s3-sink
 ---
 
 Use the Amazon S3 sink connectors to move data from Apache Kafka® topics to Amazon S3 for storage and analytics.

@@ -1,6 +1,7 @@
 ---
 title: "Aiven for MySQL® free tier: migration options"
 sidebar_label: Free tier migration options
+published_url: https://aiven.io/docs/products/mysql/howto/mysql-free-tier-migration-options
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

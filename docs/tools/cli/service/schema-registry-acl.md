@@ -1,5 +1,6 @@
 ---
 title: avn service schema-registry-acl
+published_url: https://aiven.io/docs/tools/cli/service/schema-registry-acl
 ---
 
 Full list of commands for `avn service schema-registry-acl`.

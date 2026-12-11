@@ -1,6 +1,7 @@
 ---
 title: Exactly-once delivery in Aiven for Apache Kafka MirrorMaker 2
 sidebar_label: Exactly-once delivery
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/exactly-once-delivery
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Scale disk storage for your Aiven for MySQL® service
 sidebar_label: Scale disk storage
+published_url: https://aiven.io/docs/products/mysql/howto/scale-disk-storage
 ---
 
 import DiskConcepts from "@site/static/includes/scale-disk-storage-concepts.md";

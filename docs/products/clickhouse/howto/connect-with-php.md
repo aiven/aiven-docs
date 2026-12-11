@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for ClickHouse® with PHP
 sidebar_label: PHP
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-php
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

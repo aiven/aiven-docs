@@ -1,5 +1,6 @@
 ---
 title: Manage application users
+published_url: https://aiven.io/docs/platform/howto/manage-application-users
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

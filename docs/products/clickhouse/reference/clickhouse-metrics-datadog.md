@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® metrics available via Datadog
 sidebar_label: Metrics in Datadog
+published_url: https://aiven.io/docs/products/clickhouse/reference/clickhouse-metrics-datadog
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

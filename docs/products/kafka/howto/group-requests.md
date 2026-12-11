@@ -1,6 +1,7 @@
 ---
 title: Manage group requests
 limited: true
+published_url: https://aiven.io/docs/products/kafka/howto/group-requests
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";

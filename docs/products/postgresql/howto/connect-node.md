@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with NodeJS
 sidebar_label: NodeJS
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-node
 ---
 
 import CodeBlock from '@theme/CodeBlock';

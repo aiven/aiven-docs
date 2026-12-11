@@ -1,6 +1,7 @@
 ---
 title: Enable tiered storage in Aiven for ClickHouse®
 sidebar_label: Enable tiered storage
+published_url: https://aiven.io/docs/products/clickhouse/howto/enable-tiered-storage
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

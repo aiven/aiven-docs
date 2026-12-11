@@ -1,6 +1,7 @@
 ---
 title: Attach VPCs to AWS Transit Gateway
 sidebar_label: Attach VPCs to AWS TGW
+published_url: https://aiven.io/docs/platform/howto/attach-vpc-aws-tgw
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

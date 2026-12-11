@@ -2,6 +2,7 @@
 title: Set up cross-cluster replication for Aiven for OpenSearch®
 limited: true
 sidebar_label: Set up cross-cluster replication
+published_url: https://aiven.io/docs/products/opensearch/howto/setup-cross-cluster-replication-opensearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

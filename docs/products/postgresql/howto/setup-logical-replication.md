@@ -1,6 +1,7 @@
 ---
 title: Set up logical replication to Aiven for PostgreSQL®
 sidebar_label: Set up logical replication
+published_url: https://aiven.io/docs/products/postgresql/howto/setup-logical-replication
 ---
 
 Aiven for PostgreSQL® represents an ideal managed solution for a variety of use cases; remote production systems can be completely migrated to Aiven using different methods including [using Aiven-db-migrate](migrate-aiven-db-migrate) or the standard [dump and restore method](migrate-pg-dump-restore).

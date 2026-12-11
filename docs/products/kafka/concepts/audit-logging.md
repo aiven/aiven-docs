@@ -1,6 +1,7 @@
 ---
 title: Audit logging for Aiven for Apache Kafka®
 sidebar_label: Audit logging
+published_url: https://aiven.io/docs/products/kafka/concepts/audit-logging
 ---
 
 Audit logging for Aiven for Apache Kafka® records Kafka client activity on your service.

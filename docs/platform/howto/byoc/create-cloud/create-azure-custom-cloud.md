@@ -2,6 +2,7 @@
 title: Create a Microsoft Azure-integrated custom cloud
 sidebar_label: Microsoft Azure
 keywords: [Azure, Microsoft Azure, byoc, bring your own cloud, custom cloud]
+published_url: https://aiven.io/docs/platform/howto/byoc/create-cloud/create-azure-custom-cloud
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,5 +1,6 @@
 ---
 title: Built-in SQL editor
+published_url: https://aiven.io/docs/products/flink/concepts/supported-syntax-sql-editor
 ---
 
 The built-in Table SQL editor in the [Aiven

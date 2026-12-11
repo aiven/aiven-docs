@@ -1,5 +1,6 @@
 ---
 title: Request a new connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/request-new-connector
 ---
 
 If you know about new and interesting Apache Kafka® connectors you'd

@@ -2,6 +2,7 @@
 title: Manage Apache Kafka® topics in detail
 sidebar_label: Detailed topic management
 early: true
+published_url: https://aiven.io/docs/products/kafka/howto/manage-topics-details
 ---
 import RelatedPages from "@site/src/components/RelatedPages";
 

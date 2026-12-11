@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for ClickHouse® with Java
 sidebar_label: Java
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-java
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

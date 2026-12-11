@@ -3,6 +3,7 @@ title: Example prompts for Aiven MCP
 sidebar_label: Example prompts
 description: Use Aiven MCP to create and manage PostgreSQL and Apache Kafka services,
   work with data, deploy applications, manage integrations, and troubleshoot services.
+published_url: https://aiven.io/docs/tools/mcp-server/example-prompts
 ---
 
 Use these prompts with your AI assistant to provision and manage Aiven services, work with PostgreSQL and Apache Kafka data, deploy applications, and troubleshoot services.

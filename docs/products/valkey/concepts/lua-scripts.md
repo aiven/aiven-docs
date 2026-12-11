@@ -1,6 +1,7 @@
 ---
 title: Lua scripts with Aiven for Valkey™
 sidebar_label: Lua scripts
+published_url: https://aiven.io/docs/products/valkey/concepts/lua-scripts
 ---
 
 Learn how to leverage the built-in support for Lua scripting in Aiven for Valkey™.

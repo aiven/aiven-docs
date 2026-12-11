@@ -1,6 +1,7 @@
 ---
 title: Schedule Aiven for ClickHouse® backups
 sidebar_label: Configure backups
+published_url: https://aiven.io/docs/products/clickhouse/howto/configure-backup
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

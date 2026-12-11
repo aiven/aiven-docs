@@ -1,5 +1,6 @@
 ---
 title: Online analytical processing
+published_url: https://aiven.io/docs/products/clickhouse/concepts/olap
 ---
 
 Online analytical processing (OLAP) is an approach to producing real-time reports and insights, usually based on large amounts of source data.

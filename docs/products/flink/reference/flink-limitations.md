@@ -1,6 +1,7 @@
 ---
 title: Aiven for Apache Flink® limitation
 sidebar_label: Limitations
+published_url: https://aiven.io/docs/products/flink/reference/flink-limitations
 ---
 
 Because Aiven for Apache Flink is a fully managed service, there are differences between Aiven for Apache Flink and an Apache Flink service you run yourself.

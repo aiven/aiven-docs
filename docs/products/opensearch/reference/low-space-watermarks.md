@@ -1,5 +1,6 @@
 ---
 title: Low disk space watermarks
+published_url: https://aiven.io/docs/products/opensearch/reference/low-space-watermarks
 ---
 
 OpenSearch® relies on three indicators to identify and respond to low disk space.

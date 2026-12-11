@@ -1,6 +1,7 @@
 ---
 title: Perform pre-migration checks
 sidebar_label: Pre-migration check
+published_url: https://aiven.io/docs/products/mysql/howto/do-check-service-migration
 ---
 
 Learn how to find potential errors before starting your database migration process. This can be done by using either the [Aiven CLI](https://github.com/aiven/aiven-client) or the [Aiven REST API](https://api.aiven.io/doc/#section/Introduction).

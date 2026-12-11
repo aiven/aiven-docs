@@ -1,6 +1,7 @@
 ---
 title: Formats for Aiven for ClickHouse® - Aiven for Apache Kafka® data exchange
 sidebar_label: Supported Kafka formats
+published_url: https://aiven.io/docs/products/clickhouse/reference/supported-input-output-formats
 ---
 
 When connecting Aiven for ClickHouse® to Aiven for Apache Kafka® using Aiven integrations, data exchange is possible with the following formats only:

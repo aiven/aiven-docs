@@ -1,5 +1,6 @@
 ---
 title: Troubleshoot connector list unavailable in Apache Kafka® Connect
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/concepts/connect-plugin-list-not-available
 ---
 
 When you try to view connectors in Aiven for Apache Kafka® Connect, you might see the message `connector list not currently available`.

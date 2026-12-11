@@ -1,6 +1,7 @@
 ---
 title: Manage DataHub users
 sidebar_label: Manage users
+published_url: https://aiven.io/docs/products/datahub/manage-datahub-users
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

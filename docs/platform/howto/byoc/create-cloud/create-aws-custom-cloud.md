@@ -2,6 +2,7 @@
 title: Create an AWS-integrated custom cloud
 sidebar_label: Amazon Web Services
 keywords: [AWS, Amazon Web Services, byoc, bring your own cloud, custom cloud]
+published_url: https://aiven.io/docs/platform/howto/byoc/create-cloud/create-aws-custom-cloud
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

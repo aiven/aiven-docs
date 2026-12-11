@@ -1,6 +1,7 @@
 ---
 title: Perform a PostgreSQL® major version upgrade
 sidebar_label: Major version upgrade
+published_url: https://aiven.io/docs/products/postgresql/howto/upgrade
 ---
 
 import Tabs from '@theme/Tabs';

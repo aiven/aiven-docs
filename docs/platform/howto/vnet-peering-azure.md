@@ -1,6 +1,7 @@
 ---
 title: Manage a project VPC peering with Microsoft Azure
 sidebar_label: Azure peering
+published_url: https://aiven.io/docs/platform/howto/vnet-peering-azure
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

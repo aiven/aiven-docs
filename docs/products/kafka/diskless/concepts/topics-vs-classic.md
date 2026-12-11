@@ -1,6 +1,7 @@
 ---
 title: Compare diskless and classic Apache Kafka® topics
 sidebar_label: Diskless vs. classic topics
+published_url: https://aiven.io/docs/products/kafka/diskless/concepts/topics-vs-classic
 ---
 
 Diskless topics are Apache Kafka®-compatible topics that store data in cloud object storage instead of broker-managed local disks.

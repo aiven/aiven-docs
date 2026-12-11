@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for Valkey™ with PHP
 sidebar_label: PHP
+published_url: https://aiven.io/docs/products/valkey/howto/connect-php
 ---
 
 import CodeBlock from '@theme/CodeBlock';

@@ -1,6 +1,7 @@
 ---
 title: Aiven for Apache Flink® architecture
 sidebar_label: Service architecture
+published_url: https://aiven.io/docs/products/flink/concepts/flink-architecture
 ---
 
 At a high level, Flink has a runtime architecture consisting of two types of processes: a **JobManager** and one or more **TaskManager**.

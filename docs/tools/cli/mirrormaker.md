@@ -1,5 +1,6 @@
 ---
 title: avn mirrormaker
+published_url: https://aiven.io/docs/tools/cli/mirrormaker
 ---
 
 Full list of commands for `avn mirrormaker`.

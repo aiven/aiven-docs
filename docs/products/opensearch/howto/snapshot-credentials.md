@@ -1,6 +1,7 @@
 ---
 title: Store and manage snapshot repository credentials in Aiven for OpenSearch®
 sidebar_label: Manage credentials
+published_url: https://aiven.io/docs/products/opensearch/howto/snapshot-credentials
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Troubleshoot Aiven for Valkey™ connection issues
 sidebar_label: Connection issues
+published_url: https://aiven.io/docs/products/valkey/troubleshooting/troubleshoot-connection-issues
 ---
 
 Learn troubleshooting techniques for your Aiven for Valkey™ service and resolve common connection issues.

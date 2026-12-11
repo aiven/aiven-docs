@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® from the command line
 sidebar_label: CLI
+published_url: https://aiven.io/docs/products/mysql/howto/connect-from-cli
 ---
 
 Connect to your Aiven for MySQL® service via the command line with the following tools:

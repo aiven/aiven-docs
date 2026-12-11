@@ -1,5 +1,6 @@
 ---
 title: Send metrics to Datadog
+published_url: https://aiven.io/docs/integrations/datadog/datadog-metrics
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

@@ -2,6 +2,7 @@
 title: Create a custom cloud
 sidebar_label: Create custom clouds
 keywords: [AWS, Amazon Web Services, GCP, Google Cloud Platform, OCI, Oracle Cloud Infrastructure, Azure, Microsoft Azure, byoc, bring your own cloud, custom cloud]
+published_url: https://aiven.io/docs/platform/howto/byoc/create-cloud/create-custom-cloud
 ---
 
 import DocCardList from '@theme/DocCardList';

@@ -2,6 +2,7 @@
 title: Get started with Aiven for Apache Kafka® Connect
 sidebar_label: Get started
 keywords: [quick start]
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/get-started
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Migrate to a different cloud provider or region
 sidebar_label: Change cloud or region
+published_url: https://aiven.io/docs/products/postgresql/howto/migrate-cloud-region
 ---
 
 import ChangeCloud from "@site/static/includes/change-cloud-console.md";

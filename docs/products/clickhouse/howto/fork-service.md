@@ -1,6 +1,7 @@
 ---
 title: Fork your Aiven for ClickHouse® service
 sidebar_label: Fork a service
+published_url: https://aiven.io/docs/products/clickhouse/howto/fork-service
 ---
 
 import ForkConcepts from "@site/static/includes/fork-service-concepts.md";

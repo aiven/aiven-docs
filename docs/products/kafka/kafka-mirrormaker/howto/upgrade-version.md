@@ -2,6 +2,7 @@
 title: Upgrade the MirrorMaker 2 version
 sidebar_label: Upgrade version
 keywords: [mirrormaker2, upgrade, version, kafka]
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/upgrade-version
 ---
 
 import Tabs from "@theme/Tabs";

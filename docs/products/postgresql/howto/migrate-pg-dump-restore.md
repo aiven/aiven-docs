@@ -1,6 +1,7 @@
 ---
 title: Migrate PostgreSQL® databases to Aiven using pg_dump and pg_restore
 sidebar_label: pg_dump & pg_restore
+published_url: https://aiven.io/docs/products/postgresql/howto/migrate-pg-dump-restore
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

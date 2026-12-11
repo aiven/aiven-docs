@@ -1,6 +1,7 @@
 ---
 title: Delete an Aiven for DataHub service
 sidebar_label: Delete service
+published_url: https://aiven.io/docs/products/datahub/delete-service
 ---
 
 import DeleteService from "@site/static/includes/delete-services.md";

@@ -1,6 +1,7 @@
 ---
 title: Aiven for Grafana® version lifecycle
 sidebar_label: Version lifecycle
+published_url: https://aiven.io/docs/products/grafana/reference/version-lifecycle
 ---
 
 import EolPolicyMultiVersioned from "@site/static/includes/eol-policy-multi-versioned.md";

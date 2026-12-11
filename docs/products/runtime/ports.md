@@ -1,6 +1,7 @@
 ---
 title: Manage ports for Aiven Runtime
 sidebar_label: Manage ports
+published_url: https://aiven.io/docs/products/runtime/ports
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Enable JIT in PostgreSQL®
 sidebar_label: Enable JIT
+published_url: https://aiven.io/docs/products/postgresql/howto/enable-jit
 ---
 
 PostgreSQL® 11 introduces a new component in the execution engine, a [Just-in-Time (JIT) expression compiler](https://www.postgresql.org/docs/current/jit-reason.html).

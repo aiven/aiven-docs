@@ -1,5 +1,6 @@
 ---
 title: Out of memory conditions
+published_url: https://aiven.io/docs/platform/concepts/out-of-memory-conditions
 ---
 
 import OutOfMemory from "@site/static/includes/out-of-memory-condition.md";

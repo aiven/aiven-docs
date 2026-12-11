@@ -1,6 +1,7 @@
 ---
 title: Create Compose files for Aiven Runtime
 sidebar_label: Create Compose files
+published_url: https://aiven.io/docs/products/runtime/manifest-files/compose-files
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

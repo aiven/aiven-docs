@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with psql
 sidebar_label: psql
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-psql
 ---
 
 `psql` is a command line tool for PostgreSQL®, useful to manage and

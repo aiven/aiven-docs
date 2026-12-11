@@ -2,6 +2,7 @@
 title: Create an Aiven for Apache Kafka® Professional tier service
 sidebar_label: Create a Professional tier service
 keywords: [create, kafka, service, professional, aiven cloud, standard, classic]
+published_url: https://aiven.io/docs/products/kafka/get-started/create-kafka-service
 ---
 
 import Tabs from '@theme/Tabs';

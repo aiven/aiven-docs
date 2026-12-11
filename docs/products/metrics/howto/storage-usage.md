@@ -1,5 +1,6 @@
 ---
 title: Manage storage
+published_url: https://aiven.io/docs/products/metrics/howto/storage-usage
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

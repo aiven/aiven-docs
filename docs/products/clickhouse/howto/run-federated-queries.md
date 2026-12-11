@@ -1,6 +1,7 @@
 ---
 title: Read and pull data from S3 object storages and web resources over HTTP
 sidebar_label: Run federated queries
+published_url: https://aiven.io/docs/products/clickhouse/howto/run-federated-queries
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

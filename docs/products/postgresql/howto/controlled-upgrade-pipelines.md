@@ -1,6 +1,7 @@
 ---
 title: Controlled upgrade pipelines for your Aiven for PostgreSQL® service
 sidebar_label: Controlled upgrade pipelines
+published_url: https://aiven.io/docs/products/postgresql/howto/controlled-upgrade-pipelines
 ---
 
 import ControlledUpgradesConcepts from "@site/static/includes/controlled-upgrades-concepts.md";

@@ -4,6 +4,7 @@ sidebar_label: Manage integrations
 description: Configure the tools and integrations an agent can use, including access to Aiven resources.
 limited: true
 keywords: [Managed Agents, MCP, integrations, permissions]
+published_url: https://aiven.io/docs/tools/agents/manage-integrations
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

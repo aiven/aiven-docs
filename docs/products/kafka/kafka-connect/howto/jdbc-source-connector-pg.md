@@ -1,6 +1,7 @@
 ---
 title: Create a JDBC source connector from PostgreSQL® to Apache Kafka®
 sidebar_label: JDBC PostgreSQL® source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/jdbc-source-connector-pg
 ---
 
 The JDBC source connector pushes data from a relational database, such as PostgreSQL®, to Apache Kafka® where can be transformed and read by multiple consumers.

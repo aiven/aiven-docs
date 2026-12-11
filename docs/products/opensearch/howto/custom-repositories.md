@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for OpenSearch® custom repositories in the Aiven Console or API
 sidebar_label: In Aiven Console or API
+published_url: https://aiven.io/docs/products/opensearch/howto/custom-repositories
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

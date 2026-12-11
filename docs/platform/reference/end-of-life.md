@@ -1,5 +1,6 @@
 ---
 title: End of life for Aiven services
+published_url: https://aiven.io/docs/platform/reference/end-of-life
 ---
 
 Learn about the upcoming end of life (EOL) for select Aiven services, including timelines, actions after end of life, recommended migration options, and next steps.

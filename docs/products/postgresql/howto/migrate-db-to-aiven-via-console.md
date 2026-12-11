@@ -1,6 +1,7 @@
 ---
 title: Migrate PostgreSQL® databases to Aiven using the Aiven Console
 sidebar_label: Migrate via console
+published_url: https://aiven.io/docs/products/postgresql/howto/migrate-db-to-aiven-via-console
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

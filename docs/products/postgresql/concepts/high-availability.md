@@ -1,6 +1,7 @@
 ---
 title: High availability of Aiven for PostgreSQL®
 sidebar_label: High availability
+published_url: https://aiven.io/docs/products/postgresql/concepts/high-availability
 ---
 
 Aiven for PostgreSQL® is available on a variety of plans, offering different levels of service availability. The selected plan defines the features available.

@@ -1,6 +1,7 @@
 ---
 title: Monitor Aiven documentation changes with GitHub Actions
 sidebar_label: Doc change monitor
+published_url: https://aiven.io/docs/tools/doc-diff-llms
 ---
 
 Set up automated monitoring of the Aiven documentation to track changes and get notifications when content is updated.

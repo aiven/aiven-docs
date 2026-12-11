@@ -1,6 +1,7 @@
 ---
 title: Configure rack awareness in Aiven for Apache Kafka® MirrorMaker 2
 sidebar_label: Configure rack awareness
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/mm2-rack-awareness
 ---
 
 import Tabs from '@theme/Tabs';

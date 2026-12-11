@@ -1,6 +1,7 @@
 ---
 title: Set up an organization VPC peering
 sidebar_label: Organization VPC peering
+published_url: https://aiven.io/docs/platform/howto/list-organization-vpc-peering
 ---
 
 import DocCardList from '@theme/DocCardList';

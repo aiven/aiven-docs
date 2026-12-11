@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® version support policy
 sidebar_label: Version support policy
+published_url: https://aiven.io/docs/products/clickhouse/reference/version-support-policy
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

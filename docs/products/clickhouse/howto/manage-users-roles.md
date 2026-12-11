@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for ClickHouse® users and roles
 sidebar_label: Manage users and roles
+published_url: https://aiven.io/docs/products/clickhouse/howto/manage-users-roles
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

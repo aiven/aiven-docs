@@ -1,6 +1,7 @@
 ---
 title: Create manual PostgreSQL® backups with pg_dump
 sidebar_label: Create manual backups
+published_url: https://aiven.io/docs/products/postgresql/howto/create-manual-backups
 ---
 
 Aiven provides [fully automated backup management for PostgreSQL](/docs/products/postgresql/concepts/pg-backups).

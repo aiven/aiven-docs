@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® via HTTP
 sidebar_label: HTTP sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/http-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

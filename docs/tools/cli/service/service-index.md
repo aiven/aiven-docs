@@ -1,5 +1,6 @@
 ---
 title: avn service index
+published_url: https://aiven.io/docs/tools/cli/service/service-index
 ---
 
 Full list of commands for `avn service index`.

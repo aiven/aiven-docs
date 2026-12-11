@@ -1,6 +1,7 @@
 ---
 title: Check and avoid transaction ID wraparound
 sidebar_label: Transaction ID wraparound
+published_url: https://aiven.io/docs/products/postgresql/howto/check-avoid-transaction-id-wraparound
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -2,6 +2,7 @@
 title: Use the REST API
 sidebar_label: REST API
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/rest-api
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

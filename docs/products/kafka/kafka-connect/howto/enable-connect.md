@@ -1,5 +1,6 @@
 ---
 title: Enable Apache Kafka® Connect on Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/enable-connect
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

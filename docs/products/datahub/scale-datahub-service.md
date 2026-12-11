@@ -1,6 +1,7 @@
 ---
 title: Scale Aiven for DataHub services
 sidebar_label: Scale DataHub services
+published_url: https://aiven.io/docs/products/datahub/scale-datahub-service
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

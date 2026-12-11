@@ -1,6 +1,7 @@
 ---
 title: Extensions on Aiven for PostgreSQL®
 sidebar_label: Supported extensions
+published_url: https://aiven.io/docs/products/postgresql/reference/list-of-extensions
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

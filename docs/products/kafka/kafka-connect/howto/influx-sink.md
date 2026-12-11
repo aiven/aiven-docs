@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® to InfluxDB®
 sidebar_label: InfluxDB® sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/influx-sink
 ---
 
 import Tabs from '@theme/Tabs';

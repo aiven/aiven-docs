@@ -1,6 +1,7 @@
 ---
 title: Manage project virtual private clouds (VPCs) in Aiven
 sidebar_label: Manage project VPCs
+published_url: https://aiven.io/docs/platform/howto/manage-project-vpc
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

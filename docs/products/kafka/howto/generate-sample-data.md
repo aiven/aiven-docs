@@ -2,6 +2,7 @@
 title: Stream sample data from the Aiven Console
 sidebar_label: Stream sample data
 keywords: [sample data, test messages, kafka, data stream, onboarding]
+published_url: https://aiven.io/docs/products/kafka/howto/generate-sample-data
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

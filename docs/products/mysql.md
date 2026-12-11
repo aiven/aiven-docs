@@ -1,5 +1,6 @@
 ---
 title: Aiven for MySQL®
+published_url: https://aiven.io/docs/products/mysql
 ---
 
 import DocCardList from '@theme/DocCardList';

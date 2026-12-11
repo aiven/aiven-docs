@@ -2,6 +2,7 @@
 title: Perform Aiven for PostgreSQL® failback to the primary region
 sidebar_label: Failback
 limited: true
+published_url: https://aiven.io/docs/products/postgresql/crdr/failover/crdr-revert-to-primary
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

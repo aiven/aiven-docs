@@ -1,6 +1,7 @@
 ---
 title: Access PgBouncer statistics for Aiven for PostgreSQL®
 sidebar_label: PgBouncer statistics
+published_url: https://aiven.io/docs/products/postgresql/howto/pgbouncer-stats
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

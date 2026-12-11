@@ -1,6 +1,7 @@
 ---
 title: Estimate the maximum number of connections for Aiven for Valkey™
 sidebar_label: Estimate max connections
+published_url: https://aiven.io/docs/products/valkey/howto/estimate-max-number-of-connections
 ---
 
 The number of simultaneous connections for Aiven for Valkey™ depends on the total available memory on the server.

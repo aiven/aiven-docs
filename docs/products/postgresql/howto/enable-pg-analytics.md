@@ -2,6 +2,7 @@
 title: Enable PostgreSQL for Analytics on Aiven for PostgreSQL®
 sidebar_label: Enable PostgreSQL for Analytics
 early: true
+published_url: https://aiven.io/docs/products/postgresql/howto/enable-pg-analytics
 ---
 
 import Tabs from '@theme/Tabs';

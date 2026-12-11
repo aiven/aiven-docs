@@ -1,5 +1,6 @@
 ---
 title: Rotate SCIM tokens
+published_url: https://aiven.io/docs/platform/howto/saml/rotate-scim-token
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

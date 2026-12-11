@@ -1,6 +1,7 @@
 ---
 title: Add OneLogin as an identity provider to an Aiven Runtime application
 sidebar_label: Add OneLogin
+published_url: https://aiven.io/docs/products/runtime/authentication/oidc-onelogin
 ---
 
 import Permissions from "@site/static/includes/oidc-idp-apps-permissions.md";

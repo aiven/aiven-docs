@@ -1,5 +1,6 @@
 ---
 title: Index retention patterns
+published_url: https://aiven.io/docs/products/opensearch/howto/set_index_retention_patterns
 ---
 
 import Tabs from '@theme/Tabs';

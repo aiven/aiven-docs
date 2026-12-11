@@ -1,6 +1,7 @@
 ---
 title: Aiven Runtime logs
 sidebar_label: Runtime logs
+published_url: https://aiven.io/docs/products/runtime/runtime-logs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Manage users and access control in Aiven for OpenSearch®
 sidebar_label: Manage users and access
+published_url: https://aiven.io/docs/products/opensearch/howto/control_access_to_content
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Troubleshoot Apache Kafka® consumer connections
 sidebar_label: Consumer connections issues
+published_url: https://aiven.io/docs/products/kafka/troubleshooting/troubleshoot-consumer-disconnections
 ---
 
 Apache Kafka® consumers sometimes experience disconnections from a cluster node.

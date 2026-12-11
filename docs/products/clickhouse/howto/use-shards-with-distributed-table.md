@@ -1,6 +1,7 @@
 ---
 title: Enable reading and writing data across shards in Aiven for ClickHouse®
 sidebar_label: Use shards with distributed tables
+published_url: https://aiven.io/docs/products/clickhouse/howto/use-shards-with-distributed-table
 ---
 
 If your Aiven for ClickHouse® service uses multiple shards, the data is replicated only between nodes of the same shard.

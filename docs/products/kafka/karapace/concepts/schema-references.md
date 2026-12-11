@@ -1,6 +1,7 @@
 ---
 title: Schema references in Karapace
 sidebar_label: Schema references
+published_url: https://aiven.io/docs/products/kafka/karapace/concepts/schema-references
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,5 +1,6 @@
 ---
 title: Search for services
+published_url: https://aiven.io/docs/platform/howto/search-services
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

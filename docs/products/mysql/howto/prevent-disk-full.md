@@ -1,6 +1,7 @@
 ---
 title: Prevent running out of disk space
 sidebar_label: Prevent full disk
+published_url: https://aiven.io/docs/products/mysql/howto/prevent-disk-full
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

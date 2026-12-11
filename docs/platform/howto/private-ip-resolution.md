@@ -1,5 +1,6 @@
 ---
 title: Handle resolution errors of private IP addresses
+published_url: https://aiven.io/docs/platform/howto/private-ip-resolution
 ---
 
 When an Aiven service is placed in a VPC (Virtual Private Cloud), the DNS hostname of the service resolves to a private IP address within the VPC's network address range.

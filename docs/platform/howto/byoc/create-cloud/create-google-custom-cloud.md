@@ -2,6 +2,7 @@
 title: Create a Google-integrated custom cloud
 sidebar_label: Google Cloud
 keywords: [Google Cloud, GCP, Google Cloud Platform, byoc, bring your own cloud, custom cloud]
+published_url: https://aiven.io/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

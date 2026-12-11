@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® limits and limitations
 sidebar_label: Limits and limitations
+published_url: https://aiven.io/docs/products/clickhouse/reference/limitations
 ---
 
 import ClickHouseTotalStorageLimitation from '@site/static/includes/clickhouse-storage-limitation.md';

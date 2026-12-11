@@ -1,6 +1,7 @@
 ---
 title: Interfaces and drivers supported in Aiven for ClickHouse®
 sidebar_label: Interfaces and drivers
+published_url: https://aiven.io/docs/products/clickhouse/reference/supported-interfaces-drivers
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

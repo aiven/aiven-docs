@@ -1,6 +1,7 @@
 ---
 title: SAML identity providers and verified domains
 sidebar_label: Identity providers
+published_url: https://aiven.io/docs/platform/howto/list-identity-providers
 ---
 
 Set up single sign-on (SSO) access to Aiven through a Security Assertion Markup Language (SAML) compliant identity provider (IdP). This lets you centrally manage your users in your IdP while giving them a seamless login experience.

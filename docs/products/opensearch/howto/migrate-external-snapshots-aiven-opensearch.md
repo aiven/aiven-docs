@@ -1,6 +1,7 @@
 ---
 title: Migrate external OpenSearch or Elasticsearch snapshots to Aiven
 sidebar_label: Migrate snapshots to Aiven
+published_url: https://aiven.io/docs/products/opensearch/howto/migrate-external-snapshots-aiven-opensearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

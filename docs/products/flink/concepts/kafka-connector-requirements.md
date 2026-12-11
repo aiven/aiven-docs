@@ -1,5 +1,6 @@
 ---
 title: Settings for Apache Kafka® connectors
+published_url: https://aiven.io/docs/products/flink/concepts/kafka-connector-requirements
 ---
 
 Explore the necessary settings for standard and upsert Kafka connectors in Aiven for Apache Flink®.

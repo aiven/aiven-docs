@@ -1,6 +1,7 @@
 ---
 title: Supported Valkey™ modules
 sidebar_label: Modules
+published_url: https://aiven.io/docs/products/valkey/reference/valkey-modules
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

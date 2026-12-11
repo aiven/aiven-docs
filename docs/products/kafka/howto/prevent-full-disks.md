@@ -1,5 +1,6 @@
 ---
 title: Prevent full disks
+published_url: https://aiven.io/docs/products/kafka/howto/prevent-full-disks
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

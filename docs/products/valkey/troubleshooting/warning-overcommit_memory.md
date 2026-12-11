@@ -1,6 +1,7 @@
 ---
 title: Handle the overcommit memory warning
 sidebar_label: Overcommit memory
+published_url: https://aiven.io/docs/products/valkey/troubleshooting/warning-overcommit_memory
 ---
 
 When starting an Aiven for Valkey™ service in the [Aiven Console](https://console.aiven.io/),

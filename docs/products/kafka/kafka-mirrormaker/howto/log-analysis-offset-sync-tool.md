@@ -1,6 +1,7 @@
 ---
 title: Offset sync status analysis for Apache Kafka® MirrorMaker 2
 sidebar_label: Offset sync status analysis
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/log-analysis-offset-sync-tool
 ---
 
 Analyze offset synchronization status between source and target clusters with Aiven’s offset sync inspection tool for Aiven for Apache Kafka MirrorMaker 2.

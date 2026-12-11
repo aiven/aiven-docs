@@ -1,5 +1,6 @@
 ---
 title: Create a Slack-based Apache Flink® table
+published_url: https://aiven.io/docs/products/flink/howto/slack-connector
 ---
 
 With Aiven's Slack Connector for Apache Flink®, you can create sink

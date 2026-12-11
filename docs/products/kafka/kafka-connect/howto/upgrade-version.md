@@ -3,6 +3,7 @@ title: Upgrade the Kafka Connect version
 sidebar_label: Upgrade version
 description: Upgrade an Aiven for Apache Kafka Connect service to a later supported version in the console, CLI, or API without recreating it. You can't downgrade.
 keywords: [kafka connect, upgrade, version, kafka]
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/upgrade-version
 ---
 
 import Tabs from "@theme/Tabs";

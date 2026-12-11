@@ -1,6 +1,7 @@
 ---
 title: Aiven for Grafana® OAuth configuration and security considerations
 sidebar_label: OAuth configuration
+published_url: https://aiven.io/docs/products/grafana/howto/oauth-configuration
 ---
 
 Grafana version 9.5.5 introduced significant changes to the OAuth email lookup behavior to enhance security. However, some users may need to revert to the previous behavior as seen in Grafana 9.5.3.

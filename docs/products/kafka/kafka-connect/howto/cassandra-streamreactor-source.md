@@ -1,6 +1,7 @@
 ---
 title: Create a Stream Reactor source connector from Apache Cassandra® to Apache Kafka®
 sidebar_label: Stream Reactor Apache Cassandra® source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/cassandra-streamreactor-source
 ---
 
 import Tabs from '@theme/Tabs';

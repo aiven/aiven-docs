@@ -1,6 +1,7 @@
 ---
 title: Batching and delivery in diskless topics
 sidebar_label: Batching and delivery
+published_url: https://aiven.io/docs/products/kafka/diskless/concepts/batching-and-delivery
 ---
 
 Diskless topics use a batching-based delivery model designed for cloud-native environments.

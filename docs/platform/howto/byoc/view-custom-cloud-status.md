@@ -1,6 +1,7 @@
 ---
 title: View the status of a custom cloud
 sidebar_label: View custom cloud status
+published_url: https://aiven.io/docs/platform/howto/byoc/view-custom-cloud-status
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,5 +1,6 @@
 ---
 title: Manage projects
+published_url: https://aiven.io/docs/platform/howto/manage-project
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

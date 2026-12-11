@@ -1,6 +1,7 @@
 ---
 title: Create a Google Pub/Sub source connector to Apache Kafka®
 sidebar_label: Google Pub/Sub source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/gcp-pubsub-source
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

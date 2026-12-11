@@ -2,6 +2,7 @@
 title: Write and run queries in PG Studio
 sidebar_label: Write and run queries
 description: Use the SQL editor to write, edit, and execute queries.
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio/write-run-queries
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

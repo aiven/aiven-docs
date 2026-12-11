@@ -1,6 +1,7 @@
 ---
 title: S3 table function file formats in Aiven for ClickHouse®
 sidebar_label: S3 file formats
+published_url: https://aiven.io/docs/products/clickhouse/reference/s3-supported-file-formats
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

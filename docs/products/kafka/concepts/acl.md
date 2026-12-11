@@ -1,6 +1,7 @@
 ---
 title: Access Control Lists in Aiven for Apache Kafka®
 sidebar_label: Access control lists
+published_url: https://aiven.io/docs/products/kafka/concepts/acl
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Set up Kafka OAuth 2.0/OIDC authentication with AWS IAM using Outbound Identity Federation
 sidebar_label: OAuth 2.0/OIDC with AWS IAM
+published_url: https://aiven.io/docs/products/kafka/howto/kafka-oauth2-aws-iam
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

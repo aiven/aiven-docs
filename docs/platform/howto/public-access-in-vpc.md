@@ -1,5 +1,6 @@
 ---
 title: Enable public access in VPCs
+published_url: https://aiven.io/docs/platform/howto/public-access-in-vpc
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

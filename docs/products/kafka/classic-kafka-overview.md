@@ -1,5 +1,6 @@
 ---
 title: Classic Kafka overview
+published_url: https://aiven.io/docs/products/kafka/classic-kafka-overview
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

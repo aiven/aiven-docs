@@ -1,6 +1,7 @@
 ---
 title: Create an Iceberg sink connector for Aiven for Apache Kafka®
 sidebar_label: Iceberg sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/iceberg-sink-connector
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

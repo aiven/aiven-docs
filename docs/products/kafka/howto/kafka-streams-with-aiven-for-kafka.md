@@ -1,5 +1,6 @@
 ---
 title: Use Apache Kafka® Streams with Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/howto/kafka-streams-with-aiven-for-kafka
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

@@ -1,6 +1,7 @@
 ---
 title: User and access management
 sidebar_label: Overview
+published_url: https://aiven.io/docs/platform/concepts/user-access-management
 ---
 
 There are several types of users in the Aiven Platform:

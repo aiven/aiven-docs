@@ -1,5 +1,6 @@
 ---
 title: Disable foreign key checks
+published_url: https://aiven.io/docs/products/mysql/howto/disable-foreign-key-checks
 ---
 
 All Aiven for MySQL® services have foreign key checks enabled by default helping in keeping referential integrity across tables. However, you might want to disable it for a particular session.

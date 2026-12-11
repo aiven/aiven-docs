@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® metrics available via Prometheus
 sidebar_label: Metrics in Prometheus
+published_url: https://aiven.io/docs/products/clickhouse/reference/clickhouse-metrics-prometheus
 ---
 
 List of all metrics available via Prometheus for Aiven for ClickHouse® services.

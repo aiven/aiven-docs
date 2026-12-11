@@ -1,6 +1,7 @@
 ---
 title: Aiven for OpenSearch® limits and limitations
 sidebar_label: Limits and limitations
+published_url: https://aiven.io/docs/products/opensearch/reference/opensearch-limitations
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

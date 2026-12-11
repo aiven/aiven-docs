@@ -1,5 +1,6 @@
 ---
 title: Switchover & switchback
+published_url: https://aiven.io/docs/products/postgresql/crdr/switchover/list-switchover
 ---
 
 import DocCardList from '@theme/DocCardList';

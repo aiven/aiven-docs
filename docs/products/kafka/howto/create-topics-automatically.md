@@ -1,5 +1,6 @@
 ---
 title: Create Apache Kafka® topics automatically
+published_url: https://aiven.io/docs/products/kafka/howto/create-topics-automatically
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

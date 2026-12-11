@@ -1,6 +1,7 @@
 ---
 title: Virtual private clouds (VPCs) in Aiven
 sidebar_label: VPCs overview
+published_url: https://aiven.io/docs/platform/concepts/vpcs
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

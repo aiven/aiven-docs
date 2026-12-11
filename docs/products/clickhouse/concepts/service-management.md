@@ -1,6 +1,7 @@
 ---
 title: Service management in Aiven for ClickHouse®
 sidebar_label: Service management
+published_url: https://aiven.io/docs/products/clickhouse/concepts/service-management
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Enable OIDC authentication for Aiven for DataHub
 sidebar_label: Enable OIDC authentication
+published_url: https://aiven.io/docs/products/datahub/enable-oidc-auth-datahub
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

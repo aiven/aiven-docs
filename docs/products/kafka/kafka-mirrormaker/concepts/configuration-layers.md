@@ -1,6 +1,7 @@
 ---
 title: Configuration and tuning for Aiven for Apache Kafka® MirrorMaker 2
 sidebar_label: Configuration and tuning
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/concepts/configuration-layers
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

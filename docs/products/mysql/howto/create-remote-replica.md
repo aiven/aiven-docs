@@ -1,6 +1,7 @@
 ---
 title: Create Aiven for MySQL® read replicas
 sidebar_label: Create read replica
+published_url: https://aiven.io/docs/products/mysql/howto/create-remote-replica
 ---
 
 import CreateReplica from "@site/static/includes/create-replica-console.md";

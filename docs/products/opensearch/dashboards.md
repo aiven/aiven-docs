@@ -1,5 +1,6 @@
 ---
 title: OpenSearch® Dashboards
+published_url: https://aiven.io/docs/products/opensearch/dashboards
 ---
 
 import Kibana from "@site/static/includes/trademark-kibana.md"

@@ -1,5 +1,6 @@
 ---
 title: Aiven for Apache Flink®
+published_url: https://aiven.io/docs/products/flink
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

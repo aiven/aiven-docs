@@ -1,6 +1,7 @@
 ---
 title: Understand Aiven for MySQL® backups
 sidebar_label: Backups
+published_url: https://aiven.io/docs/products/mysql/concepts/mysql-backups
 ---
 
 import EditBackupSchedule from "@site/static/includes/service-backups-instructions.md";

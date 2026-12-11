@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® version lifecycle
 sidebar_label: Version EOL dates
+published_url: https://aiven.io/docs/products/clickhouse/reference/version-lifecycle
 ---
 
 import EolPolicyMultiVersioned from "@site/static/includes/eol-policy-multi-versioned.md";

@@ -1,6 +1,7 @@
 ---
 title: Create an IBM MQ sink connector in Aiven for Apache Kafka®
 sidebar_label: IBM MQ sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/ibm-mq-sink-connector
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

@@ -1,6 +1,7 @@
 ---
 title: Aiven for OpenSearch® metrics sent to Datadog
 sidebar_label: Monitor OS with Datadog
+published_url: https://aiven.io/docs/products/opensearch/howto/datadog-metrics
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

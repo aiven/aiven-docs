@@ -1,6 +1,7 @@
 ---
 title: Generate Java classes from Avro schemas
 sidebar_label: Generate Avro classes
+published_url: https://aiven.io/docs/products/kafka/howto/generate-avro-java-classes
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

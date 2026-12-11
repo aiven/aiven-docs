@@ -2,6 +2,7 @@
 title: Perform Aiven for PostgreSQL® switchback to the primary region
 sidebar_label: Switchback
 limited: true
+published_url: https://aiven.io/docs/products/postgresql/crdr/switchover/crdr-switchback
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

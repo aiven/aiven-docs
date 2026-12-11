@@ -4,6 +4,7 @@ sidebar_label: Agent permissions
 description: Understand who can manage agents and control what agents can access in your Aiven project through Aiven MCP.
 limited: true
 keywords: [Managed Agents, MCP, permissions, MCP roles, roles, tokens]
+published_url: https://aiven.io/docs/tools/agents/permissions
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

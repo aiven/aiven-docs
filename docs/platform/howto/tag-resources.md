@@ -1,5 +1,6 @@
 ---
 title: Use resource tags
+published_url: https://aiven.io/docs/platform/howto/tag-resources
 ---
 
 import TagService from "@site/static/includes/tag-services.md";

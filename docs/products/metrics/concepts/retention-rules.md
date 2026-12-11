@@ -1,6 +1,7 @@
 ---
 title: Retention rules in Aiven for Metrics
 sidebar_label: Retention rules
+published_url: https://aiven.io/docs/products/metrics/concepts/retention-rules
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

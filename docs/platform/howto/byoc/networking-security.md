@@ -1,6 +1,7 @@
 ---
 title: Bring your own cloud networking and security
 sidebar_label: Networking & security
+published_url: https://aiven.io/docs/platform/howto/byoc/networking-security
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

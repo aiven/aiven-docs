@@ -3,6 +3,7 @@ title: Edit Aiven for PostgreSQL® table data in PG Studio
 sidebar_label: Edit table data
 description: Update values in your tables directly in the data grid, without writing SQL.
 keywords: ["edit rows", "update table data", "data grid", "table editor", "Tables", "PG Studio"]
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio/edit-table-data
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

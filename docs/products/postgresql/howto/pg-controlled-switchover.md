@@ -2,6 +2,7 @@
 title: Controlled maintenance updates in Aiven for PostgreSQL®
 sidebar_label: Controlled switchover
 limited: true
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-controlled-switchover
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

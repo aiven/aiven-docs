@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® with DBeaver
 sidebar_label: DBeaver
+published_url: https://aiven.io/docs/products/mysql/howto/connect-with-dbeaver
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

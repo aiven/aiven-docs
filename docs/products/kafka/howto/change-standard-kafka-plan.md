@@ -1,6 +1,7 @@
 ---
 title: Change the plan for your Standard Kafka service
 sidebar_label: Change Standard Kafka plan
+published_url: https://aiven.io/docs/products/kafka/howto/change-standard-kafka-plan
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,5 +1,6 @@
 ---
 title: Enable automatic restart for Apache Kafka® Connect connectors
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/enable-automatic-restart
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

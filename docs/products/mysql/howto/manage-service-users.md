@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for MySQL® service users
 sidebar_label: Service users
+published_url: https://aiven.io/docs/products/mysql/howto/manage-service-users
 ---
 
 import Tabs from '@theme/Tabs';

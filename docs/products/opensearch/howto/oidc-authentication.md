@@ -1,6 +1,7 @@
 ---
 title: Enable OpenID Connect authentication on Aiven for OpenSearch®
 sidebar_label: OIDC authentication
+published_url: https://aiven.io/docs/products/opensearch/howto/oidc-authentication
 ---
 
 OpenID Connect (OIDC) is an authentication protocol that builds on top of the OAuth 2.0 protocol.

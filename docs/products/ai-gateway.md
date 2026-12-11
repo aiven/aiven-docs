@@ -2,6 +2,7 @@
 title: AI gateway overview
 sidebar_label: Overview
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway
 ---
 
 AI gateway lets you access multiple AI models through one endpoint.

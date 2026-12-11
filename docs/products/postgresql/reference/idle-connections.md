@@ -1,6 +1,7 @@
 ---
 title: Keep-alive connections parameters
 sidebar_label: Keep-alive parameters
+published_url: https://aiven.io/docs/products/postgresql/reference/idle-connections
 ---
 
 PostgreSQL® keep-alive connection parameters are useful to manage Idle

@@ -1,6 +1,7 @@
 ---
 title: Create a Google Pub/Sub Lite source connector to Apache Kafka®
 sidebar_label: Google Pub/Sub Lite source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/gcp-pubsub-lite-source
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

@@ -1,6 +1,7 @@
 ---
 title: Configure preferred availability zones
 sidebar_label: Configure preferred zones
+published_url: https://aiven.io/docs/products/kafka/howto/configure-preferred-zones
 ---
 
 import Tabs from '@theme/Tabs';

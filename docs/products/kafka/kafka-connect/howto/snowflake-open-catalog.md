@@ -1,6 +1,7 @@
 ---
 title: Configure the Iceberg sink connector with Snowflake Open Catalog
 sidebar_label: Snowflake Open Catalog (Polaris)
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/snowflake-open-catalog
 ---
 
 import CreateIcebergSinkConnector from "@site/static/includes/create-iceberg-sink-connector.md";

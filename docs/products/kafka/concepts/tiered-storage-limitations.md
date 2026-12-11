@@ -1,5 +1,6 @@
 ---
 title: Trade-offs and limitations
+published_url: https://aiven.io/docs/products/kafka/concepts/tiered-storage-limitations
 ---
 import RelatedPages from "@site/src/components/RelatedPages";
 

@@ -1,6 +1,7 @@
 ---
 title: Update integration configurations for Aiven for Apache Kafka® MirrorMaker 2
 sidebar_label: Update integration configurations
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/update-integration-configurations
 ---
 
 import Tabs from '@theme/Tabs';

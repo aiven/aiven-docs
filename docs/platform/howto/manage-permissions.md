@@ -1,5 +1,6 @@
 ---
 title: Manage permissions
+published_url: https://aiven.io/docs/platform/howto/manage-permissions
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

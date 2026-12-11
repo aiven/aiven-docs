@@ -1,6 +1,7 @@
 ---
 title: Billing and payment
 sidebar_label: Overview
+published_url: https://aiven.io/docs/platform/concepts/billing-and-payment
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

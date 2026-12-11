@@ -1,5 +1,6 @@
 ---
 title: Cloud security
+published_url: https://aiven.io/docs/platform/concepts/cloud-security
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

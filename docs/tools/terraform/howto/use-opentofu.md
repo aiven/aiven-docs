@@ -1,6 +1,7 @@
 ---
 title: Use OpenTofu with Aiven Provider for Terraform
 sidebar_label: Use OpenTofu
+published_url: https://aiven.io/docs/tools/terraform/howto/use-opentofu
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

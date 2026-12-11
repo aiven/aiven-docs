@@ -1,5 +1,6 @@
 ---
 title: Use Google Private Service Connect with Aiven services
+published_url: https://aiven.io/docs/platform/howto/use-google-private-service-connect
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

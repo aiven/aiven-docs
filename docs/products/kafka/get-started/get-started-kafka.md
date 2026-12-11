@@ -1,6 +1,7 @@
 ---
 title: Get started with Aiven for Apache Kafka®
 sidebar_label: Get started
+published_url: https://aiven.io/docs/products/kafka/get-started/get-started-kafka
 ---
 
 Create a managed Apache Kafka® service on Aiven.

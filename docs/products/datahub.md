@@ -1,5 +1,6 @@
 ---
 title: Aiven for DataHub
+published_url: https://aiven.io/docs/products/datahub
 ---
 
 Aiven for [DataHub](https://docs.datahub.com/docs/features) is a cost-effective data catalog that integrates seamlessly with Aiven services.

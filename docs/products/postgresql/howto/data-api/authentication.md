@@ -3,6 +3,7 @@ title: Configure authentication for Aiven for PostgreSQL® Data API
 sidebar_label: Authentication
 description: Authenticate Data API requests with JWTs from your own identity provider, and authorize with PostgreSQL roles.
 early: true
+published_url: https://aiven.io/docs/products/postgresql/howto/data-api/authentication
 ---
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";

@@ -1,5 +1,6 @@
 ---
 title: Service backups
+published_url: https://aiven.io/docs/platform/concepts/service_backups
 ---
 
 import ServiceBackupsConcepts from "@site/static/includes/service-backups-concepts.md";

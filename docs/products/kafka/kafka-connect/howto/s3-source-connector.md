@@ -1,6 +1,7 @@
 ---
 title: Create an Amazon S3 source connector for Aiven for Apache Kafka®
 sidebar_label: Amazon S3 source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/s3-source-connector
 ---
 
 import Tabs from '@theme/Tabs';

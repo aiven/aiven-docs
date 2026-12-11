@@ -2,6 +2,7 @@
 title: Replicate PostgreSQL® tables to Aiven for ClickHouse® using CDC
 limited: true
 sidebar_label: Replicate from PostgreSQL (CDC)
+published_url: https://aiven.io/docs/products/clickhouse/howto/replicate-postgresql-cdc
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

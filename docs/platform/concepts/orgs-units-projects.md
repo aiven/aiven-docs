@@ -1,6 +1,7 @@
 ---
 title: Organizations, units, and projects
 sidebar_label: Overview
+published_url: https://aiven.io/docs/platform/concepts/orgs-units-projects
 ---
 
 import OrgHierarchy from "@site/static/images/content/figma/organizations-hierarchy.png";

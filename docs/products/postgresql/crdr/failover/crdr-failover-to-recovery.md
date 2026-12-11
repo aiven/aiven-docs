@@ -2,6 +2,7 @@
 title: Perform Aiven for PostgreSQL® failover to the recovery region
 sidebar_label: Failover
 limited: true
+published_url: https://aiven.io/docs/products/postgresql/crdr/failover/crdr-failover-to-recovery
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

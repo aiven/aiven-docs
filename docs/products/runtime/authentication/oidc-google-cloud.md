@@ -1,6 +1,7 @@
 ---
 title: Add Google Cloud as an identity provider to an Aiven Runtime application
 sidebar_label: Add Google Cloud
+published_url: https://aiven.io/docs/products/runtime/authentication/oidc-google-cloud
 ---
 
 import Permissions from "@site/static/includes/oidc-idp-apps-permissions.md";

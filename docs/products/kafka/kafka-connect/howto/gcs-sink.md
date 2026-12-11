@@ -1,6 +1,7 @@
 ---
 title: Create a Google Cloud Storage sink connector for Apache Kafka®
 sidebar_label: Google Cloud Storage sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/gcs-sink
 ---
 
 import Tabs from '@theme/Tabs';

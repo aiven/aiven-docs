@@ -1,6 +1,7 @@
 ---
 title: KRaft in Aiven for Apache Kafka®
 sidebar_label: KRaft
+published_url: https://aiven.io/docs/products/kafka/concepts/kraft-mode
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

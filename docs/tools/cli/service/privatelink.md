@@ -1,5 +1,6 @@
 ---
 title: avn service privatelink
+published_url: https://aiven.io/docs/tools/cli/service/privatelink
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

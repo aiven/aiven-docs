@@ -2,6 +2,7 @@
 title: Enable IPv6 connectivity for Aiven for Apache Kafka®
 sidebar_label: Enable IPv6 connectivity
 early: true
+published_url: https://aiven.io/docs/products/kafka/howto/ipv6-client-connectivity
 ---
 
 import Tabs from '@theme/Tabs';

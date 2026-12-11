@@ -2,6 +2,7 @@
 title: Security and connections in PG Studio
 sidebar_label: Security and connections
 description: Understand how PG Studio connects and protects your data.
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio/security-connections
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

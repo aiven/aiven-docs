@@ -2,6 +2,7 @@
 title: Get started with Aiven for ClickHouse®
 sidebar_label: Get started
 keywords: [quick start]
+published_url: https://aiven.io/docs/products/clickhouse/get-started
 ---
 
 import Tabs from '@theme/Tabs';

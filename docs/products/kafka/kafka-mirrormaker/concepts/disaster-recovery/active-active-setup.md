@@ -1,5 +1,6 @@
 ---
 title: MirrorMaker 2 active-active setup
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/concepts/disaster-recovery/active-active-setup
 ---
 
 import Activeactive from "@site/static/images/content/figma/mirrormaker-active-active.png";

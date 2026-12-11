@@ -2,6 +2,7 @@
 title: Switch a classic topic to a diskless topic
 sidebar_label: Switch to a diskless topic
 early: true
+published_url: https://aiven.io/docs/products/kafka/howto/switch-topic-to-diskless
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Perform DBA-type tasks in Aiven for PostgreSQL®
 sidebar_label: DBA-type tasks
+published_url: https://aiven.io/docs/products/postgresql/concepts/dba-tasks-pg
 ---
 
 Aiven doesn't allow superuser access to Aiven for PostgreSQL® services. However, most DBA-type actions are still available through other methods.

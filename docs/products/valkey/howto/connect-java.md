@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for Valkey™ with Java
 sidebar_label: Java
+published_url: https://aiven.io/docs/products/valkey/howto/connect-java
 ---
 
 import CodeBlock from '@theme/CodeBlock';

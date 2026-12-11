@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with Go
 sidebar_label: Connect with Go
 keywords: [kafka, go, golang, quick connect, producer, consumer, mtls, sasl]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-go
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

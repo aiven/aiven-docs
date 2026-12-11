@@ -2,6 +2,7 @@
 title: Use AWS PrivateLink with BYOC services
 sidebar_label: Use AWS PrivateLink
 limited: true
+published_url: https://aiven.io/docs/platform/howto/byoc/aws-privatelink-byoc
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

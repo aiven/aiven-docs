@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for Valkey™ with valkey-cli
 sidebar_label: valkey-cli
+published_url: https://aiven.io/docs/products/valkey/howto/connect-valkey-cli
 ---
 
 Learn how to establish a connection to an Aiven for Valkey™ service using the `valkey-cli`.

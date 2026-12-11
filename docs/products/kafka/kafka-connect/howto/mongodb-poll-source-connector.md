@@ -1,6 +1,7 @@
 ---
 title: Create a MongoDB source connector for Aiven for Apache Kafka®
 sidebar_label: MongoDB source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/mongodb-poll-source-connector
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

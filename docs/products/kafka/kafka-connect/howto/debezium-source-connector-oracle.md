@@ -2,6 +2,7 @@
 title: Create an Oracle Debezium source connector for Aiven for Apache Kafka®
 sidebar_label: Debezium Oracle source connector
 early: true
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/debezium-source-connector-oracle
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

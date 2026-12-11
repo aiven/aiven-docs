@@ -1,6 +1,7 @@
 ---
 title: Create a MongoDB sink connector for Aiven for Apache Kafka®
 sidebar_label: MongoDB sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/mongodb-sink-mongo
 ---
 
 import Tabs from '@theme/Tabs';

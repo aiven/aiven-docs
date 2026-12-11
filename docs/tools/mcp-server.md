@@ -6,6 +6,7 @@ description: >-
   and other Aiven services. Work with PostgreSQL and Kafka data,
   and deploy applications to Aiven Runtime.
 keywords: [MCP, Model Context Protocol, MCP server, PostgreSQL MCP server, Postgres MCP server, Kafka MCP server, OpenSearch MCP server, AI assistants, Cursor, Claude Code, Claude Desktop, VS Code, Gemini CLI, ChatGPT, install Aiven MCP, set up Aiven MCP]
+published_url: https://aiven.io/docs/tools/mcp-server
 ---
 
 import Tabs from '@theme/Tabs';

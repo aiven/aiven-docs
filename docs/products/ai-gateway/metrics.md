@@ -1,6 +1,7 @@
 ---
 title: Track usage and spend
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/metrics
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

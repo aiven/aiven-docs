@@ -1,6 +1,7 @@
 ---
 title: Manage a project VPC peering with UpCloud
 sidebar_label: UpCloud peering
+published_url: https://aiven.io/docs/platform/howto/vpc-peering-upcloud
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages"

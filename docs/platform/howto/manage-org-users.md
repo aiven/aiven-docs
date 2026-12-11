@@ -1,5 +1,6 @@
 ---
 title: Manage users in an organization
+published_url: https://aiven.io/docs/platform/howto/manage-org-users
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

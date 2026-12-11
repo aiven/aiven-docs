@@ -1,5 +1,6 @@
 ---
 title: Tiered storage in Aiven for Apache Kafka® overview
+published_url: https://aiven.io/docs/products/kafka/concepts/kafka-tiered-storage
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

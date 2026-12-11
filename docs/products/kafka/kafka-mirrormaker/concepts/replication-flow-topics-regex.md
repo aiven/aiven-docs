@@ -1,5 +1,6 @@
 ---
 title: Include or exclude topics in a replication flow
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/concepts/replication-flow-topics-regex
 ---
 
 When you [define a replication flow](/docs/products/kafka/kafka-mirrormaker/howto/setup-replication-flow), specify which topics in the source Apache Kafka® cluster to include or exclude from the cross-cluster replica.

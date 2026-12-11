@@ -2,6 +2,7 @@
 title: Query Aiven for ClickHouse® databases
 sidebar_label: Query a database
 keywords: [query log, query_log, log table]
+published_url: https://aiven.io/docs/products/clickhouse/howto/query-databases
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

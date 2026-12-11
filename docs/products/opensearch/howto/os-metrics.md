@@ -1,6 +1,7 @@
 ---
 title: Aiven for OpenSearch® metrics available via Prometheus
 sidebar_label: Monitor OS with Prometheus
+published_url: https://aiven.io/docs/products/opensearch/howto/os-metrics
 ---
 
 import Tabs from "@theme/Tabs";

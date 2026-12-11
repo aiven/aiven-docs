@@ -1,6 +1,7 @@
 ---
 title: Create organizations and organizational units
 sidebar_label: Create organizations and units
+published_url: https://aiven.io/docs/tools/aiven-console/howto/create-orgs-and-units
 ---
 
 import Tabs from '@theme/Tabs';

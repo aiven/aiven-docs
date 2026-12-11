@@ -1,6 +1,7 @@
 ---
 title: Aiven for Valkey™ service backups
 sidebar_label: Service backups
+published_url: https://aiven.io/docs/products/valkey/howto/configure-backups
 ---
 
 import BackupsConcepts from "@site/static/includes/service-backups-concepts.md";

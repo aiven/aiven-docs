@@ -1,6 +1,7 @@
 ---
 title: Resource capability of Aiven for PostgreSQL® plans
 sidebar_label: Resource capability
+published_url: https://aiven.io/docs/products/postgresql/reference/resource-capability
 ---
 
 import MySnippet from "@site/static/includes/benchmarks.md"

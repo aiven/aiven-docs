@@ -1,6 +1,7 @@
 ---
 title: Collect audit logs in Aiven for PostgreSQL®
 sidebar_label: Collect pgaudit logs
+published_url: https://aiven.io/docs/products/postgresql/howto/use-pg-audit-logging
 ---
 
 import Tabs from '@theme/Tabs';

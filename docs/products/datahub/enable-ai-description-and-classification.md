@@ -1,6 +1,7 @@
 ---
 title: Enable AI description and classification for ingestion sources
 sidebar_label: Enable AI description and classification
+published_url: https://aiven.io/docs/products/datahub/enable-ai-description-and-classification
 ---
 
 Enable AI-generated descriptions and classifications for your DataHub ingestion sources.

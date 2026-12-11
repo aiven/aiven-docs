@@ -1,6 +1,7 @@
 ---
 title: Restore an Aiven for OpenSearch® backup
 sidebar_label: Restore a backup
+published_url: https://aiven.io/docs/products/opensearch/howto/restore_opensearch_backup
 ---
 
 import ForkService from "@site/static/includes/fork-service-console.md";

@@ -2,6 +2,7 @@
 title: Download an infrastructure template and a variables file
 sidebar_label: Download TF template & tfvars file
 keywords: [Terraform, deployment, deploy, byoc, bring your own cloud, custom cloud]
+published_url: https://aiven.io/docs/platform/howto/byoc/download-infrastructure-template
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

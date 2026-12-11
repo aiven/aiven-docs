@@ -1,6 +1,7 @@
 ---
 title: Table functions supported in Aiven for ClickHouse®
 sidebar_label: Table functions
+published_url: https://aiven.io/docs/products/clickhouse/reference/supported-table-functions
 ---
 
 [Table

@@ -1,6 +1,7 @@
 ---
 title: Enable Prometheus metrics for Aiven for DataHub
 sidebar_label: Enable Prometheus metrics
+published_url: https://aiven.io/docs/products/datahub/enable-prometheus-metrics
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

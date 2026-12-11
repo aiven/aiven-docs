@@ -1,6 +1,7 @@
 ---
 title: Generate Java classes from Protobuf schemas
 sidebar_label: Generate Protobuf classes
+published_url: https://aiven.io/docs/products/kafka/howto/generate-protobuf-java-classes
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® with Java
 sidebar_label: Java
+published_url: https://aiven.io/docs/products/mysql/howto/connect-with-java
 ---
 
 import CodeBlock from '@theme/CodeBlock';

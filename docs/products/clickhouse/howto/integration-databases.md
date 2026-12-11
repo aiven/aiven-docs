@@ -1,6 +1,7 @@
 ---
 title: Create and manage Aiven for ClickHouse® integration databases
 sidebar_label: Manage integration databases
+published_url: https://aiven.io/docs/products/clickhouse/howto/integration-databases
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

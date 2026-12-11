@@ -2,6 +2,7 @@
 title: Enable OAuth 2.0/OIDC authentication for Aiven for Apache Kafka® Schema Registry
 sidebar_label: Enable OAuth 2.0/OIDC
 description: Authenticate Karapace Schema Registry requests with OAuth 2.0/OIDC bearer tokens and optionally enforce role-based authorization.
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/enable-oauth-oidc-schema-registry
 ---
 
 import Tabs from '@theme/Tabs';

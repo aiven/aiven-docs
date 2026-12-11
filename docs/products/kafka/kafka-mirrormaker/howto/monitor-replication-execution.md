@@ -1,5 +1,6 @@
 ---
 title: Monitor replication execution
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/monitor-replication-execution
 ---
 Apache Kafka® MirrorMaker 2 uses Kafka® Connect for monitoring and state management, helping you track replication flows and address issues.
 

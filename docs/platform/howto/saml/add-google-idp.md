@@ -1,6 +1,7 @@
 ---
 title: Add Google as an identity provider
 sidebar_label: Google
+published_url: https://aiven.io/docs/platform/howto/saml/add-google-idp
 ---
 <!-- vale off -->
 import IdPStep1 from "@site/static/includes/idp-step1.md";

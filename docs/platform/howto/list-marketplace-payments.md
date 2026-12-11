@@ -1,6 +1,7 @@
 ---
 title: Use marketplace subscriptions to pay for Aiven services
 sidebar_label: Use marketplace subscriptions
+published_url: https://aiven.io/docs/platform/howto/list-marketplace-payments
 ---
 
 import Tabs from '@theme/Tabs';

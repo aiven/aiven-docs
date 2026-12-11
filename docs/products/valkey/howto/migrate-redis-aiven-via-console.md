@@ -1,6 +1,7 @@
 ---
 title: Migrate from Redis®* to Aiven for Valkey™ using Aiven Console
 sidebar_label: From Redis®* to Aiven via console
+published_url: https://aiven.io/docs/products/valkey/howto/migrate-redis-aiven-via-console
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

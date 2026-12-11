@@ -1,6 +1,7 @@
 ---
 title: Troubleshoot out-of-shared-memory errors
 sidebar_label: Out of shared memory
+published_url: https://aiven.io/docs/products/postgresql/troubleshooting/troubleshooting-fatal-out-of-shared-mem
 ---
 
 Identify and resolve the `out of shared memory` issue caused by stuck sessions.

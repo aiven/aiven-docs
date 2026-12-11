@@ -2,6 +2,7 @@
 title: Set up Aiven for Apache Kafka® using Skills
 sidebar_label: Set up using Skills
 keywords: [kafka, skills, automation, cli, developer tier]
+published_url: https://aiven.io/docs/products/kafka/howto/set-up-kafka-with-skills
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,5 +1,6 @@
 ---
 title: Configure Java SSL keystore and truststore to access Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/howto/keystore-truststore
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

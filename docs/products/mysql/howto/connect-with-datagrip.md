@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® with DataGrip
 sidebar_label: DataGrip
+published_url: https://aiven.io/docs/products/mysql/howto/connect-with-datagrip
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -2,6 +2,7 @@
 title: Use Aiven MCP with Context
 sidebar_label: Use MCP
 early: true
+published_url: https://aiven.io/docs/products/context/use-mcp
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

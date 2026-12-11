@@ -2,6 +2,7 @@
 title: Use AI gateway with SDKs
 sidebar_label: Use with SDKs
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/use-sdks
 ---
 
 import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";

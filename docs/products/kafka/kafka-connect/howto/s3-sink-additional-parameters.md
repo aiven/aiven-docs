@@ -1,6 +1,7 @@
 ---
 title: S3 sink connector by Aiven naming and data formats
 sidebar_label: Aiven connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/s3-sink-additional-parameters
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Quotas in Aiven for Apache Kafka®
 sidebar_label: Kafka quotas
+published_url: https://aiven.io/docs/products/kafka/concepts/kafka-quotas
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
