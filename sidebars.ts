@@ -2618,6 +2618,7 @@ const sidebars: SidebarsConfig = {
                     'platform/howto/byoc/create-cloud/create-aws-custom-cloud',
                     'platform/howto/byoc/create-cloud/create-google-custom-cloud',
                     'platform/howto/byoc/create-cloud/create-azure-custom-cloud',
+                    'platform/howto/byoc/create-cloud/create-oracle-custom-cloud',
                   ],
                 },
                 'platform/howto/byoc/aws-privatelink-byoc',

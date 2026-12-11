@@ -13,10 +13,8 @@ import RelatedPages from "@site/src/components/RelatedPages";
 To create custom clouds in Aiven using self-service, select your cloud provider to integrate with.
 
 :::note
-BYOC for Oracle Cloud Infrastructure (OCI) is in
-[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-)
-and not available as self-service. To use BYOC with OCI, contact
-[Aiven](https://aiven.io/contact).
+BYOC for Oracle Cloud Infrastructure (OCI) is in limited availability. To have it enabled
+for your organization, [contact Aiven](https://aiven.io/contact).
 :::
 
 <GridContainer columns={2}>
@@ -38,6 +36,12 @@ and not available as self-service. To use BYOC with OCI, contact
       title="Microsoft Azure"
       description="Create an Azure-integrated custom cloud."
     />
+    <Card
+      to="/docs/platform/howto/byoc/create-cloud/create-oracle-custom-cloud"
+      iconName="cloud"
+      title="Oracle Cloud Infrastructure"
+      description="Create an OCI-integrated custom cloud."
+    />
 </GridContainer>
 
 #### Limitations
@@ -58,3 +62,4 @@ and not available as self-service. To use BYOC with OCI, contact
 
 -   [About bring your own cloud](/docs/platform/concepts/byoc)
 -   [Bring your own cloud networking and security](/docs/platform/howto/byoc/networking-security)
+-   [Enable bring your own cloud (BYOC)](/docs/platform/howto/byoc/enable-byoc)

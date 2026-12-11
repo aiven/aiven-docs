@@ -9,10 +9,9 @@ import RelatedPages from "@site/src/components/RelatedPages";
 Enabling [the bring your own cloud (BYOC) feature](/docs/platform/concepts/byoc) allows you to [create custom clouds](/docs/platform/howto/byoc/create-cloud/create-custom-cloud) in your Aiven organization.
 
 :::note
-BYOC supports Amazon Web Services (AWS), Google Cloud, and Microsoft Azure with
-self-service, and Oracle Cloud Infrastructure (OCI) in
-[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-)
-upon [request](https://aiven.io/contact).
+BYOC supports Amazon Web Services (AWS), Google Cloud, Microsoft Azure, and Oracle Cloud
+Infrastructure (OCI) with self-service. BYOC for OCI is in limited availability: to have
+it enabled for your organization, [contact Aiven](https://aiven.io/contact).
 :::
 
 To enable [BYOC](/docs/platform/concepts/byoc), open the
