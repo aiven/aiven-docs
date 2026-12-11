@@ -8,7 +8,7 @@ import AIGatewayModelInfo from "@site/src/components/AIGatewayModelInfo";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-Use the OpenAI and Anthropic SDKs with the Aiven AI gateway.
+Use the OpenAI and Anthropic SDKs with the Aiven AI gateway to access open-weight models.
 
 ## Prerequisites
 
@@ -40,7 +40,7 @@ Use the OpenAI and Anthropic SDKs with the Aiven AI gateway.
    )
 
    response = client.chat.completions.create(
-     model="claude-sonnet-5-5",
+     model="deepseek-v4.1-flash-1017",
      messages=[{"role": "user", "content": "Say hello"}],
    )
    print(response.choices[0].message.content)
@@ -66,7 +66,7 @@ Use the OpenAI and Anthropic SDKs with the Aiven AI gateway.
    });
 
    const response = await client.chat.completions.create({
-     model: "claude-sonnet-5-5",
+     model: "deepseek-v4.1-flash-1017",
      messages: [{ role: "user", content: "Say hello" }],
    });
    console.log(response.choices[0].message.content);
@@ -76,6 +76,8 @@ Use the OpenAI and Anthropic SDKs with the Aiven AI gateway.
 </Tabs>
 
 <AIGatewayModelInfo variable="model" />
+
+For other available models, check the [model list](/docs/products/ai-gateway/model-catalog).
 
 ## Use the Anthropic SDK
 
@@ -98,11 +100,13 @@ Use the OpenAI and Anthropic SDKs with the Aiven AI gateway.
    )
 
    message = client.messages.create(
-     model="claude-sonnet-5-5",
+     model="deepseek-v4.1-flash-1017",
      max_tokens=1024,
      messages=[{"role": "user", "content": "Say hello"}],
    )
    print(message.content[0].text)
    ```
 
-<AIGatewayModelInfo variable="model" />
+   <AIGatewayModelInfo variable="model" />
+
+For other available models, check the [model list](/docs/products/ai-gateway/model-catalog).
