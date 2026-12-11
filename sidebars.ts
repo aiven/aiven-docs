@@ -1892,6 +1892,8 @@ const sidebars: SidebarsConfig = {
             'products/opensearch/reference/advanced-params',
             'products/opensearch/concepts/hot-warm-tiering',
             'products/opensearch/howto/hot-warm-tiering',
+            'products/opensearch/concepts/cold-storage',
+            'products/opensearch/howto/cold-storage',
             'products/opensearch/concepts/high-availability-for-opensearch',
             'products/opensearch/reference/plugins',
             {
