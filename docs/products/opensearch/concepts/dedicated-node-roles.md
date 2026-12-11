@@ -160,6 +160,14 @@ ML nodes are available on cluster plans that include an ML node group. To reques
 plan, [contact Aiven support](https://aiven.io/support-services).
 :::
 
+#### Warm-role nodes
+
+Nodes with the OpenSearch `warm` role run searches on indices in
+[cold storage](/docs/products/opensearch/concepts/cold-storage). They read index data from
+object storage and keep recently searched data in a local disk cache.
+
+Warm-role nodes require Aiven for OpenSearch® 3.6 or later.
+
 ### Cluster configuration
 
 Dedicated node roles are defined at the service plan level. When you select a plan with
