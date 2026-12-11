@@ -195,6 +195,7 @@ const sidebars: SidebarsConfig = {
           },
           items: [
             'ai-features/claimable-postgresql',
+            'ai-features/aiven-plugin',
           ],
         },
         {
