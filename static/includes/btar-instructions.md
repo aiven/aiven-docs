@@ -316,7 +316,7 @@ When you fork and restore from the secondary backup, your new fork service is cr
 the cloud and region where the secondary backup is located. Backups of the fork service
 are located in the region where this new service is hosted.
 
-<ShowIf when={props.service !== 'opensearch'}>
+<ShowIf when={props.service === 'postgresql'}>
 
 The fork service gets the same plan that the primary service uses.
 
@@ -386,7 +386,7 @@ curl --request POST                                                    \
     --url https://api.aiven.io/v1/project/PROJECT_NAME/service         \
     --header 'Authorization: Bearer BEARER_TOKEN'                      \
     --header 'content-type: application/json'                          \
-    --data
+    --data                                                             \
         '{
         "cloud": "SECONDARY_BACKUP_REGION",
         "plan": "SERVICE_PLAN",
@@ -520,7 +520,7 @@ curl --request POST                                                    \
     --url https://api.aiven.io/v1/project/PROJECT_NAME/service         \
     --header 'Authorization: Bearer BEARER_TOKEN'                      \
     --header 'content-type: application/json'                          \
-    --data
+    --data                                                             \
         '{
         "cloud": "SECONDARY_BACKUP_REGION",
         "plan": "SERVICE_PLAN",
