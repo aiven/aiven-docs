@@ -141,10 +141,10 @@ The Aiven Console provides a setup prompt for coding agents.
        "CLAUDE_CODE_USE_FOUNDRY": "",
        "AWS_BEARER_TOKEN_BEDROCK": "",
        "ANTHROPIC_CUSTOM_HEADERS": "",
-       "ANTHROPIC_MODEL": "claude-sonnet-5-5",
-       "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
-       "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
-       "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5",
+       "ANTHROPIC_MODEL": "deepseek-v4.1-flash-1017",
+       "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.4",
+       "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4.1-flash-1017",
+       "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4.1-flash-1017",
        "ANTHROPIC_DEFAULT_FABLE_MODEL": ""
      }
    }
@@ -159,8 +159,9 @@ The Aiven Console provides a setup prompt for coding agents.
 
        Claude Code sends smaller jobs, such as session titles and some subagent work,
        to its Opus, Sonnet, and Haiku aliases. Set `ANTHROPIC_DEFAULT_OPUS_MODEL`,
-       `ANTHROPIC_DEFAULT_SONNET_MODEL`, and `ANTHROPIC_DEFAULT_HAIKU_MODEL` to models
-       available in your project.
+       `ANTHROPIC_DEFAULT_SONNET_MODEL`, and `ANTHROPIC_DEFAULT_HAIKU_MODEL` to open-weight
+       models available in your project. Models like `deepseek-v4.1-flash-1017`, `qwen3.8-max`,
+       and `glm-5.4` are well-suited for agentic coding tasks.
 
 1. To start Claude Code with the gateway, run:
 
@@ -238,27 +239,7 @@ The Aiven Console provides a setup prompt for coding agents.
          "baseUrl": "https://ai.aiven.io/v1",
          "api": "openai-completions",
          "apiKey": "!cat ~/.config/aiven/ai-gateway-key",
-         "models": [
-           {
-             "id": "claude-sonnet-5-5",
-             "name": "claude-sonnet-5-5",
-             "api": "anthropic-messages",
-             "baseUrl": "https://ai.aiven.io",
-             "contextWindow": 1000000,
-             "maxTokens": 64000,
-             "reasoning": true,
-             "input": ["text", "image"]
-           },
-           {
-             "id": "gpt-6.1-sol",
-             "name": "gpt-6.1-sol",
-             "api": "openai-responses",
-             "contextWindow": 272000,
-             "maxTokens": 128000,
-             "reasoning": true,
-             "input": ["text", "image"]
-           }
-         ]
+         "models": []
        }
      }
    }
@@ -266,13 +247,7 @@ The Aiven Console provides a setup prompt for coding agents.
 
    - Pi reads the API key from the file at startup.
    - You can add other models in `models`. Model names and details are available in the
-   [model list](/docs/products/ai-gateway/model-catalog). To add models:
-      - **Claude models**: Use `"api": "anthropic-messages"` and
-        `"baseUrl": "https://ai.aiven.io"`.
-      - **GPT models**: Use `"api": "openai-responses"` on `https://ai.aiven.io/v1`,
-        except for `gpt-oss*` models.
-      - **Other models**: Use the provider default `"openai-completions"`
-        on `https://ai.aiven.io/v1`.
+   [model list](/docs/products/ai-gateway/model-catalog).
 
 1. To start Pi with the gateway, run:
 
@@ -306,14 +281,7 @@ The Aiven Console provides a setup prompt for coding agents.
            "baseURL": "https://ai.aiven.io/v1",
            "apiKey": "{file:~/.config/aiven/ai-gateway-key}"
          },
-         "models": {
-           "claude-sonnet-5-5": {
-             "limit": {
-               "context": 1000000,
-               "output": 64000
-             }
-           }
-         }
+         "models": {}
        }
      }
    }
