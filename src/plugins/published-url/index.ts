@@ -51,11 +51,13 @@ export function setFrontMatterField(
 ): string {
   const eol = text.includes('\r\n') ? '\r\n' : '\n';
   const line = `${field}: ${value}`;
-  const match = /^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)/.exec(text);
+  // The front matter body is optional, so an empty block (`---` followed
+  // directly by `---`) gets the field inside it.
+  const match = /^---\r?\n(?:([\s\S]*?)\r?\n)?---(\r?\n|$)/.exec(text);
   if (!match) {
     return `---${eol}${line}${eol}---${eol}${text}`;
   }
-  const lines = match[1].split(/\r?\n/);
+  const lines = match[1] === undefined ? [] : match[1].split(/\r?\n/);
   const index = lines.findIndex((l) => l.startsWith(`${field}:`));
   if (index >= 0) {
     lines[index] = line;
