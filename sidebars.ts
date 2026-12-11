@@ -2883,6 +2883,7 @@ const sidebars: SidebarsConfig = {
           label: 'Use AI gateway',
           items: [
             'products/ai-gateway/use-with-agents',
+            'products/ai-gateway/model-residency',
             'products/ai-gateway/rest-api',
             'products/ai-gateway/use-sdks',
           ],

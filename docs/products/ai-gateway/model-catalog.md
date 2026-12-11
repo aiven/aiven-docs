@@ -8,7 +8,7 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-You can view a list of all models available through the Aiven AI gateway.
+You can view a list of all models available through the Aiven AI gateway and filter by model region.
 
 <RequirementsPanel
   items={[
@@ -47,6 +47,15 @@ send a GET request to `/project/{projectName}/ai-gateway/models`:
 ```bash
 curl -X GET 'https://console.aiven.io/project/{projectName}/ai-gateway/models' \
 -H 'Authorization: Bearer API_KEY'
+```
+
+To filter the models by region, send a request with the `X-Aiven-Model-Residency` header.
+For example, to list the models in the EU region:
+
+```bash
+curl 'https://ai.aiven.io/v1/models' \
+-H 'Authorization: Bearer API_KEY' \
+-H 'X-Aiven-Model-Residency: eu'
 ```
 
 </TabItem>

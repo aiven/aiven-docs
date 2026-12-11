@@ -1,0 +1,19 @@
+import ModelResidencyNote from "@site/static/includes/ai-gateway-model-residency-note.md";
+
+{props.optional ? 'Optional: ' : ''}To restrict processing to a specific region, add the
+`X-Aiven-Model-Residency` header to `headers` in the `aiven` provider in the
+`~/.pi/agent/models.json` file. For example, to restrict processing to the EU region, add:
+
+```json
+{
+  "providers": {
+    "aiven": {
+      "headers": {
+        "X-Aiven-Model-Residency": "eu"
+      }
+    }
+  }
+}
+```
+
+<ModelResidencyNote models={<>the <code>models</code> values</>}/>
