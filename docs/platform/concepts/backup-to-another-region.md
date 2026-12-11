@@ -1,6 +1,7 @@
 ---
 title: Backup to another region for Aiven services
 sidebar_label: Backup to another region
+published_url: https://aiven.io/docs/platform/concepts/backup-to-another-region
 ---
 
 import BtarConcepts from "@site/static/includes/btar-concepts.md";
@@ -11,7 +12,7 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Copy service backups to a secondary region for disaster recovery, and manage, fork from, or remove that secondary backup region.
 
-<BtarConcepts/>
+<BtarConcepts showCrdr/>
 
 ## Supported services
 
