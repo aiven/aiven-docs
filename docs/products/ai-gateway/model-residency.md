@@ -14,6 +14,12 @@ import ModelResidencyOpenCode from "@site/static/includes/ai-gateway-model-resid
 Have AI gateway process requests from your coding tools in a specific region by setting the `X-Aiven-Model-Residency` header.
 Requests without the header aren't restricted to a region.
 
+The available regions are:
+
+- European Union: `eu`
+- North America: `na`
+- Global: `global`
+
 ## Set model residency for a coding tool
 
 <Tabs groupId="group1">

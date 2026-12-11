@@ -14,6 +14,7 @@ import ModelResidencyClaude from "@site/static/includes/ai-gateway-model-residen
 import ModelResidencyCodex from "@site/static/includes/ai-gateway-model-residency-codex.md";
 import ModelResidencyPi from "@site/static/includes/ai-gateway-model-residency-pi.md";
 import ModelResidencyOpenCode from "@site/static/includes/ai-gateway-model-residency-opencode.md";
+import ModelResidencyLink from "@site/static/includes/ai-gateway-model-residency-link.md";
 
 Connect Claude Code, Codex, Pi, OpenCode, or OMP to Aiven AI gateway with your API key.
 
@@ -169,6 +170,8 @@ The Aiven Console provides a setup prompt for coding agents.
 
 1. <ModelResidencyClaude optional/>
 
+   <ModelResidencyLink/>
+
 1. To start Claude Code with the gateway, run:
 
     ```bash
@@ -219,6 +222,8 @@ The Aiven Console provides a setup prompt for coding agents.
 
 1. <ModelResidencyCodex optional/>
 
+   <ModelResidencyLink/>
+
 1. To start Codex with the gateway, run:
 
     ```bash
@@ -258,6 +263,8 @@ The Aiven Console provides a setup prompt for coding agents.
    [model list](/docs/products/ai-gateway/model-catalog).
 
 1. <ModelResidencyPi optional/>
+
+   <ModelResidencyLink/>
 
 1. To start Pi with the gateway, run:
 
@@ -301,6 +308,8 @@ The Aiven Console provides a setup prompt for coding agents.
    [model list](/docs/products/ai-gateway/model-catalog).
 
 1. <ModelResidencyOpenCode optional/>
+
+   <ModelResidencyLink/>
 
 1. To start OpenCode with the gateway, run:
 
