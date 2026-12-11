@@ -1,6 +1,7 @@
 ---
 title: Upgrade Aiven for OpenSearch®
 sidebar_label: Upgrade a version
+published_url: https://aiven.io/docs/products/opensearch/howto/os-version-upgrade
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

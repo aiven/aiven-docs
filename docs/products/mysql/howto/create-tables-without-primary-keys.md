@@ -1,6 +1,7 @@
 ---
 title: Create new tables without primary keys
 sidebar_label: Tables without primary keys
+published_url: https://aiven.io/docs/products/mysql/howto/create-tables-without-primary-keys
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

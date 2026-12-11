@@ -1,6 +1,7 @@
 ---
 title: Add FusionAuth as an identity provider
 sidebar_label: FusionAuth
+published_url: https://aiven.io/docs/platform/howto/saml/add-fusionauth-idp
 ---
 <!-- vale off -->
 import IdPStep1 from "@site/static/includes/idp-step1.md";

@@ -1,5 +1,6 @@
 ---
 title: Use kcat with Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/howto/kcat
 ---
 
 The `kcat` [tool](https://github.com/edenhill/kcat) (formerly known as

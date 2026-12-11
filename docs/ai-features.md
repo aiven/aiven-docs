@@ -2,6 +2,7 @@
 title: AI tools on Aiven
 sidebar_label: Overview
 description: Connect AI coding assistants and agents to Aiven services with MCP servers and Skills, access AI models through AI gateway, and find AI capabilities built into Aiven services.
+published_url: https://aiven.io/docs/ai-features
 ---
 
 import Card from "@site/src/components/Card";

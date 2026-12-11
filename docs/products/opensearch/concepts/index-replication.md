@@ -1,6 +1,7 @@
 ---
 title: Replication factors in Aiven for OpenSearch®
 sidebar_label: Replication factors
+published_url: https://aiven.io/docs/products/opensearch/concepts/index-replication
 ---
 
 The replication factor in Aiven for OpenSearch® determines the number of copies (replicas) of each index shard. Replicas protect against data loss, and OpenSearch can also route search queries to replicas, so more replicas can spread search load across more nodes.

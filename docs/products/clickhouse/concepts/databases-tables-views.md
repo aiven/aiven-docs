@@ -1,6 +1,7 @@
 ---
 title: Databases, tables, and views in Aiven for ClickHouse®
 sidebar_label: Databases, tables, and views
+published_url: https://aiven.io/docs/products/clickhouse/concepts/databases-tables-views
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

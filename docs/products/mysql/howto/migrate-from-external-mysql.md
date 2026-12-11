@@ -1,6 +1,7 @@
 ---
 title: Migrate to Aiven for MySQL® via CLI
 sidebar_label: Migrate to Aiven via CLI
+published_url: https://aiven.io/docs/products/mysql/howto/migrate-from-external-mysql
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

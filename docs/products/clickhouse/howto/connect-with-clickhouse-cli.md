@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for ClickHouse® with clickhouse-client
 sidebar_label: ClickHouse client
+published_url: https://aiven.io/docs/products/clickhouse/howto/connect-with-clickhouse-cli
 ---
 
 It's recommended to connect to a ClickHouse® cluster with the ClickHouse® client.

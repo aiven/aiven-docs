@@ -1,6 +1,7 @@
 ---
 title: Prepare for migrating PostgreSQL® to Aiven using aiven-db-migrate
 sidebar_label: aiven-db-migrate prep
+published_url: https://aiven.io/docs/products/postgresql/concepts/aiven-db-migrate
 ---
 
 The `aiven-db-migrate` tool is the recommended approach for migrating your PostgreSQL® to Aiven.

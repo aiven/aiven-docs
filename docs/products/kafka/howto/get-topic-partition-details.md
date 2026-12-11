@@ -1,5 +1,6 @@
 ---
 title: Get partition details of an Apache Kafka® topic
+published_url: https://aiven.io/docs/products/kafka/howto/get-topic-partition-details
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

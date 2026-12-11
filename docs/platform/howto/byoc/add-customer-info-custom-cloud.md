@@ -1,6 +1,7 @@
 ---
 title: Manage customer contacts for a custom cloud
 sidebar_label: Update customer contacts
+published_url: https://aiven.io/docs/platform/howto/byoc/add-customer-info-custom-cloud
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"

@@ -1,5 +1,6 @@
 ---
 title: avn service user
+published_url: https://aiven.io/docs/tools/cli/service/user
 ---
 
 Full list of commands for `avn service user`.

@@ -1,6 +1,7 @@
 ---
 title: Connection limits in Aiven for MySQL®
 sidebar_label: Connection limits
+published_url: https://aiven.io/docs/products/mysql/concepts/max-number-of-connections
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

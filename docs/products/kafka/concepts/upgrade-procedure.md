@@ -1,6 +1,7 @@
 ---
 title: Apache Kafka® upgrade procedure
 sidebar_label: Upgrade procedure
+published_url: https://aiven.io/docs/products/kafka/concepts/upgrade-procedure
 ---
 
 import MyImg from "@site/static/images/content/figma/kafka-cluster-overview.png";

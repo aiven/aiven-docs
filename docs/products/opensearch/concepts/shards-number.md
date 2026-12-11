@@ -1,6 +1,7 @@
 ---
 title: Optimal number of shards
 sidebar_label: Optimal shards number
+published_url: https://aiven.io/docs/products/opensearch/concepts/shards-number
 ---
 
 A key component of using OpenSearch® is determining the optimal number of shards for your index.

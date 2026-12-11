@@ -1,5 +1,6 @@
 ---
 title: Manage Aiven for Apache Flink® applications
+published_url: https://aiven.io/docs/products/flink/howto/manage-flink-applications
 ---
 
 This section provides information on managing your Aiven for Apache Flink® applications.

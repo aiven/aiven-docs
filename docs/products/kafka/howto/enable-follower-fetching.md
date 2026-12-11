@@ -1,6 +1,7 @@
 ---
 title: Enable follower fetching in Aiven for Apache Kafka®
 sidebar_label: Enable follower fetching
+published_url: https://aiven.io/docs/products/kafka/howto/enable-follower-fetching
 ---
 
 import Tabs from '@theme/Tabs';

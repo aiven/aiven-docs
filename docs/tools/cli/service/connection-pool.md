@@ -1,5 +1,6 @@
 ---
 title: avn service connection-pool
+published_url: https://aiven.io/docs/tools/cli/service/connection-pool
 ---
 
 Full list of commands for

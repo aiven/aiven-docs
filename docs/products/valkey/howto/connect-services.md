@@ -1,5 +1,6 @@
 ---
 title: Connect to Aiven for Valkey™
+published_url: https://aiven.io/docs/products/valkey/howto/connect-services
 ---
 
 import DocCardList from '@theme/DocCardList';

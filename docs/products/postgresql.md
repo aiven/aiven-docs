@@ -1,5 +1,6 @@
 ---
 title: Aiven for PostgreSQL®
+published_url: https://aiven.io/docs/products/postgresql
 ---
 
 import DocCardList from '@theme/DocCardList';

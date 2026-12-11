@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® free tier
 sidebar_label: Free tier
+published_url: https://aiven.io/docs/products/postgresql/concepts/pg-free-tier
 ---
 
 import FreeTierDisclaimer from "@site/static/includes/free-tier-disclaimer.md";

@@ -1,5 +1,6 @@
 ---
 title: Aiven for OpenSearch®
+published_url: https://aiven.io/docs/products/opensearch
 ---
 
 import ElasticSearch from "@site/static/includes/trademark-elasticsearch.md"

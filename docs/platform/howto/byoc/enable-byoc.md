@@ -1,6 +1,7 @@
 ---
 title: Enable bring your own cloud (BYOC)
 sidebar_label: Enable BYOC
+published_url: https://aiven.io/docs/platform/howto/byoc/enable-byoc
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

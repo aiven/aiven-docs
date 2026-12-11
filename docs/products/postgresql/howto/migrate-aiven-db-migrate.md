@@ -1,6 +1,7 @@
 ---
 title: Migrate PostgreSQL® databases to Aiven using aiven-db-migrate
 sidebar_label: Use aiven-db-migrate
+published_url: https://aiven.io/docs/products/postgresql/howto/migrate-aiven-db-migrate
 ---
 
 The `aiven-db-migrate` tool is an open source project available on [GitHub](https://github.com/aiven/aiven-db-migrate), and it is the preferred way to perform PostgreSQL® database migration.

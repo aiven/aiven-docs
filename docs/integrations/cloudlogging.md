@@ -1,5 +1,6 @@
 ---
 title: Google Cloud Logging
+published_url: https://aiven.io/docs/integrations/cloudlogging
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

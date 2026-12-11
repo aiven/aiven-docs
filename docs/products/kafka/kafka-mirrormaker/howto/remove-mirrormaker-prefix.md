@@ -1,5 +1,6 @@
 ---
 title: Remove topic prefix when replicating with Apache Kafka® MirrorMaker 2
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/remove-mirrormaker-prefix
 ---
 
 import Tabs from '@theme/Tabs';

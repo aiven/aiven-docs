@@ -1,6 +1,7 @@
 ---
 title: Database management in Aiven for PostgreSQL®
 sidebar_label: Database management
+published_url: https://aiven.io/docs/products/postgresql/database-management
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

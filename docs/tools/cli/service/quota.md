@@ -1,5 +1,6 @@
 ---
 title: avn service quota
+published_url: https://aiven.io/docs/tools/cli/service/quota
 ---
 
 Full list of commands for `avn service quota`.

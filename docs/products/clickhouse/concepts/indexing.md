@@ -1,6 +1,7 @@
 ---
 title: Indexing and data processing in ClickHouse®
 sidebar_label: Indexing and data processing
+published_url: https://aiven.io/docs/products/clickhouse/concepts/indexing
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

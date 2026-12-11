@@ -1,6 +1,7 @@
 ---
 title: Manage large shards in Aiven for OpenSearch®
 sidebar_label: Manage large shards
+published_url: https://aiven.io/docs/products/opensearch/howto/resolve-shards-too-large
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

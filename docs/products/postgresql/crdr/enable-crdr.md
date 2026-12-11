@@ -2,6 +2,7 @@
 title: Set up cross-region disaster recovery in Aiven for PostgreSQL®
 sidebar_label: CRDR setup
 limited: true
+published_url: https://aiven.io/docs/products/postgresql/crdr/enable-crdr
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

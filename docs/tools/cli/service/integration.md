@@ -1,5 +1,6 @@
 ---
 title: avn service integration
+published_url: https://aiven.io/docs/tools/cli/service/integration
 ---
 
 A full list of commands for `avn service integration`.

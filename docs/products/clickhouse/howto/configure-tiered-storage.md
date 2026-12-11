@@ -1,6 +1,7 @@
 ---
 title: Configure data retention thresholds in Aiven for ClickHouse®'s tiered storage
 sidebar_label: Set up data retention
+published_url: https://aiven.io/docs/products/clickhouse/howto/configure-tiered-storage
 ---
 
 import Tabs from '@theme/Tabs';

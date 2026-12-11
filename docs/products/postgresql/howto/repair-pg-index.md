@@ -1,6 +1,7 @@
 ---
 title: Identify and repair issues with PostgreSQL® indexes with REINDEX
 sidebar_label: Fix indexes with REINDEX
+published_url: https://aiven.io/docs/products/postgresql/howto/repair-pg-index
 ---
 
 PostgreSQL® indexes can become corrupted due to a variety of reasons including software bugs, hardware failures or unexpected duplicated data. `REINDEX` allows you to rebuild the index in such situations.

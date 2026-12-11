@@ -1,5 +1,6 @@
 ---
 title: Manage organizations
+published_url: https://aiven.io/docs/platform/howto/manage-organizations
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

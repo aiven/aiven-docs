@@ -1,6 +1,7 @@
 ---
 title: Rotate credentials for an Apache Kafka® subscription
 sidebar_label: Rotate credentials
+published_url: https://aiven.io/docs/products/kafka/howto/rotate-credentials
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

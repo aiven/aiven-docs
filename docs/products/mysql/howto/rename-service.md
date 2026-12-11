@@ -1,6 +1,7 @@
 ---
 title: Rename your Aiven for MySQL® service
 sidebar_label: Rename a service
+published_url: https://aiven.io/docs/products/mysql/howto/rename-service
 ---
 
 import RenameService from "@site/static/includes/rename-service-instructions.md";

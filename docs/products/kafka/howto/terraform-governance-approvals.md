@@ -1,6 +1,7 @@
 ---
 title: Manage approvals in Aiven for Apache Kafka® Governance using Terraform & GitHub
 sidebar_label: Governance with Terraform
+published_url: https://aiven.io/docs/products/kafka/howto/terraform-governance-approvals
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

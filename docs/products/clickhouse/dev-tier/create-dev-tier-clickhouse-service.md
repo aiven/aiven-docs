@@ -3,6 +3,7 @@ title: Create an Aiven for ClickHouse® Developer tier service
 sidebar_label: Create a Developer tier service
 description: Create an Aiven for ClickHouse Developer tier service using the Aiven Console, CLI, or Terraform.
 keywords: [create, clickhouse, developer tier]
+published_url: https://aiven.io/docs/products/clickhouse/dev-tier/create-dev-tier-clickhouse-service
 ---
 
 import Tabs from '@theme/Tabs';

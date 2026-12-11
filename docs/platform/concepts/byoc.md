@@ -2,6 +2,7 @@
 title: Bring your own cloud (BYOC)
 sidebar_label: Bring your own cloud
 keywords: [AWS, Amazon Web Services, GCP, Google Cloud Platform, OCI, Oracle Cloud Infrastructure, Azure, Microsoft Azure, private deployment, public deployment, byoc, bring your own cloud, custom cloud, backup]
+published_url: https://aiven.io/docs/platform/concepts/byoc
 ---
 
 import Tabs from '@theme/Tabs';

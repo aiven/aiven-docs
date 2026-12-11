@@ -1,6 +1,7 @@
 ---
 title: Advanced parameters for Aiven for MySQL
 sidebar_label: Advanced parameters
+published_url: https://aiven.io/docs/products/mysql/reference/advanced-params
 ---
 
 <div id="scrollPadding">

@@ -1,6 +1,7 @@
 ---
 title: Rename your Aiven for Grafana® service
 sidebar_label: Rename a service
+published_url: https://aiven.io/docs/products/grafana/howto/rename-service
 ---
 
 import RenameService from "@site/static/includes/rename-service-instructions.md";

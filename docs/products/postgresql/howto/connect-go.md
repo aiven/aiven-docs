@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with Go
 sidebar_label: Go
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-go
 ---
 
 import CodeBlock from '@theme/CodeBlock';

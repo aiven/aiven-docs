@@ -1,6 +1,7 @@
 ---
 title: pgvector for AI-powered search in Aiven for PostgreSQL®
 sidebar_label: pgvector search
+published_url: https://aiven.io/docs/products/postgresql/concepts/pgvector
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

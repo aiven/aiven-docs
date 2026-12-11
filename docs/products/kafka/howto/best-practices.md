@@ -1,5 +1,6 @@
 ---
 title: Optimize Apache Kafka® performance
+published_url: https://aiven.io/docs/products/kafka/howto/best-practices
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

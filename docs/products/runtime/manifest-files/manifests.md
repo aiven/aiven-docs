@@ -1,6 +1,7 @@
 ---
 title: Manifest files for Aiven Runtime
 sidebar_label: Overview
+published_url: https://aiven.io/docs/products/runtime/manifest-files/manifests
 ---
 
 Aiven Runtime uses container manifests to understand how to build and deploy your applications. You can define applications using two types of container manifests that work together to create complete solutions.

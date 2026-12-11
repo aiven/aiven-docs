@@ -1,6 +1,7 @@
 ---
 title: Manage Apache Kafka® parameters
 sidebar_label: Manage parameters
+published_url: https://aiven.io/docs/products/kafka/howto/set-kafka-parameters
 ---
 
 Every Aiven for Apache Kafka® service comes with a set of configuration

@@ -1,5 +1,6 @@
 ---
 title: Aiven for Apache Kafka® Connect secret providers
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/configure-secret-providers
 ---
 
 Configure and use secret providers in Apache Kafka Connect services on Aiven for Apache Kafka.

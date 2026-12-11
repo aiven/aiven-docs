@@ -1,5 +1,6 @@
 ---
 title: Application users
+published_url: https://aiven.io/docs/platform/concepts/application-users
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

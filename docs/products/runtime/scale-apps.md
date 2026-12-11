@@ -1,6 +1,7 @@
 ---
 title: Change application plan for Aiven Runtime
 sidebar_label: Change application plan
+published_url: https://aiven.io/docs/products/runtime/scale-apps
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

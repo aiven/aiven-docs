@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® audit logging
 sidebar_label: pgaudit overview
+published_url: https://aiven.io/docs/products/postgresql/concepts/pg-audit-logging
 ---
 
 The path to optimal data security, compliance, incident management, and system performance starts with [collecting robust audit logs](/docs/products/postgresql/howto/use-pg-audit-logging).

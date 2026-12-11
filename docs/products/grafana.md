@@ -1,5 +1,6 @@
 ---
 title: Aiven for Grafana®
+published_url: https://aiven.io/docs/products/grafana
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,5 +1,6 @@
 ---
 title: Upgrade Aiven for Apache Flink
+published_url: https://aiven.io/docs/products/flink/howto/upgrade-flink-version
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

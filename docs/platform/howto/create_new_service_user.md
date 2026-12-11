@@ -1,5 +1,6 @@
 ---
 title: Create service users
+published_url: https://aiven.io/docs/platform/howto/create_new_service_user
 ---
 
 import ServiceUsersConcepts from "@site/static/includes/service-users-concepts.md";

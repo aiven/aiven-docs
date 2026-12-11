@@ -1,6 +1,7 @@
 ---
 title: "Sample dataset for PostgreSQL®: Pagila"
 sidebar_label: Sample dataset
+published_url: https://aiven.io/docs/products/postgresql/howto/pagila
 ---
 
 Use a sample database that you can import in your Aiven for PostgreSQL® service.

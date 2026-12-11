@@ -1,6 +1,7 @@
 ---
 title: Track restore progress for your Aiven for Metrics service
 sidebar_label: Track restore progress
+published_url: https://aiven.io/docs/products/metrics/howto/track-restore-progress
 ---
 
 import RestoreProgress from "@site/static/includes/restore-progress-tracking.md";

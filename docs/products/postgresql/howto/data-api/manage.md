@@ -3,6 +3,7 @@ title: Manage Aiven for PostgreSQL® Data API
 sidebar_label: Manage Data API
 description: Check status, expose more databases, and remove the Data API.
 early: true
+published_url: https://aiven.io/docs/products/postgresql/howto/data-api/manage
 ---
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";

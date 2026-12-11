@@ -1,6 +1,7 @@
 ---
 title: Maintenance updates for Aiven for DataHub
 sidebar_label: Maintenance updates
+published_url: https://aiven.io/docs/products/datahub/maintenance-updates
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

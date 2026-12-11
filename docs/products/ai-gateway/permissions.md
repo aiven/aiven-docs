@@ -2,6 +2,7 @@
 title: Permissions for AI gateway
 sidebar_label: Permissions
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/permissions
 ---
 
 The following roles and permissions are required for specific AI gateway features.

@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with Rivery
 sidebar_label: Rivery
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-rivery
 ---
 
 Configure PostgreSQL® as a connection in [Rivery](https://rivery.io/), a fully managed solution for data ingestion, transformation, orchestration, reverse ETL and more.

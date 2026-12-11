@@ -1,6 +1,7 @@
 ---
 title: Change cloud for Aiven Runtime
 sidebar_label: Change cloud
+published_url: https://aiven.io/docs/products/runtime/change-cloud
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

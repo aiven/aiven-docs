@@ -1,6 +1,7 @@
 ---
 title: Copy data from Aiven for OpenSearch® to AWS S3 using elasticsearch-dump
 sidebar_label: Copy data to AWS S3
+published_url: https://aiven.io/docs/products/opensearch/howto/import-opensearch-data-elasticsearch-dump-to-aws
 ---
 
 Backup your OpenSearch® data into an AWS S3 bucket.

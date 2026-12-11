@@ -1,5 +1,6 @@
 ---
 title: When to create an index
+published_url: https://aiven.io/docs/products/opensearch/concepts/when-create-index
 ---
 
 Determine wether to create an index per customer/project/entity or to look for alternatives.

@@ -1,5 +1,6 @@
 ---
 title: Add custom tags Datadog integration
+published_url: https://aiven.io/docs/integrations/datadog/add-custom-tags-to-datadog
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: System tables in Aiven for ClickHouse®
 sidebar_label: System tables
+published_url: https://aiven.io/docs/products/clickhouse/reference/clickhouse-system-tables
 ---
 
 Aiven for ClickHouse® supports multiple types of system tables, which store metadata and system-level information. Querying system tables allows you to check the configuration, performance, and state of your database.

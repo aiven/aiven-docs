@@ -1,5 +1,6 @@
 ---
 title: avn byoc
+published_url: https://aiven.io/docs/tools/cli/byoc
 ---
 
 Set up and manage your [custom clouds](/docs/platform/concepts/byoc) using the Aiven client and `avn byoc` commands.

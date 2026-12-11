@@ -2,6 +2,7 @@
 title: PG Studio for Aiven for PostgreSQL®
 sidebar_label: PG Studio
 keywords: ["AI", "Artificial intelligence", "PostgreSQL AI editor", "SQL editor", "studio", "PostgreSQL studio", "Tables", "schema map", "extensions manager"]
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

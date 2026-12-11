@@ -1,6 +1,7 @@
 ---
 title: Generate Java classes from JSON Schema
 sidebar_label: Generate JSON Schema classes
+published_url: https://aiven.io/docs/products/kafka/howto/generate-json-java-classes
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: How tiered storage works in Aiven for Apache Kafka®
 sidebar_label: How it works
+published_url: https://aiven.io/docs/products/kafka/concepts/tiered-storage-how-it-works
 ---
 import RelatedPages from "@site/src/components/RelatedPages";
 import DataRetention from "@site/static/images/content/figma/data-retention.png";

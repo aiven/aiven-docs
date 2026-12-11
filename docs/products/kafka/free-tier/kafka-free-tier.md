@@ -2,6 +2,7 @@
 title: Aiven for Apache Kafka® free tier
 sidebar_label: Free tier
 keywords: [kafka free tier, kafka free, kafka trial]
+published_url: https://aiven.io/docs/products/kafka/free-tier/kafka-free-tier
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

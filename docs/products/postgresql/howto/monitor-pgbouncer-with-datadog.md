@@ -1,6 +1,7 @@
 ---
 title: Monitor PgBouncer with Datadog for Aiven for PostgreSQL®
 sidebar_label: PgBouncer metrics in Datadog
+published_url: https://aiven.io/docs/products/postgresql/howto/monitor-pgbouncer-with-datadog
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

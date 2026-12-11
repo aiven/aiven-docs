@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with Klaw
 sidebar_label: Connect with Klaw
 keywords: [kafka, klaw, quick connect, governance, producer, consumer, mtls, sasl]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-klaw
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

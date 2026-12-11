@@ -1,6 +1,7 @@
 ---
 title: Use AWS PrivateLink with Aiven services
 sidebar_label: Use AWS PrivateLink
+published_url: https://aiven.io/docs/platform/howto/use-aws-privatelinks
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

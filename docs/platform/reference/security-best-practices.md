@@ -1,5 +1,6 @@
 ---
 title: Security best practices
+published_url: https://aiven.io/docs/platform/reference/security-best-practices
 ---
 import PasswordPolicy from "@site/static/includes/password-policy.md";
 

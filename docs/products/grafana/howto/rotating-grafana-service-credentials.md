@@ -1,6 +1,7 @@
 ---
 title: Update Aiven for Grafana® service credentials
 sidebar_label: Update service credentials
+published_url: https://aiven.io/docs/products/grafana/howto/rotating-grafana-service-credentials
 ---
 
 For improved security, it is recommended to periodically update your

@@ -1,5 +1,6 @@
 ---
 title: Integrate Aiven for Apache Flink® with Apache Kafka®
+published_url: https://aiven.io/docs/products/flink/howto/ext-kafka-flink-integration
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

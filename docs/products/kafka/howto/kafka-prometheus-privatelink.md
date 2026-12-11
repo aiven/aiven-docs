@@ -1,5 +1,6 @@
 ---
 title: Configure Prometheus for Aiven for Apache Kafka® using Privatelink
+published_url: https://aiven.io/docs/products/kafka/howto/kafka-prometheus-privatelink
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

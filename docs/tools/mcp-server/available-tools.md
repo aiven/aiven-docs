@@ -3,6 +3,7 @@ title: Aiven MCP tools
 sidebar_label: Available tools
 description: >-
   Reference for the tools available in Aiven MCP, organized by service scope.
+published_url: https://aiven.io/docs/tools/mcp-server/available-tools
 ---
 
 The tools available to your AI assistant depend on your [service scopes](/docs/tools/mcp-server#limit-tool-access), [read-only mode](/docs/tools/mcp-server#read-only-mode), and server configuration.

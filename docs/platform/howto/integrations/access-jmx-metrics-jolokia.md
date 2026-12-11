@@ -1,5 +1,6 @@
 ---
 title: Access JMX metrics via Jolokia
+published_url: https://aiven.io/docs/platform/howto/integrations/access-jmx-metrics-jolokia
 ---
 
 import Tabs from '@theme/Tabs';

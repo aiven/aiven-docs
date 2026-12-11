@@ -1,6 +1,7 @@
 ---
 title: Plugins for Aiven for Grafana®
 sidebar_label: Plugins
+published_url: https://aiven.io/docs/products/grafana/reference/plugins
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

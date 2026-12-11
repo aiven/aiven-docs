@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with Java
 sidebar_label: Java
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-java
 ---
 
 import CodeBlock from '@theme/CodeBlock';

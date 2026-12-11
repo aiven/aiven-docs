@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® using MySQLx with Python
 sidebar_label: MySQLx with Python
+published_url: https://aiven.io/docs/products/mysql/howto/connect-using-mysqlx-with-python
 ---
 
 import CodeBlock from '@theme/CodeBlock';

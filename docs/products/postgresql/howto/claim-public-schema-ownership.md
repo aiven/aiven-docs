@@ -1,6 +1,7 @@
 ---
 title: Claim public schema ownership
 sidebar_label: Public schema ownership
+published_url: https://aiven.io/docs/products/postgresql/howto/claim-public-schema-ownership
 ---
 
 When an Aiven for PostgreSQL® instance is created, the `public` schema

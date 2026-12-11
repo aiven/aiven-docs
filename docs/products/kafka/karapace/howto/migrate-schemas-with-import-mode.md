@@ -3,6 +3,7 @@ title: Migrate schemas to Karapace
 sidebar_label: Migrate schemas
 description: Migrate schemas from Confluent Schema Registry or another Karapace instance to Aiven for Apache Kafka® and keep their IDs and versions.
 keywords: [Schema Registry, Karapace, Confluent Schema Registry, schema migration, schema IDs, IMPORT mode, sr_migrate.py]
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/migrate-schemas-with-import-mode
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

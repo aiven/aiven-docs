@@ -2,6 +2,7 @@
 title: Create a Salesforce source connector for Aiven for Apache Kafka®
 early: true
 sidebar_label: Salesforce source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/salesforce-source-connector
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Maintenance and lifecycle in Aiven for PostgreSQL®
 sidebar_label: Maintenance and lifecycle
+published_url: https://aiven.io/docs/products/postgresql/maintenance-lifecycle
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

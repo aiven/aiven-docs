@@ -1,5 +1,6 @@
 ---
 title: avn credits
+published_url: https://aiven.io/docs/tools/cli/credits
 ---
 
 Full list of commands for `avn credits`.

@@ -1,5 +1,6 @@
 ---
 title: Fork DataHub services
+published_url: https://aiven.io/docs/products/datahub/fork-datahub-service
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

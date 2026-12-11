@@ -1,6 +1,7 @@
 ---
 title: Aiven for Apache Kafka® Connect metrics available via Prometheus
 sidebar_label: Metrics in Prometheus
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/reference/connect-metrics-prometheus
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

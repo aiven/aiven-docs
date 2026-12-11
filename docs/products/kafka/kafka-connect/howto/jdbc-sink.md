@@ -1,6 +1,7 @@
 ---
 title: Create a JDBC sink connector from Apache Kafka® to another database
 sidebar_label: JDBC sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/jdbc-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";

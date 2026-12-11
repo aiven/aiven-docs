@@ -1,5 +1,6 @@
 ---
 title: Restart strategy in SQL and JAR applications
+published_url: https://aiven.io/docs/products/flink/howto/restart-strategy-jar-applications
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

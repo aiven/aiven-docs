@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® with MySQL Workbench
 sidebar_label: MySQL Workbench
+published_url: https://aiven.io/docs/products/mysql/howto/connect-from-mysql-workbench
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

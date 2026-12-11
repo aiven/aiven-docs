@@ -1,6 +1,7 @@
 ---
 title: Manage a service in a VPC
 sidebar_label: Manage services in VPCs
+published_url: https://aiven.io/docs/platform/howto/vpc-service-management
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

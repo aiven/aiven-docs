@@ -1,5 +1,6 @@
 ---
 title: Send logs to AWS CloudWatch from Aiven Console
+published_url: https://aiven.io/docs/integrations/cloudwatch/cloudwatch-logs-console
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

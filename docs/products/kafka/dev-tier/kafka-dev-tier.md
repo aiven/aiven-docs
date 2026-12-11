@@ -2,6 +2,7 @@
 title: Aiven for Apache Kafka® Developer tier
 sidebar_label: Developer tier
 keywords: [kafka developer tier, kafka dev tier, kafka paid development, kafka prototype]
+published_url: https://aiven.io/docs/products/kafka/dev-tier/kafka-dev-tier
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -4,6 +4,7 @@ sidebar_label: Manage an agent
 description: View, update, and delete an agent, or remove Managed Agents from a project.
 limited: true
 keywords: [Managed Agents, manage agent, edit agent, delete agent, remove Managed Agents]
+published_url: https://aiven.io/docs/tools/agents/manage-agent
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

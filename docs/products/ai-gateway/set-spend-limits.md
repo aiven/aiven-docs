@@ -1,6 +1,7 @@
 ---
 title: Set spend limits
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/set-spend-limits
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

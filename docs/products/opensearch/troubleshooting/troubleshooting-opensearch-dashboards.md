@@ -1,6 +1,7 @@
 ---
 title: OpenSearch® Dashboards incompatible version issues
 sidebar_label: Incompatible versions
+published_url: https://aiven.io/docs/products/opensearch/troubleshooting/troubleshooting-opensearch-dashboards
 ---
 
 OpenSearch® Dashboards version must match your OpenSearch cluster version.

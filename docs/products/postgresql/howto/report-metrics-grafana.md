@@ -1,6 +1,7 @@
 ---
 title: Monitor PostgreSQL® metrics with Grafana®
 sidebar_label: Monitor metrics in Grafana®
+published_url: https://aiven.io/docs/products/postgresql/howto/report-metrics-grafana
 ---
 
 As well as offering PostgreSQL-as-a-service, the Aiven platform gives

@@ -1,5 +1,6 @@
 ---
 title: avn user
+published_url: https://aiven.io/docs/tools/cli/user
 ---
 
 Manage users and personal tokens with the  `avn user` commands.

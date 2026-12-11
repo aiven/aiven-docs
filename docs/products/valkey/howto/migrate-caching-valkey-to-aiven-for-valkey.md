@@ -1,6 +1,7 @@
 ---
 title: Migrate Valkey™ databases to Aiven for Valkey™
 sidebar_label: From Valkey™ to Aiven via console
+published_url: https://aiven.io/docs/products/valkey/howto/migrate-caching-valkey-to-aiven-for-valkey
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import ConsoleIcon from "@site/src/components/ConsoleIcons"

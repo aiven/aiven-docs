@@ -1,6 +1,7 @@
 ---
 title: Partitions and objects in Diskless Topics
 sidebar_label: Partitions and objects
+published_url: https://aiven.io/docs/products/kafka/diskless/concepts/partitions-and-objects
 ---
 import RelatedPages from "@site/src/components/RelatedPages";
 

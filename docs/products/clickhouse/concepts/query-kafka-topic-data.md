@@ -1,6 +1,7 @@
 ---
 title: Query Kafka topic data in Aiven for ClickHouse®
 sidebar_label: Query Kafka topic data
+published_url: https://aiven.io/docs/products/clickhouse/concepts/query-kafka-topic-data
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Aiven for Apache Flink® applications
 sidebar_label: Applications
+published_url: https://aiven.io/docs/products/flink/concepts/flink-applications
 ---
 
 An Aiven for Apache Flink® Application is an abstraction layer that simplifies building data processing pipelines in Apache Flink.

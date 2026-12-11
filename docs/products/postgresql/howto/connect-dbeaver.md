@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with DBeaver
 sidebar_label: DBeaver
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-dbeaver
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

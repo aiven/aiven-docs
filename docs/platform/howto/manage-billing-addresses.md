@@ -1,5 +1,6 @@
 ---
 title: Manage billing and shipping addresses
+published_url: https://aiven.io/docs/platform/howto/manage-billing-addresses
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

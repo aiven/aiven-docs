@@ -1,5 +1,6 @@
 ---
 title: Configure the ENV secret provider
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/configure-env-secret-provider
 ---
 
 import Tabs from '@theme/Tabs';

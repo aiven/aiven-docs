@@ -1,6 +1,7 @@
 ---
 title: Service integrations overview
 sidebar_label: Overview
+published_url: https://aiven.io/docs/platform/concepts/service-integration
 ---
 
 Service integrations provide additional functionality and features by connecting different Aiven services together.

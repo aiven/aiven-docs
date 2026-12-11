@@ -2,6 +2,7 @@
 title: Manage AI gateway API keys
 sidebar_label: Manage API keys
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/api-keys
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

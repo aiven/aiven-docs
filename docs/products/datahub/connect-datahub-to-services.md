@@ -1,5 +1,6 @@
 ---
 title: Connect DataHub to services
+published_url: https://aiven.io/docs/products/datahub/connect-datahub-to-services
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: OpenSearch Security for Aiven for OpenSearch®
 sidebar_label: OS Security overview
+published_url: https://aiven.io/docs/products/opensearch/concepts/os-security
 ---
 
 OpenSearch Security is a powerful feature that enhances the security of

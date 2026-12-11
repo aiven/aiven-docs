@@ -4,6 +4,7 @@ sidebar_label: Chat with an agent
 description: Interact with an agent on demand.
 limited: true
 keywords: [Managed Agents, chat, on demand]
+published_url: https://aiven.io/docs/tools/agents/chat-with-agent
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

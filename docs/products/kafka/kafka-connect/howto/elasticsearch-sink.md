@@ -2,6 +2,7 @@
 title: Create a sink connector from Apache Kafka® to Elasticsearch
 sidebar_label: Elasticsearch sink connector
 
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/elasticsearch-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";

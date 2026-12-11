@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with Skyvia
 sidebar_label: Skyvia
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-skyvia
 ---
 
 [Skyvia](https://skyvia.com/) is an universal cloud data platform. This

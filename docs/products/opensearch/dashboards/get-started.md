@@ -2,6 +2,7 @@
 title: Get started with Aiven for OpenSearch® Dashboards
 sidebar_label: Get started
 keywords: [quick start]
+published_url: https://aiven.io/docs/products/opensearch/dashboards/get-started
 ---
 
 To start using **Aiven for OpenSearch® Dashboards**, [create Aiven for OpenSearch® service first](/docs/products/opensearch/get-started) and OpenSearch Dashboards service will be added alongside it.

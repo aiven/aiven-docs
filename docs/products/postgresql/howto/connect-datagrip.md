@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with DataGrip
 sidebar_label: DataGrip
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-datagrip
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

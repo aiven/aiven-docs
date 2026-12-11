@@ -1,6 +1,7 @@
 ---
 title: Services
 sidebar_label: Overview
+published_url: https://aiven.io/docs/products/services
 ---
 
 import Card from "@site/src/components/Card";

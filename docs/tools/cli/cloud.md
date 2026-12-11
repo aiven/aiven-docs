@@ -1,5 +1,6 @@
 ---
 title: avn cloud
+published_url: https://aiven.io/docs/tools/cli/cloud
 ---
 
 The `avn cloud` command allows you to list the clouds available in a given project.

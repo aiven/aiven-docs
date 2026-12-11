@@ -1,5 +1,6 @@
 ---
 title: Active-passive setup
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/concepts/disaster-recovery/active-passive-setup
 ---
 
 import Activepassive from "@site/static/images/content/figma/mirrormaker-active-passive.png";

@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with PHP
 sidebar_label: PHP
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-php
 ---
 
 import CodeBlock from '@theme/CodeBlock';

@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® 26.3 default settings
 sidebar_label: Default settings in 26.3
+published_url: https://aiven.io/docs/products/clickhouse/reference/26-3-default-settings
 ---
 
 Aiven for ClickHouse® uses a managed configuration that differs from upstream ClickHouse defaults. These differences help keep services reliable, secure, and predictable in Aiven-managed environments.

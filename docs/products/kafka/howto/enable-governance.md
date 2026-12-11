@@ -2,6 +2,7 @@
 title: Enable governance for Aiven for Apache Kafka®
 sidebar_label: Enable governance
 limited: true
+published_url: https://aiven.io/docs/products/kafka/howto/enable-governance
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

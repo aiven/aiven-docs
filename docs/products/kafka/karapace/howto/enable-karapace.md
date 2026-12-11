@@ -1,6 +1,7 @@
 ---
 title: Enable schema registry and REST proxy
 sidebar_label: Enable schema registry and REST proxy
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/enable-karapace
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

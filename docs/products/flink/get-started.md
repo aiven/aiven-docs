@@ -2,6 +2,7 @@
 title: Get started with Aiven for Apache Flink®
 sidebar_label: Get started
 keywords: [quick start]
+published_url: https://aiven.io/docs/products/flink/get-started
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

@@ -1,5 +1,6 @@
 ---
 title: Support
+published_url: https://aiven.io/docs/platform/howto/support
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

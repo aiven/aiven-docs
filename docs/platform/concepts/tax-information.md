@@ -1,5 +1,6 @@
 ---
 title: Tax information for Aiven services
+published_url: https://aiven.io/docs/platform/concepts/tax-information
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,5 +1,6 @@
 ---
 title: Optimize storage and resources
+published_url: https://aiven.io/docs/products/metrics/concepts/storage-resource-scaling
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

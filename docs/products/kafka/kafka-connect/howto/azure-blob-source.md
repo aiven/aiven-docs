@@ -1,6 +1,7 @@
 ---
 title: Create an Azure Blob Storage source connector for Aiven for Apache Kafka®
 sidebar_label: Azure Blob source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/azure-blob-source
 ---
 
 import Tabs from '@theme/Tabs';

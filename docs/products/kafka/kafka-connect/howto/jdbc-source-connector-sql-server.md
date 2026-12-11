@@ -1,6 +1,7 @@
 ---
 title: Create a JDBC source connector from SQL Server to Apache Kafka®
 sidebar_label: JDBC SQL Server source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/jdbc-source-connector-sql-server
 ---
 
 The JDBC source connector pushes data from a relational database, such

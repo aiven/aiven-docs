@@ -1,6 +1,7 @@
 ---
 title: Enable the consumer lag predictor for Aiven for Apache Kafka®
 limited: true
+published_url: https://aiven.io/docs/products/kafka/howto/enabled-consumer-lag-predictor
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with Python
 sidebar_label: Python
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-python
 ---
 
 import CodeBlock from '@theme/CodeBlock';

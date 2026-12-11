@@ -1,5 +1,6 @@
 ---
 title: Configure project base port
+published_url: https://aiven.io/docs/platform/howto/configure-project-base-port
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

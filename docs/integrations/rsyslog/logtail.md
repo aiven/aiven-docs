@@ -1,5 +1,6 @@
 ---
 title: Send Aiven logs to Logtail
+published_url: https://aiven.io/docs/integrations/rsyslog/logtail
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

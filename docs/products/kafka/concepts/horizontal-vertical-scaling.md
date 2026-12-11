@@ -1,6 +1,7 @@
 ---
 title: Scaling options in Apache Kafka®
 sidebar_label: Scaling options
+published_url: https://aiven.io/docs/products/kafka/concepts/horizontal-vertical-scaling
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

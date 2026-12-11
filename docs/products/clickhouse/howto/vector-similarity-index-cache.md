@@ -1,6 +1,7 @@
 ---
 title: Tune the vector similarity index cache in Aiven for ClickHouse®
 sidebar_label: Vector similarity index cache
+published_url: https://aiven.io/docs/products/clickhouse/howto/vector-similarity-index-cache
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Manage approvals
 limited: true
+published_url: https://aiven.io/docs/products/kafka/howto/approvals
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

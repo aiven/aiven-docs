@@ -1,5 +1,6 @@
 ---
 title: Change your email address
+published_url: https://aiven.io/docs/platform/howto/change-your-email-address
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

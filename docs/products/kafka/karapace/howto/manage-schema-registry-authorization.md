@@ -1,6 +1,7 @@
 ---
 title: Manage Karapace schema registry authorization
 sidebar_label: Manage authorization
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/manage-schema-registry-authorization
 ---
 
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';

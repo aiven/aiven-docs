@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with Kafka REST
 sidebar_label: Connect with Kafka REST
 keywords: [kafka, kafka rest, rest api, quick connect, producer, consumer, karapace]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-kafka-rest
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

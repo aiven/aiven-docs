@@ -1,5 +1,6 @@
 ---
 title: Renew and acknowledge service user SSL certificates
+published_url: https://aiven.io/docs/products/kafka/howto/renew-ssl-certs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

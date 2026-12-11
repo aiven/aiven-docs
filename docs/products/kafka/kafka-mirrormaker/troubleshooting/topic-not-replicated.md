@@ -1,5 +1,6 @@
 ---
 title: Why topics or partitions not replicated
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/troubleshooting/topic-not-replicated
 ---
 
 Apache Kafka® MirrorMaker 2 provides reliable message replication across Kafka clusters using configurations, states, and offsets.

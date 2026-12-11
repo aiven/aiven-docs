@@ -1,6 +1,7 @@
 ---
 title: Back up your Aiven for OpenSearch® service to another region
 sidebar_label: Backup to another region
+published_url: https://aiven.io/docs/products/opensearch/howto/backup-to-another-region
 ---
 
 import BtarConcepts from "@site/static/includes/btar-concepts.md";

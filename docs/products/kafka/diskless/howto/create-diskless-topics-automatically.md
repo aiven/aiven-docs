@@ -1,6 +1,7 @@
 ---
 title: Create diskless topics automatically using regular expressions
 sidebar_label: Create diskless topics automatically
+published_url: https://aiven.io/docs/products/kafka/diskless/howto/create-diskless-topics-automatically
 ---
 
 import Tabs from '@theme/Tabs';

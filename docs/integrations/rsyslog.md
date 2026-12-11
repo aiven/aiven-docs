@@ -1,6 +1,7 @@
 ---
 title: Remote syslog integration
 sidebar_label: Rsyslog
+published_url: https://aiven.io/docs/integrations/rsyslog
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

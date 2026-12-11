@@ -1,6 +1,7 @@
 ---
 title: Configure the Iceberg sink connector with AWS Glue REST catalog
 sidebar_label: AWS Glue REST catalog
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/aws-glue-rest-catalog
 ---
 
 import CreateIcebergSinkConnector from "@site/static/includes/create-iceberg-sink-connector.md";

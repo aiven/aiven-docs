@@ -1,6 +1,7 @@
 ---
 title: Create an MQTT sink connector
 sidebar_label: MQTT sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/mqtt-sink-connector
 ---
 
 import Tabs from '@theme/Tabs';

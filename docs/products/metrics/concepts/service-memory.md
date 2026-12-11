@@ -1,6 +1,7 @@
 ---
 title: Memory and out-of-memory conditions in Aiven for Metrics
 sidebar_label: Memory and out-of-memory
+published_url: https://aiven.io/docs/products/metrics/concepts/service-memory
 ---
 
 import ServiceMemoryLimits from "@site/static/includes/service-memory-limits.md";

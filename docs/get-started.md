@@ -1,6 +1,7 @@
 ---
 title: Get started with Aiven
 sidebar_label: Get started
+published_url: https://aiven.io/docs/get-started
 ---
 
 import Button from "@site/src/components/Buttons";

@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® to OpenSearch®
 sidebar_label: OpenSearch® sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/opensearch-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

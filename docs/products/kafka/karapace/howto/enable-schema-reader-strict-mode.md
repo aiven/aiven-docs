@@ -2,6 +2,7 @@
 title: Shut down Karapace on invalid schema records
 sidebar_label: Shut down on invalid records
 description: Configure Karapace Schema Registry to shut down when it detects invalid records in the _schemas topic.
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/enable-schema-reader-strict-mode
 ---
 
 import Tabs from '@theme/Tabs';

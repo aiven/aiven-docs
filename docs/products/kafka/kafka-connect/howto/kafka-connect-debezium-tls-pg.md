@@ -1,6 +1,7 @@
 ---
 title: Integrate Aiven for Apache Kafka® Connect with PostgreSQL using Debezium with mutual TLS
 sidebar_label: Debezium PostgreSQL® source connector with mutual TLS
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/kafka-connect-debezium-tls-pg
 ---
 
 Integrate Aiven for Apache Kafka® Connect with PostgreSQL using Debezium with mutual TLS (mTLS) to enhance security with mutual authentication.

@@ -1,6 +1,7 @@
 ---
 title: Troubleshoot connection pooling issues in Aiven for PostgreSQL®
 sidebar_label: Connection pooling issues
+published_url: https://aiven.io/docs/products/postgresql/troubleshooting/troubleshooting-connection-pooling
 ---
 
 import VerifyPasswordEncryption from "@site/static/includes/pg-password-encryption.md";

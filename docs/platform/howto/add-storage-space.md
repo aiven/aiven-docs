@@ -1,6 +1,7 @@
 ---
 title: Scale disk storage
 sidebar_label: Add storage space
+published_url: https://aiven.io/docs/platform/howto/add-storage-space
 ---
 
 import DiskConcepts from "@site/static/includes/scale-disk-storage-concepts.md";

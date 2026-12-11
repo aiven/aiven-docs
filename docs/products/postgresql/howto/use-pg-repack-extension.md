@@ -1,6 +1,7 @@
 ---
 title: Use the PostgreSQL® pg_repack extension
 sidebar_label: Use pg_repack
+published_url: https://aiven.io/docs/products/postgresql/howto/use-pg-repack-extension
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

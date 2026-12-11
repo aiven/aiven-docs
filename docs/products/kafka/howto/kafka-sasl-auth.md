@@ -1,6 +1,7 @@
 ---
 title: Enable and configure SASL authentication for Apache Kafka®
 sidebar_label: Enable SASL authentication
+published_url: https://aiven.io/docs/products/kafka/howto/kafka-sasl-auth
 ---
 
 import Tabs from '@theme/Tabs';

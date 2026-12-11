@@ -1,6 +1,7 @@
 ---
 title: Prepare services for high load
 sidebar_label: Prepare for high load
+published_url: https://aiven.io/docs/platform/howto/prepare-for-high-load
 ---
 
 import PrepareForHighLoad from "@site/static/includes/prepare-for-high-load.md";

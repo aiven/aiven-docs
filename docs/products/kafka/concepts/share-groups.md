@@ -1,6 +1,7 @@
 ---
 title: Share groups in Aiven for Apache Kafka®
 sidebar_label: Share groups
+published_url: https://aiven.io/docs/products/kafka/concepts/share-groups
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

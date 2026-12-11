@@ -1,6 +1,7 @@
 ---
 title: Set up Aiven for ClickHouse® data source integrations
 sidebar_label: Set up data source integrations
+published_url: https://aiven.io/docs/products/clickhouse/howto/data-service-integration
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

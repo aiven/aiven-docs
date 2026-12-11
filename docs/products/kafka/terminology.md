@@ -1,6 +1,7 @@
 ---
 title: Apache Kafka® terminology
 sidebar_label: Terminology
+published_url: https://aiven.io/docs/products/kafka/terminology
 ---
 
 A comprehensive glossary of essential Apache Kafka® terms and their meaning.

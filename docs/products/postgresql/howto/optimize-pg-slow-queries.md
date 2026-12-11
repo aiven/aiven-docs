@@ -2,6 +2,7 @@
 title: Optimize Aiven for PostgreSQL® slow queries
 sidebar_label: Optimize queries
 keywords: ["AI", "Artificial intelligence", "Aiven AI Database Optimizer"]
+published_url: https://aiven.io/docs/products/postgresql/howto/optimize-pg-slow-queries
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

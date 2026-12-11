@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for MySQL® versions
 sidebar_label: Upgrade service version
+published_url: https://aiven.io/docs/products/mysql/howto/manage-mysql-version
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

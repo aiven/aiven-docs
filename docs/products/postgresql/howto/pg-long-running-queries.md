@@ -1,6 +1,7 @@
 ---
 title: Detect and terminate long-running queries in Aiven for PostgreSQL®
 sidebar_label: Long-running queries
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-long-running-queries
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

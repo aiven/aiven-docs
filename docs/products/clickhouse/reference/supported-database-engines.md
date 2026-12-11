@@ -1,6 +1,7 @@
 ---
 title: Supported database engines in Aiven for ClickHouse®
 sidebar_label: Database engines
+published_url: https://aiven.io/docs/products/clickhouse/reference/supported-database-engines
 ---
 
 A database engine controls how a database manages tables and metadata.

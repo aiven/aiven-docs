@@ -1,5 +1,6 @@
 ---
 title: Supported log formats
+published_url: https://aiven.io/docs/products/postgresql/reference/log-formats-supported
 ---
 
 Aiven for PostgreSQL® supports setting different log formats which are compatible with popular log analysis tools like `pgbadger` or `pganalyze`.

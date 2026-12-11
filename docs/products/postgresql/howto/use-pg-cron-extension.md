@@ -1,6 +1,7 @@
 ---
 title: Use the PostgreSQL® pg_cron extension
 sidebar_label: Use pg_cron
+published_url: https://aiven.io/docs/products/postgresql/howto/use-pg-cron-extension
 ---
 
 The `pg_cron` extension is a cron-based job scheduler for PostgreSQL (10 or higher) that runs inside the database.

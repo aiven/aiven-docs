@@ -1,6 +1,7 @@
 ---
 title: Manage organization VPC peering with Google Cloud
 sidebar_label: Google Cloud peering
+published_url: https://aiven.io/docs/platform/howto/manage-org-vpc-peering-google
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

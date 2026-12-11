@@ -1,6 +1,7 @@
 ---
 title: Analyze data with Aiven for OpenSearch® aggregations
 sidebar_label: Aggregations overview
+published_url: https://aiven.io/docs/products/opensearch/concepts/aggregations
 ---
 
 Alongside the search functionality, OpenSearch® offers a powerful

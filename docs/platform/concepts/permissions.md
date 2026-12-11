@@ -1,5 +1,6 @@
 ---
 title: Roles and permissions
+published_url: https://aiven.io/docs/platform/concepts/permissions
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

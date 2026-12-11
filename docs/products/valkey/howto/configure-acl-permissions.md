@@ -1,6 +1,7 @@
 ---
 title: Configure ACL permissions in Aiven for Valkey™
 sidebar_label: Configure ACLs
+published_url: https://aiven.io/docs/products/valkey/howto/configure-acl-permissions
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

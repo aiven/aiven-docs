@@ -1,6 +1,7 @@
 ---
 title: Enable and manage OpenSearch® Audit logs
 sidebar_label: Manage OS audit logs
+published_url: https://aiven.io/docs/products/opensearch/howto/audit-logs
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

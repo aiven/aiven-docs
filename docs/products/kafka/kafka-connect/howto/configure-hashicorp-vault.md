@@ -1,5 +1,6 @@
 ---
 title: Configure HashiCorp Vault
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/configure-hashicorp-vault
 ---
 
 import Tabs from '@theme/Tabs';

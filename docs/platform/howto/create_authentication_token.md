@@ -1,5 +1,6 @@
 ---
 title: Create personal tokens
+published_url: https://aiven.io/docs/platform/howto/create_authentication_token
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

@@ -1,6 +1,7 @@
 ---
 title: Use the PostgreSQL® dblink extension
 sidebar_label: Use dblink
+published_url: https://aiven.io/docs/products/postgresql/howto/use-dblink-extension
 ---
 
 `dblink` is a [PostgreSQL® extension](https://www.postgresql.org/docs/current/dblink.html) that allows you to connect to other PostgreSQL databases and to run arbitrary queries.

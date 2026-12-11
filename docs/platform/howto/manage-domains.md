@@ -1,5 +1,6 @@
 ---
 title: Manage domains
+published_url: https://aiven.io/docs/platform/howto/manage-domains
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

@@ -1,6 +1,7 @@
 ---
 title: Manage indices in Aiven for OpenSearch®
 sidebar_label: Manage indices
+published_url: https://aiven.io/docs/products/opensearch/concepts/indices
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

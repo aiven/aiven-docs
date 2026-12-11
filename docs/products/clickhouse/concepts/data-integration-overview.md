@@ -2,6 +2,7 @@
 title: Aiven for ClickHouse® service integrations
 sidebar_label: Integrations
 keywords: [data service integration, data source integration, managed credentials integration, managed databases integration, named collections]
+published_url: https://aiven.io/docs/products/clickhouse/concepts/data-integration-overview
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Get started with Aiven for DataHub
 sidebar_label: Get started
+published_url: https://aiven.io/docs/products/datahub/get-started
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

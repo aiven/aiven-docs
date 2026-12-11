@@ -1,6 +1,7 @@
 ---
 title: Rename a custom cloud
 sidebar_label: Rename custom clouds
+published_url: https://aiven.io/docs/platform/howto/byoc/rename-custom-cloud
 ---
 
 import Tabs from '@theme/Tabs';

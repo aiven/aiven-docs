@@ -1,6 +1,7 @@
 ---
 title: Integrate with Grafana®
 sidebar_label: Monitor OS with Grafana®
+published_url: https://aiven.io/docs/products/opensearch/howto/integrate-with-grafana
 ---
 
 You can monitor and set up alerts for the data in your Aiven for OpenSearch® service with Grafana®.

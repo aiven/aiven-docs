@@ -1,6 +1,7 @@
 ---
 title: High availability in Aiven for Valkey™
 sidebar_label: High availability
+published_url: https://aiven.io/docs/products/valkey/concepts/high-availability
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

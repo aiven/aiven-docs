@@ -2,6 +2,7 @@
 title: Get started with Apache Kafka® MirrorMaker 2
 sidebar_label: Get started
 keywords: [create, mirrormaker2, replication, kafka]
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/get-started
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

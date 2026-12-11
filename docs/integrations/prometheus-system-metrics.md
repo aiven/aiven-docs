@@ -1,5 +1,6 @@
 ---
 title: Prometheus system metrics
+published_url: https://aiven.io/docs/integrations/prometheus-system-metrics
 ---
 
 Learn how to check what metrics are available for monitoring your service using Prometheus, and find out which of the available metrics are particularly worth monitoring and why.

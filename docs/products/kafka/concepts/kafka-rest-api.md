@@ -2,6 +2,7 @@
 title: Apache Kafka® REST API
 sidebar_label: Apache Kafka REST API
 description: Produce and consume Apache Kafka messages over HTTP with the Karapace REST proxy.
+published_url: https://aiven.io/docs/products/kafka/concepts/kafka-rest-api
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

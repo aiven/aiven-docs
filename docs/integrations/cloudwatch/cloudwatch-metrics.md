@@ -1,5 +1,6 @@
 ---
 title: Send metrics to Amazon CloudWatch
+published_url: https://aiven.io/docs/integrations/cloudwatch/cloudwatch-metrics
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

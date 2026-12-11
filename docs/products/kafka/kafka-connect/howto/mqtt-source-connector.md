@@ -1,6 +1,7 @@
 ---
 title: Create a source connector from MQTT to Apache Kafka®
 sidebar_label: MQTT source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/mqtt-source-connector
 ---
 
 import Tabs from '@theme/Tabs';

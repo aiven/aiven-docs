@@ -2,6 +2,7 @@
 title: Aiven Context overview
 sidebar_label: Overview
 early: true
+published_url: https://aiven.io/docs/products/context
 ---
 
 Aiven Context builds a metadata catalog for the services in your organization that the Aiven MCP can search and annotate.

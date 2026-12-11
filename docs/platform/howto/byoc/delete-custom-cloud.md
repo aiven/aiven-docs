@@ -1,6 +1,7 @@
 ---
 title: Delete a custom cloud
 sidebar_label: Delete custom clouds
+published_url: https://aiven.io/docs/platform/howto/byoc/delete-custom-cloud
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

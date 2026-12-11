@@ -2,6 +2,7 @@
 title: Use AI Assistant in PG Studio
 sidebar_label: Use AI Assistant
 description: Generate and explain SQL queries with natural language.
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio/use-ai-assistant
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

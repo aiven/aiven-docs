@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for PostgreSQL® service users
 sidebar_label: Service users
+published_url: https://aiven.io/docs/products/postgresql/howto/manage-service-users
 ---
 
 import Tabs from '@theme/Tabs';

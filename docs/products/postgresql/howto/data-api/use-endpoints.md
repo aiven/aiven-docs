@@ -3,6 +3,7 @@ title: Call the Aiven for PostgreSQL® Data API endpoints
 sidebar_label: Use endpoints
 description: Find your API URL and call your database over HTTPS with bearer token authentication.
 early: true
+published_url: https://aiven.io/docs/products/postgresql/howto/data-api/use-endpoints
 ---
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";

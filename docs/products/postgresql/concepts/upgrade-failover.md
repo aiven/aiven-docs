@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® upgrade and failover procedures
 sidebar_label: Upgrade and failover
+published_url: https://aiven.io/docs/products/postgresql/concepts/upgrade-failover
 ---
 
 Aiven for PostgreSQL® Business and Premium plans include **standby read-replica** servers. If the primary server fails, a standby replica server is automatically promoted as new primary server.

@@ -1,6 +1,7 @@
 ---
 title: Create PostgreSQL® databases
 sidebar_label: Create databases
+published_url: https://aiven.io/docs/products/postgresql/howto/create-database
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

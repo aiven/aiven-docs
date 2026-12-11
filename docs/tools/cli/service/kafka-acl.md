@@ -1,5 +1,6 @@
 ---
 title: avn service kafka-acl
+published_url: https://aiven.io/docs/tools/cli/service/kafka-acl
 ---
 
 Full list of commands for `avn service kafka-acl`.

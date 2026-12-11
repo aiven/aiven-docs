@@ -1,6 +1,7 @@
 ---
 title: Manage an organization VPC peering with AWS
 sidebar_label: AWS peering
+published_url: https://aiven.io/docs/platform/howto/manage-org-vpc-peering-aws
 ---
 
 import CollectDataAws from "@site/static/includes/vpc/collect-data-aws.md";

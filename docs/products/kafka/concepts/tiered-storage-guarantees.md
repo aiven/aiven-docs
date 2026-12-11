@@ -1,5 +1,6 @@
 ---
 title: Guarantees
+published_url: https://aiven.io/docs/products/kafka/concepts/tiered-storage-guarantees
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

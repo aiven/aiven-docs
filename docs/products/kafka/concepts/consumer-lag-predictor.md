@@ -2,6 +2,7 @@
 title: Consumer lag predictor for Aiven for Apache Kafka®
 sidebar_label: Consumer lag predictor
 limited: true
+published_url: https://aiven.io/docs/products/kafka/concepts/consumer-lag-predictor
 ---
 
 The **consumer lag predictor** for Aiven for Apache Kafka estimates the delay between the time a message is produced and when it's eventually consumed by a consumer group.

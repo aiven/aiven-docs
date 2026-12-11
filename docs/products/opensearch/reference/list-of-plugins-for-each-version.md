@@ -1,6 +1,7 @@
 ---
 title: Plugin versions per OpenSearch release
 sidebar_label: Plugin versions
+published_url: https://aiven.io/docs/products/opensearch/reference/list-of-plugins-for-each-version
 ---
 
 import MySnippet from "@site/static/includes/os-plugins.md"

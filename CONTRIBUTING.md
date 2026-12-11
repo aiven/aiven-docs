@@ -20,6 +20,11 @@ Contributions rely on GitHub's [commit signoff feature](https://docs.github.com/
   VS Code, you should see the ruler.
 - **Vale:** Install [Vale](https://docs.vale.sh/topics/installation/) and
   fix warnings and errors in your content.
+- **Published URL:** Each page under `docs/` has a `published_url` front matter field
+  with the page's URL on `aiven.io/docs`, so readers who open the file on GitHub can
+  find the published page. When you add, move, or rename a page, run `yarn start` or
+  `yarn build` to add or update the field, and commit the change. The Cloudflare Pages
+  build fails if a page has no field or a wrong one.
 - **Conventional commits:** We enforce [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/).
   **Examples:**
   - `fix: incorrect parameter`

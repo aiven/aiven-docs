@@ -1,6 +1,7 @@
 ---
 title: Storage usage and settings in Aiven Console
 sidebar_label: Storage usage and settings
+published_url: https://aiven.io/docs/products/kafka/howto/view-kafka-storage-in-console
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

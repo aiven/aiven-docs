@@ -3,6 +3,7 @@ title: Create a read replica in Aiven for Valkey™
 sidebar_label: Create a read replica
 description: A read replica in Aiven for Valkey replicates data from a primary service to a separate replica service.
 early: true
+published_url: https://aiven.io/docs/products/valkey/howto/create-valkey-read-replica
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,5 +1,6 @@
 ---
 title: avn service topic
+published_url: https://aiven.io/docs/tools/cli/service/topic
 ---
 
 Full list of commands for `avn service topic`.

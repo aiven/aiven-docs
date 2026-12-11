@@ -1,6 +1,7 @@
 ---
 title: Connect Apache Kafka® to Aiven for ClickHouse®
 sidebar_label: Connect with Apache Kafka
+published_url: https://aiven.io/docs/products/clickhouse/howto/integrate-kafka
 ---
 
 import Tabs from '@theme/Tabs';

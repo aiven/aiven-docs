@@ -1,5 +1,6 @@
 ---
 title: Aiven for Metrics
+published_url: https://aiven.io/docs/products/metrics
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

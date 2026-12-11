@@ -1,6 +1,7 @@
 ---
 title: Create alerts with OpenSearch® Dashboards
 sidebar_label: Create alerts in OS Dashboards
+published_url: https://aiven.io/docs/products/opensearch/dashboards/howto/opensearch-alerting-dashboard
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

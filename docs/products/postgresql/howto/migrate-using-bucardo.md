@@ -1,6 +1,7 @@
 ---
 title: Migrate PostgreSQL® databases to Aiven using Bucardo
 sidebar_label: Migrate with Bucardo
+published_url: https://aiven.io/docs/products/postgresql/howto/migrate-using-bucardo
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

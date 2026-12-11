@@ -2,6 +2,7 @@
 title: Enable Apache Kafka® REST proxy authorization
 sidebar_label: Enable authorization
 description: Enable REST proxy authorization so Karapace enforces Apache Kafka ACLs on REST API requests.
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/enable-kafka-rest-proxy-authorization
 ---
 
 import Tabs from '@theme/Tabs';

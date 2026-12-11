@@ -1,6 +1,7 @@
 ---
 title: Enable logical replication on Amazon Aurora PostgreSQL®
 sidebar_label: LR on Amazon Aurora PostgreSQL®
+published_url: https://aiven.io/docs/products/postgresql/howto/logical-replication-aws-aurora
 ---
 
 If you have not enabled logical replication on Aurora already, the

@@ -1,6 +1,7 @@
 ---
 title: Prevent PostgreSQL® full disk issues
 sidebar_label: Prevent full disk
+published_url: https://aiven.io/docs/products/postgresql/howto/prevent-full-disk
 ---
 
 import ChangeServicePlan from "@site/static/includes/change-service-plan-console.md";

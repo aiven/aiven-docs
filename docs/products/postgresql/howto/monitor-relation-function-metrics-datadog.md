@@ -1,6 +1,7 @@
 ---
 title: Collect relation and function metrics with Datadog for Aiven for PostgreSQL®
 sidebar_label: Relation and function metrics in Datadog
+published_url: https://aiven.io/docs/products/postgresql/howto/monitor-relation-function-metrics-datadog
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Tag Aiven for DataHub services
 sidebar_label: Tag services
+published_url: https://aiven.io/docs/products/datahub/tag-services
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

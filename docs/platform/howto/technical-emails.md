@@ -1,5 +1,6 @@
 ---
 title: Manage project and service notifications
+published_url: https://aiven.io/docs/platform/howto/technical-emails
 ---
 
 import Tabs from '@theme/Tabs';

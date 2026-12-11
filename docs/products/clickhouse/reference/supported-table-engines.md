@@ -1,6 +1,7 @@
 ---
 title: Supported table engines in Aiven for ClickHouse®
 sidebar_label: Table engines
+published_url: https://aiven.io/docs/products/clickhouse/reference/supported-table-engines
 ---
 
 Table engines define how data is stored and which queries a table supports.

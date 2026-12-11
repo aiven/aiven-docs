@@ -1,6 +1,7 @@
 ---
 title: Fetch query statistics for Aiven for ClickHouse®
 sidebar_label: Fetch query statistics
+published_url: https://aiven.io/docs/products/clickhouse/howto/fetch-query-statistics
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

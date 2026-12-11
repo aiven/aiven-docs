@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® to Google BigQuery
 sidebar_label: Google BigQuery sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/gcp-bigquery-sink
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

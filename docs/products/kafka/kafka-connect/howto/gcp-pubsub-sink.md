@@ -1,6 +1,7 @@
 ---
 title: Create a sink connector from Apache Kafka® to Google Pub/Sub
 sidebar_label: Google Pub/Sub sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/gcp-pubsub-sink
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

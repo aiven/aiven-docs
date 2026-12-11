@@ -3,6 +3,7 @@ title: Migrate an Apache Kafka® cluster to Aiven with MirrorMaker 2
 sidebar_label: Migrate a Kafka cluster
 description: Migrate an existing Apache Kafka cluster to Aiven for Apache Kafka using MirrorMaker 2, including topic replication, consumer offsets, schemas, and client cutover.
 keywords: [Apache Kafka, migration, MirrorMaker 2, replication, consumer offsets, cutover]
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/migrate-cluster
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

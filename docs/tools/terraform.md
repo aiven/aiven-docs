@@ -1,5 +1,6 @@
 ---
 title: Aiven Provider for Terraform
+published_url: https://aiven.io/docs/tools/terraform
 ---
 
 import TerraformApply from "@site/static/includes/terraform-apply-changes.md";

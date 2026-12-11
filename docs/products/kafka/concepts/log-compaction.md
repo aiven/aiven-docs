@@ -1,5 +1,6 @@
 ---
 title: Compacted topics
+published_url: https://aiven.io/docs/products/kafka/concepts/log-compaction
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Rename your Aiven for Valkey™ service
 sidebar_label: Rename a service
+published_url: https://aiven.io/docs/products/valkey/howto/rename-service
 ---
 
 import RenameService from "@site/static/includes/rename-service-instructions.md";

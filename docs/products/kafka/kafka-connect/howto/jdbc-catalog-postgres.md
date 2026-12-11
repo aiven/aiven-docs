@@ -1,6 +1,7 @@
 ---
 title: Configure the Iceberg sink connector with a PostgreSQL JDBC catalog
 sidebar_label: PostgreSQL JDBC catalog
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/jdbc-catalog-postgres
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

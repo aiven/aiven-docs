@@ -1,5 +1,6 @@
 ---
 title: Integrate Aiven for Apache Flink® with Google BigQuery
+published_url: https://aiven.io/docs/products/flink/howto/connect-bigquery
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"

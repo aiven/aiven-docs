@@ -1,5 +1,6 @@
 ---
 title: Manage two-factor authentication
+published_url: https://aiven.io/docs/platform/howto/user-2fa
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons"

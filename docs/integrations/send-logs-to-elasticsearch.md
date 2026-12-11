@@ -1,6 +1,7 @@
 ---
 title: Send logs to Elasticsearch®
 sidebar_label: Elasticsearch
+published_url: https://aiven.io/docs/integrations/send-logs-to-elasticsearch
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

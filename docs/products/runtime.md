@@ -1,6 +1,7 @@
 ---
 title: Aiven Runtime overview
 sidebar_label: Overview
+published_url: https://aiven.io/docs/products/runtime
 ---
 
 Aiven Runtime lets you deploy and run containerized applications directly within your existing Aiven project infrastructure.

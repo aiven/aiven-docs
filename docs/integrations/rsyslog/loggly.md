@@ -1,5 +1,6 @@
 ---
 title: Log integration with Loggly
+published_url: https://aiven.io/docs/integrations/rsyslog/loggly
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

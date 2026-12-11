@@ -1,6 +1,7 @@
 ---
 title: Power an Aiven for DataHub service off or on
 sidebar_label: Power off or on
+published_url: https://aiven.io/docs/products/datahub/power-off-service
 ---
 
 import PowerOffOnService from "@site/static/includes/power-off-services.md";

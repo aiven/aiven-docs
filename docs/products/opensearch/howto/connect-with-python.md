@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for OpenSearch® with Python
 sidebar_label: Python
+published_url: https://aiven.io/docs/products/opensearch/howto/connect-with-python
 ---
 
 You can interact with your cluster with the help of the [Python OpenSearch® client](https://github.com/opensearch-project/opensearch-py).

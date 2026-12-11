@@ -1,6 +1,7 @@
 ---
 title: Check data distribution between storage devices in Aiven for ClickHouse®'s tiered storage
 sidebar_label: Check data distribution
+published_url: https://aiven.io/docs/products/clickhouse/howto/check-data-tiered-storage
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

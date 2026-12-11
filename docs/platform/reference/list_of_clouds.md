@@ -1,6 +1,7 @@
 ---
 title: Available cloud regions
 sidebar_label: Cloud regions
+published_url: https://aiven.io/docs/platform/reference/list_of_clouds
 ---
 <!-- vale off -->
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";

@@ -1,5 +1,6 @@
 ---
 title: Add client-side Apache Kafka® producer and consumer Datadog metrics
+published_url: https://aiven.io/docs/products/kafka/howto/add-missing-producer-consumer-metrics
 ---
 
 When you enable the

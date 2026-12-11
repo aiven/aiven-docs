@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for MySQL® with Python
 sidebar_label: Python
+published_url: https://aiven.io/docs/products/mysql/howto/connect-with-python
 ---
 
 import CodeBlock from '@theme/CodeBlock';

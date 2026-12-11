@@ -1,5 +1,6 @@
 ---
 title: View and reset consumer group offsets
+published_url: https://aiven.io/docs/products/kafka/howto/viewing-resetting-offset
 ---
 
 The [open source Apache Kafka® code](https://kafka.apache.org/downloads) includes a `kafka-consumer-groups.sh` utility enabling you to view and manipulate the state of consumer groups.

@@ -1,5 +1,6 @@
 ---
 title: Service maintenance, updates and upgrades
+published_url: https://aiven.io/docs/platform/concepts/maintenance-window
 ---
 
 import MaintenanceWindowConcepts from "@site/static/includes/maintenance-window-concepts.md";

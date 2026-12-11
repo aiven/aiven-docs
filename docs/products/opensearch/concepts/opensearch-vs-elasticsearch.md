@@ -1,6 +1,7 @@
 ---
 title: OpenSearch® vs Elasticsearch
 sidebar_label: OS vs ES
+published_url: https://aiven.io/docs/products/opensearch/concepts/opensearch-vs-elasticsearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

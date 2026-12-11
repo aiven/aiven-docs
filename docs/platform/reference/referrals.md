@@ -1,5 +1,6 @@
 ---
 title: Refer Aiven and earn credits
+published_url: https://aiven.io/docs/platform/reference/referrals
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

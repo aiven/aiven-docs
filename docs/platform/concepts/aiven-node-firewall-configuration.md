@@ -1,6 +1,7 @@
 ---
 title: Firewall configuration for service nodes
 sidebar_label: Firewall configuration
+published_url: https://aiven.io/docs/platform/concepts/aiven-node-firewall-configuration
 ---
 
 Aiven nodes are built using Linux. Firewall configuration is managed using native Linux kernel-level iptables rules that limit connectivity to nodes.

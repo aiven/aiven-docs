@@ -1,6 +1,7 @@
 ---
 title: Tables in Aiven for Apache Flink®
 sidebar_label: Tables
+published_url: https://aiven.io/docs/products/flink/concepts/tables
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

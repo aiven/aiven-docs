@@ -1,5 +1,6 @@
 ---
 title: Set authentication policies for organization users
+published_url: https://aiven.io/docs/platform/howto/set-authentication-policies
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

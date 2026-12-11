@@ -1,5 +1,6 @@
 ---
 title: Pay with bank transfers
+published_url: https://aiven.io/docs/platform/howto/manage-bank-transfers
 ---
 
 Aiven offers invoice billing and bank transfer payments for customers who have at least 1,000 USD in monthly recurring revenue.

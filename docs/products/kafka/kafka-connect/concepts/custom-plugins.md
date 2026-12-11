@@ -11,6 +11,7 @@ keywords:
     custom Kafka connector,
     upload Kafka Connect plugin,
   ]
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/concepts/custom-plugins
 ---
 
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";

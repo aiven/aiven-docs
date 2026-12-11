@@ -1,6 +1,7 @@
 ---
 title: Enable and use pgvector on Aiven for PostgreSQL®
 sidebar_label: Use pgvector
+published_url: https://aiven.io/docs/products/postgresql/howto/use-pgvector
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

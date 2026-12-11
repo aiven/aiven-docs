@@ -1,6 +1,7 @@
 ---
 title: Reapply ISM policies after snapshot restore
 sidebar_label: Reapply ISM policies
+published_url: https://aiven.io/docs/products/opensearch/howto/migrate-ism-policies
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

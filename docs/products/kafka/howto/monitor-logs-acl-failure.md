@@ -1,5 +1,6 @@
 ---
 title: Monitor and alert logs for denied ACL
+published_url: https://aiven.io/docs/products/kafka/howto/monitor-logs-acl-failure
 ---
 
 Aiven for Apache Kafka® uses access control lists (ACL) and user

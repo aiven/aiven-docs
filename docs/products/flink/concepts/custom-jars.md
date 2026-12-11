@@ -2,6 +2,7 @@
 title: Custom JARs in Aiven for Apache Flink®
 limited: true
 sidebar_label: Custom JARs
+published_url: https://aiven.io/docs/products/flink/concepts/custom-jars
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

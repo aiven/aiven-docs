@@ -1,6 +1,7 @@
 ---
 title: Tag your Aiven for Grafana® service
 sidebar_label: Tag a service
+published_url: https://aiven.io/docs/products/grafana/howto/tag-service
 ---
 
 import TagService from "@site/static/includes/tag-services.md";

@@ -1,6 +1,7 @@
 ---
 title: Detect and terminate long-running queries in Aiven for MySQL®
 sidebar_label: Handle long-running queries
+published_url: https://aiven.io/docs/products/mysql/howto/mysql-long-running-queries
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

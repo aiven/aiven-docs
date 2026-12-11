@@ -1,6 +1,7 @@
 ---
 title: Add OpenID Connect identity providers to an Aiven Runtime application
 sidebar_label: Add OpenID Connect identity providers
+published_url: https://aiven.io/docs/products/runtime/authentication/add-oidc-identity-providers
 ---
 
 import Permissions from "@site/static/includes/oidc-idp-apps-permissions.md";

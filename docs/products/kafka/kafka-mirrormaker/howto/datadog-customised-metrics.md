@@ -1,5 +1,6 @@
 ---
 title: Configure Apache Kafka® MirrorMaker 2 metrics sent to Datadog
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/datadog-customised-metrics
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

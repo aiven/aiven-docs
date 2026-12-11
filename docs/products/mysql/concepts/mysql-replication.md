@@ -1,6 +1,7 @@
 ---
 title: Understand MySQL replication in Aiven
 sidebar_label: Replication
+published_url: https://aiven.io/docs/products/mysql/concepts/mysql-replication
 ---
 
 Replication in Aiven for MySQL® is always based on replicating logical changes. This means that the replication protocol may contain an actual statement that the target server should apply or it may have an entry saying **update row with these old attributes to have these new attributes**.

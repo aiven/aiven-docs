@@ -1,6 +1,7 @@
 ---
 title: Best practices for cross-cluster replication in Aiven for OpenSearch®
 sidebar_label: CCR best practices
+published_url: https://aiven.io/docs/products/opensearch/howto/ccr-best-practices-opensearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

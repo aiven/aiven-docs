@@ -1,6 +1,7 @@
 ---
 title: Use a template to deploy a Runtime application
 sidebar_label: Use a template
+published_url: https://aiven.io/docs/products/runtime/templates
 ---
 
 import Card from "@site/src/components/Card";

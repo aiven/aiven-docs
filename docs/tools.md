@@ -1,6 +1,7 @@
 ---
 title: Aiven dev tools
 sidebar_label: Overview
+published_url: https://aiven.io/docs/tools
 ---
 
 import Card from "@site/src/components/Card";

@@ -1,5 +1,6 @@
 ---
 title: Migrate service to another cloud or region
+published_url: https://aiven.io/docs/platform/howto/migrate-services-cloud-region
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

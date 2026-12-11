@@ -1,5 +1,6 @@
 ---
 title: Change branch
+published_url: https://aiven.io/docs/products/runtime/deployment-information
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

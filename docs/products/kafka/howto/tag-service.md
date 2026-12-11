@@ -1,6 +1,7 @@
 ---
 title: Tag your Aiven for Apache Kafka® service
 sidebar_label: Tag a service
+published_url: https://aiven.io/docs/products/kafka/howto/tag-service
 ---
 
 import TagService from "@site/static/includes/tag-services.md";

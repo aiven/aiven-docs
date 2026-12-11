@@ -1,6 +1,7 @@
 ---
 title: Visualize PostgreSQL® data with Grafana®
 sidebar_label: Monitor data in Grafana®
+published_url: https://aiven.io/docs/products/postgresql/howto/visualize-grafana
 ---
 
 PostgreSQL® can hold a wide variety of types of data, and creating visualisations helps gather insights on top of raw figures. Aiven can set up the Grafana® and the integration between the two services for you.

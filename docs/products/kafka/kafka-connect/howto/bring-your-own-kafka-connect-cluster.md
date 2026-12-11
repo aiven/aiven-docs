@@ -1,5 +1,6 @@
 ---
 title: Bring your own Apache Kafka® Connect cluster
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/bring-your-own-kafka-connect-cluster
 ---
 
 import CodeBlock from '@theme/CodeBlock';

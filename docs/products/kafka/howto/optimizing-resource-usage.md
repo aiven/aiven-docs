@@ -1,6 +1,7 @@
 ---
 title: Optimizing resource usage for Aiven for Apache Kafka®
 sidebar_label: Optimizing resource usage
+published_url: https://aiven.io/docs/products/kafka/howto/optimizing-resource-usage
 ---
 
 Aiven for Apache Kafka® service plans with CPUs of 2 or less are optimized for lightweight operations, making them suitable for applications that handle fewer messages per second and do not require high throughput.

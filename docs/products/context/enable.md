@@ -2,6 +2,7 @@
 title: Enable Aiven Context for an organization
 sidebar_label: Enable Context
 early: true
+published_url: https://aiven.io/docs/products/context/enable
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

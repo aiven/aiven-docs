@@ -1,5 +1,6 @@
 ---
 title: Connect or configure a GitHub account
+published_url: https://aiven.io/docs/products/runtime/connect-github-account
 ---
 
 import {ConsoleIcon} from "@site/src/components/ConsoleIcons";

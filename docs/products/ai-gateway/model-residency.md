@@ -2,6 +2,7 @@
 title: Set model residency
 sidebar_label: Model residency
 early: true
+published_url: https://aiven.io/docs/products/ai-gateway/model-residency
 ---
 
 import Tabs from '@theme/Tabs';

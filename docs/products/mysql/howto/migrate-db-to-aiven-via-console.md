@@ -1,6 +1,7 @@
 ---
 title: Migrate to Aiven for MySQL® via console
 sidebar_label: Migrate to Aiven via console
+published_url: https://aiven.io/docs/products/mysql/howto/migrate-db-to-aiven-via-console
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

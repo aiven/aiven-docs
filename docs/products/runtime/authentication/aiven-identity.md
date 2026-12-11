@@ -1,6 +1,7 @@
 ---
 title: Use Aiven Identity for an Aiven Runtime application
 sidebar_label: Aiven Identity
+published_url: https://aiven.io/docs/products/runtime/authentication/aiven-identity
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

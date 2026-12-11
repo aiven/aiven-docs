@@ -1,6 +1,7 @@
 ---
 title: Add OneLogin as an identity provider
 sidebar_label: OneLogin
+published_url: https://aiven.io/docs/platform/howto/saml/add-onelogin-idp
 ---
 <!-- vale off -->
 import IdPStep1 from "@site/static/includes/idp-step1.md";

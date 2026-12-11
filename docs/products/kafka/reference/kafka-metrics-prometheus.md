@@ -1,5 +1,6 @@
 ---
 title: Aiven for Apache Kafka® metrics available via Prometheus
+published_url: https://aiven.io/docs/products/kafka/reference/kafka-metrics-prometheus
 ---
 import HostMetrics from "@site/static/includes/host-metrics.md";
 

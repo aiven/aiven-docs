@@ -1,6 +1,7 @@
 ---
 title: Create Apache Kafka® topics
 sidebar_label: Create Kafka topics
+published_url: https://aiven.io/docs/products/kafka/howto/create-topic
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

@@ -2,6 +2,7 @@
 title: Add SAML identity providers
 sidebar_label: Add identity providers
 keywords: [SAML, SSO]
+published_url: https://aiven.io/docs/platform/howto/saml/add-identity-providers
 ---
 <!-- vale off -->
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";

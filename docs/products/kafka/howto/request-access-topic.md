@@ -1,6 +1,7 @@
 ---
 title: Request access to an Apache Kafka topic
 sidebar_label: Request access
+published_url: https://aiven.io/docs/products/kafka/howto/request-access-topic
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

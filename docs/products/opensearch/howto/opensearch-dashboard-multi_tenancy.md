@@ -1,6 +1,7 @@
 ---
 title: Set up OpenSearch® Dashboard multi-tenancy
 sidebar_label: Set up multi-tenancy
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-dashboard-multi_tenancy
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Manage connector versions in Aiven for Apache Kafka Connect®
 sidebar_label: Manage connector versions
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/manage-connector-versions
 ---
 
 import Tabs from '@theme/Tabs';

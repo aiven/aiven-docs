@@ -1,6 +1,7 @@
 ---
 title: Transfer data between storage devices in Aiven for ClickHouse®'s tiered storage
 sidebar_label: Move data between storage devices
+published_url: https://aiven.io/docs/products/clickhouse/howto/transfer-data-tiered-storage
 ---
 
 import Tabs from '@theme/Tabs';

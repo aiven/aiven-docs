@@ -1,6 +1,7 @@
 ---
 title: Write search queries with OpenSearch® and NodeJS
 sidebar_label: Search queries with NodeJS
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-and-nodejs
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

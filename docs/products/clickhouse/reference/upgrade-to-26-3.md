@@ -1,6 +1,7 @@
 ---
 title: Upgrade to Aiven for ClickHouse® 26.3
 sidebar_label: Upgrade to 26.3
+published_url: https://aiven.io/docs/products/clickhouse/reference/upgrade-to-26-3
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

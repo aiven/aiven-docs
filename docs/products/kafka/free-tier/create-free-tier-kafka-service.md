@@ -2,6 +2,7 @@
 title: Create a free tier Aiven for Apache Kafka® service
 sidebar_label: Create a Free tier service
 keywords: [create, kafka, free tier]
+published_url: https://aiven.io/docs/products/kafka/free-tier/create-free-tier-kafka-service
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Reindex Aiven for OpenSearch® data on a newer version
 sidebar_label: Reindex data on newer version
+published_url: https://aiven.io/docs/products/opensearch/howto/reindex-opensearch
 ---
 
 import Tabs from '@theme/Tabs';

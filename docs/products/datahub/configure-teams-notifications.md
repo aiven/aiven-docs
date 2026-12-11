@@ -1,6 +1,7 @@
 ---
 title: Configure Teams notifications for DataHub activity
 sidebar_label: Configure Teams notifications
+published_url: https://aiven.io/docs/products/datahub/configure-teams-notifications
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

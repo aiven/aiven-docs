@@ -1,6 +1,7 @@
 ---
 title: Benchmark Aiven for Valkey™ performance
 sidebar_label: Evaluate performance
+published_url: https://aiven.io/docs/products/valkey/howto/benchmark-performance
 ---
 
 Aiven for Valkey™ uses `memtier_benchmark`, a command-line tool by Redis, for load generation and performance evaluation of NoSQL key-value databases.

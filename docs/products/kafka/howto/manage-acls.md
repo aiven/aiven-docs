@@ -1,5 +1,6 @@
 ---
 title: Manage access control lists in Aiven for Apache Kafka®
+published_url: https://aiven.io/docs/products/kafka/howto/manage-acls
 ---
 
 import Tabs from '@theme/Tabs';

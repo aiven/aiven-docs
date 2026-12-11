@@ -1,5 +1,6 @@
 ---
 title: TLS/SSL certificates
+published_url: https://aiven.io/docs/platform/concepts/tls-ssl-certificates
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

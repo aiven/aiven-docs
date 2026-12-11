@@ -1,6 +1,7 @@
 ---
 title: Permissions for Aiven for DataHub features
 sidebar_label: Permissions
+published_url: https://aiven.io/docs/products/datahub/permissions
 ---
 
 The following roles and permissions are required for specific Aiven for DataHub features.

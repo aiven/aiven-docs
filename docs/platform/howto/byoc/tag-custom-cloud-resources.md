@@ -1,6 +1,7 @@
 ---
 title: Tag custom cloud resources
 sidebar_label: Tag resources
+published_url: https://aiven.io/docs/platform/howto/byoc/tag-custom-cloud-resources
 ---
 
 import Tabs from '@theme/Tabs';

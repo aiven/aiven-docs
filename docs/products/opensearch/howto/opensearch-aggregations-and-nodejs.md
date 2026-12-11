@@ -1,6 +1,7 @@
 ---
 title: Use Aggregations with OpenSearch® and NodeJS
 sidebar_label: Aggregations with NodeJS
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-aggregations-and-nodejs
 ---
 
 Learn how to aggregate data using OpenSearch and its NodeJS client.

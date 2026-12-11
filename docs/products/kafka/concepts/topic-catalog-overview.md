@@ -2,6 +2,7 @@
 title: Aiven for Apache Kafka® topic catalog
 sidebar_label: Topic catalog
 early: true
+published_url: https://aiven.io/docs/products/kafka/concepts/topic-catalog-overview
 ---
 
 The Aiven for Apache Kafka® topic catalog provides a centralized interface within the Aiven console to view and manage Apache Kafka topics across different projects and services.

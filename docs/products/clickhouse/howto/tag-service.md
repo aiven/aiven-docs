@@ -1,6 +1,7 @@
 ---
 title: Tag your Aiven for ClickHouse® service
 sidebar_label: Tag a service
+published_url: https://aiven.io/docs/products/clickhouse/howto/tag-service
 ---
 
 import TagService from "@site/static/includes/tag-services.md";

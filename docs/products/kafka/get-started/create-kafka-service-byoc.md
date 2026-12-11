@@ -2,6 +2,7 @@
 title: Create an Apache Kafka® service with bring your own cloud (BYOC)
 sidebar_label: Create with BYOC
 keywords: [create, kafka, service, byoc, classic, diskless]
+published_url: https://aiven.io/docs/products/kafka/get-started/create-kafka-service-byoc
 ---
 
 import Tabs from '@theme/Tabs';

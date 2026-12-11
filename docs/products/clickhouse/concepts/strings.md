@@ -1,6 +1,7 @@
 ---
 title: String data type in Aiven for ClickHouse®
 sidebar_label: String data type
+published_url: https://aiven.io/docs/products/clickhouse/concepts/strings
 ---
 
 Aiven for ClickHouse® uses ClickHouse® databases, which can store diverse types of data, such as strings, decimals, booleans, or arrays.

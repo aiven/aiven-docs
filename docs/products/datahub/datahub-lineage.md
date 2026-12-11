@@ -1,6 +1,7 @@
 ---
 title: View data lineage in DataHub
 sidebar_label: View data lineage
+published_url: https://aiven.io/docs/products/datahub/datahub-lineage
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

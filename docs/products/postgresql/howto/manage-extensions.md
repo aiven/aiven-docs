@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for PostgreSQL® extensions
 sidebar_label: Manage extensions
+published_url: https://aiven.io/docs/products/postgresql/howto/manage-extensions
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

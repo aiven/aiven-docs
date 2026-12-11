@@ -1,5 +1,6 @@
 ---
 title: Datadog and Aiven
+published_url: https://aiven.io/docs/integrations/datadog
 ---
 
 import Note from "@site/static/includes/startup-plan-datadog.md"

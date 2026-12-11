@@ -1,5 +1,6 @@
 ---
 title: Configure AWS Secrets Manager
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/configure-aws-secrets-manager
 ---
 
 import Tabs from '@theme/Tabs';

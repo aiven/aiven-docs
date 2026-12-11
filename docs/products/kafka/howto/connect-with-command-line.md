@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with command-line tools
 sidebar_label: Connect with CLI
 keywords: [kafka, cli, command line, quick connect, producer, consumer, mtls, sasl]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-command-line
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

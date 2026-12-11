@@ -1,6 +1,7 @@
 ---
 title: Write search queries with OpenSearch® and Python
 sidebar_label: Search queries with Python
+published_url: https://aiven.io/docs/products/opensearch/howto/opensearch-search-and-python
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

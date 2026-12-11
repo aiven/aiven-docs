@@ -1,6 +1,7 @@
 ---
 title: Karapace schema registry authorization
 sidebar_label: Schema registry authorization
+published_url: https://aiven.io/docs/products/kafka/karapace/concepts/schema-registry-authorization
 ---
 
 The schema registry authorization feature when enabled in

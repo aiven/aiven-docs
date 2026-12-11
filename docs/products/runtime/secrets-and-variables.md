@@ -1,6 +1,7 @@
 ---
 title: Manage environment variables for Aiven Runtime
 sidebar_label: Manage environment variables
+published_url: https://aiven.io/docs/products/runtime/secrets-and-variables
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

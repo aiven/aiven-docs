@@ -1,6 +1,7 @@
 ---
 title: Set the Karapace version
 sidebar_label: Set the Karapace version
+published_url: https://aiven.io/docs/products/kafka/karapace/howto/set-karapace-version
 ---
 
 import Tabs from '@theme/Tabs';

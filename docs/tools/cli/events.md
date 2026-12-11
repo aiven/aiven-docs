@@ -1,5 +1,6 @@
 ---
 title: avn events
+published_url: https://aiven.io/docs/tools/cli/events
 ---
 
 The `avn events` command is an audit log of things that have happened in

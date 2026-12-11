@@ -1,6 +1,7 @@
 ---
 title: Power off Aiven Runtime applications
 sidebar_label: Power off applications
+published_url: https://aiven.io/docs/products/runtime/power-off-apps
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

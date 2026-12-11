@@ -1,6 +1,7 @@
 ---
 title: Change the plan for your Aiven for Metrics service
 sidebar_label: Change service plan
+published_url: https://aiven.io/docs/products/metrics/howto/change-service-plan
 ---
 
 import ChangePlan from "@site/static/includes/change-service-plan.md";

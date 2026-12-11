@@ -1,5 +1,6 @@
 ---
 title: Change a service plan
+published_url: https://aiven.io/docs/platform/howto/scale-services
 ---
 
 import ChangePlan from "@site/static/includes/change-service-plan.md";

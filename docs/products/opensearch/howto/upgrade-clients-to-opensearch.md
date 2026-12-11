@@ -1,6 +1,7 @@
 ---
 title: Upgrade Elasticsearch clients to OpenSearch®
 sidebar_label: Upgrade ES clients to OS
+published_url: https://aiven.io/docs/products/opensearch/howto/upgrade-clients-to-opensearch
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

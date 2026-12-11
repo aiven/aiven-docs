@@ -1,5 +1,6 @@
 ---
 title: Managed users
+published_url: https://aiven.io/docs/platform/concepts/managed-users
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

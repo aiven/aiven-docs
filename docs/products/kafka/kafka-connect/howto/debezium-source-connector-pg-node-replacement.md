@@ -1,6 +1,7 @@
 ---
 title: Handle PostgreSQL® node replacements when using Debezium for change data capture
 sidebar_label: Handle PostgreSQL® node replacements for Debezium CDC
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/debezium-source-connector-pg-node-replacement
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

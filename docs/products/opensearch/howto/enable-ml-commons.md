@@ -1,6 +1,7 @@
 ---
 title: Enable ML Commons for Aiven for OpenSearch®
 sidebar_label: Enable ML Commons
+published_url: https://aiven.io/docs/products/opensearch/howto/enable-ml-commons
 ---
 
 import Tabs from '@theme/Tabs';

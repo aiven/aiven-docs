@@ -1,6 +1,7 @@
 ---
 title: Use cases for Aiven for OpenSearch®
 sidebar_label: Use cases
+published_url: https://aiven.io/docs/products/opensearch/use-cases
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

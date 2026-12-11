@@ -1,6 +1,7 @@
 ---
 title: Create a free tier Aiven for OpenSearch® service
 sidebar_label: Create free tier service
+published_url: https://aiven.io/docs/products/opensearch/howto/create-free-tier-opensearch
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

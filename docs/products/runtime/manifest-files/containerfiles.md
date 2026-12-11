@@ -1,6 +1,7 @@
 ---
 title: Create Containerfiles and Dockerfiles for Aiven Runtime
 sidebar_label: Create Containerfiles and Dockerfiles
+published_url: https://aiven.io/docs/products/runtime/manifest-files/containerfiles
 ---
 
 import EnvVarMerging from "@site/static/includes/manifest-env-var-merging.md";

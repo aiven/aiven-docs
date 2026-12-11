@@ -1,5 +1,6 @@
 ---
 title: Aiven for Valkey™
+published_url: https://aiven.io/docs/products/valkey
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Add Microsoft Azure Active Directory as an identity provider
 sidebar_label: Microsoft Azure Active Directory
+published_url: https://aiven.io/docs/platform/howto/saml/add-azure-idp
 ---
 <!-- vale off -->
 import IdPStep1 from "@site/static/includes/idp-step1.md";

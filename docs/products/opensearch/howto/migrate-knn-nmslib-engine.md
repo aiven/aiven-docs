@@ -1,6 +1,7 @@
 ---
 title: Migrate Aiven for OpenSearch® k-NN indices off the nmslib engine
 sidebar_label: Migrate off nmslib engine
+published_url: https://aiven.io/docs/products/opensearch/howto/migrate-knn-nmslib-engine
 ---
 
 import Tabs from '@theme/Tabs';

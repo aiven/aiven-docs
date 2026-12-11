@@ -2,6 +2,7 @@
 title: Get started with Aiven for MySQL®
 sidebar_label: Get started
 keywords: [quick start]
+published_url: https://aiven.io/docs/products/mysql/get-started
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® connection pooling with PgBouncer
 sidebar_label: PgBouncer connection pooling
+published_url: https://aiven.io/docs/products/postgresql/concepts/pg-connection-pooling
 ---
 
 import VerifyPasswordEncryption from "@site/static/includes/pg-password-encryption.md";

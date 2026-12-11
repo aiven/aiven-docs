@@ -1,6 +1,7 @@
 ---
 title: Aiven service and tool version lifecycle
 sidebar_label: Version lifecycle
+published_url: https://aiven.io/docs/platform/reference/eol-for-major-versions
 ---
 
 import EolTableMysql from "@site/static/includes/eol-table-mysql.md";

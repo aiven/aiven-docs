@@ -1,6 +1,7 @@
 ---
 title: Terminology for PostgreSQL®
 sidebar_label: Terminology
+published_url: https://aiven.io/docs/products/postgresql/reference/terminology
 ---
 
 -   **Primary node**: The PostgreSQL® primary node is the main server

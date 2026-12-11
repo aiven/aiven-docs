@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® backups
 sidebar_label: Backups
+published_url: https://aiven.io/docs/products/postgresql/concepts/pg-backups
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

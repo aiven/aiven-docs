@@ -1,6 +1,7 @@
 ---
 title: Create and manage snapshots in Aiven for OpenSearch®
 sidebar_label: Manage a snapshot
+published_url: https://aiven.io/docs/products/opensearch/howto/manage-snapshots
 ---
 import RelatedPages from "@site/src/components/RelatedPages";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

@@ -1,5 +1,6 @@
 ---
 title: Organization event logs
+published_url: https://aiven.io/docs/platform/howto/organization-event-logs
 ---
 
 import Tabs from '@theme/Tabs';

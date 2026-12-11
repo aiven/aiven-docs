@@ -2,6 +2,7 @@
 title: Get started with PG Studio
 sidebar_label: Get started
 description: Open the SQL editor or Tables, run your first queries, and explore your tables and schema.
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-studio/get-started
 ---
 
 import ConsoleIcon from "@site/src/components/ConsoleIcons";

@@ -1,6 +1,7 @@
 ---
 title: Enable JSON Web Token authentication on Aiven for OpenSearch®
 sidebar_label: JWT authentication
+published_url: https://aiven.io/docs/products/opensearch/howto/jwt-authentication
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

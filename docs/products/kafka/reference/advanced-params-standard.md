@@ -1,6 +1,7 @@
 ---
 title: Advanced parameters for Standard Kafka
 sidebar_label: Standard Kafka
+published_url: https://aiven.io/docs/products/kafka/reference/advanced-params-standard
 ---
 
 View the configuration options for Standard Kafka. These configurations apply to

@@ -1,6 +1,7 @@
 ---
 title: Enable logical replication on Google Cloud SQL
 sidebar_label: LR on Google Cloud SQL
+published_url: https://aiven.io/docs/products/postgresql/howto/logical-replication-gcp-cloudsql
 ---
 
 If you have not enabled logical replication on Google Cloud SQL PostgreSQL® already, set the `cloudsql.logical_decoding` parameter to `On`:

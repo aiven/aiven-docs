@@ -2,6 +2,7 @@
 title: Use schema registry with Java producers and consumers
 sidebar_label: Producers and consumers
 description: Configure a Java producer and consumer to use Karapace schema registry with Aiven for Apache Kafka.
+published_url: https://aiven.io/docs/products/kafka/howto/use-schema-registry-in-java
 ---
 
 import Tabs from '@theme/Tabs';

@@ -1,6 +1,7 @@
 ---
 title: Create a Stream Reactor sink connector from Apache Kafka® to Apache Cassandra®
 sidebar_label: Stream Reactor Apache Cassandra® sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/cassandra-streamreactor-sink
 ---
 
 import Tabs from '@theme/Tabs';

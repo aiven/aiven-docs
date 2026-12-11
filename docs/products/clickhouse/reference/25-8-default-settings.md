@@ -1,6 +1,7 @@
 ---
 title: Aiven for ClickHouse® 25.8 default settings
 sidebar_label: Default settings in 25.8
+published_url: https://aiven.io/docs/products/clickhouse/reference/25-8-default-settings
 ---
 
 Aiven for ClickHouse® uses a managed configuration that differs from upstream ClickHouse defaults.

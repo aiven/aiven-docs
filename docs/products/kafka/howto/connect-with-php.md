@@ -2,6 +2,7 @@
 title: Connect to Aiven for Apache Kafka® with PHP
 sidebar_label: Connect with PHP
 keywords: [kafka, php, quick connect, producer, consumer, mtls, sasl, librdkafka]
+published_url: https://aiven.io/docs/products/kafka/howto/connect-with-php
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

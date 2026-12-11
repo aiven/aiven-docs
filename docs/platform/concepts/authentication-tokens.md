@@ -1,5 +1,6 @@
 ---
 title: Tokens
+published_url: https://aiven.io/docs/platform/concepts/authentication-tokens
 ---
 
 There are 3 types of tokens used to access the Aiven platform: session tokens, personal tokens, and application tokens.

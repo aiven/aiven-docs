@@ -1,6 +1,7 @@
 ---
 title: Use TimescaleDB with Aiven for PostgreSQL®
 sidebar_label: Use TimescaleDB
+published_url: https://aiven.io/docs/products/postgresql/concepts/timescaledb
 ---
 
 [TimescaleDB](https://github.com/timescale/timescaledb) is an open-source database designed to make your existing relational database scalable for time series data.

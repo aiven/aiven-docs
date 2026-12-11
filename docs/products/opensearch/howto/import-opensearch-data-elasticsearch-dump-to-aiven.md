@@ -1,6 +1,7 @@
 ---
 title: Copy data from OpenSearch to Aiven for OpenSearch® using elasticsearch-dump
 sidebar_label: Copy data to Aiven
+published_url: https://aiven.io/docs/products/opensearch/howto/import-opensearch-data-elasticsearch-dump-to-aiven
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

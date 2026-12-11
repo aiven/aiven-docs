@@ -1,5 +1,6 @@
 ---
 title: Set up an Apache Kafka® MirrorMaker 2 replication flow
+published_url: https://aiven.io/docs/products/kafka/kafka-mirrormaker/howto/setup-replication-flow
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

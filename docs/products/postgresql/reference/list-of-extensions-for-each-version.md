@@ -1,6 +1,7 @@
 ---
 title: Extension versions per PostgreSQL release
 sidebar_label: Extension versions
+published_url: https://aiven.io/docs/products/postgresql/reference/list-of-extensions-for-each-version
 ---
 
 import MySnippet from "@site/static/includes/pg-extensions.md"

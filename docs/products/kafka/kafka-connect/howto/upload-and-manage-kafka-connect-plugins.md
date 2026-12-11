@@ -12,6 +12,7 @@ keywords:
     custom plugins,
     bring your own connector,
   ]
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/upload-and-manage-kafka-connect-plugins
 ---
 
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";

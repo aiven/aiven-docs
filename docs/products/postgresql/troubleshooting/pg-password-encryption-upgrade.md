@@ -1,6 +1,7 @@
 ---
 title: Migrate Aiven for PostgreSQL® passwords from MD5 to SCRAM
 sidebar_label: Migrate MD5 to SCRAM
+published_url: https://aiven.io/docs/products/postgresql/troubleshooting/pg-password-encryption-upgrade
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

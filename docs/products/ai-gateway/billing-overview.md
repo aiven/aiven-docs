@@ -2,6 +2,7 @@
 title: AI gateway billing overview
 sidebar_label: Overview
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/billing-overview
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

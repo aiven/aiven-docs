@@ -1,5 +1,6 @@
 ---
 title: Project event logs
+published_url: https://aiven.io/docs/platform/howto/view-project-logs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

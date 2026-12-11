@@ -1,6 +1,7 @@
 ---
 title: Migrate OpenDistro security configuration to Aiven for OpenSearch
 sidebar_label: Migrate security config
+published_url: https://aiven.io/docs/products/opensearch/howto/migrate-opendistro-security-config-aiven
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,6 +1,7 @@
 ---
 title: Change the cloud or region for your Aiven for ClickHouse® service
 sidebar_label: Change cloud or region
+published_url: https://aiven.io/docs/products/clickhouse/howto/change-cloud-region
 ---
 
 import ChangeCloud from "@site/static/includes/change-cloud-console.md";

@@ -2,6 +2,7 @@
 title: Perform Aiven for PostgreSQL® switchover to the recovery region
 sidebar_label: Switchover
 limited: true
+published_url: https://aiven.io/docs/products/postgresql/crdr/switchover/crdr-switchover
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

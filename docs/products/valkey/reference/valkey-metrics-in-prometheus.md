@@ -1,6 +1,7 @@
 ---
 title: Aiven for Valkey™ metrics available via Prometheus
 sidebar_label: Service metrics in Prometheus
+published_url: https://aiven.io/docs/products/valkey/reference/valkey-metrics-in-prometheus
 ---
 
 import Tabs from "@theme/Tabs";

@@ -1,6 +1,7 @@
 ---
 title: Enable slow query logging
 sidebar_label: Enable slow query logs
+published_url: https://aiven.io/docs/products/opensearch/howto/enable-slow-query-log
 ---
 
 import Tabs from '@theme/Tabs';

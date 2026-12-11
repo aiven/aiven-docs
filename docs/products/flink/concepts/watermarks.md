@@ -1,5 +1,6 @@
 ---
 title: Watermarks
+published_url: https://aiven.io/docs/products/flink/concepts/watermarks
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

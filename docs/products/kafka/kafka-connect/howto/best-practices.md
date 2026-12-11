@@ -1,5 +1,6 @@
 ---
 title: Get the best from Apache Kafka® Connect
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/best-practices
 ---
 
 We recommend to follow these best practices to ensure that your Apache

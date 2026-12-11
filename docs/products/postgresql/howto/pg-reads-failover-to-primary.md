@@ -1,6 +1,7 @@
 ---
 title: Aiven for PostgreSQL® reads failover to the primary
 sidebar_label: Reads failover to primary
+published_url: https://aiven.io/docs/products/postgresql/howto/pg-reads-failover-to-primary
 ---
 
 import Tabs from '@theme/Tabs';

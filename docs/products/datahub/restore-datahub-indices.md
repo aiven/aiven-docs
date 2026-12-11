@@ -1,6 +1,7 @@
 ---
 title: Reindex Aiven for DataHub search and graph indices
 sidebar_label: Reindex search and graph indices
+published_url: https://aiven.io/docs/products/datahub/restore-datahub-indices
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

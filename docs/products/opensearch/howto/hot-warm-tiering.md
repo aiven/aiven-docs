@@ -2,6 +2,7 @@
 title: Manage hot/warm data tiering in Aiven for OpenSearch®
 sidebar_label: Manage hot/warm data tiering
 limited: true
+published_url: https://aiven.io/docs/products/opensearch/howto/hot-warm-tiering
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

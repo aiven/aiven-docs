@@ -2,6 +2,7 @@
 title: AI gateway model list
 sidebar_label: Model list
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/model-catalog
 ---
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

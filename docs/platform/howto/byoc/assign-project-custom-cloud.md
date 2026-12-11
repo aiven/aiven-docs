@@ -1,6 +1,7 @@
 ---
 title: Enable a custom cloud in Aiven organizations, units, or projects
 sidebar_label: Attach projects
+published_url: https://aiven.io/docs/platform/howto/byoc/assign-project-custom-cloud
 ---
 
 import Tabs from '@theme/Tabs';

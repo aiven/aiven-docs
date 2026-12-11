@@ -1,6 +1,7 @@
 ---
 title: Configure a custom domain for Kafka REST API, Schema Registry, and Kafka Connect
 sidebar_label: Configure custom domain
+published_url: https://aiven.io/docs/products/kafka/howto/configure-custom-domain
 ---
 
 import Tabs from '@theme/Tabs';

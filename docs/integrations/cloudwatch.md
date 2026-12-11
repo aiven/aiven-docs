@@ -1,5 +1,6 @@
 ---
 title: Amazon CloudWatch and Aiven
+published_url: https://aiven.io/docs/integrations/cloudwatch
 ---
 
 [Amazon CloudWatch (AWS)](https://aws.amazon.com/cloudwatch/) is an AWS monitoring service that helps to observe your applications and infrastructure resources.

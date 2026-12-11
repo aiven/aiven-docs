@@ -2,6 +2,7 @@
 title: Manage Apache Kafka® topics with topic catalog
 sidebar_label: Manage topic catalog
 early: true
+published_url: https://aiven.io/docs/products/kafka/howto/view-kafka-topic-catalog
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

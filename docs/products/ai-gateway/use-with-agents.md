@@ -2,6 +2,7 @@
 title: Use AI gateway with coding agents
 sidebar_label: Use with coding agents
 limited: true
+published_url: https://aiven.io/docs/products/ai-gateway/use-with-agents
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";

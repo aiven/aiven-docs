@@ -1,5 +1,6 @@
 ---
 title: Send logs to Datadog
+published_url: https://aiven.io/docs/integrations/datadog/datadog-logs
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

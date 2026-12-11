@@ -1,5 +1,6 @@
 ---
 title: Connect Aiven for Apache Kafka® with Klaw
+published_url: https://aiven.io/docs/products/kafka/howto/kafka-klaw
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

@@ -1,5 +1,6 @@
 ---
 title: Integrate an external Apache Kafka® cluster in Aiven
+published_url: https://aiven.io/docs/products/kafka/howto/integrate-external-kafka-cluster
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

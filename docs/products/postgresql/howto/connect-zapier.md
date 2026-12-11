@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with Zapier
 sidebar_label: Zapier
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-zapier
 ---
 
 [Zapier](https://zapier.com/) is an automation platform that connects

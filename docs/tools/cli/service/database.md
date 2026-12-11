@@ -1,5 +1,6 @@
 ---
 title: avn service database
+published_url: https://aiven.io/docs/tools/cli/service/database
 ---
 
 Full list of commands for `avn service database`.

@@ -1,6 +1,7 @@
 ---
 title: Scale disk storage for your Classic Kafka service
 sidebar_label: Scale disk storage
+published_url: https://aiven.io/docs/products/kafka/howto/scale-disk-storage
 ---
 
 import DiskConcepts from "@site/static/includes/scale-disk-storage-concepts.md";

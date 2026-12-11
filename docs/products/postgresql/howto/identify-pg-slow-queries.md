@@ -1,6 +1,7 @@
 ---
 title: Identify PostgreSQL® slow queries with pg_stat_statements
 sidebar_label: Identify slow queries
+published_url: https://aiven.io/docs/products/postgresql/howto/identify-pg-slow-queries
 ---
 
 Use the PostgreSQL® `pg_stat_statements` [extension](https://www.postgresql.org/docs/current/pgstatstatements.html) to find slow queries.

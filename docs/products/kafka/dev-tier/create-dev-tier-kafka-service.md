@@ -2,6 +2,7 @@
 title: Create an Aiven for Apache Kafka® Developer tier service
 sidebar_label: Create a Developer tier service
 keywords: [create, kafka, developer tier]
+published_url: https://aiven.io/docs/products/kafka/dev-tier/create-dev-tier-kafka-service
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

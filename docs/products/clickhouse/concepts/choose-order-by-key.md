@@ -1,6 +1,7 @@
 ---
 title: Choose ORDER BY and partition keys for MergeTree tables
 sidebar_label: Choose ORDER BY and partition keys
+published_url: https://aiven.io/docs/products/clickhouse/concepts/choose-order-by-key
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

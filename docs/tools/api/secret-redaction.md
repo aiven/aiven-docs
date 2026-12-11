@@ -1,6 +1,7 @@
 ---
 title: Secret redaction in Aiven API
 sidebar_label: Secret redaction
+published_url: https://aiven.io/docs/tools/api/secret-redaction
 ---
 
 Service user passwords, secret service `user_config` fields, and integration endpoint secrets are redacted in API responses by default.

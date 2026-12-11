@@ -2,6 +2,7 @@
 title: Enhanced compliance BYOC clouds
 sidebar_label: Enhanced compliance
 keywords: [AWS, Amazon Web Services, Google Cloud, GCP, byoc, bring your own cloud, custom cloud, compliance, PCI DSS, HIPAA, enhanced compliance]
+published_url: https://aiven.io/docs/platform/concepts/byoc-enhanced-compliance
 ---
 
 import Tabs from '@theme/Tabs';

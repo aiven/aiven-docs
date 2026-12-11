@@ -1,6 +1,7 @@
 ---
 title: Diskless topic limitations and behavior
 sidebar_label: Limitations and behavior
+published_url: https://aiven.io/docs/products/kafka/diskless/concepts/limitations
 ---
 
 Diskless topics are compatible with Kafka APIs and clients, with some limitations:

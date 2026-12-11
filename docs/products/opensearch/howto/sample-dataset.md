@@ -1,5 +1,6 @@
 ---
 title: Sample dataset
+published_url: https://aiven.io/docs/products/opensearch/howto/sample-dataset
 ---
 
 Databases are more fun with data, so to get you started on your OpenSearch® journey we picked this open data set of recipes as a great example you can try out yourself.

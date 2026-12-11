@@ -1,6 +1,7 @@
 ---
 title: Connect to Aiven for PostgreSQL® with pgAdmin
 sidebar_label: pgAdmin
+published_url: https://aiven.io/docs/products/postgresql/howto/connect-pgadmin
 ---
 
 [pgAdmin](https://www.pgadmin.org/) is one of the most popular PostgreSQL® clients. Use it to manage and query your database.

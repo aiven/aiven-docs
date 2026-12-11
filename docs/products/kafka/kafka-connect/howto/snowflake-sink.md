@@ -1,6 +1,7 @@
 ---
 title: Create and configure a Snowflake sink connector for Apache Kafka®
 sidebar_label: Snowflake sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/snowflake-sink
 ---
 
 import Tabs from '@theme/Tabs';

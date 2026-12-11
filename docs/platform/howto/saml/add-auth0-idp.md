@@ -1,6 +1,7 @@
 ---
 title: Add Auth0 as an identity provider
 sidebar_label: Auth0
+published_url: https://aiven.io/docs/platform/howto/saml/add-auth0-idp
 ---
 <!-- vale off -->
 import IdPStep1 from "@site/static/includes/idp-step1.md";

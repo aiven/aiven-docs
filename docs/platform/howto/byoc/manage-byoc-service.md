@@ -1,6 +1,7 @@
 ---
 title: Manage services hosted in custom clouds
 sidebar_label: Manage BYOC services
+published_url: https://aiven.io/docs/platform/howto/byoc/manage-byoc-service
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

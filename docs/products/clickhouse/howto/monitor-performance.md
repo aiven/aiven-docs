@@ -1,6 +1,7 @@
 ---
 title: Monitor Aiven for ClickHouse® metrics with Aiven for Grafana®
 sidebar_label: Monitor metrics with Grafana
+published_url: https://aiven.io/docs/products/clickhouse/howto/monitor-performance
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

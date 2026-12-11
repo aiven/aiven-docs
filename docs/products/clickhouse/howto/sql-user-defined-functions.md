@@ -1,6 +1,7 @@
 ---
 title: Use SQL user defined functions in Aiven for ClickHouse®
 sidebar_label: SQL UDFs
+published_url: https://aiven.io/docs/products/clickhouse/howto/sql-user-defined-functions
 ---
 
 Use SQL user defined functions (UDFs) in Aiven for ClickHouse® to speed up your queries and optimize your application performance.

@@ -1,6 +1,7 @@
 ---
 title: Create a Stream Reactor sink connector from Apache Kafka® to Redis®*
 sidebar_label: Stream Reactor Redis® sink connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/redis-streamreactor-sink
 ---
 
 import Tabs from '@theme/Tabs';

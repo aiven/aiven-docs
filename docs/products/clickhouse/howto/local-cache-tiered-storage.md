@@ -1,6 +1,7 @@
 ---
 title: Manage local cache for remote files in Aiven for ClickHouse®'s tiered storage
 sidebar_label: Manage local cache
+published_url: https://aiven.io/docs/products/clickhouse/howto/local-cache-tiered-storage
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

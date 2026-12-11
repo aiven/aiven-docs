@@ -1,5 +1,6 @@
 ---
 title: Use Prometheus with Aiven
+published_url: https://aiven.io/docs/platform/howto/integrations/prometheus-metrics
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

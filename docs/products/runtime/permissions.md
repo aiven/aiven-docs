@@ -1,6 +1,7 @@
 ---
 title: Permissions for Aiven Runtime features
 sidebar_label: Permissions
+published_url: https://aiven.io/docs/products/runtime/permissions
 ---
 
 The following roles and permissions are required for specific Aiven Runtime features.

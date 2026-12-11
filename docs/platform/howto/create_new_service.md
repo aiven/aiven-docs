@@ -1,5 +1,6 @@
 ---
 title: Create a service
+published_url: https://aiven.io/docs/platform/howto/create_new_service
 ---
 
 import CreateService from "@site/static/includes/create-service-console.md";

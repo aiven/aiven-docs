@@ -1,6 +1,7 @@
 ---
 title: Aiven for OpenSearch® version lifecycle
 sidebar_label: Version lifecycle
+published_url: https://aiven.io/docs/products/opensearch/reference/version-lifecycle
 ---
 
 import EolPolicyMultiVersioned from "@site/static/includes/eol-policy-multi-versioned.md";

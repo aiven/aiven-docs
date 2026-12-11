@@ -1,5 +1,6 @@
 ---
 title: avn service flink
+published_url: https://aiven.io/docs/tools/cli/service/flink
 ---
 
 Full list of commands for `avn service flink`.

@@ -1,6 +1,7 @@
 ---
 title: Create a Debezium source connector from MySQL to Apache Kafka®
 sidebar_label: Debezium MySQL source connector
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/debezium-source-connector-mysql
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 

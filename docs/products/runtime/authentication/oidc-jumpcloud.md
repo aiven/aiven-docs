@@ -1,6 +1,7 @@
 ---
 title: Add JumpCloud as an identity provider to an Aiven Runtime application
 sidebar_label: Add JumpCloud
+published_url: https://aiven.io/docs/products/runtime/authentication/oidc-jumpcloud
 ---
 
 import Permissions from "@site/static/includes/oidc-idp-apps-permissions.md";

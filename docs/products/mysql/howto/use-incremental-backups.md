@@ -1,6 +1,7 @@
 ---
 title: Use Aiven for MySQL® incremental backups
 sidebar_label: Incremental backups
+published_url: https://aiven.io/docs/products/mysql/howto/use-incremental-backups
 ---
 import RelatedPages from "@site/src/components/RelatedPages";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";

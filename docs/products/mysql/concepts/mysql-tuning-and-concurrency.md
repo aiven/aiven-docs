@@ -1,6 +1,7 @@
 ---
 title: MySQL tuning for concurrency
 sidebar_label: Tuning for concurrency
+published_url: https://aiven.io/docs/products/mysql/concepts/mysql-tuning-and-concurrency
 ---
 
 Determining how much memory is available for queries, and tuning concurrency accordingly, requires calculation of service memory, query analysis, and monitoring.

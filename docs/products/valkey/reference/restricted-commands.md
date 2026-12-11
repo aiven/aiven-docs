@@ -1,6 +1,7 @@
 ---
 title: Restricted commands in Aiven for Valkey™
 sidebar_label: Disabled commands
+published_url: https://aiven.io/docs/products/valkey/reference/restricted-commands
 ---
 
 For optimal performance, stability, and security, Aiven for Valkey™ disables specific commands.

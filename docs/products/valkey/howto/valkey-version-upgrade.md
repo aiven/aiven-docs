@@ -1,6 +1,7 @@
 ---
 title: Manage Aiven for Valkey™ versions
 sidebar_label: Upgrade service version
+published_url: https://aiven.io/docs/products/valkey/howto/valkey-version-upgrade
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

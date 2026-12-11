@@ -3,6 +3,7 @@ title: Build a REST API with Aiven for PostgreSQL® Data API
 sidebar_label: Tutorial
 description: Turn a table into REST endpoints, secure them with Auth0, and call them with a bearer token.
 early: true
+published_url: https://aiven.io/docs/products/postgresql/howto/data-api/tutorial
 ---
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";

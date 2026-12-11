@@ -1,6 +1,7 @@
 ---
 title: ML Commons for Aiven for OpenSearch®
 sidebar_label: ML Commons
+published_url: https://aiven.io/docs/products/opensearch/concepts/ml-commons
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

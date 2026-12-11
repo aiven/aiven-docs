@@ -1,6 +1,7 @@
 ---
 title: Karapace
 sidebar_label: Karapace
+published_url: https://aiven.io/docs/products/kafka/karapace
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

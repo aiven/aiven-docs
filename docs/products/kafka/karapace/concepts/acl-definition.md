@@ -2,6 +2,7 @@
 title: Schema registry ACL definitions
 sidebar_label: ACL definitions
 description: Learn the username, operation, and resource fields used in Karapace Schema Registry ACLs.
+published_url: https://aiven.io/docs/products/kafka/karapace/concepts/acl-definition
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";

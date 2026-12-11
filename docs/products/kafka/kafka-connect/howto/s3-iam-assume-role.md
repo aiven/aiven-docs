@@ -1,6 +1,7 @@
 ---
 title: Use AWS IAM assume role credentials provider
 sidebar_label: Use AWS IAM assume role credentials
+published_url: https://aiven.io/docs/products/kafka/kafka-connect/howto/s3-iam-assume-role
 ---
 
 The [Aiven for Apache Kafka® S3 sink connector](s3-sink-connector-aiven) moves data from an Aiven for Apache Kafka cluster to Amazon S3 for long-term storage.
