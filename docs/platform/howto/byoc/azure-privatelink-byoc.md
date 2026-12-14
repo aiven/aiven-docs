@@ -17,9 +17,6 @@ standard SKU IP addresses.
 - Azure Private Link is available in Azure custom clouds that use the **Standard**
   (`standard`)
   [deployment model](/docs/platform/howto/byoc/create-cloud/create-azure-custom-cloud).
-- If your Azure custom cloud was created before static IP addresses became available for
-  BYOC, [create a support ticket](/docs/platform/howto/support#create-a-support-ticket)
-  to enable static IP addresses in it.
 
 ## Costs
 
@@ -27,8 +24,8 @@ Aiven bills Azure Private Link for BYOC services per GB of data processed throug
 check the price for your custom cloud, run
 [avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
 
-Azure also bills the Private Link resources and static IP addresses in your Azure
-subscription. See
+Aiven doesn't charge for the static IP addresses. Azure bills the Private Link resources
+and static IP addresses in your Azure subscription. See
 [Azure Private Link pricing](https://azure.microsoft.com/en-us/pricing/details/private-link/).
 
 ## Prerequisites

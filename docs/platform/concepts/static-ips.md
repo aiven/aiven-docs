@@ -74,9 +74,8 @@ Aiven creates the addresses in your Azure subscription. To reserve them, pass yo
 cloud name in the `--cloud` option of `avn static-ip create`, as described in
 [Reserve static IP addresses](#reserve-static-ip-addresses).
 
-If your Azure custom cloud was created before static IP addresses became available for
-BYOC, [create a support ticket](/docs/platform/howto/support#create-a-support-ticket)
-to enable static IP addresses in it.
+Aiven doesn't charge for static IP addresses in custom clouds. Azure bills them in your
+Azure subscription.
 
 ## Calculate the number of IP addresses needed {#platform_howto_setup_static_ip}
 
