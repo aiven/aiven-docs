@@ -2,6 +2,8 @@
 title: Enhanced compliance environments (ECE)
 ---
 
+import RelatedPages from "@site/src/components/RelatedPages";
+
 Aiven collects, manages, and operates on sensitive data that is protected by privacy and compliance rules and regulations. Aiven meets the needs of its customers by providing specialized enhanced compliance environments (ECE) that comply with many of the most common compliance requirements.
 The vendors that assist with this collection, management, and operation are subject to the same rules and regulations.
 
@@ -87,6 +89,11 @@ See [Bring Your Own Cloud (BYOC)](/docs/platform/concepts/byoc) and
 [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance) for
 PCI DSS or HIPAA workloads.
 
+## Fork services in an ECE
+
+You can [fork](/docs/platform/concepts/service-forking) a service in a PCI DSS ECE only to
+another PCI DSS cloud. This keeps cardholder data in PCI DSS environments.
+
 ## Migrate to an ECE
 
 Migrations to Aiven are a standard procedure, but migrating
@@ -99,3 +106,9 @@ To migrate an existing Aiven service to an ECE, the Aiven network team creates a
 tunnel between your non-compliant VPC and your ECE VPC to enable a one-click migration.
 The migration is then performed in an automated and zero-downtime fashion.
 Once the migration is complete, the VPN tunnel is removed.
+
+<RelatedPages/>
+
+- [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance)
+- [Bring your own cloud (BYOC)](/docs/platform/concepts/byoc)
+- [Fork a service](/docs/platform/concepts/service-forking)
