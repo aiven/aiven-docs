@@ -13,8 +13,6 @@ Set up or delete an organization-wide VPC on the Aiven Platform.
 
 ## Prerequisites
 
-- Organization VPCs enabled for your organization. To enable them,
-  [contact Aiven](https://aiven.io/contact).
 - [Manage organization networking](/docs/platform/concepts/permissions#organization-permissions)
   permissions
 - One of the following tools for operating organization VPCs:
