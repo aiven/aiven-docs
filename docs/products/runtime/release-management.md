@@ -14,6 +14,13 @@ Pushing changes to your repository doesn't trigger
 deployments. You choose a commit to deploy and pin.
 The pinned commit stays deployed until you change the branch or deploy another commit.
 
+:::note[Note]
+This applies only to applications deployed from a Git repository. For applications
+deployed from a
+[container image](/docs/products/runtime/deploy-apps#deploy-an-application-from-a-container-image),
+change the image digest instead.
+:::
+
 <RequirementsPanel
   items={[
     {

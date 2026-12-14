@@ -8,6 +8,10 @@ import RequirementsPanel from "@site/src/components/RequirementsPanel";
 You can change your application's branch at any time.
 Changing the branch triggers a redeployment of the selected branch's latest commit and clears the [pinned commit](/docs/products/runtime/release-management).
 
+:::note[Note]
+This applies only to applications deployed from a Git repository.
+:::
+
 <RequirementsPanel
   items={[
     {
