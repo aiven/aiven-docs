@@ -10,6 +10,8 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 Build and deploy applications using Aiven Runtime from source code in a GitHub repository.
+You can also
+[deploy a prebuilt image from a public registry](#deploy-an-application-from-a-container-image).
 
 <RequirementsPanel
   items={[
@@ -253,3 +255,91 @@ To check the status of your services or applications, run
 
 </TabItem>
 </Tabs>
+
+## Deploy an application from a container image
+
+Deploy a prebuilt container image from one of these public registries:
+`docker.io`, `ghcr.io`, `quay.io`, `gcr.io`, or `public.ecr.aws`.
+Pin the image by its digest. Tags are not supported.
+
+<Tabs groupId="group1">
+<TabItem value="console" label="Console" default>
+
+1. In your project, click <ConsoleLabel name="runtime"/>.
+1. Click **Deploy application**.
+1. Select **Image registry**.
+1. Select the **Registry**.
+1. In **Image**, enter the repository and digest, such as `library/nginx@sha256:DIGEST`.
+1. Click **Next**.
+1. Configure the [ports](/docs/products/runtime/ports) and click **Add to canvas**.
+1. Click **Deploy**.
+
+</TabItem>
+<TabItem value="cli" label="CLI">
+
+```bash
+avn service create example-app \
+  --project PROJECT_NAME \
+  -t application \
+  --cloud aws-eu-west-1 \
+  --plan startup-50-1024 \
+  --user-config-json '{
+    "application": {
+      "source": {
+        "type": "image",
+        "registry_host": "docker.io",
+        "repository": "library/nginx",
+        "digest": "sha256:DIGEST"
+      },
+      "ports": [
+        { "name": "http", "port": 80, "protocol": "HTTP" }
+      ]
+    }
+  }'
+```
+
+Replace the following:
+
+- `PROJECT_NAME`: the name of your Aiven project.
+- `DIGEST`: the 64-character hexadecimal digest of the image.
+
+</TabItem>
+<TabItem value="api" label="API">
+
+```bash
+curl -sS -X POST \
+  "https://api.aiven.io/v1/project/PROJECT_NAME/service" \
+  -H "Authorization: Bearer $AIVEN_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "service_name": "example-app",
+    "service_type": "application",
+    "cloud": "aws-eu-west-1",
+    "plan": "startup-50-1024",
+    "user_config": {
+      "application": {
+        "source": {
+          "type": "image",
+          "registry_host": "docker.io",
+          "repository": "library/nginx",
+          "digest": "sha256:DIGEST"
+        },
+        "ports": [
+          { "name": "http", "port": 80, "protocol": "HTTP" }
+        ]
+      }
+    }
+  }'
+```
+
+Replace the following:
+
+- `PROJECT_NAME`: the name of your Aiven project.
+- `DIGEST`: the 64-character hexadecimal digest of the image.
+
+</TabItem>
+</Tabs>
+
+To deploy a new version of the image, change the digest. In the Aiven Console, go to the
+**Deployment configuration** section on the **Overview** page and click **Edit**.
+You can't change the registry or repository.

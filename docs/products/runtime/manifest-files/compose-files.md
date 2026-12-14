@@ -45,7 +45,9 @@ and in the [Docker Compose file reference](https://docs.docker.com/reference/com
 
 Aiven Runtime does not deploy applications directly from the `image` property
 in your Compose file. Use `build` instead and reference a
-Containerfile or Dockerfile in the repository.
+Containerfile or Dockerfile in the repository. To deploy a public image without a
+repository, see
+[Deploy an application from a container image](/docs/products/runtime/deploy-apps#deploy-an-application-from-a-container-image).
 
 For applications that are available as public container images,
 create a Containerfile or Dockerfile that uses the image in its `FROM` instruction:
