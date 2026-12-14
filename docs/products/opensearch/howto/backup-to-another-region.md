@@ -1,7 +1,6 @@
 ---
 title: Back up your Aiven for OpenSearch® service to another region
 sidebar_label: Backup to another region
-limited: true
 ---
 
 import BtarConcepts from "@site/static/includes/btar-concepts.md";
@@ -13,7 +12,7 @@ Copy your Aiven for OpenSearch® service backups to a secondary region for disas
 
 <BtarConcepts/>
 
-<BtarInstructions backupsNav={<>in the <ConsoleLabel name="backups"/> section, click <b>Backup management</b></>}/>
+<BtarInstructions service="opensearch" backupsNav={<>in the <ConsoleLabel name="backups"/> section, click <b>Backup management</b></>}/>
 
 <RelatedPages/>
 

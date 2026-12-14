@@ -35,16 +35,17 @@ To run Kafka in your own cloud account, see
 1. Click **Apache Kafka®**.
 1. In **Service tier**, click **Professional**.
 1. In **Deployment mode**, click **Aiven cloud**.
-1. If **Service type** appears, click **Standard** or **Classic**:
+1. If **Select plan variant** appears, click **Standard** or **Classic**:
 
-   - **Standard**: Usage-based pricing, with classic and diskless topics.
+   - **Standard**: A compute size with usage-based storage and network pricing.
+     Supports classic topics and diskless topics.
    - **Classic**: A predefined service plan and classic topics.
 
    You cannot change the service type after you create the service.
 
-   :::note
+   :::note[Note]
    Accounts created after August 2026 create Standard Kafka services.
-   **Service type** appears only for accounts created before August 2026.
+   **Select plan variant** appears only for accounts created before August 2026.
    :::
 
 1. In **Cloud**, click a cloud provider and region.
@@ -52,26 +53,29 @@ To run Kafka in your own cloud account, see
 <Tabs groupId="kafka-service-type">
 <TabItem value="standard" label="Standard" default>
 
-8. In **Average ingress**, click your expected average ingress rate.
+8. In **Select compute size**, click a plan in the table.
 
-   Aiven uses this value to estimate compute demand and assumes egress is 3x ingress.
-   If you click **Custom**, enter your expected average ingress rate.
+   The table shows the number of VMs, the compute resources per VM, and the
+   approximate monthly cost for the selected region.
 
-1. If **Cost optimization** appears, set the estimated share of traffic in
-   diskless topics.
+   If you're not sure which plan to choose, click **Get recommendation** and answer
+   the questions about your workload. Select the recommended plan, or click
+   **Talk to an expert** if no plan fits.
 
-   This section appears when you click **10 MB/s** or **Custom**. The slider previews
-   the estimated network cost for different shares of diskless topic traffic. It does
-   not change the service configuration.
+1. In **Estimate storage and network costs**, click your expected **Average ingress**.
 
-1. In **Retention**, click a default topic retention period.
+   If you click **Custom**, enter a rate between 11 and 300 MB/s.
 
-   Aiven uses this value for the storage estimate. If you click **Custom**, enter a
-   period between 1 and 30 days.
+   If you click **10 MB/s** or **Custom**, use the slider in **Cost optimization** to
+   preview the network cost for different shares of diskless topic traffic. The slider
+   doesn't change the service configuration.
 
-1. In **Service basics**, enter a **Name**. You cannot change the name after you create
-   the service.
-1. Optional: Click **Add tag to this service** to add
+1. In **Data retention**, click a default topic retention period. If you click
+   **Custom**, enter a period between 1 and 30 days.
+
+1. In **Service details**, enter a **Service name**. You cannot change the name after
+   you create the service.
+1. Optional: Click **Tag service** to add
    [resource tags](/docs/products/kafka/howto/tag-service).
 1. In **Service summary**, review the estimated monthly cost.
 1. Click **Create service**.
@@ -82,8 +86,8 @@ To run Kafka in your own cloud account, see
 The estimate includes compute, storage, and network usage. It is based on the selected
 cloud, region, expected traffic, and retention.
 
-The estimated monthly cost is based on your selected configuration. Your invoice
-reflects actual usage during the billing period.
+Plan prices and the estimated monthly cost are approximate. Your invoice reflects
+actual usage during the billing period.
 
 After the service is **Running**, open **Overview** > **Service usage** to view
 ingress, egress, and storage usage.
@@ -98,7 +102,7 @@ For more information, see
 1. Optional: If **Additional disk storage** is available, adjust the disk size.
 1. Optional: If **Enable tiered storage** is available, click it to enable
    [tiered storage](/docs/products/kafka/concepts/kafka-tiered-storage).
-1. In **Service basics**, enter:
+1. In **Service details**, enter:
 
    - **Name**: Enter a name for the service. You cannot change the name after you
      create the service.
@@ -169,24 +173,24 @@ In the Aiven CLI and advanced configuration, Standard Kafka is identified as
      -c inkless.enabled=true
    ```
 
-1. Optional: To enable diskless topics when you create the service, also set:
-
-   ```bash
-   -c kafka_diskless.enabled=true
-   ```
-
-   You can also enable diskless topics later in the service configuration.
-
 Replace the following:
 
-- `ORGANIZATION_ID`: organization ID that owns the project
+- `ORGANIZATION_ID`: Organization ID that owns the project
 - `PROJECT_NAME`: Aiven project name
-- `REQUIRED_MBPS`: minimum ingress throughput in megabits per second
-- `CLOUD_PROVIDER`: cloud provider for rate listings: `aws`, `google`, or `azure`
-- `CLOUD_NAME`: cloud or region identifier returned by the rates listing
-- `CLOUD_REGION`: cloud region for the service, such as `aws-us-east-1`
+- `REQUIRED_MBPS`: Minimum ingress throughput in megabits per second
+- `CLOUD_PROVIDER`: Cloud provider for rate listings: `aws`, `google`, or `azure`
+- `CLOUD_NAME`: Cloud or region identifier returned by the rates listing
+- `CLOUD_REGION`: Cloud region for the service, such as `aws-us-east-1`
 - `OFFERING_NAME`: Standard Kafka offering returned by `avn inkless offering list`
-- `SERVICE_NAME`: name of the Kafka service
+- `SERVICE_NAME`: Name of the Kafka service
+
+Optional: Add `-c kafka_diskless.enabled=false` to create the service without
+diskless topics.
+
+To turn on diskless topics for an existing service, set `kafka_diskless.enabled`
+to `true`.
+If the plan does not support diskless topics, the update fails. For details, see
+[Plan restrictions](/docs/products/kafka/diskless/concepts/limitations#plan-restrictions).
 
 </TabItem>
 <TabItem value="classic" label="Classic">
@@ -236,6 +240,18 @@ Terraform examples apply to Classic Kafka services.
    <TerraformSample filename='kafka/kafka_connect/output.tf' />
 
 <TerraformApply />
+
+## Create a service with Aiven MCP
+
+Use an AI assistant connected to [Aiven MCP](/docs/tools/mcp-server) to compare
+Aiven for Apache Kafka plans and create a service.
+
+1. [Set up Aiven MCP](/docs/tools/mcp-server#configure-aiven-mcp) in your AI assistant.
+1. Enter a prompt that describes the service you want to create. For example prompts,
+   see [Create a Kafka service](/docs/tools/mcp-server/example-prompts#create-a-kafka-service).
+
+Creating a service requires write access. If your organization or client uses
+read-only mode, see [Read-only mode](/docs/tools/mcp-server#read-only-mode).
 
 ## Next steps
 

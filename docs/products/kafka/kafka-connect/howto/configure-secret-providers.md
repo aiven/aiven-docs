@@ -25,6 +25,7 @@ the security of your setup.
   - **Required parameters**: `client_id`, `tenant_id`, `secret`
 - [HashiCorp Vault](/docs/products/kafka/kafka-connect/howto/configure-hashicorp-vault)
   - **Auth method**: `token`
+  - **Token renewal**: Every 10 minutes
   - **Required parameters**: `token`, `address`
 - [ENV secret provider](/docs/products/kafka/kafka-connect/howto/configure-env-secret-provider)
   - **Auth method**: not applicable

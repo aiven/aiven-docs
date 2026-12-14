@@ -21,6 +21,13 @@ Configure and use [HashiCorp Vault](https://developer.hashicorp.com/vault/docs) 
 The integration with HashiCorp Vault is not yet available on the Aiven Console.
 :::
 
+## Token renewal
+
+The HashiCorp Vault secret provider renews the configured token every 10 minutes.
+
+If the token is a periodic token, each renewal resets the time to live (TTL) to the
+token's period. The token remains valid until it reaches an explicit maximum TTL.
+
 ## Configure secret providers
 
 Set up HashiCorp Vault in your Aiven for Apache Kafka Connect service to manage and
@@ -63,7 +70,7 @@ Parameters:
 - `Authorization`: Token used for authentication. Replace `YOUR_BEARER_TOKEN` with your
   [Aiven API token](/docs/platform/howto/create_authentication_token).
 - `Content-Type`: Specifies that the request body is in JSON format.
-- `auth_method`: Authentication method used by HashiCorp Vault. In this case, it is token.
+- `auth_method`: Authentication method for HashiCorp Vault. The only supported value is `token`.
 - `address`: Address of the HashiCorp Vault server.
 - `token`: Your HashiCorp Vault token.
 
@@ -141,7 +148,7 @@ Parameters:
   service. Replace with the appropriate region. For example, `google-europe-west3`.
 - `plan`: Service plan for the Aiven for Apache Kafka Connect service.
 - `service_name`: Name of your Aiven for Apache Kafka Connect service.
-- `auth_method`: Authentication method used by HashiCorp Vault. Set to `token`.
+- `auth_method`: Authentication method for HashiCorp Vault. The only supported value is `token`.
 - `address`: URL address of the HashiCorp Vault server.
 - `token`: Token used for authenticating with HashiCorp Vault.
 - `aiven_api_token`: API token for authentication. Replace with your Aiven API token to
@@ -170,8 +177,7 @@ Parameters:
 
 - `SERVICE_NAME`: Name of your Aiven Kafka service..
 - `name`: Name of the secret provider. In this case, `vault`.
-- `auth_method`: Authentication method used by HashiCorp Vault. In this case, it is
-  `token`.
+- `auth_method`: Authentication method for HashiCorp Vault. The only supported value is `token`.
 - `address`: Address of the HashiCorp Vault server.
 - `token`: Your HashiCorp Vault token.
 
@@ -334,9 +340,10 @@ Parameters:
 </TabItem>
 <TabItem value="terraform" label="Terraform">
 
-Configure a JDBC source connector using the Aiven Terraform Provider with secrets referenced from
-HashiCorp Vault. Add this configuration to your `main.tf` file, or optionally
-create a dedicated `connectors.tf` file for managing Apache Kafka connectors:
+Configure a JDBC source connector using the Aiven Terraform Provider
+with secrets referenced from HashiCorp Vault. Add this configuration to
+your `main.tf` file, or optionally create a dedicated `connectors.tf` file
+for managing Apache Kafka connectors:
 
 ```hcl
 resource "aiven_kafka_connector" "jdbc_source_connector" {

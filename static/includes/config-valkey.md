@@ -235,6 +235,12 @@ import Link from '@docusaurus/Link'
     </tr>
     <tr>
       <td>
+        <div className="param"><p className="name"><Link id="valkey_modules_enabled"/><Link to="#valkey_modules_enabled"><strong>valkey_modules_enabled</strong></Link></p><p><code className="type">array</code></p></div>
+        <div className="description"><p>Modules loaded by the service. `json` is available on all versions, `bloom` and `search` require Valkey 9 or later. Removing a module that still holds data is rejected. Changing the list replaces the service nodes.</p></div>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <div className="param"><p className="name"><Link id="valkey_version"/><Link to="#valkey_version"><strong>valkey_version</strong></Link></p><p><code className="type">string,null</code></p></div>
         <p className="title">Valkey major version</p>
       </td>

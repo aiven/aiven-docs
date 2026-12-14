@@ -62,7 +62,7 @@ Upload new custom files to your OpenSearch service.
    - Select a **File type**: **Synonyms**, **Stopwords**, **WordNet**, or
      **Hyphenation patterns**.
    - Enter a **Filename**. Use alphanumeric characters and underscores only.
-   - Choose the file from your system and click **Upload**.
+   - Choose the file from your system and click **Upload file**.
 
 </TabItem>
 <TabItem value="CLI" label="CLI">
@@ -136,7 +136,7 @@ filename, and the reference location stays the same.
 1. Click <ConsoleLabel name="data"/> > <ConsoleLabel name="opensearchindexes"/>.
 1. In the **Custom files** section, locate the file to replace.
 1. Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="replace file"/>.
-1. Choose the new file from your system and click **Upload**.
+1. Choose the new file from your system and click **Replace file**.
 
 </TabItem>
 <TabItem value="CLI" label="CLI">

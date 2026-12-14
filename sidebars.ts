@@ -140,7 +140,16 @@ const sidebars: SidebarsConfig = {
           label: 'Aiven API',
           href: '/docs/tools/api',
         },
-        'tools/mcp-server',
+        {
+          type: 'category',
+          label: 'Aiven MCP',
+          link: {type: 'doc', id: 'tools/mcp-server'},
+          items: [
+            'tools/mcp-server/example-prompts',
+            'tools/mcp-server/available-tools',
+            'tools/mcp-server/troubleshooting',
+          ],
+        },
         {
           type: 'link',
           label: 'Aiven CLI',
@@ -273,6 +282,20 @@ const sidebars: SidebarsConfig = {
           type: 'link',
           label: 'Service management',
           href: '/docs/platform/howto/list-service',
+        },
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Aiven Context',
+      collapsed: false,
+      collapsible: false,
+      className: 'expandedSection',
+      items: [
+        {
+          type: 'link',
+          label: 'Context',
+          href: '/docs/products/context',
         },
       ],
     },
@@ -598,8 +621,8 @@ const sidebars: SidebarsConfig = {
             'products/kafka/howto/get-topic-partition-details',
             'products/kafka/concepts/partition-segments',
             'products/kafka/howto/change-retention-period',
-            'products/kafka/howto/configure-log-cleaner',
             'products/kafka/concepts/log-compaction',
+            'products/kafka/howto/configure-log-cleaner',
             {
               type: 'category',
               label: 'Manage topic catalog',
@@ -756,6 +779,7 @@ const sidebars: SidebarsConfig = {
               items: [
                 'products/kafka/howto/ipv6-client-connectivity',
                 'products/kafka/howto/kafka-custom-serde-encrypt',
+                'products/kafka/concepts/connection-rate-limiting',
               ],
             },
           ],
@@ -921,6 +945,7 @@ const sidebars: SidebarsConfig = {
           },
           items: [
             'products/kafka/kafka-connect/get-started',
+            'products/kafka/kafka-connect/howto/upgrade-version',
             'products/kafka/kafka-connect/howto/best-practices',
             {
               type: 'category',
@@ -1538,10 +1563,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/grafana/backups-migration',
           },
-          items: [
-            'products/grafana/howto/backup-to-another-region',
-            'products/grafana/howto/track-restore-progress',
-          ],
+          items: ['products/grafana/howto/track-restore-progress'],
         },
         {
           type: 'category',
@@ -1639,9 +1661,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/mysql/get-started',
           },
-          items: [
-            'products/mysql/reference/resource-capability',
-          ],
+          items: ['products/mysql/reference/resource-capability'],
         },
         {
           type: 'category',
@@ -1745,7 +1765,6 @@ const sidebars: SidebarsConfig = {
                 'products/mysql/concepts/mysql-backups',
                 'products/mysql/howto/use-incremental-backups',
                 'products/mysql/howto/migrate-database-mysqldump',
-                'products/mysql/howto/backup-to-another-region',
                 'products/mysql/howto/track-restore-progress',
               ],
             },
@@ -2108,6 +2127,7 @@ const sidebars: SidebarsConfig = {
                 'products/postgresql/howto/pg-studio/use-ai-assistant',
                 'products/postgresql/howto/pg-studio/write-run-queries',
                 'products/postgresql/howto/pg-studio/manage-queries',
+                'products/postgresql/howto/pg-studio/edit-table-data',
                 'products/postgresql/howto/pg-studio/security-connections',
               ],
             },
@@ -2131,6 +2151,8 @@ const sidebars: SidebarsConfig = {
             'products/postgresql/howto/optimize-pg-slow-queries',
             'products/postgresql/howto/query-optimizer',
             'products/postgresql/howto/pg-long-running-queries',
+            'products/postgresql/concepts/pg-analytics',
+            'products/postgresql/howto/enable-pg-analytics',
           ],
         },
         {
@@ -2374,10 +2396,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/valkey/get-started',
           },
-          items: [
-            'products/valkey/concepts/valkey-free-tier',
-            'products/valkey/reference/valkey-modules',
-          ],
+          items: ['products/valkey/concepts/valkey-free-tier'],
         },
         {
           type: 'category',
@@ -2407,6 +2426,15 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'Modules',
+          link: {
+            type: 'doc',
+            id: 'products/valkey/reference/valkey-modules',
+          },
+          items: ['products/valkey/howto/configure-modules'],
+        },
+        {
+          type: 'category',
           label: 'Service management',
           items: [
             'products/valkey/howto/power-cycle-service',
@@ -2429,6 +2457,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'products/valkey/howto/change-service-plan',
             'products/valkey/concepts/memory-usage',
+            'products/valkey/howto/configure-forkless-save',
             'products/valkey/troubleshooting/warning-overcommit_memory',
             'products/valkey/howto/prepare-for-high-load',
             'products/valkey/concepts/valkey-cluster',
@@ -2466,7 +2495,6 @@ const sidebars: SidebarsConfig = {
           },
           items: [
             'products/valkey/howto/configure-backups',
-            'products/valkey/howto/backup-to-another-region',
             'products/valkey/howto/track-restore-progress',
             'products/valkey/howto/migrate-redis-aiven-cli',
             'products/valkey/howto/migrate-redis-aiven-via-console',
@@ -2664,9 +2692,11 @@ const sidebars: SidebarsConfig = {
                   ],
                 },
                 'platform/howto/vpc-service-management',
+                'platform/howto/use-private-dns',
                 'platform/howto/google-cloud-functions',
                 'platform/howto/public-access-in-vpc',
                 'platform/howto/attach-vpc-aws-tgw',
+                'platform/howto/attach-vpc-azure-vwan',
                 {
                   type: 'category',
                   label: 'Private link',
@@ -2698,6 +2728,27 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
+  // Context dedicated sidebar
+  context: [
+    {
+      type: 'link',
+      label: '← Back to Products',
+      href: '/docs/products/overview',
+    },
+    {
+      type: 'category',
+      label: 'Aiven Context',
+      collapsed: false,
+      collapsible: false,
+      className: 'expandedSection',
+      items: [
+        'products/context',
+        'products/context/enable',
+        'products/context/use-mcp',
+      ],
+    },
+  ],
+
   // Runtime
   runtime: [
     {
@@ -2714,6 +2765,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'products/runtime',
         'products/runtime/deploy-apps',
+        'products/runtime/templates',
         'products/runtime/connect-github-account',
         {
           type: 'category',
@@ -2821,14 +2873,30 @@ const sidebars: SidebarsConfig = {
         'products/ai-gateway/model-catalog',
         {
           type: 'category',
+          label: 'Billing',
+          items: [
+            'products/ai-gateway/billing-overview',
+            'products/ai-gateway/add-credits',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Use AI gateway',
           items: [
-            'products/ai-gateway/rest-api',
             'products/ai-gateway/use-with-agents',
+            'products/ai-gateway/model-residency',
+            'products/ai-gateway/rest-api',
             'products/ai-gateway/use-sdks',
           ],
         },
-        'products/ai-gateway/metrics',
+        {
+          type: 'category',
+          label: 'Usage and spend',
+          items: [
+            'products/ai-gateway/set-spend-limits',
+            'products/ai-gateway/metrics',
+          ],
+        },
         'products/ai-gateway/permissions',
       ],
     },

@@ -1,6 +1,5 @@
 ---
 title: Use Azure Private Link with Aiven services
-early: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
@@ -23,14 +22,19 @@ Azure Private Link is supported for the following services:
 - Aiven for PostgreSQL®
 - Aiven for Caching
 
-:::note
 For services hosted in a [BYOC](/docs/platform/concepts/byoc) custom cloud, see
 [Use Azure Private Link with BYOC services](/docs/platform/howto/byoc/azure-privatelink-byoc).
-:::
+
+## Costs
+
+Aiven bills Azure Private Link per GB of data processed through it. To check the price
+in each cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+Azure also bills the private endpoints in your Azure subscription. See
+[Azure Private Link pricing](https://azure.microsoft.com/en-us/pricing/details/private-link/).
 
 ## Prerequisites
-
-- This feature is in [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 
 - [Aiven CLI](/docs/tools/cli) is
   installed.
@@ -239,8 +243,8 @@ route used by default to connect to the service.
 
 ### Multiple Azure Private Link connections
 
-Use CLI to acquire connection information for more than one AWS
-PrivateLink connection.
+Use the Aiven CLI to acquire connection information for more than one Azure
+Private Link connection.
 
 Each endpoint (connection) has PRIVATELINK_CONNECTION_ID, which you can
 check using the
@@ -308,5 +312,6 @@ avn service privatelink azure delete AIVEN_SERVICE
 <RelatedPages/>
 
 - [Use Azure Private Link with BYOC services](/docs/platform/howto/byoc/azure-privatelink-byoc)
+- [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
+- [Use Google Private Service Connect with Aiven services](/docs/platform/howto/use-google-private-service-connect)
 - [Static IP addresses](/docs/platform/concepts/static-ips)
-- [avn service privatelink](/docs/tools/cli/service/privatelink)

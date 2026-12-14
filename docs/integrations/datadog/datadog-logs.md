@@ -18,7 +18,8 @@ You can use the same integration endpoint for multiple services.
 
 
 1.  In the project, click <ConsoleLabel name="integration endpoints"/>.
-1.  Select **Syslog** > **Create new** or **Add new endpoint**.
+1.  Click **Add endpoint**.
+1.  Click **Syslog**, and click **Next**.
 1.  Enter an **Endpoint name**.
 1.  Configure the **Server**:
       - For the US region enter `intake.logs.datadoghq.com`.
@@ -51,7 +52,7 @@ You can use the same integration endpoint for multiple services.
     01234567890123456789abcdefabcdef <%pri%>1 %timestamp:::date-rfc3339% %HOSTNAME%.example-project %app-name% - - - %msg%
     ```
 
-1.  Click **Create**.
+1.  Click **Add endpoint**.
 
 ## Send logs from an Aiven service to Datadog
 

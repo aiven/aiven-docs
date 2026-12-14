@@ -1,7 +1,7 @@
 ---
 title: Permissions for AI gateway
 sidebar_label: Permissions
-early: true
+limited: true
 ---
 
 The following roles and permissions are required for specific AI gateway features.
@@ -12,5 +12,6 @@ for Aiven organizations and projects.
 |     Action      |                                        Required roles and permissions                                         |
 | --------------- | ------------------------------------------------------------------------------------------------------------- |
 | Manage API keys | `project:ai_gateway_keys:write`, `role:project:admin`, `role:project:manager`                                 |
+| Add credits     | `role:organization:admin`                                                                                     |
 | View model list | `project:ai_gateway_keys:read`, `project:ai_gateway_keys:write`, `role:project:admin`, `role:project:manager` |
 | View metrics    | `project:ai_gateway_keys:read`, `project:ai_gateway_keys:write`, `role:project:admin`, `role:project:manager` |

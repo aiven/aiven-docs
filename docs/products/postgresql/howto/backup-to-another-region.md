@@ -1,7 +1,6 @@
 ---
 title: Back up your Aiven for PostgreSQL® service to another region
 sidebar_label: Backup to another region
-limited: true
 ---
 
 import BtarConcepts from "@site/static/includes/btar-concepts.md";
@@ -10,9 +9,9 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Copy your Aiven for PostgreSQL® service backups to a secondary region for disaster recovery.
 
-<BtarConcepts/>
+<BtarConcepts showCrdr/>
 
-<BtarInstructions/>
+<BtarInstructions service="postgresql"/>
 
 <RelatedPages/>
 
