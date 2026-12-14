@@ -12,6 +12,7 @@ keywords:
   - temporary PostgreSQL database
   - AI coding agent
   - claimable project
+early: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
@@ -29,7 +30,12 @@ PostgreSQL clients, drivers, and tools.
 To keep your database and its data,
 [claim the project](#claim-your-project) within 12 hours of its creation.
 Claiming transfers the project to your Aiven organization.
-You can't claim an expired project.
+Aiven permanently deletes unclaimed projects and their data after this time.
+
+:::note
+Claimable PostgreSQL projects are in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
+:::
 
 {/* TODO: Verify the 12-hour claim deadline, 30-minute claim link
    lifetime, and EU hosting in the production configuration.
@@ -45,9 +51,6 @@ You can't claim an expired project.
    plan is confirmed, restore in the introduction: "Aiven doesn't charge
    you while the project is unclaimed", and in the description:
    "without signing up or paying before claiming your project". */}
-
-{/* TODO: Verify automatic deletion of expired projects and
-   their data. Confirm whether data recovery is possible. */}
 
 ## How claimable projects work
 
@@ -165,7 +168,8 @@ You don't need a payment method or an active trial to claim a project.
 By default, an Aiven organization can have one PostgreSQL service on
 the Free plan. If your organization has reached this limit, you can't
 claim the project into it, even if the organization has a payment
-method.
+method. Select another organization where you have the organization
+admin role.
 
 {/* TODO (publication blocker): Confirm the Free plan as the launch
    configuration, and that the free-tier claim backend change is merged
@@ -178,8 +182,10 @@ method.
    isn't the Free plan, update the prerequisites, limits table, and
    troubleshooting accordingly.
 
-   Confirm in the Console whether users can select another
-   organization or resolve the limit during the claim flow. */}
+   Confirmed by Cara on December 14: users can select another
+   organization in the Console when claiming fails because of the
+   free service limit. Verify the Console behavior and note that
+   the Console defaults to the first organization. */}
 
 Claim links are valid for up to 30 minutes. If your link expires,
 ask your agent for a new claim link before the project expires.
@@ -198,6 +204,8 @@ Requesting a new claim link doesn't extend the project lifetime.
 
 1. On the **Claim your agent's project** page, review the project details.
 1. If prompted, select the organization to claim the project into.
+   If your first organization has reached its free PostgreSQL service
+   limit, select another organization where you're an organization admin.
 1. Click **Claim project**.
 
 Aiven transfers the project to your organization. You keep your
@@ -219,12 +227,11 @@ project, and you can continue using it at no cost. Free plan limits
 apply. For details, see
 [Aiven for PostgreSQL® free tier](/docs/products/postgresql/concepts/pg-free-tier).
 
-{/* TODO: Confirm pricing after claiming and verify database
-   connectivity and data retention after claiming.
+To move to a paid plan, see
+[upgrade a free service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service).
 
-   Confirm whether users can change their service plan without
-   migrating their data. If supported, add a link to
-   /docs/platform/howto/scale-services. */}
+{/* TODO: Confirm pricing after claiming and verify database
+   connectivity and data retention after claiming. */}
 
 To manage your project and its services:
 
@@ -282,7 +289,7 @@ to create services in your Aiven projects.
 | You're signed in with a different email address. | Sign out and sign in using the email address associated with the project. |
 | You gave your agent an incorrect email address when creating the project. | Ask your agent to create a project with the correct email address. |
 | You don't have permission to claim the project. | Ask an organization admin to grant you the organization admin role, or select an organization where you have this role. |
-| Your organization has reached its free PostgreSQL service limit. | Claim the project into an organization that hasn't reached its limit. You can retry the claim before the project expires. |
+| Your organization has reached its free PostgreSQL service limit. | On the claim page, select another organization where you're an organization admin and that hasn't reached its limit. You can retry the claim before the project expires. |
 | You can't find the claimed project. | In the [Aiven Console](https://console.aiven.io/), sign in with the account you used to claim the project and select the organization where you claimed it. |
 | Your agent can't manage the claimed project. | [Connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven) using the account you used to claim the project. |
 
@@ -294,9 +301,7 @@ to create services in your Aiven projects.
    unclaimed projects. PR #8 instructs the agent to wait one minute,
    whereas the backend review identified a Retry-After value of 300
    seconds. Align the skill with the API behavior.
-
-   Verify the recovery behavior for expired projects, including whether
-   their data is permanently deleted. */}
+ */}
 
 <RelatedPages/>
 
