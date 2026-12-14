@@ -1,22 +1,24 @@
 ---
 title: Diskless topics for Apache Kafka®
+description: A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Diskless topics are a feature of Standard Kafka services for Aiven for Apache Kafka®.
-They store topic data in cloud object storage without writing to local disk.
+A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
+You can create both classic and diskless topics in a Standard Kafka service.
+Topics you create are classic topics unless you select the diskless topic type.
 
-Diskless topics are available in Standard Kafka services on Aiven Cloud, and on Business
-and Premium `-inkless` plans in Bring Your Own Cloud (BYOC). In BYOC deployments, Aiven
-manages the Kafka service in your cloud account, while you retain control over your
-infrastructure and data.
+Standard Kafka services on Aiven Cloud include diskless topics.
+Business and Premium `-inkless` plans in Bring Your Own Cloud (BYOC) also include
+diskless topics.
+In BYOC, Aiven manages the Kafka service in your cloud account, and you control
+the infrastructure and data.
 
 ## About diskless topics
 
-Diskless topics store topic data in cloud object storage, such as Amazon S3, Google
-Cloud Storage (GCS), or Azure Blob Storage, instead of on broker disks. This design
-simplifies operations, reduces cross-availability zone (AZ) traffic, and supports
+Topic data is stored in Amazon S3, Google Cloud Storage (GCS), or Azure Blob Storage.
+This design simplifies operations, reduces cross-availability zone (AZ) traffic, and supports
 cost-effective scaling.
 
 Data is batched and written to object storage. Partition metadata and message ordering
@@ -60,7 +62,7 @@ Diskless topics store data in cloud object storage and do not rely on broker-man
 replication or partition leadership. In Classic Kafka services, classic topics store
 data on broker-local disks and use standard Kafka replication.
 
-You can use both diskless and classic Kafka topics in the same Standard Kafka service.
+On a Standard Kafka service, you can use both diskless and classic topics.
 This allows you to:
 
 - Adopt diskless topics gradually.
@@ -68,6 +70,17 @@ This allows you to:
 - Maintain flexibility in your deployment strategy.
 
 For a detailed comparison, see [Compare diskless and classic topics](/docs/products/kafka/diskless/concepts/topics-vs-classic).
+
+## Create a diskless topic
+
+In the Aiven Console, select **Diskless topic** when you create the topic.
+
+In the Aiven API, Aiven CLI, and Terraform, set `diskless_enable` to `true`.
+The Aiven CLI flag is `--diskless-enable`.
+Kafka clients use the topic configuration `diskless.enable`.
+
+For the steps, see
+[Create Apache Kafka® topics](/docs/products/kafka/howto/create-topic).
 
 For information about how compute, storage, and network usage are billed, see
 [Pricing for Aiven for Apache Kafka®](/docs/products/kafka/concepts/kafka-pricing).

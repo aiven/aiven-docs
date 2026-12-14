@@ -32,18 +32,19 @@ the `allkeys-lru` eviction policy. This policy starts dropping the old keys base
 the least recently used strategy when `maxmemory` is reached. Another way to handle
 the situation is to drop random keys.
 
-:::note
+:::note[Note]
 If you continue to write data, you will eventually reach the `maxmemory` limit, regardless
 of the eviction policy you use.
 :::
 
 ## High memory and high change rate behavior
 
-For all new Aiven for Valkey services, the `maxmemory` setting is configured to **70% of
-available RAM** (minus management overhead) plus 5% for the replication backlog for
-multi-node services.
-This configuration limits the memory usage to below 100%, accommodating operations
-that require additional memory:
+By default, Aiven sets `maxmemory` to 70% of the RAM available after management
+overhead. Multi-node services also reserve 5% for the replication backlog.
+Turning on [forkless save](#forkless-save) increases the default `maxmemory` to 80%.
+
+The remaining RAM gives Valkey room for temporary increases in memory use.
+When forkless save is off, the primary process forks in two cases:
 
 - When a new Valkey replica connects to the primary, the service process on the primary
   node forks and creates an RDB snapshot, which is streamed to the new Valkey replica
@@ -51,14 +52,14 @@ that require additional memory:
 - A similar forking process occurs when the state of the Valkey service is persisted to
   disk, which for Aiven for Valkey happens **every 10 minutes by default**.
 
-:::tip
+:::tip[Tip]
 
 - To reduce snapshot frequency, set `frequent_snapshots=false`.
 - To disable persistence, set `valkey_persistence=off`.
 
 :::
 
-:::note
+:::note[Note]
 When a fork occurs, all memory pages of the new process are identical to
 the parent and do not consume extra memory. However, any changes in the parent process
 cause the memory configurations to diverge, increasing actual memory allocation.
@@ -70,12 +71,11 @@ written at 5 megabytes per second, the system memory usage can increase by appro
 1.2 gigabytes during that time.
 :::
 
-The duration of backup and replication operations depends on the total amount
-of memory in use. As the size of the plan increases, the memory usage also increases,
-which can cause a memory divergence. Therefore, the amount of memory reserved for
-completing these operations without using a swap is directly proportional to the total
-memory available.
-
+When Valkey forks for a backup or full replica synchronization, the amount of
+data in memory affects how long the operation takes. The longer the operation
+takes, the more memory pages can change as the primary processes writes.
+Aiven reserves additional memory for these changes to reduce the risk of
+swapping.
 If memory usage exceeds the available memory to the extent that a swap is required,
 the node may become unresponsive and require replacement.
 
@@ -90,12 +90,43 @@ from swap memory.
 The rate at which data can be written is influenced by the size of the data values
 and the specifics of the Aiven plan.
 
-:::tip
-Writing at about 5 megabytes per second is manageable in most situations. However,
-attempting to write at about 50 megabytes per second is likely to lead to failures,
-particularly when memory usage approaches the allowed maximum or during the
-initialization of a new node.
+:::tip[Tip]
+When forkless save is disabled, writing at about 5 megabytes per second is
+manageable in most situations. However, attempting to write at about 50 megabytes
+per second is likely to lead to failures, particularly when memory usage
+approaches the allowed maximum or during the initialization of a new node.
 :::
+
+## Forkless save
+
+Forkless save lets Valkey take RDB snapshots and send a full copy of the dataset
+to a replica without forking the primary process. This avoids the fork pause and
+the copy-on-write memory spike as data changes.
+
+Turning on forkless save raises the default `maxmemory` from 70% to 80% of the
+RAM available after management overhead. This gives your dataset more room on
+the same service plan. Forkless save is off by default.
+
+When you turn on forkless save, Aiven turns off replication compression and
+dual-channel replication so that full replica synchronizations can run without
+forking.
+
+### Performance considerations
+
+A forkless snapshot can take longer than a snapshot that uses forking. In a
+Valkey 9.2 benchmark with a 1.6 GB dataset under a steady write load, the
+snapshot took 7.9 seconds without forking and 6.1 seconds with forking. During
+the forkless save, write throughput was lower and 99th-percentile write latency
+was higher.
+
+If your application writes to a large key that Valkey hasn't saved yet, the write
+can stall until Valkey finishes saving that key.
+
+Test forkless save with your application's key sizes and write workload before
+turning it on in production.
+
+For requirements and configuration instructions, see
+[Configure forkless save](/docs/products/valkey/howto/configure-forkless-save).
 
 ## Initial synchronization
 
@@ -105,21 +136,21 @@ node starts with an empty state, connects to the primary, and requests a full co
 its current state. After receiving this copy, the new node begins following the
 replication stream from the primary to achieve complete synchronization.
 
-Once initial synchronization is complete, the new node begins to follow the replication
-stream from the primary. The value of the replica client output buffer limit is set to
-20% of the total memory Valkey is allowed to use. For a 28 gigabyte plan, this is
-around 4 gibibytes. Under memory pressure conditions, the value is set to 10%.
+By default, the replica client output buffer limit is 10% of `maxmemory`.
+During initial synchronization, Aiven increases the limit to at least 20%
+of `maxmemory` if it can determine the primary node's memory usage.
+Otherwise, the limit remains at 10%.
 
 If the volume of changes during the initial sync exceeds the replica client output
 buffer limit, the primary node logs `Client [...] scheduled to be closed ASAP for
 overcoming of output buffer limits.` The replica is disconnected, the buffer is
 cleared, and the replication process starts from scratch.
 
-:::tip
-Writing new changes at 5 megabytes per second, totaling 1.8 gigabytes over 6 minutes,
-allows the new node to start up successfully. A higher constant rate of change can
-cause the synchronization to fail unless the replica client output buffer limit is
-increased.
+:::tip[Tip]
+At a write rate of 5 megabytes per second, approximately 1.8 gigabytes of
+changes accumulate during a six-minute synchronization. Higher write rates
+can exhaust the replica client output buffer and cause synchronization to fail.
+Increasing the buffer limit can help accommodate higher write rates.
 :::
 
 ## Mitigation
@@ -132,7 +163,7 @@ Rate limiting might be considered in the future, but for now, it is advisable to
 your workloads carefully and keep write rates moderate to prevent node failures due to
 excessive memory usage or challenges in initializing new nodes.
 
-:::note
+:::note[Note]
 If you frequently need to write large volumes of data, contact Aiven support to
 discuss service configuration options that can accommodate your needs.
 :::
@@ -149,7 +180,7 @@ To reduce fragmentation, enable the **Active memory defragmentation**
 objects off sparsely used memory pages and returns the freed memory to the operating
 system.
 
-:::note
+:::note[Note]
 Active memory defragmentation is disabled by default. It runs on the main thread and
 consumes CPU, so it can increase latency under load.
 :::

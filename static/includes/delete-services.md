@@ -4,6 +4,16 @@ import TabItem from '@theme/TabItem';
 
 ## Delete a service
 
+Before you delete a service that other services replicate from, check its role:
+
+- **Primary service with read replicas:** To delete an Aiven for PostgreSQL®, Aiven for
+  MySQL®, or Aiven for Valkey™ primary service, promote all its read replicas to
+  standalone services or delete them.
+- **Cross-cluster replication leader:** To delete an Aiven for OpenSearch® leader service,
+  promote all its followers to standalone services or delete them.
+
+You can delete a read replica or a follower service directly.
+
 <Tabs groupId="sync">
 <TabItem value="Console" label="Console" default>
 

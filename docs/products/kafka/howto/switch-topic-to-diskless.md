@@ -16,8 +16,8 @@ topic.
 
 ## Prerequisites
 
-- The [diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview)
-  feature is enabled for the service.
+- A Kafka service with
+  [diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 - The service runs Apache Kafka® 4.1 or later.
 - You have access to one of the following:
 

@@ -19,7 +19,8 @@ Send metrics from your Aiven service to your external Datadog account.
 You can use the Datadog integration endpoint for multiple services.
 
 1.  In the project, click <ConsoleLabel name="integration endpoints"/>.
-1.  Select **Datadog** > **Create new** or **Add new endpoint**.
+1.  Click **Add endpoint**.
+1.  Click **Datadog**, and click **Next**.
 1.  Enter a name for the endpoint and your Datadog **API key**.
 1.  Select the Datadog **Site** that you use. The site is shown in your
     [Datadog website URL](https://docs.datadoghq.com/getting_started/site/).

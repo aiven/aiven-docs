@@ -26,11 +26,11 @@ To generate your AWS credentials:
 Your first step is to create the endpoint to be used between the Aiven
 service and the AWS CloudWatch. This setup only needs to be done once.
 
-1. In your project,
-   click <ConsoleLabel name="integration endpoints"/>.
+1. In your project, click <ConsoleLabel name="integration endpoints"/>.
 
-1. Click **AWS CloudWatch Metrics** and **Add a new endpoint** or **Create
-   new**.
+1. Click **Add endpoint**.
+
+1. Click **Amazon CloudWatch Metrics**, and click **Next**.
 
 1. Configure the settings for the new endpoint:
     -   **Endpoint name** is how you will refer to the AWS CloudWatch
@@ -39,7 +39,7 @@ service and the AWS CloudWatch. This setup only needs to be done once.
         different spaces.
     -   Your AWS credentials: **Access Key** and **Secret Key**.
     -   Your AWS account **Region**.
-1. To save this endpoint, click **Create**.
+1. Click **Add endpoint**.
 
 ## Send metrics from an Aiven service to AWS CloudWatch
 

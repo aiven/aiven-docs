@@ -7,6 +7,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import CreateReplica from "@site/static/includes/create-replica-console.md";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Use Aiven for PostgreSQL® read-only replicas to reduce the load on the primary server and optimize query response times across different geographical locations.
 
@@ -80,6 +81,10 @@ After deleting the integration that comes with `integration_type` of value
 `read_replica`, the service is no longer a read-replica and, hence, becomes the master.
 :::
 
+Promote a read replica to keep it running when you delete or power off the primary
+service. A primary service can't be deleted or powered off while it has read replicas,
+and a read replica can't be powered off.
+
 ## Use a replica
 
 To use a read only replica:
@@ -128,3 +133,9 @@ As a result, you introduce an additional node in the distinct
 region/cloud. Since this node does not work as a hot standby node, you
 might want to promote it manually to the primary role, which makes it
 operate as an independent standalone service.
+
+<RelatedPages/>
+
+- [High availability of Aiven for PostgreSQL®](/docs/products/postgresql/concepts/high-availability)
+- [Cross-region disaster recovery in Aiven for PostgreSQL®](/docs/products/postgresql/crdr/crdr-overview)
+- [Power on/off and delete your Aiven for PostgreSQL® service](/docs/products/postgresql/howto/power-cycle-service)

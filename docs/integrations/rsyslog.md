@@ -3,6 +3,9 @@ title: Remote syslog integration
 sidebar_label: Rsyslog
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
+
 In addition to using Aiven for OpenSearch® to store the logs from your Aiven services, you can also integrate with an external monitoring system that supports the rsyslog protocol.
 
 ## Creating rsyslog integration
@@ -13,10 +16,13 @@ Add the remote syslog you want to send
 the log to into the project that contains the service you want to
 integrate.
 <!-- vale on -->
-This can be configured from the **Integration endpoints** page in the
-Aiven Console.
+To add the endpoint in the [Aiven Console](https://console.aiven.io/):
 
-!["Create new Syslog endpoint" dialog](/images/content/integrations/remote-syslog-endpoint.png)
+1. In your project, click <ConsoleLabel name="integration endpoints"/>.
+1. Click **Add endpoint**.
+1. Click **Syslog**, and click **Next**.
+1. Enter an **Endpoint name** and the remote syslog server details, and click
+   **Add endpoint**.
 
 Another option is to use the [Aiven
 Client](https://github.com/aiven/aiven-client) .
@@ -216,3 +222,9 @@ LLC or its affiliates, is registered with the U.S. Patent and Trademark
 Office, and may be registered or pending registration in other
 countries. All other SolarWinds trademarks, service marks, and logos may
 be common law marks or are registered or pending registration._
+
+<RelatedPages/>
+
+- [Send logs to Datadog](/docs/integrations/datadog/datadog-logs)
+- [Log integration with Loggly](/docs/integrations/rsyslog/loggly)
+- [Send logs to Elasticsearch®](/docs/integrations/send-logs-to-elasticsearch)

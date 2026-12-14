@@ -7,41 +7,94 @@ description: Write step-by-step procedural documentation following Aiven's patte
 
 This skill guides agents in writing clear, consistent procedural documentation that follows Aiven's patterns and style conventions. It's also used for reviewing documented procedures.
 
-## Before you start: Assess folder structure
+## Information architecture
 
-**IMPORTANT**: Before creating any new documentation file, assess the **existing folder structure** of the product/area where you're adding content. Do not assume standard structure; follow what exists.
+When adding, moving, or restructuring pages, choose the skill for the target area:
 
-### Folder structure audit
+- For service documentation, use [verify-service-ia](../verify-service-ia/SKILL.md).
+- For other areas, such as administration, billing, platform, or tools, use
+  [general-information-architecture](../general-information-architecture/SKILL.md).
 
-1. **List existing files** in the target product/area directory
-2. **Identify patterns**:
-   - Does the product use subfolders (concepts/, howto/, reference/, troubleshooting/)?
-3. **Place your file accordingly**:
-   - If subfolders exist → place file in the matching subfolder
-   - If no subfolders exist → place file directly in product folder
-   - If mixed structure → follow the dominant pattern for your content type or ask the writer for guidance
+Follow the selected skill before placing a new page or changing navigation.
 
-### Example
+## When guidance is missing: find the existing pattern
 
-**DataHub structure** (flat, no subfolders):
+**Don't guess.** When you need to decide on syntax, structure, or wording and this skill,
+[patterns.md](patterns.md), [examples.md](examples.md), and the
+[style guide](../../docs/styleguide.md) don't give an explicit rule, find how the docs
+already do it and follow that. A new pattern invented under time pressure is a
+consistency bug the writer has to find and fix later.
+
+This applies to **how content is presented** (component names and props, tab contents,
+`groupId` values, how a CLI command or API call is introduced, section order, headings,
+placeholder explanations, callout use). It never applies to **what the steps are**: see
+[Accuracy and verification](#accuracy-and-verification).
+
+### Search order
+
+Search in this order and stop at the first level with a clear match. Products
+differ, so a match in the same product beats a match elsewhere.
+
+1. **Same product folder.** `docs/products/PRODUCT/` (sub-products such as Kafka Connect
+   live under their parent, for example `docs/products/kafka/kafka-connect/`). For
+   platform content use `docs/platform/`; for tools use `docs/tools/`.
+2. **Same content type across products.** For example, every `howto/` folder under
+   `docs/products/`.
+3. **All of `docs/`.**
+
+Search for the concrete syntax you're deciding on, not the topic. For example, to decide
+how to introduce an `avn` command inside a CLI tab for a Valkey page:
+
+```bash
+grep -rn -A 6 'TabItem value="cli"' docs/products/valkey/
 ```
-docs/products/datahub/
-├── enable-ai-description-and-classification.md
-├── enable-oidc-auth-datahub.md
-├── upgrade-datahub-version.md
-└── [other .md files directly here]
-```
-→ Place new DataHub docs directly in `docs/products/datahub/`
 
-**PostgreSQL structure** (hierarchical):
+The matches show the pages link the command name to its CLI reference, give the command in
+a `bash` block, and explain placeholders with **Replace the following:**. Copy that shape
+and note the source file, for example `docs/products/valkey/howto/manage-service-users.md`.
+
+### Decide what to do with the result
+
+| What you found | What to do |
+|---|---|
+| One dominant pattern | Follow it exactly, including component names, label values, and `groupId`. |
+| Two or more competing patterns, one clearly dominant in the product folder | Follow the product folder's pattern. |
+| Competing patterns with no clear winner, or no precedent | Stop and ask the writer before drafting that part. If you have to deliver a draft first, pick the closest match and flag it as unconfirmed. |
+
+### Report pattern decisions after drafting
+
+Every draft that required a pattern decision ends with a **Pattern decisions** report in the
+chat reply (not in the doc). It has two parts, both required, in this shape:
+
+```text
+Pattern decisions:
+- CLI tab intro: linked the command name to the CLI reference, followed by "Replace the following:".
+  Source: docs/products/valkey/howto/manage-service-users.md
+- Tabs groupId: used "method". Source: docs/products/valkey/howto/valkey-version-upgrade.md
+- API tab with no verified request body: described the endpoint in prose. No precedent found; please confirm.
+
+Undocumented patterns:
+- Tabs groupId "method" is used across Valkey pages but isn't in patterns.md or the style guide.
+  Want me to add it to patterns.md?
 ```
-docs/products/postgresql/
-├── concepts/
-├── howto/
-├── reference/
-└── troubleshooting/
-```
-→ Place new PostgreSQL docs in appropriate subfolder
+
+A decision with no source file is a guess. Say so.
+
+The **Undocumented patterns** part lists every pattern you followed from the docs that no
+reference material describes, with an offer to document it. Write `Undocumented patterns:
+none` if there are none. Suggest the right home: product-neutral patterns go in
+[patterns.md](patterns.md) or the [style guide](../../docs/styleguide.md); product-specific
+ones go in the product's reference docs. Don't add them to this `SKILL.md`; it stays a
+short guide that points to reference material.
+
+### Red flags
+
+Stop and search if you notice yourself doing any of the following:
+
+- Making up a `groupId`, component prop, or tab label.
+- Introducing a command or API call differently from the page next to it.
+- Thinking "the writer said keep it short, so I'll skip checking."
+- Thinking "the skill's example uses X, so X is fine" when the product folder uses Y.
 
 ---
 
@@ -49,85 +102,12 @@ docs/products/postgresql/
 
 Before writing or reviewing procedures, verify:
 
-- [ ] **Steps verified**: All steps are verified against source docs, actual UI, or direct knowledge (never guessed or inferred). Tech writers are alerted when you cannot verify the steps.
-- [ ] **Intro sentence**: One sentence, single line, immediately after frontmatter, **focuses on benefit or outcome** (not mechanics)
-- [ ] **Permissions**: Most procedures require specific roles or permissions, and should include the `RequirementsPanel` (see [documenting-permissions](#related-skills) skill)
-- [ ] **Prerequisites**: List requirements only (no instructions); link if setup steps needed
-- [ ] **Structure**: Group related tasks in section headings using imperative verbs
-- [ ] **Steps**: Numbered list (1. for all steps), imperative mood, clear action verbs
-- [ ] **UI elements**: Bold the control name only (never say "button", "link", "field")
-- [ ] **Optional steps**: Prefix with "Optional:"
-- [ ] **Lists**: Introduce with complete sentence; refer to "the following", not "below"
-- [ ] **Tabs**: Use same `groupId` across all tabbed sections; skip Terraform for deletion procedures
-- [ ] **Sentences**: Keep under 25 words; no filler words ("just", "easily", "simply")
-- [ ] **No step results**: Don't describe expected outcomes in step text
-- [ ] **Terraform**: Include only for example usage, attributes, or getting started (not deletion)
-- [ ] **Cross-references**: Link to related docs when needed
-- [ ] **Related pages**: Use the `<RelatedPages/>` component only if there are actual related internal docs (never invent or guess)
-- [ ] **Sidebar updated**: New documentation pages must be added to `sidebars.ts` so they're discoverable by users. Place in the appropriate category or section. (See [Adding new docs to sidebar](#adding-new-docs-to-sidebar) below)
-
-## Adding new docs to sidebar
-
-**CRITICAL: New documentation must be added to `sidebars.ts` to be discoverable by users.**
-
-### Steps to add a new doc to sidebar
-
-1. **Identify the correct location** in `sidebars.ts`:
-   - Find the product/area section (e.g., `Aiven for DataHub`)
-   - Find the category where your doc belongs (e.g., `Maintenance and lifecycle`, `Getting started`)
-   - Determine if your doc fits an existing category or needs a new one
-
-2. **Add the doc entry** in the appropriate category's `items` array:
-   ```typescript
-   {
-     type: 'category',
-     label: 'Category name',
-     items: [
-       'products/service/existing-doc',
-       'products/service/your-new-doc',  // Add here
-       'products/service/another-doc',
-     ],
-   }
-   ```
-
-3. **Use the doc path** (not full filename):
-   - Path format: `products/[service]/[filename]` without `.md` extension
-   - Example: For `docs/products/datahub/upgrade-datahub-to-1-9.md`, use `products/datahub/upgrade-datahub-to-1-9`
-
-4. **Follow the product's existing structure**:
-   - If the category doesn't exist, see [verify-service-ia skill](.ai-agents/skills/verify-service-ia/) for creating new categories
-   - Don't create single-item categories unless necessary
-
-### Examples
-
-**DataHub Maintenance and lifecycle**:
-```typescript
-{
-  type: 'category',
-  label: 'Maintenance and lifecycle',
-  items: [
-    'products/datahub/upgrade-datahub-version',
-    'products/datahub/upgrade-datahub-to-1-9',
-    'products/datahub/maintenance-updates',
-    'products/datahub/restore-datahub-indices',
-  ],
-}
-```
-
-**PostgreSQL Concepts**:
-```typescript
-{
-  type: 'category',
-  label: 'Concepts',
-  items: [
-    'products/postgresql/concepts/replication',
-    'products/postgresql/concepts/connection-pooling',
-    'products/postgresql/concepts/backup-restore',
-  ],
-}
-```
-
----
+- [ ] Follow the [core rules](#core-rules), including step verification and formatting.
+- [ ] Follow the [style guide](../../docs/styleguide.md).
+- [ ] When guidance is missing, [find and report existing patterns](#when-guidance-is-missing-find-the-existing-pattern).
+- [ ] Document permissions using the [documenting-permissions skill](../documenting-permissions/SKILL.md).
+- [ ] For Terraform content, follow the [terraform-documentation skill](../terraform-documentation/SKILL.md).
+- [ ] For page placement or navigation changes, follow the appropriate [information architecture skill](#information-architecture).
 
 ## Core rules
 
@@ -137,6 +117,8 @@ Before writing or reviewing procedures, verify:
 - If you don't know the actual steps, do not write placeholder or inferred steps
 - Adding incorrect steps is worse than not documenting them at all. They cause a loss of trust and additional work.
 - Do not use pattern-matching from similar procedures to fill in steps
+  (for presentation and syntax choices, do search for existing patterns; see
+  [When guidance is missing](#when-guidance-is-missing-find-the-existing-pattern))
 - If steps are missing: say so explicitly in a comment or draft note
 - At most, add a section heading (e.g., "## Enable AI features") but leave it empty or add `[Steps to be confirmed]`
 - Always verify steps against source documentation, actual UI, or direct knowledge
@@ -168,9 +150,13 @@ Before writing or reviewing procedures, verify:
 **Numbered steps** (@procedure @universal)
 - Use numbered lists for all ordered procedures
 - Use "1." for every step; Markdown auto-numbers
-- Start with action verbs: Click, Enter, Select, Add, Open, Go to, Delete
+- After a resource-context opener when needed, start with an action verb: Click, Enter, Select, Add, Open, Go to, Delete
 - Use imperative mood: "Click Save", not "You should click Save"
+- When an action takes place within a selected resource, orient the reader at the start of the step by naming that scope.
+- For example: "In your organization, click **Context**." or "In your project, click **Runtime**."
+- For a DataHub service, use: "In your DataHub service, go to the **DataHub resources** section."
 - Avoid filler words: "just", "easily", "simply", "quickly"
+- Don't describe expected outcomes in step text.
 
 ### UI and Format Rules
 
@@ -180,6 +166,7 @@ Before writing or reviewing procedures, verify:
   - ❌ Click the **Save** button
 - Never say: "button", "link", "field", "menu", "dialog", "window"
 - Menu chains: `Click **Admin** > **Organization** > **Users**`
+- For a navigation item shown in a labeled category, start with `In **{category}**, click **{label}**.` For example, `In **Organization**, click **Context**.` Use this pattern only when the UI shows the category; avoid positional wording such as "under" or "on the left side".
 - Checkboxes: "Select **Enable backups**" or "Clear **Enable backups**"
 - Toggles: "Click the **Advanced options** toggle to turn it on"
 - Use ConsoleLabel component where available: `<ConsoleLabel name="userinformation"/>`
@@ -243,7 +230,7 @@ Before writing or reviewing procedures, verify:
 
 ## Related skills
 
-- **[documenting-permissions](../documenting-permissions/SKILL.md)**: Use this to add a quick reference on the roles or permissions required to complete a task. Covers the `RequirementsPanel` component, which helps standardize permission documentation patterns.
+- **[documenting-permissions](../documenting-permissions/SKILL.md)**: Most procedures require specific roles or permissions and should include the `RequirementsPanel`. Use this skill to document them.
 
 ## Patterns
 
