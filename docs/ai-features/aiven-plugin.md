@@ -38,9 +38,9 @@ on GitHub.
   [Aiven MCP tools](/docs/tools/mcp-server/available-tools).
 - **`aiven-getting-started` skill**: Guides your agent through
   connecting to your Aiven account and creating services. If you
-  don't have an account, your agent can create a temporary
-  PostgreSQL project that you can claim later. Creating other
-  service types requires an Aiven account.
+  don't have an account, your agent can create a claimable project:
+  a temporary PostgreSQL project that you claim to keep. Creating
+  other service types requires an Aiven account.
 - **`aiven-postgresql` skill**: Guides your agent through the following tasks:
   - Create PostgreSQL services
   - Connect applications using TLS and save connection details to `.env`
@@ -54,14 +54,16 @@ listed in `.gitignore`, not to the chat.
 
 ## Prerequisites
 
-- One of the following AI coding agents: Claude Code,
-  ChatGPT, Codex, or Antigravity.
+- To install the plugin, one of the following AI coding agents:
+  Claude Code, ChatGPT, Codex, or Antigravity. To use the skills
+  with other agents, see
+  [Install agent skills separately](#install-agent-skills-separately).
 - To connect Aiven MCP, an [Aiven account](https://console.aiven.io/signup)
   with MCP connections enabled for your organization.
   See the [Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
 
 You don't need an Aiven account to install the plugin or create a
-temporary PostgreSQL project.
+claimable PostgreSQL project.
 
 ## Install the plugin
 
@@ -99,11 +101,15 @@ For more information, see the
 [Claude Code plugin documentation](https://code.claude.com/docs/en/plugins).
 
 </TabItem>
-{/* TODO: Restore the Cursor tab, and Cursor in the prerequisites, description,
-keywords, and the ai-features.md table, when the plugin is listed in the
-Cursor Marketplace. Also restore the import:
-import CursorIcon from "@site/static/images/icons/cursor.svg"; Use the Marketplace installation procedure. The hidden
-steps follow the "Local development" section of the aiven-ai-plugins README.
+{/* TODO: Restore the Cursor tab when the plugin is listed in the
+Cursor Marketplace. Also:
+- Restore Cursor in the prerequisites, description, keywords, and the
+  ai-features.md table.
+- Restore the import:
+  import CursorIcon from "@site/static/images/icons/cursor.svg";
+- Replace the hidden steps with the Marketplace installation procedure.
+  The hidden steps follow the "Local development" section of the
+  aiven-ai-plugins README.
 
 <TabItem value="cursor" label={<McpClientTabLabel icon={CursorIcon} label="Cursor" />}>
 
@@ -128,7 +134,7 @@ To connect your Aiven account:
 1. Go to **Settings** > **Tools & MCP**.
 1. Enable the **aiven** plugin MCP server.
 1. Click **Connect** and sign in to Aiven in your browser.
-x
+
 </TabItem>
 */}
 <TabItem value="chatgpt-codex" label={<McpClientTabLabel icon={ChatGPTIcon} label="ChatGPT and Codex" />}>
@@ -198,7 +204,7 @@ List my Aiven projects.
 Your agent lists the projects that you have access to.
 
 If you don't have an Aiven account, ask your agent to create
-a temporary PostgreSQL database:
+a claimable PostgreSQL project:
 
 ```text
 Create a PostgreSQL database on Aiven without signing up.
@@ -226,7 +232,7 @@ manage services. For PostgreSQL operations, the skills can also use
 a direct database connection.
 
 If you don't have an Aiven account, the `aiven-getting-started` skill
-can create a temporary PostgreSQL project without Aiven MCP or
+can create a claimable PostgreSQL project without Aiven MCP or
 the Aiven CLI.
 
 To configure Aiven MCP or the Aiven CLI separately, see

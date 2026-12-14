@@ -79,6 +79,8 @@ If your agent is already connected to Aiven,
    If you created your database without signing up, sign in with the
    Aiven account you used to
    [claim the project](/docs/ai-features/claimable-postgresql#claim-your-project).
+   If Aiven powered off the service,
+   [power it on](/docs/ai-features/claimable-postgresql#continue-with-your-claimed-project).
 
 ### Set up Aiven tools manually
 
