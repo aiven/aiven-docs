@@ -1,5 +1,6 @@
 ---
-title: Manage connection pooling
+title: Manage connection pooling in Aiven for PostgreSQL®
+sidebar_label: Manage connection pooling
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
@@ -53,9 +54,9 @@ To manage the connection pools:
         Each pool can only connect to a single database.
     -   **Username**: Select the database username to use
         when connecting to the backend database.
-    -   **Pool Mode**: Select the
+    -   **Pool mode**: Select the
         [pooling mode](/docs/products/postgresql/concepts/pg-connection-pooling#pooling-modes).
-    -   **Pool Size**: Select how many PostgreSQL server connections
+    -   **Pool size**: Select how many PostgreSQL server connections
         this pool can use at a time. The value can be from 1 to 10000.
 
     :::note
@@ -66,7 +67,7 @@ To manage the connection pools:
     :::
 
     :::important
-    The combined **Pool Size** of all pools on a service cannot exceed
+    The combined **Pool size** of all pools on a service cannot exceed
     `max_connections` minus the connections that Aiven
     [reserves](/docs/products/postgresql/reference/pg-connection-limits#reserved-connections)
     for database maintenance and monitoring. If the combined pool size is too high, the
@@ -75,7 +76,7 @@ To manage the connection pools:
     :::
 
     :::important
-    The **Pool Size** parameter is NOT the maximum number of client
+    The **Pool size** parameter is NOT the maximum number of client
     connections of this pool.
 
     Each pool can handle from a minimum of 5000 client connections to a
@@ -85,8 +86,8 @@ To manage the connection pools:
     -   A total of 50000 client connections
     :::
 
-1.  To view the database connection settings for a pool, click
-    <ConsoleLabel name="actions"/> > **Info**.
+1.  To view the database connection settings for a pool, click the pool name, or click
+    <ConsoleLabel name="actions"/> > <ConsoleLabel name="viewdetails"/>.
 
 You can also manage connection pools with the
 [Aiven CLI](/docs/tools/cli/service/connection-pool), with Terraform, using the
