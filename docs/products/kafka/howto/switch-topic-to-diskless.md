@@ -1,7 +1,6 @@
 ---
 title: Switch a classic topic to a diskless topic
 sidebar_label: Switch to a diskless topic
-early: true
 ---
 
 import Tabs from '@theme/Tabs';
@@ -10,23 +9,15 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Switch an existing
 [classic topic](/docs/products/kafka/diskless/concepts/topics-vs-classic)
-in Aiven for Apache Kafka® to a diskless topic without copying data or renaming
-the topic. The topic remains available during the switch.
-
-Records written before the switch remain readable from the classic topic log.
-Aiven writes new records to the diskless topic.
-
-:::note
-This feature is in
-[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-)
-and is not enabled by default. To request access, contact your account team or
-[Aiven support](/docs/platform/howto/support#create-a-support-ticket).
-:::
+in Aiven for Apache Kafka® to a diskless topic without manually migrating data
+or changing client applications. The switch preserves the topic name, records,
+offsets, and consumer groups. You can't switch the topic back to a classic
+topic.
 
 ## Prerequisites
 
-- The Kafka service includes diskless topics. For more information, see
-  [Diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
+- A Kafka service with
+  [diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 - The service runs Apache Kafka® 4.1 or later.
 - You have access to one of the following:
 
@@ -34,20 +25,23 @@ and is not enabled by default. To request access, contact your account team or
   - [Aiven API token](/docs/platform/howto/create_authentication_token) for API
     requests.
 
-## Considerations
+## Requirements and limitations
 
 Before switching a topic, review the following:
 
 - The switch is one-way. You can't switch a diskless topic back to a classic
-  topic. This might change in a future release.
+  topic.
+- Aiven aborts any open transactions during the switch. Don't switch topics
+  that use transactions.
 - Diskless topic limitations apply after the switch. Review
   [Limitations of diskless topics](/docs/products/kafka/diskless/concepts/limitations)
   to confirm that diskless topics support your workload.
 - Unclean leader election must be turned off for the topic. If unclean leader
-  election is enabled, the switch does not start.
-- If tiered storage is not enabled for the topic, Aiven enables it automatically
-  as part of the switch. Topics that cannot have tiered storage enabled, such as
-  topics with compaction configured, are not eligible for the diskless switch.
+  election is enabled, the switch doesn't start.
+- The topic must use `cleanup.policy=delete`. Compacted topics, including topics
+  with `cleanup.policy=compact,delete`, aren't eligible for the switch.
+- If tiered storage isn't enabled for the topic, Aiven enables it automatically
+  as part of the switch.
 - The switch runs in the background. A successful update request doesn't mean
   that every partition has finished switching. You can't view per-partition
   switch status or progress in the Aiven CLI, Aiven API, topic configuration,
@@ -108,10 +102,10 @@ Replace the following values:
 After the update request succeeds, Aiven starts switching the topic to a
 diskless topic.
 
-## Verify the switch request
+## Verify the update request
 
-Verify the topic configuration to confirm that Aiven accepted the diskless
-switch request.
+Verify the topic configuration to confirm that Aiven accepted the update
+request.
 
 <Tabs groupId="confirm-method">
 <TabItem value="cli" label="Aiven CLI" default>
@@ -131,9 +125,7 @@ Replace the following values:
 
 In the command output, find `diskless_enable` and `remote_storage_enable` and
 verify that their `VALUE` is `true`. This confirms that Aiven accepted the
-diskless switch request. It does not confirm that every partition has finished
-switching. Per-partition switch status or progress is not exposed in the topic
-configuration.
+update request, not that every partition has finished switching.
 
 </TabItem>
 <TabItem value="api" label="Aiven API">
@@ -157,9 +149,8 @@ Replace the following values:
 - `TOKEN`: Your Aiven API token.
 
 In the response, verify that `diskless_enable` and `remote_storage_enable` are
-both set to `true`. This confirms that Aiven accepted the diskless switch
-request. Per-partition switch status or progress is not exposed in the topic
-configuration.
+both set to `true`. This confirms that Aiven accepted the update request, not
+that every partition has finished switching.
 
 </TabItem>
 </Tabs>
@@ -169,16 +160,20 @@ configuration.
 During the switch:
 
 - The topic remains available.
-- Producers might briefly receive errors that clients can retry.
-  Most Kafka clients retry these errors by default. If you have not changed the
-  default producer retry settings, no special tuning is usually required.
-- Consumer applications do not need changes to read records written before or
-  after the switch.
-- The topic name and retention settings do not change.
-- Aiven manages the partition-level switch process. You do not need to take
-  action after the update request succeeds.
+- Producers might receive the retriable error `REPLICA_NOT_AVAILABLE`.
+  The interruption typically lasts less than a second per partition.
+  Most Kafka clients retry this error by default, so you don't need to change
+  the default producer retry settings.
+- Consumers can continue reading records written before and after the
+  switch without application changes or resetting offsets.
+- The topic name, offsets, consumer groups, and retention settings
+  don't change.
+- Aiven copies existing records to tiered storage in the background.
+  Producers can resume writing before the upload completes.
+- Aiven manages the switch. You don't need to take action after the
+  update request succeeds.
 
-### Producer settings
+### Producer settings to check before the switch
 
 If you changed any of these Kafka producer settings, verify that the values
 allow producers to retry records for at least as long as the defaults:
@@ -195,16 +190,19 @@ allow producers to retry records for at least as long as the defaults:
 When you switch a topic to a diskless topic, Aiven does the following for each
 partition:
 
-1. Stops writing new records to the classic topic log.
-1. Waits until records written to the classic topic partitions are safely
+1. Stops writing new records to the classic topic log and aborts any open
+   transactions.
+1. Waits until records written to the classic topic partition are safely
    replicated.
-1. Records the offsets where the diskless topic partitions start.
-1. Initializes the diskless topic partitions from those offsets.
-1. Routes reads and writes for those partitions through the diskless storage
-   system.
+1. Records the offset where the diskless topic partition starts.
+1. Initializes the diskless topic partition from that offset.
+1. Routes new writes for the partition through the diskless storage system.
+1. Uploads the remaining classic records to tiered storage in the background.
 
-Records written before the switch, including records already moved to tiered
-storage, remain readable until they expire based on the topic retention settings.
+Aiven serves records written after the switch from the diskless topic. Records
+written before the switch, including records already moved to tiered storage,
+remain readable from the classic topic log or tiered storage until they expire
+based on the topic retention settings.
 
 <RelatedPages/>
 
