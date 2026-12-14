@@ -318,6 +318,8 @@ To view a list of the existing environment variables, run
 
 For example:
 
+{/* TODO: avn -c is broken for applications (APP-712). */}
+
 ```bash
 avn service update example-application \
   --project example-project \
