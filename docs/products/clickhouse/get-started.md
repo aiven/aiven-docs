@@ -11,7 +11,6 @@ import CreateServiceDBLegacy from "@site/static/includes/create-service-console-
 import TerraformPrereqs from "@site/static/includes/terraform-get-started-prerequisites.md";
 import TerraformApply from "@site/static/includes/terraform-apply-changes.md";
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Start using Aiven for ClickHouse® by creating and configuring a service, connecting to it, and loading sample data.
 
@@ -721,10 +720,3 @@ Once the data is loaded, you can run queries against the sample data you importe
 - [Manage Aiven for ClickHouse® users and roles](/docs/products/clickhouse/howto/manage-users-roles)
 - [Manage Aiven for ClickHouse® database and tables](/docs/products/clickhouse/howto/manage-databases-tables)
 - [Aiven for ClickHouse® service integrations](/docs/products/clickhouse/concepts/data-integration-overview)
-
-<RelatedPages/>
-
-- [Connect to Aiven for
-  ClickHouse®](/docs/products/clickhouse/howto/list-connect-to-service)
-- [Online analytical processing](/docs/products/clickhouse/concepts/olap)
-- [Create personal tokens](/docs/platform/howto/create_authentication_token)

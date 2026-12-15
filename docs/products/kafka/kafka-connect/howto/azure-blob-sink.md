@@ -6,7 +6,6 @@ sidebar_label: Azure Blob sink connector
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 The Azure Blob Storage sink connector moves data from Apache Kafka® topics to Azure Blob Storage containers for long-term storage, such as archiving or creating backups.
 
@@ -136,12 +135,3 @@ Once this configuration is saved in the `azure_blob_sink_connector.json` file, y
 create the connector using the Aiven Console or CLI, and verify that data from the
 Apache Kafka topic `test-topic` is successfully delivered to your Azure Blob
 Storage container.
-
-<RelatedPages/>
-
-- [Create an Azure Blob Storage source
-  connector](/docs/products/kafka/kafka-connect/howto/azure-blob-source)
-- [Configure Azure Key
-  Vault](/docs/products/kafka/kafka-connect/howto/configure-azure-key-vault)
-- [Available Apache Kafka® Connect
-  connectors](/docs/products/kafka/kafka-connect/concepts/list-of-connector-plugins)
