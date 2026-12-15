@@ -298,7 +298,7 @@ import Link from '@docusaurus/Link'
     <tr>
       <td>
         <div className="param"><p className="name"><Link id="kafka_diskless"/><Link to="#kafka_diskless"><strong>kafka_diskless</strong></Link></p><p><code className="type">object</code></p></div>
-        <p className="title">Kafka Diskless configuration values</p>
+        <p className="title">Kafka Diskless configuration values</p><div className="description"><p>When omitted on a new Inkless service, Diskless is enabled by default if the plan, project, cloud, Kafka version and node quota allow it. Set `enabled` explicitly to override.</p></div>
         <table className="service-param-children">
           <tbody>
           
