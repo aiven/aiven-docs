@@ -10,10 +10,11 @@ import type {Props} from '@theme/NotFound/Content';
 // The docs plugin serves every path under the base URL, so a missing page
 // renders only this component, not the NotFound page that sets the title.
 // Set the title and the robots meta tag here so every 404 response has them.
+// Doc page links use /docs/ paths, like other components, because the docs
+// route base path differs between production and preview builds. Search and
+// llms.txt are served from the base URL, so they use useBaseUrl.
 export default function NotFoundContent({className}: Props): JSX.Element {
   const searchUrl = useBaseUrl('search');
-  const productsUrl = useBaseUrl('products/overview');
-  const servicesUrl = useBaseUrl('products/services');
   const llmsTxtUrl = useBaseUrl('llms.txt');
 
   return (
@@ -37,10 +38,14 @@ export default function NotFoundContent({className}: Props): JSX.Element {
                 <Link to={searchUrl}>Search the docs</Link>
               </li>
               <li>
-                <Link to={productsUrl}>Browse all Aiven products</Link>
+                <Link to="/docs/products/overview">
+                  Browse all Aiven products
+                </Link>
               </li>
               <li>
-                <Link to={servicesUrl}>Browse all Aiven services</Link>
+                <Link to="/docs/products/services">
+                  Browse all Aiven services
+                </Link>
               </li>
               <li>
                 <a href={llmsTxtUrl}>
