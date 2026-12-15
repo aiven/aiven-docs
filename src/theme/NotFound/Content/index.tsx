@@ -29,10 +29,7 @@ export default function NotFoundContent({className}: Props): JSX.Element {
             <Heading as="h1" className="hero__title">
               Page not found
             </Heading>
-            <p>
-              The page you're looking for doesn't exist or has moved. To find
-              what you need, try one of the following:
-            </p>
+            <p>Try one of the following:</p>
             <ul>
               <li>
                 <Link to={searchUrl}>Search the docs</Link>
