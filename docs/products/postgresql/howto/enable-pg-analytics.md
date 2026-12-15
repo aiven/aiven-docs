@@ -98,9 +98,11 @@ tables are regular PostgreSQL tables, so copy the data you want to analyze into 
 tables. See [Load data into Iceberg tables](#load-data-into-iceberg-tables).
 
 The source service must run PostgreSQL 17 and have at least one
-[backup](/docs/products/postgresql/concepts/pg-backups). Set `pg_version` to `17` in the
-request: if you leave it out, the fork defaults to another PostgreSQL version and the
-request fails.
+[backup](/docs/products/postgresql/concepts/pg-backups). If it runs an earlier version,
+[upgrade it to PostgreSQL 17](/docs/products/postgresql/howto/upgrade) first, because the
+fork keeps the PostgreSQL version of its source. Set `pg_version` to `17` in the request:
+if you leave it out, the fork defaults to another PostgreSQL version and the request
+fails.
 
 <Tabs groupId="group2">
 <TabItem value="cli" label="CLI" default>
