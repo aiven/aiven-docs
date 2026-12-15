@@ -40,6 +40,16 @@
   cursor: pointer;
 }
 
+/* Reserve the width of the bold label so tabs don't shift when the selection changes. */
+.tab::after {
+  content: attr(data-label);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 600;
+}
+
 .tab:hover {
   color: var(--aiven-adm-title-color);
 }
@@ -60,6 +70,8 @@
   font-weight: 500;
   cursor: pointer;
   white-space: nowrap;
+  display: inline-grid;
+  justify-items: center;
 }
 
 .copyButton:hover,
@@ -67,6 +79,19 @@
   background-color: var(--aiven-button-primary-bg-hover);
   border-color: var(--aiven-button-primary-bg-hover);
   color: var(--nav-btn-primary-text-color-hover);
+}
+
+.panels {
+  display: grid;
+}
+
+/* Stacked items share one grid cell; only the visible one is shown. */
+.stacked {
+  grid-area: 1 / 1;
+}
+
+.stacked[data-visible='false'] {
+  visibility: hidden;
 }
 
 .panel {
