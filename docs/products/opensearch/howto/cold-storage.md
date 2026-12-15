@@ -5,7 +5,7 @@ sidebar_label: Move indices to cold storage
 
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Automate moving aging Aiven for OpenSearch® indices to cold storage with Index State Management (ISM) policies, and size warm-role nodes so cold indices stay searchable.
+Automate moving aging Aiven for OpenSearch® indices to cold storage with Index State Management (ISM) policies, and keep searching them with your other indices.
 
 For a feature overview, see
 [Cold storage in Aiven for OpenSearch®](/docs/products/opensearch/concepts/cold-storage).
@@ -134,21 +134,10 @@ GET logs-*,cold-logs-*/_search
 
 ## Size the warm-role nodes
 
-Warm-role nodes keep the data of recent searches in a local disk cache. A larger cache
-keeps more cold data on the nodes and makes repeated searches faster. Configure the cache
-with the following
-[advanced parameters](/docs/products/opensearch/reference/advanced-params):
-
-- `opensearch.node.search.cache.size`: The size of the cache on each warm-role node, as
-  a byte size or a percentage of the disk, for example `80gb` or `80%`. A change to this
-  value takes effect after all nodes in the service restart.
-- `opensearch.cluster.filecache.remote_data_ratio`: The maximum amount of cold data that
-  each warm-role node can reference, as a multiple of its cache size. A value of `5` is a
-  good starting point for most workloads.
-
-For example, with a 100 GB cache and a ratio of `5`, each warm-role node references up
-to 500 GB of cold data. To store more cold data, increase the ratio or use a plan with
-more or larger warm-role nodes.
+Warm-role nodes use their local disks as a cache for the cold data that searches read. A
+larger cache keeps more cold data on the nodes, so repeated searches of that data run
+faster. To get a larger cache, use a plan with more warm-role nodes or larger disks on
+them.
 
 ## Troubleshoot
 
@@ -171,4 +160,4 @@ POST _plugins/_ism/retry/logs-000001
 - [Cold storage in Aiven for OpenSearch®](/docs/products/opensearch/concepts/cold-storage)
 - [Manage hot/warm data tiering](/docs/products/opensearch/howto/hot-warm-tiering)
 - [Index State Management policies](/docs/products/opensearch/howto/migrate-ism-policies)
-- [Advanced parameters for Aiven for OpenSearch®](/docs/products/opensearch/reference/advanced-params)
+- [Dedicated node roles in Aiven for OpenSearch®](/docs/products/opensearch/concepts/dedicated-node-roles)
