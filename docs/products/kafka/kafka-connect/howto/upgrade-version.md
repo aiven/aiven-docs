@@ -139,6 +139,29 @@ Replace the following:
 - `VERSION`: The version to upgrade to.
 
 </TabItem>
+<TabItem value="terraform" label="Terraform">
+
+To upgrade the service, set `kafka_connect_version` to a later supported version.
+Add it to the `kafka_connect_user_config` block of your
+[`aiven_kafka_connect`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_connect)
+resource.
+
+For example, to upgrade to version 4.3:
+
+```hcl
+resource "aiven_kafka_connect" "example" {
+  # Existing configuration
+
+  kafka_connect_user_config {
+    kafka_connect_version = "4.3"
+  }
+}
+```
+
+Run `terraform plan` to review the change, then `terraform apply` to upgrade the
+service.
+
+</TabItem>
 </Tabs>
 
 If you update the service and do not set `kafka_connect_version`, the service
