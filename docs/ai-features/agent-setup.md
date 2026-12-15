@@ -14,32 +14,40 @@ keywords:
 
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Use your AI coding agent to create databases, manage Aiven services, and build applications using natural language prompts.
+Use your AI coding agent to create databases, connect applications, and manage Aiven services.
 
 - [Create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql):
   Build and test applications with Aiven for PostgreSQL without an Aiven account.
 - [Connect your AI coding agent to Aiven](#connect-your-ai-coding-agent-to-aiven):
   Create and manage services in your Aiven projects.
+- [Install the Aiven plugin](/docs/ai-features/aiven-plugin):
+  Set up the Aiven MCP server and Aiven agent skills together.
 
 ## Connect your AI coding agent to Aiven
 
-The Aiven CLI and the hosted Aiven MCP server give your AI coding
-agent access to your Aiven resources. You can ask your agent to
-set up these tools for you, or use the
-[Aiven plugin](/docs/ai-features/aiven-plugin)
-to install Aiven MCP and Aiven agent skills together.
+Connect your agent to Aiven using the hosted Aiven MCP server, the
+Aiven CLI, or both.
 
-The plugin doesn't install the Aiven CLI.
+You can ask your agent to set up these tools, or
+[set them up manually](#set-up-aiven-tools-manually).
+To install the Aiven MCP server and Aiven agent skills together, use the
+[Aiven plugin](/docs/ai-features/aiven-plugin). The plugin doesn't
+install the Aiven CLI.
+
+To restrict what your agent can do through Aiven MCP, use
+[read-only mode](/docs/tools/mcp-server#read-only-mode) or
+[service scopes](/docs/tools/mcp-server#limit-tool-access).
 
 If your agent is already connected to Aiven,
 [verify your setup](#verify-your-setup).
 
 ### Prerequisites
 
-- An [Aiven account](https://console.aiven.io/signup).
-- To use the hosted Aiven MCP server, MCP connections enabled for your
-  organization. See the
-  [Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
+You need an [Aiven account](https://console.aiven.io/signup).
+
+To use the hosted Aiven MCP server, your organization must allow MCP
+connections. See the
+[Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
 
 ### Set up access with your agent
 
@@ -52,15 +60,20 @@ If your agent is already connected to Aiven,
    ```text
    Set up access to my Aiven account.
 
-   If you can run shell commands, install and authenticate the Aiven CLI
-   using https://aiven.io/docs/tools/cli.md.
+   First, check whether you already have access through the
+   Aiven CLI or the Aiven MCP server. Reuse existing authenticated
+   tools.
 
-   If you support MCP, configure the hosted Aiven MCP server
-   using https://aiven.io/docs/tools/mcp-server.md.
+   If you don't have access, configure a supported tool:
 
-   Reuse any existing authenticated Aiven tools.
+   - For MCP, follow https://aiven.io/docs/tools/mcp-server.md.
+   - For shell access, follow https://aiven.io/docs/tools/cli.md.
+
    Tell me when I need to sign in or complete a step manually.
-   Don't ask me to share passwords or authentication tokens in the chat.
+   Don't ask me to share passwords or authentication tokens
+   in the chat.
+
+   Verify access by listing my Aiven projects.
    ```
 
    If your agent can't complete the setup,
@@ -76,11 +89,10 @@ If your agent is already connected to Aiven,
 
    Don't share passwords or authentication tokens in your agent's chat.
 
-   If you created your database without signing up, sign in with the
-   Aiven account you used to
-   [claim the project](/docs/ai-features/claimable-postgresql#claim-your-project).
+   If you've claimed a project, sign in with the Aiven account you used to
+   [claim it](/docs/ai-features/claimable-postgresql#claim-your-project).
    If Aiven powered off the service,
-   [power it on](/docs/ai-features/claimable-postgresql#continue-with-your-claimed-project).
+   [power it on](/docs/ai-features/claimable-postgresql#power-on-your-service).
 
 ### Set up Aiven tools manually
 
@@ -97,14 +109,14 @@ AI coding agent supports:
 
 ## Verify your setup
 
-To verify that your agent can access your Aiven projects, enter
-the following prompt in your AI coding agent:
+If your agent hasn't already listed your Aiven projects, enter the
+following prompt in your AI coding agent:
 
 ```text
 List my Aiven projects.
 ```
 
-Your agent lists the projects that your account has access to.
+Your agent lists the projects you can access.
 If you've claimed a project, check that it appears in the list.
 
 If the request fails, see
@@ -114,30 +126,37 @@ depending on which tool your agent uses.
 
 ## Start building
 
-After you connect your AI coding agent to Aiven, use natural language
-prompts to perform tasks such as:
+After you connect your AI coding agent to Aiven, ask it to perform
+tasks using natural language prompts. For example:
 
-- Create an Aiven service.
-- Inspect service status and configuration.
-- Connect an application to a database.
-- Review service logs to troubleshoot issues.
+```text
+List the PostgreSQL services in my Aiven projects and
+show their status.
+```
+
+```text
+Help me connect my application to an existing Aiven
+for PostgreSQL service.
+```
+
+```text
+Review the recent logs for my PostgreSQL service and
+explain any connection errors.
+```
 
 Available operations depend on the tools you configure, your
 Aiven permissions, and your organization's access policies.
-
-For Aiven MCP, you can also restrict access using
-[read-only mode](/docs/tools/mcp-server#read-only-mode) and
-[service scopes](/docs/tools/mcp-server#limit-tool-access).
 
 For supported operations, see
 [Aiven MCP tools](/docs/tools/mcp-server/available-tools) and the
 [Aiven CLI](/docs/tools/cli) documentation.
 
-For example prompts, see
+For more examples, see
 [Aiven MCP example prompts](/docs/tools/mcp-server/example-prompts).
 
 <RelatedPages/>
 
 - [Create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql)
+- [Aiven plugin for AI coding agents](/docs/ai-features/aiven-plugin)
 - [Aiven MCP server](/docs/tools/mcp-server)
 - [Aiven CLI](/docs/tools/cli)

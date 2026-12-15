@@ -15,20 +15,14 @@ import ClaudeCodeIcon from "@site/static/images/icons/claude-code.svg";
 import ChatGPTIcon from "@site/static/images/icons/chatgpt.svg";
 import OtherClientIcon from "@site/static/images/icons/mcp-client-other.svg";
 
-The Aiven plugin bundles the Aiven MCP server and Aiven agent skills
-in a single installation. Use the plugin to create and manage Aiven
-services, connect applications to databases, and work with data
-directly from your AI coding agent.
+Use the Aiven plugin to create and manage Aiven services, connect
+applications to databases, and work with data from your AI coding agent.
 
-For example, your agent can create an Aiven for PostgreSQL® service,
-connect your application to the database, and run database migrations.
+The plugin includes the Aiven MCP server and Aiven agent skills in a
+single installation.
 
 If you don't have an Aiven account, your agent can
 [create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql).
-
-The plugin source code is available in the
-[aiven-ai-plugins repository](https://github.com/aiven/aiven-ai-plugins)
-on GitHub.
 
 ## What the plugin includes
 
@@ -37,38 +31,48 @@ on GitHub.
   For the available tools, see
   [Aiven MCP tools](/docs/tools/mcp-server/available-tools).
 - **`aiven-getting-started` skill**: Guides your agent through
-  connecting to your Aiven account and creating services. If you
-  don't have an account, your agent can create a claimable project:
-  a temporary PostgreSQL project that you claim to keep. Creating
-  other service types requires an Aiven account.
+  connecting to your Aiven account and creating services. Without an
+  account, your agent can create a temporary PostgreSQL project that
+  you claim to keep. Creating other service types requires an account.
 - **`aiven-postgresql` skill**: Guides your agent through the following tasks:
   - Create PostgreSQL services
   - Connect applications using TLS and save connection details to `.env`
   - Run schema migrations with your project's migration tool
   - Query data and inspect slow queries
   - Enable extensions, such as pgvector
-  - Upgrade services from the free plan to a paid plan
+  - Upgrade services from the Free plan to a paid plan
 
-The skills write connection strings, passwords, and certificates to files
-listed in `.gitignore`, not to the chat.
+The skills instruct your agent to save connection strings, passwords, and
+certificates in local files excluded from version control, and to keep them
+out of the chat.
 
 ## Prerequisites
 
-- To install the plugin, one of the following AI coding agents:
-  Claude Code, ChatGPT, Codex, or Antigravity. To use the skills
-  with other agents, see
-  [Install agent skills separately](#install-agent-skills-separately).
-- To connect Aiven MCP, an [Aiven account](https://console.aiven.io/signup)
-  with MCP connections enabled for your organization.
-  See the [Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
+To install the plugin, you need one of the following AI coding agents:
+
+- Claude Code
+- ChatGPT
+- Codex
+- Antigravity
+
+To connect to the Aiven MCP server, you also need:
+
+- An [Aiven account](https://console.aiven.io/signup).
+- MCP connections enabled for your organization.
+
+For more information, see the
+[Aiven MCP prerequisites](/docs/tools/mcp-server#prerequisites).
 
 You don't need an Aiven account to install the plugin or create a
 claimable PostgreSQL project.
 
+If your agent doesn't support plugins, you can
+[install agent skills separately](#install-agent-skills-separately).
+
 ## Install the plugin
 
-Each tab also shows how to connect your Aiven account to the plugin.
-If you don't have an account, skip that step and
+Select your AI coding agent to view the installation instructions.
+If you don't have an Aiven account, skip the authentication steps and
 [create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql).
 
 {/* TODO: Confirm that users can skip MCP authentication and still create
@@ -91,7 +95,7 @@ To install the plugin in Claude Code:
    /plugin install aiven@aiven-ai-plugins
    ```
 
-To connect your Aiven account:
+To connect your Aiven account to Claude Code:
 
 1. Run `/mcp`.
 1. Choose the Aiven MCP server.
@@ -141,6 +145,12 @@ To connect your Aiven account:
 
 ChatGPT and Codex share a plugin directory.
 
+{/* TODO: Confirm whether the Aiven plugin listed in the ChatGPT plugin
+   directory is the same bundle that includes both documented skills. If it
+   is, add a separate "Install using the plugin directory" procedure for
+   ChatGPT, so that ChatGPT users don't need the Codex CLI. If it isn't,
+   document the difference. */}
+
 To install the plugin using the Codex CLI:
 
 1. Open a terminal.
@@ -159,9 +169,9 @@ To install the plugin using the Codex CLI:
 You can also access the marketplace from the Plugins Directory in
 Codex or in Work mode in the ChatGPT desktop app.
 
-To connect your Aiven account, sign in when prompted. If you're not
-prompted, open the Aiven plugin in the Plugins Directory and connect
-your account.
+To connect your Aiven account to ChatGPT or Codex, sign in when prompted.
+If you're not prompted, open the Aiven plugin in the Plugins Directory
+and connect your account.
 
 </TabItem>
 <TabItem value="antigravity" label={<McpClientTabLabel icon={OtherClientIcon} label="Antigravity" />}>
@@ -175,7 +185,7 @@ To install the plugin using the Antigravity CLI:
    agy plugin install https://github.com/aiven/aiven-ai-plugins
    ```
 
-To connect your Aiven account, sign in to Aiven in your browser.
+To connect your Aiven account to Antigravity, sign in to Aiven in your browser.
 If the browser doesn't open, find the Aiven plugin under
 **Customizations** and sign in from there.
 
@@ -184,64 +194,58 @@ If the browser doesn't open, find the Aiven plugin under
 
 ## Start using the plugin
 
-After installing the plugin, enter the following prompt in your
-AI coding agent:
+In your AI coding agent, enter the following prompt:
 
 ```text
 Help me get started with Aiven.
 ```
 
 Your agent checks whether it has access to your Aiven account and
-guides you through connecting your account if needed.
+guides you through the next steps.
 
-If you have an Aiven account, verify the connection
-with the following prompt:
+If you connected your Aiven account, verify access with the following
+prompt:
 
 ```text
 List my Aiven projects.
 ```
 
-Your agent lists the projects that you have access to.
+Your agent lists the projects you can access.
 
-If you don't have an Aiven account, ask your agent to create
-a claimable PostgreSQL project:
-
-```text
-Create a PostgreSQL database on Aiven without signing up.
-```
-
-For more information, see
+If you don't have an Aiven account, see
 [Create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql).
+
+{/* TODO: Confirm whether there is a reliable way to verify that the
+   Aiven skills are available independently of account authentication.
+   Don't document an untested prompt, such as asking which Aiven skills
+   are available, until it is verified in each supported client. */}
 
 ## Install agent skills separately
 
-If you want to use Aiven agent skills without installing the plugin,
-for example in an agent that doesn't support plugins,
-install them using the [skills CLI](https://skills.sh).
-
-Run the following command:
+To use Aiven agent skills without the plugin, install them using the
+[skills CLI](https://skills.sh):
 
 ```bash
 npx skills add aiven/aiven-ai-plugins
 ```
 
-Follow the prompts to choose the skills and AI coding agents.
+Follow the prompts to select the skills and AI coding agents.
 
 The skills can use the Aiven MCP server or Aiven CLI to create and
-manage services. For PostgreSQL operations, the skills can also use
-a direct database connection.
+manage services. For PostgreSQL operations, they can also use a direct
+database connection.
 
-If you don't have an Aiven account, the `aiven-getting-started` skill
-can create a claimable PostgreSQL project without Aiven MCP or
-the Aiven CLI.
+The `aiven-getting-started` skill can create a claimable PostgreSQL
+project without an Aiven account, the Aiven MCP server, or the Aiven CLI.
 
-To configure Aiven MCP or the Aiven CLI separately, see
-[Build with AI agents](/docs/ai-features/agent-setup).
+To use the Aiven MCP server without the plugin, see
+[Set up Aiven MCP](/docs/tools/mcp-server#configure-aiven-mcp).
+To install and authenticate the Aiven CLI, see [Aiven CLI](/docs/tools/cli).
 
 ## Update the plugin or skills
 
-The update procedure depends on how you installed the plugin
-or skills.
+The following instructions cover plugins installed in Claude Code and skills installed
+using the skills CLI.
 
 <Tabs groupId="installation-method">
 <TabItem value="claude-code" label="Claude Code" default>
@@ -267,7 +271,10 @@ npx skills update
 </Tabs>
 
 {/* TODO: Confirm and document the plugin update procedures for
-Cursor, ChatGPT, Codex, and Antigravity. */}
+Cursor, ChatGPT, Codex, and Antigravity. If confirmed, add context that
+some AI coding agents don't update plugins or skills automatically.
+Don't document "run the install command again" unless it is verified
+for each client. */}
 
 <RelatedPages/>
 
@@ -277,3 +284,4 @@ Cursor, ChatGPT, Codex, and Antigravity. */}
 - [Aiven MCP tools](/docs/tools/mcp-server/available-tools)
 - [Aiven CLI](/docs/tools/cli)
 - [AI on Aiven](/docs/ai-features)
+- [aiven-ai-plugins repository](https://github.com/aiven/aiven-ai-plugins) on GitHub

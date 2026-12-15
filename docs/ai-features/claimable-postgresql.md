@@ -1,18 +1,20 @@
 ---
 title: Create a PostgreSQL database without signing up
 sidebar_label: PostgreSQL without signing up
-description: Create a managed PostgreSQL database on Aiven with your
-  AI coding agent without signing up. Claim your project to keep
-  your database and its data, and upgrade to a paid plan as your
-  application grows.
+description: >-
+  Create a managed PostgreSQL database on Aiven with your AI coding
+  agent without an Aiven account or payment method. Claim your project
+  within 12 hours to keep your database and its data.
 keywords:
   - PostgreSQL
   - Postgres
   - PostgreSQL database
   - PostgreSQL without signing up
+  - PostgreSQL without an account
   - temporary PostgreSQL database
   - AI coding agent
   - claimable project
+  - Aiven for PostgreSQL
 early: true
 ---
 
@@ -21,33 +23,36 @@ import TabItem from "@theme/TabItem";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Create a managed PostgreSQL database on Aiven with your AI coding agent without signing up or providing a payment method.
+Create a managed PostgreSQL database on Aiven with your AI coding agent.
+You don't need an Aiven account or a payment method, and you can connect with standard
+PostgreSQL clients, drivers, and tools.
 
-Your agent creates a _claimable project_: a temporary Aiven project
-that contains one Aiven for PostgreSQL® service on the
+Your agent creates a claimable project: a temporary Aiven project with one
+Aiven for PostgreSQL® service on the
 [Free plan](/docs/products/postgresql/concepts/pg-free-tier).
 
-You can connect to the database using standard PostgreSQL
-clients, drivers, and tools.
+To keep your database and its data, [claim your project](#claim-your-project) within
+12 hours of creation.
 
-While the project is unclaimed:
+If the project remains unclaimed, Aiven:
 
-- Aiven powers off the service 60 minutes after project creation.
-- Aiven permanently deletes the project and its data 12 hours
-  after project creation.
+- Powers off the PostgreSQL service 60 minutes after project creation.
+- Permanently deletes the project and its data 12 hours after project creation.
 
-To keep your database and its data,
-[claim your project](#claim-your-project) before it expires.
-If the service is powered off,
-[power it on](#power-on-your-service) after claiming.
-
-After you claim the project, you can upgrade the same service to a
-paid plan if you need more resources.
+You can claim the project even if the service is powered off.
 
 :::note[Early availability]
 Claimable PostgreSQL projects are in
 [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 :::
+
+If you already have an Aiven account,
+[connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven)
+instead. Your agent can then create services in your own projects.
+
+{/* TODO: Test in supported agents that an agent connected to Aiven
+   through MCP or CLI uses the account and doesn't create a claimable
+   project (aiven-ai-plugins PR #8). */}
 
 {/* TODO (publication blocker): Verify the 60-minute power-off,
    12-hour deadline, and 30-minute claim link values in production
@@ -68,50 +73,31 @@ Claimable PostgreSQL projects are in
 
 ## How claimable projects work
 
-1. **Create:** Your AI coding agent creates a claimable project
-   with one PostgreSQL service.
-1. **Build:** Connect your application to the database, create schemas,
-   run migrations, query data, and test your application.
-   If the project is still unclaimed, Aiven powers off the service
-   60 minutes after project creation.
-1. **Claim:** Within 12 hours of project creation, claim it into your
-   Aiven organization using the link your agent provides. Your agent
-   can't do this for you. You can claim the project even if the
-   service is powered off.
-1. **Continue:** Keep using the database with the same connection
-   details. If the service is powered off,
-   [power it on](#power-on-your-service) first.
+1. **Create:** Your AI coding agent creates a PostgreSQL database and
+   saves the connection details.
+1. **Build:** Connect your application, run migrations, query data,
+   and test your application.
+1. **Claim:** Use the link your agent provides to claim the project in
+   your Aiven organization. You keep the same database, data, and
+   connection details.
 
 ## Create a PostgreSQL database with your AI coding agent
 
 To create a database without signing up, you need:
 
-- A supported AI coding agent
-- An email address you can access
+- A supported AI coding agent.
+- An email address you can access.
 
-The [`aiven-getting-started` skill](/docs/ai-features/aiven-plugin#what-the-plugin-includes)
-guides your AI coding agent through creating a claimable project
-without an Aiven account.
-
-You don't need to install the Aiven plugin or the skill before you
-start. You also don't need an existing application, the Aiven CLI, or
-the Aiven MCP server. If you prefer, you can
-[install the skill separately](/docs/ai-features/aiven-plugin#install-agent-skills-separately).
+You don't need an existing application, the Aiven plugin, the Aiven CLI, or the Aiven MCP
+server.
 
 {/* TODO: Verify the required agent capabilities and list tested AI
    coding agents. Plugin compatibility and standalone skill
    compatibility are different. */}
 
-If your AI coding agent is already connected to your Aiven account
-through the Aiven MCP server or Aiven CLI, it creates services in
-your existing projects instead of creating a claimable project.
-
-If you have an Aiven account but haven't connected your agent,
-[connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven).
-
-{/* TODO: Test in supported agents that an agent connected to Aiven
-   through MCP or CLI uses the account and doesn't create a claimable
-   project (aiven-ai-plugins PR #8). */}
+Your agent uses the
+[`aiven-getting-started` skill](/docs/ai-features/aiven-plugin#what-the-plugin-includes)
+to create the project. Select the prompt that matches your setup.
 
 {/* TODO (publication blocker): Replace HOSTED_GETTING_STARTED_SKILL_URL
    with the verified public URL. Proposed (not confirmed):
@@ -119,65 +105,78 @@ If you have an Aiven account but haven't connected your agent,
    (discovery index: https://aiven.io/.well-known/agent-skills/index.json).
    The hosted URL must also serve references/claimable-project.md, which
    SKILL.md links to with a relative path. Test that agents retrieve
-   both files without the Aiven plugin and run the prompt below. */}
-
-In your AI coding agent, enter one of the following prompts:
+   both files without the Aiven plugin and run the prompt below. Until
+   the URL is verified, consider making the "With the plugin or skill"
+   tab the default. */}
 
 <Tabs groupId="agent-skill">
-<TabItem value="skill-installed" label="Skill or plugin installed" default>
+<TabItem value="skill-url" label="Without the plugin or skill" default>
 
-If you installed the `aiven-getting-started` skill or the
-[Aiven plugin](/docs/ai-features/aiven-plugin), enter the following prompt:
+If you haven't installed the Aiven plugin or the `aiven-getting-started` skill, your
+agent can fetch the skill directly.
+
+In your AI coding agent, enter the following prompt:
 
 ```text
 Create a PostgreSQL database on Aiven without signing up.
-Use the aiven-getting-started skill.
-If I have an application, connect it to the database and verify
-the connection.
-Tell me when the service will be powered off, when the project
-expires, how to claim it, and which email address to use
-when claiming it.
+
+Fetch HOSTED_GETTING_STARTED_SKILL_URL and follow the instructions.
+
+Verify the database connection. If I have an application,
+connect it to the database and verify that the application
+can connect.
+
+Provide the following information:
+- The project name and PostgreSQL service name
+- Where you saved the connection details
+- When the service will be powered off
+- When the project expires
+- The claim link
+- The email address to use when claiming the project
 ```
 
 </TabItem>
-<TabItem value="skill-url" label="Skill or plugin not installed">
+<TabItem value="skill-installed" label="With the plugin or skill">
 
-Your agent can fetch the `aiven-getting-started` skill and follow it.
-Enter the following prompt:
+If you've installed the [Aiven plugin](/docs/ai-features/aiven-plugin) or
+the `aiven-getting-started` skill
+([install the skill separately](/docs/ai-features/aiven-plugin#install-agent-skills-separately)),
+enter the following prompt in your AI coding agent:
 
 ```text
 Create a PostgreSQL database on Aiven without signing up.
-Fetch HOSTED_GETTING_STARTED_SKILL_URL and follow the instructions.
-If I have an application, connect it to the database and verify
-the connection.
-Tell me when the service will be powered off, when the project
-expires, how to claim it, and which email address to use
-when claiming it.
+
+Use the aiven-getting-started skill.
+
+Verify the database connection. If I have an application,
+connect it to the database and verify that the application
+can connect.
+
+Provide the following information:
+- The project name and PostgreSQL service name
+- Where you saved the connection details
+- When the service will be powered off
+- When the project expires
+- The claim link
+- The email address to use when claiming the project
 ```
 
 </TabItem>
 </Tabs>
 
-When prompted, enter your email address. Use the same email address to
-claim the project. You can't change the address after Aiven creates
-the project.
+When prompted, enter your email address. Use the same email address to claim the
+project. You can't change the email address after Aiven creates the project.
 
-Your agent creates the project and provides:
+Your agent creates the project, saves the database connection details, and provides
+the claim link and expiration information.
 
-- Project name and PostgreSQL service name
-- Location of the saved database connection details, such as a
-  `.env` file
-- Service power-off date and time
-- Project expiration date and time
-- Claim link
-- Email address to use when claiming the project
+The database can take a few minutes to start. Your agent verifies that the database
+accepts connections before using it.
 
-The database can take a few minutes to start. Your agent checks
-whether the database accepts connections before using it.
-
+:::important[Important]
 Aiven returns the database password only when it creates the project.
-Keep your database connection details and claim link secure and
-accessible for later use.
+Keep your database connection details and claim link secure.
+:::
 
 {/* TODO: Test the behavior documented in aiven-ai-plugins PR #8,
    including secure storage of database credentials and temporary
@@ -195,27 +194,23 @@ Claim your project within 12 hours of its creation to keep your
 PostgreSQL service and its data. Your agent can't claim the
 project for you.
 
-Before using the database in production, claim the project and
-review whether the
-[Free plan limits](/docs/products/postgresql/concepts/pg-free-tier)
-meet your application's requirements.
+You don't need a payment method or an active trial to claim a project.
+
+You can claim the project even if the service is powered off or the original claim link
+has expired. For all time limits, see [Time limits](#time-limits).
+
+### Requirements for claiming a project
 
 To claim a project, you need:
 
-- An Aiven account with the verified email address associated with
-  the project
-- The organization admin role in the organization where you want
-  to claim the project
-- An organization that hasn't reached its free PostgreSQL service
-  limit. By default, an organization can have one PostgreSQL service
-  on the Free plan, even if it has a payment method.
+- An Aiven account with the verified email address you used to create the project.
+- The organization admin role in the organization where you want to claim the project.
+- An organization that hasn't reached its free PostgreSQL service limit.
 
-You don't need a payment method or an active trial to claim a project.
+By default, an organization can have one PostgreSQL service on the Free plan, even if it
+has a payment method.
 
-Claim links are valid for up to 30 minutes. If your link expires,
-ask your agent for a new claim link before the project expires.
-Requesting a new claim link doesn't extend the time before Aiven
-powers off the service or deletes the project.
+If you don't have an Aiven account, you can create one when you claim the project.
 
 {/* TODO (publication blocker): Confirm the Free plan as the launch
    configuration and that the free-tier claim change (PR 85767) is
@@ -229,30 +224,33 @@ powers off the service or deletes the project.
    claim. Confirm the picker ships at launch, or update the claim
    steps and the free-limit troubleshooting row. */}
 
-1. Open the claim link provided by your agent.
-1. If you're not already signed in, sign in to Aiven using the
-   email address associated with the project.
+### Claim the project in the Aiven Console
 
-   If you don't have an Aiven account, sign up from the claim page
-   using the same email address. When prompted, verify your email
-   address and select your country.
+Claim links are valid for up to 30 minutes. If your link expires, ask your agent for a
+new one before the project expires. A new link doesn't extend the 12-hour deadline.
 
-   If you're signed in with a different email address, sign out
-   and sign in using the email address associated with the project.
+1. Open the claim link your agent provides.
+1. Sign in to Aiven using the email address associated with the project.
+
+   - If you don't have an Aiven account, sign up from the claim page using the same email
+     address. When prompted, verify your email address and select your country.
+   - If you're signed in with a different email address, sign out and sign in with the
+     email address associated with the project.
 
 1. On the **Claim project** page, review the project details.
-1. In **Claim project into**, select an organization where you
-   have the organization admin role.
+1. In **Claim project into**, select an organization where you have the organization admin
+   role.
 
-   If the organization has reached its free PostgreSQL service
-   limit, select another organization where you have this role, or
-   [upgrade the existing free service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service)
+   If the organization has reached its free PostgreSQL service limit, select another
+   eligible organization or [upgrade the existing free
+   service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service)
    to a paid plan.
+
 1. Click **Claim project**.
 
-Aiven transfers the project to your organization. You keep your
-PostgreSQL service and its data. You can view the claimed project
-in the [Aiven Console](https://console.aiven.io/).
+Aiven transfers the project to your organization. You keep your PostgreSQL service and its
+data. On the **Project claimed!** page, click **Open Console** to manage your project and
+its services.
 
 {/* TODO: Test the confirmed signup and claim flow, including
    mandatory email verification, country selection, organization
@@ -262,38 +260,28 @@ in the [Aiven Console](https://console.aiven.io/).
 
 ## Continue with your claimed project
 
-After you claim your project:
+After you claim your project, the 12-hour claim deadline no longer applies. Your
+PostgreSQL service stays on the Free plan.
 
-- The 12-hour claim deadline no longer applies.
-- Your database connection details remain unchanged.
-
-### Connect your AI coding agent to Aiven
-
-Your agent's temporary access to the project ends when you claim it,
-so it can no longer manage the project or its services in Aiven.
-To continue managing them with your agent, copy the
-**Connect your agent to Aiven** prompt from the **Project claimed!**
-page and enter it in your agent. Alternatively,
-[connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven).
-
-You don't need to connect your agent to your Aiven account to
-continue using the existing database connection details.
+- **Database access:** Continue using the existing database connection details. If the
+  service is powered off, [power it on](#power-on-your-service) first.
+- **Project management:** To continue managing the project and its services with your
+  agent, [connect your agent to Aiven](#connect-your-ai-coding-agent-to-aiven).
 
 {/* TODO: Verify that the existing database connection details keep
    working after claiming without reconnecting the agent. */}
 
 ### Power on your service
 
-If Aiven powered off your PostgreSQL service before you claimed the
-project, power it on before you connect to the database again.
-Claiming doesn't power it on automatically.
+If Aiven powered off your PostgreSQL service before you claimed the project, power it on
+before you reconnect to the database. Claiming the project doesn't power on the service.
 
-To power on your service, choose one of the following methods.
+Choose one of the following methods.
 
 <Tabs groupId="power-on">
 <TabItem value="console" label="Console" default>
 
-Sign in to the [Aiven Console](https://console.aiven.io/), then:
+To power on your service in the [Aiven Console](https://console.aiven.io/):
 
 1. Open the claimed project and click <ConsoleLabel name="services"/>.
 1. Select the PostgreSQL service.
@@ -303,8 +291,9 @@ Sign in to the [Aiven Console](https://console.aiven.io/), then:
 </TabItem>
 <TabItem value="cli" label="CLI">
 
-Authenticate the [Aiven CLI](/docs/tools/cli/service-cli#avn-cli-service-update)
-with the account you used to claim the project, then run:
+To power on your service with the Aiven CLI,
+[authenticate the Aiven CLI](/docs/tools/cli#authenticate-with-the-aiven-cli) with the
+account you used to claim the project, then run:
 
 ```bash
 avn service update --project PROJECT_NAME SERVICE_NAME --power-on
@@ -318,19 +307,29 @@ Replace:
 </TabItem>
 <TabItem value="mcp" label="MCP server">
 
-First,
-[connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven).
-Then, with the [Aiven MCP server](/docs/tools/mcp-server/available-tools),
-ask your agent to power on the service or call `aiven_service_update`
-with `powered` set to `true`.
+To power on your service with the Aiven MCP server, connect your agent to Aiven using the
+account you used to claim the project. For steps, see
+[Connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven).
+
+In your AI coding agent, enter the following prompt:
+
+```text
+Power on the PostgreSQL service in my claimed Aiven project.
+Check the service status and tell me when it's running.
+```
+
+To call the tool directly, use `aiven_service_update` with `powered` set to `true`.
+For details, see [Available tools](/docs/tools/mcp-server/available-tools).
 
 </TabItem>
 <TabItem value="api" label="API">
 
-Create an [authentication token](/docs/platform/howto/create_authentication_token).
-Then, with the [Aiven API](/docs/tools/api), call the
-[ServiceUpdate](https://api.aiven.io/doc/#tag/Service/operation/ServiceUpdate)
-endpoint with `powered` set to `true`:
+To power on your service with the Aiven API, create an [authentication
+token](/docs/platform/howto/create_authentication_token).
+
+Then call the
+[ServiceUpdate](https://api.aiven.io/doc/#tag/Service/operation/ServiceUpdate) endpoint
+with `powered` set to `true`:
 
 ```bash
 curl --request PUT \
@@ -349,18 +348,19 @@ Replace:
 </TabItem>
 </Tabs>
 
-Powering on restores the service from its latest backup, which can take
-a few minutes to a few hours. For details, see
-[Power on/off and delete your Aiven for PostgreSQL® service](/docs/products/postgresql/howto/power-cycle-service).
+Powering on restores the service from its latest backup, which can take a few minutes to a
+few hours. For details, see [Power on/off and delete your Aiven for PostgreSQL®
+service](/docs/products/postgresql/howto/power-cycle-service).
 
-When the service is running, connect to the database using the
-existing connection details.
+When the service is running, connect to the database using the existing connection
+details.
 
 {/* TODO (publication blocker): Confirm that a claimable service has a
    recoverable backup when Aiven powers it off after 60 minutes. The
    Free plan includes backups, but the power-cycle page says data is
    lost on power-off if no backup exists. The page promises that
-   users can keep their database and its data.
+   users can keep their database and its data. Also confirm whether
+   recent data can be lost during power-off.
 
    Verify that claiming a project before the 60-minute power-off
    prevents the scheduled power-off. Confirm that the CLI, MCP, and API
@@ -369,12 +369,23 @@ existing connection details.
    aiven-ai-plugins PR #8; the MCP tools page only says the tool
    updates the power state). */}
 
-### Manage your project in the Aiven Console
+### Connect your AI coding agent to Aiven
 
-To manage your project and its services, click **Open Console**
-on the **Project claimed!** page. Alternatively, sign in to the
-[Aiven Console](https://console.aiven.io/), select the
-organization where you claimed the project, and open the project.
+Your agent's temporary access to the project ends when you claim it, so it can no longer
+manage the project or its services in Aiven.
+
+To continue managing them with your agent:
+
+1. On the **Project claimed!** page, copy the **Connect your agent to Aiven** prompt.
+1. Enter the prompt in your AI coding agent.
+1. Follow your agent's instructions to authenticate with the account you used to claim the
+   project.
+
+Alternatively, follow the instructions in
+[Connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven).
+
+To check that your agent can access the claimed project, see
+[Verify your setup](/docs/ai-features/agent-setup#verify-your-setup).
 
 {/* TODO: Resolve the discrepancy between the Console copy
    "Your agent stays connected" and temporary token behavior.
@@ -383,14 +394,13 @@ organization where you claimed the project, and open the project.
 
 ### Service plan and costs
 
-Your PostgreSQL service stays on the Free plan after you claim the
-project. You can keep using it at no cost. For plan features and
-limits, see
-[Aiven for PostgreSQL® free tier](/docs/products/postgresql/concepts/pg-free-tier).
+Your PostgreSQL service stays on the Free plan after you claim the project. You can keep
+using it at no cost. For plan features and limits, see [Aiven for PostgreSQL® free
+tier](/docs/products/postgresql/concepts/pg-free-tier).
 
-If you need more resources, you can upgrade to a paid plan. You keep
-the same service and its data, so you don't need to migrate. For steps,
-see [Upgrade a free service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service).
+If you need more resources, you can upgrade to a paid plan. You keep the same service and
+its data, so you don't need to migrate. For steps, see [Upgrade a free
+service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service).
 
 {/* TODO: Confirm pricing after claiming and verify database
    connectivity and data retention after claiming.
@@ -413,42 +423,76 @@ see [Upgrade a free service](/docs/products/postgresql/concepts/pg-free-tier#upg
 
 | Limit | Value |
 | --- | --- |
-| Supported service | Aiven for PostgreSQL |
-| Service plan | Free |
-| Cost | No charge while on the Free plan |
 | Services per claimable project | 1 |
 | Free PostgreSQL services per organization | 1 by default |
-| Unclaimed service power-off | 60 minutes from project creation |
-| Unclaimed project lifetime (claim deadline) | 12 hours from project creation |
-| Claim link lifetime | Up to 30 minutes |
-| Hosting location | EU |
+| Region | EU |
+| Cost | No charge while on the [Free plan](/docs/products/postgresql/concepts/pg-free-tier) |
 
-Aiven selects the service plan, cloud provider, and region for your
-claimable database. To create other service types or choose a cloud
-provider or region, you need an Aiven account.
+### Time limits
+
+| Event | Time limit | What to do |
+| --- | --- | --- |
+| Claim link expiration | Up to 30 minutes after Aiven issues the link | Ask your agent for a new claim link. |
+| Unclaimed service power-off | 60 minutes after project creation | [Claim the project](#claim-the-project-in-the-aiven-console) and [power on the service](#power-on-your-service). |
+| Unclaimed project deletion | 12 hours after project creation | [Claim the project](#claim-the-project-in-the-aiven-console) before it expires. You can't recover an expired project. |
 
 ## Troubleshoot claimable projects
 
+### Create a project
+
 | Issue | What to do |
 | --- | --- |
-| Your agent can't create a project. | Ask your agent to identify the cause of the error and retry if appropriate. |
 | Aiven has reached its limit for unclaimed projects. | Ask your agent to retry later. |
 | Your agent reports a rate limit error. | Ask your agent to wait for the retry interval returned by Aiven before retrying. |
 | Your agent reports that claimable projects are unavailable. | [Create an Aiven account](https://console.aiven.io/signup) and [connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven). |
-| The database connection fails in an unclaimed project more than 60 minutes after project creation. | Aiven might have powered off the service. If the project hasn't expired, claim it and [power on the service](#power-on-your-service). |
+| You gave your agent an incorrect email address when creating the project. | Ask your agent to create a new claimable project with the correct email address. You can't change the email address of an existing claimable project. |
+
+### Connect to the database
+
+To verify the database connection while the service is running, enter the following
+prompt in your AI coding agent:
+
+```text
+Connect to the PostgreSQL database you created and run SELECT 1;
+to verify the connection.
+```
+
+The query returns `1` if the connection succeeds.
+
+| Issue | What to do |
+| --- | --- |
 | The database connection fails shortly after project creation. | Wait a few minutes, then ask your agent to retry the connection. Don't create another project. |
+| The database connection fails in an unclaimed project more than 60 minutes after project creation. | Aiven might have powered off the service. If the project hasn't expired, [claim it](#claim-your-project) and [power on the service](#power-on-your-service). |
+| The database connection fails after you claim the project. | Check whether the service is running. If it's powered off, [power it on](#power-on-your-service) and wait for the restore to complete. |
+
+### Claim a project
+
+To get a new claim link, enter the following prompt in your AI coding agent:
+
+```text
+Get a new claim link for the Aiven project you created.
+```
+
+| Issue | What to do |
+| --- | --- |
 | The claim link is missing or has expired. | Ask your agent for a new claim link before the project expires. If your agent can't retrieve a new link, ask it to check whether the project has expired or has already been claimed. |
 | The project has expired. | You can't recover an expired project or its data. Ask your agent to create a new claimable project. |
 | You're signed in with a different email address. | Sign out and sign in using the email address associated with the project. |
-| You gave your agent an incorrect email address when creating the project. | Ask your agent to create a new claimable project with the correct email address. |
 | You don't have permission to claim the project. | Ask an organization admin to grant you the organization admin role, or select an organization where you have this role. |
 | Your organization has reached its free PostgreSQL service limit. | Select another organization where you're an organization admin and that hasn't reached its limit. Alternatively, [upgrade the existing free service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service) to a paid plan. Retry the claim before the project expires. |
+
+### Access a claimed project
+
+| Issue | What to do |
+| --- | --- |
 | You can't find the claimed project. | In the [Aiven Console](https://console.aiven.io/), sign in with the account you used to claim the project and select the organization where you claimed it. |
 | Your agent can't manage the claimed project. | [Connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven) using the account you used to claim the project. |
 
 {/* TODO: Validate error scenarios and recovery steps in supported AI coding
    agents and the Aiven Console. Verify that users and agents can distinguish
    between expired claim links, expired projects, and claimed projects.
+   Confirm that an agent can retrieve a new claim link after restarting
+   its session, when temporary credentials are no longer available.
 
    Verify the retry interval returned when Aiven reaches its limit for
    unclaimed projects. PR #8 instructs the agent to wait one minute,
