@@ -28,7 +28,7 @@ Start using Aiven for MySQL® by creating a service, connecting to it, and loadi
 <TabItem value="terraform" label="Terraform" default>
 
 - [Terraform installed](https://www.terraform.io/downloads)
-- A [personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- A [personal token](/docs/platform/howto/create_authentication_token)
 - [MySQL CLI client](https://dev.mysql.com/doc/refman/8.4/en/mysql.html)
   installed
 

@@ -11,6 +11,7 @@ import Help from "@site/static/includes/cli-help.md";
 import TerraformPrereqs from "@site/static/includes/terraform-get-started-prerequisites.md";
 import TerraformApply from "@site/static/includes/terraform-apply-changes.md";
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Begin your journey with Aiven for Valkey™, the versatile in-memory data store offering high-performance capabilities for caching, message queues, and efficient data storage solutions.
 
@@ -25,7 +26,7 @@ Begin your journey with Aiven for Valkey™, the versatile in-memory data store 
 <TabItem value="cli" label="CLI" default>
 
 - [Aiven CLI](https://github.com/aiven/aiven-client#installation) installed
-- [A personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- [A personal token](/docs/platform/howto/create_authentication_token)
 
 </TabItem>
 <TabItem value="terraform" label="Terraform" default>
@@ -105,3 +106,11 @@ languages or through `valkey-cli`:
 - [PHP](/docs/products/valkey/howto/connect-php)
 - [Python](/docs/products/valkey/howto/connect-python)
 - [Java](/docs/products/valkey/howto/connect-java)
+
+<RelatedPages/>
+
+- [Connect to Aiven for Valkey™](/docs/products/valkey/howto/connect-services)
+- [Manage Aiven for Valkey™ service
+  users](/docs/products/valkey/howto/manage-service-users)
+- [High availability in Aiven for
+  Valkey™](/docs/products/valkey/concepts/high-availability)

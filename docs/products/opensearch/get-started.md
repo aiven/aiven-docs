@@ -11,6 +11,7 @@ import CreateServiceDBLegacy from "@site/static/includes/create-service-console-
 import TerraformPrereqs from "@site/static/includes/terraform-get-started-prerequisites.md";
 import TerraformApply from "@site/static/includes/terraform-apply-changes.md";
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Learn how to use Aiven for OpenSearch®, create a service, secure access, manage indices, and explore your data.
 
@@ -37,13 +38,13 @@ Ensure you have the following before getting started:
 </TabItem>
 <TabItem value="api" label="API" default>
 
-- [A personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- [A personal token](/docs/platform/howto/create_authentication_token)
 
 </TabItem>
 <TabItem value="cli" label="CLI" default>
 
 - [Aiven CLI](https://github.com/aiven/aiven-client#installation) installed
-- [A personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- [A personal token](/docs/platform/howto/create_authentication_token)
 
 </TabItem>
 <TabItem value="terraform" label="Terraform" default>
@@ -241,3 +242,11 @@ data using OpenSearch clients like Python and Node.js.
 - **Pipeline aggregations**: Combine results from multiple aggregations, such as
   calculating moving averages, to analyze trends. Explore examples in
   [Pipeline aggregations with OpenSearch®](/docs/products/opensearch/howto/opensearch-aggregations-and-nodejs#pipeline-aggregations).
+
+<RelatedPages/>
+
+- [Connect to Aiven for
+  OpenSearch®](/docs/products/opensearch/howto/list-connect-to-service)
+- [Manage indices in Aiven for OpenSearch®](/docs/products/opensearch/concepts/indices)
+- [High availability in Aiven for
+  OpenSearch®](/docs/products/opensearch/concepts/high-availability-for-opensearch)

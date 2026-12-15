@@ -6,6 +6,7 @@ sidebar_label: Azure Blob sink connector
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import RelatedPages from "@site/src/components/RelatedPages";
 
 The Azure Blob Storage sink connector moves data from Apache Kafka® topics to Azure Blob Storage containers for long-term storage, such as archiving or creating backups.
 
@@ -13,10 +14,10 @@ The Azure Blob Storage sink connector moves data from Apache Kafka® topics to A
 
 Before you begin, make sure you have:
 
-- An
-  [Aiven for Apache Kafka® service](https://docs.aiven.io/docs/products/kafka/kafka-connect/howto/enable-connect)
-  with Kafka Connect enabled, or a
-  [dedicated Aiven for Apache Kafka Connect® service](https://docs.aiven.io/docs/products/kafka/kafka-connect/get-started#apache_kafka_connect_dedicated_cluster).
+- An [Aiven for Apache Kafka®
+  service](/docs/products/kafka/kafka-connect/howto/enable-connect)
+  with Kafka Connect enabled, or a [dedicated Aiven for Apache Kafka Connect®
+  service](/docs/products/kafka/kafka-connect/get-started#apache_kafka_connect_dedicated_cluster).
 - Access to an Azure Storage account and a container with the following:
   - Azure Storage connection string: Required to authenticate and
     connect to your Azure Storage account.
@@ -74,7 +75,7 @@ in the [Aiven Azure Blob Storage sink connector GitHub repository](https://githu
 
    Alternatively, to enable connectors:
 
-   1. Click <ConsoleLabel name="Service settings"/> in the sidebar.
+   1. In the sidebar, click <ConsoleLabel name="Service settings"/>.
    1. In the **Service management** section, click
       <ConsoleLabel name="Actions"/> > **Enable Kafka connect**.
 
@@ -135,3 +136,12 @@ Once this configuration is saved in the `azure_blob_sink_connector.json` file, y
 create the connector using the Aiven Console or CLI, and verify that data from the
 Apache Kafka topic `test-topic` is successfully delivered to your Azure Blob
 Storage container.
+
+<RelatedPages/>
+
+- [Create an Azure Blob Storage source
+  connector](/docs/products/kafka/kafka-connect/howto/azure-blob-source)
+- [Configure Azure Key
+  Vault](/docs/products/kafka/kafka-connect/howto/configure-azure-key-vault)
+- [Available Apache Kafka® Connect
+  connectors](/docs/products/kafka/kafka-connect/concepts/list-of-connector-plugins)
