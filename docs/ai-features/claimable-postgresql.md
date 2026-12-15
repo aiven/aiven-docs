@@ -3,8 +3,8 @@ title: Create a PostgreSQL database without signing up
 sidebar_label: PostgreSQL without signing up
 description: >-
   Create a managed PostgreSQL database on Aiven with your AI coding
-  agent without an Aiven account or payment method. Claim your project
-  within 12 hours to keep your database and its data.
+  agent without signing up or paying before you claim the project. Claim
+  it within 12 hours to keep your database and its data.
 keywords:
   - PostgreSQL
   - Postgres
@@ -25,7 +25,8 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Create a managed PostgreSQL database on Aiven with your AI coding agent.
 You don't need an Aiven account or a payment method, and you can connect with standard
-PostgreSQL clients, drivers, and tools.
+PostgreSQL clients, drivers, and tools. Aiven doesn't charge you while the project is
+unclaimed.
 
 Your agent creates a claimable project: a temporary Aiven project with one
 Aiven for PostgreSQL® service on the
@@ -50,26 +51,27 @@ If you already have an Aiven account,
 [connect your AI coding agent to Aiven](/docs/ai-features/agent-setup#connect-your-ai-coding-agent-to-aiven)
 instead. Your agent can then create services in your own projects.
 
-{/* TODO: Test in supported agents that an agent connected to Aiven
-   through MCP or CLI uses the account and doesn't create a claimable
-   project (aiven-ai-plugins PR #8). */}
-
-{/* TODO (publication blocker): Verify the 60-minute power-off,
-   12-hour deadline, and 30-minute claim link values in production
-   (depends on aiven-core PR 86086). Verify that claiming before
-   60 minutes prevents the power-off. */}
+{/* TODO: The skill tells the agent never to create a claimable project
+   for a user whose account works (aiven-ai-plugins PR #8). Test this in
+   supported agents connected through MCP or CLI. */}
 
 {/* TODO: Confirm the production service plan, cloud, and region.
-   The free-tier claim backend change (PR 85767) uses free-1-5gb
-   (5 GB disk) on nevia-europe as an example, while the Free plan page
-   says 1 GB. Dev configuration still uses startup-4, and production
-   has no entry. Confirm that the standard PostgreSQL Free plan features
-   and limits apply to claimable services, and that users can upgrade a
-   claimed service to a paid plan without migrating their data. If the
-   plan is confirmed, restore in the introduction: "Aiven doesn't charge
-   you while the project is unclaimed", and in the description:
-   "without signing up or paying before claiming your project".
-   Add the storage limit to the limits table. */}
+   The launch post says Free plan and EU, but production config sets
+   neither. Only the dev overlay does (nevia-europe, startup-4). PR 85767
+   uses free-1-5gb (5 GB) on nevia-europe as an example, but production's
+   default ACL denies that plan and cloud. The standard production Free
+   PostgreSQL plan is free-1-1gb on UpCloud regions. Ask the owners what
+   the claimable organization's ACL allows. If the plan isn't Free, the
+   claimer is billed after claiming.
+
+   TODO: Confirm the storage limit before adding it to the limits table.
+   Code comments say about 200 MB is usable on free-1-1gb, so "1 GB" may
+   overstate it.
+
+   TODO: Confirm that upgrading a claimed service to a paid plan needs a
+   payment method or credits. The code runs a payment check on plan
+   changes (`_verify_payment_options_or_credits`), and PR #8 says the same.
+   The launch post says the service and connection string stay the same. */}
 
 ## How claimable projects work
 
@@ -96,7 +98,7 @@ server.
    compatibility are different. */}
 
 Your agent uses the
-[`aiven-getting-started` skill](/docs/ai-features/aiven-plugin#what-the-plugin-includes)
+[`aiven-getting-started` skill](/docs/ai-features/aiven-plugin#install-agent-skills-separately)
 to create the project. Select the prompt that matches your setup.
 
 {/* TODO (publication blocker): Replace HOSTED_GETTING_STARTED_SKILL_URL
@@ -186,7 +188,13 @@ Keep your database connection details and claim link secure.
 
    Verify that the agent communicates the power-off time, project
    expiration time, claim link, and email address associated with
-   the project, including when it uses the Git email fallback. */}
+   the project. The skill uses `git config user.email` as a fallback
+   and tells the user which address it used. Test it.
+
+   The skill computes the power-off time locally as now plus 60 minutes.
+   If production sets a different `poweroff_after_minutes`, the agent
+   reports the wrong time. Ask whether the API will return the power-off
+   time. */}
 
 ## Claim your project
 
@@ -212,11 +220,10 @@ has a payment method.
 
 If you don't have an Aiven account, you can create one when you claim the project.
 
-{/* TODO (publication blocker): Confirm the Free plan as the launch
-   configuration and that the free-tier claim change (PR 85767) is
-   deployed. Test claiming into an organization with an inactive trial
-   and with no payment method. If the plan changes, update the
-   prerequisites, limits table, and troubleshooting.
+{/* TODO (publication blocker): Confirm that the free-tier claim change
+   (PR 85767) is deployed. Test claiming into an organization with an
+   inactive trial and with no payment method. If the plan changes,
+   update the prerequisites, limits table, and troubleshooting.
 
    TODO (launch blocker): The Console organization picker isn't on
    `main`. The claim screen claims into the user's first organization,
@@ -252,11 +259,13 @@ Aiven transfers the project to your organization. You keep your PostgreSQL servi
 data. On the **Project claimed!** page, click **Open Console** to manage your project and
 its services.
 
-{/* TODO: Test the confirmed signup and claim flow, including
-   mandatory email verification, country selection, organization
-   selection, email mismatch recovery, and final Console labels,
-   including **Actions** > **Power on service**, which isn't in the
-   claim code. */}
+{/* TODO: Test the signup and claim flow, including email
+   verification, country selection, organization selection, and email
+   mismatch recovery. PR 86166 says onboarding is skipped for a user
+   who claimed a project, so check whether "verify your email address
+   and select your country" is still accurate. Confirm the
+   **Actions** > **Power on service** label, which isn't in the claim
+   code. */}
 
 ## Continue with your claimed project
 
@@ -360,7 +369,11 @@ details.
    Free plan includes backups, but the power-cycle page says data is
    lost on power-off if no backup exists. The page promises that
    users can keep their database and its data. Also confirm whether
-   recent data can be lost during power-off.
+   recent data can be lost during power-off. The REST update path
+   refuses to power off a service without an initial base backup
+   (`_verify_has_backups`), but the claimable cleanup calls
+   `adb.service_update` directly. Ask whether a power-off at 60 minutes
+   fails if no base backup exists yet.
 
    Verify that claiming a project before the 60-minute power-off
    prevents the scheduled power-off. Confirm that the CLI, MCP, and API
@@ -387,10 +400,8 @@ Alternatively, follow the instructions in
 To check that your agent can access the claimed project, see
 [Verify your setup](/docs/ai-features/agent-setup#verify-your-setup).
 
-{/* TODO: Resolve the discrepancy between the Console copy
-   "Your agent stays connected" and temporary token behavior.
-   Verify post-claim agent authentication, database connectivity,
-   setup prompt, and final Console labels. */}
+{/* TODO: Test post-claim agent authentication with the Console prompt,
+   which tells the agent to remove the temporary token. */}
 
 ### Service plan and costs
 
@@ -398,8 +409,9 @@ Your PostgreSQL service stays on the Free plan after you claim the project. You 
 using it at no cost. For plan features and limits, see [Aiven for PostgreSQL® free
 tier](/docs/products/postgresql/concepts/pg-free-tier).
 
-If you need more resources, you can upgrade to a paid plan. You keep the same service and
-its data, so you don't need to migrate. For steps, see [Upgrade a free
+If you need more resources, you can upgrade to a paid plan. Upgrading requires a payment
+method or credits. You keep the same service and its data, so you don't need to migrate.
+For steps, see [Upgrade a free
 service](/docs/products/postgresql/concepts/pg-free-tier#upgrade-or-downgrade-a-free-service).
 
 {/* TODO: Confirm pricing after claiming and verify database

@@ -10,6 +10,7 @@ keywords:
   - Aiven CLI
   - agent setup
   - PostgreSQL without signing up
+  - Aiven plugin
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
@@ -25,8 +26,8 @@ Use your AI coding agent to create databases, connect applications, and manage A
 
 ## Connect your AI coding agent to Aiven
 
-Connect your agent to Aiven using the hosted Aiven MCP server, the
-Aiven CLI, or both.
+Connect your agent to Aiven using the hosted Aiven Model Context Protocol (MCP)
+server, the Aiven CLI, or both.
 
 You can ask your agent to set up these tools, or
 [set them up manually](#set-up-aiven-tools-manually).
@@ -51,29 +52,34 @@ connections. See the
 
 ### Set up access with your agent
 
-{/* TODO: Once https://aiven.io/prompts/agent-setup.md is live, test it in supported
-   agents, including after a claim, before replacing the two documentation URLs. */}
-{/* TODO: Reuse AgentSetupPrompt after PR #2281 merges if it can show only the agent prompt. */}
-
 1. In your AI coding agent, enter the following prompt:
 
    ```text
-   Set up access to my Aiven account.
+   Set up access to my Aiven account so I can build applications
+   and manage Aiven services.
 
    First, check whether you already have access through the
    Aiven CLI or the Aiven MCP server. Reuse existing authenticated
    tools.
 
-   If you don't have access, configure a supported tool:
+   If you don't have access, configure a supported tool in
+   your current client or execution environment:
 
-   - For MCP, follow https://aiven.io/docs/tools/mcp-server.md.
+   - For MCP, use the hosted server at https://mcp.aiven.live/mcp
+     with OAuth. Follow https://aiven.io/docs/tools/mcp-server.md.
    - For shell access, follow https://aiven.io/docs/tools/cli.md.
+
+   If a Markdown documentation URL is unavailable, try the
+   corresponding URL without the .md extension.
+
+   Configure access appropriate for my intended tasks.
 
    Tell me when I need to sign in or complete a step manually.
    Don't ask me to share passwords or authentication tokens
    in the chat.
 
-   Verify access by listing my Aiven projects.
+   Verify access by listing my Aiven projects. If you can't
+   complete the setup or verify access, explain why.
    ```
 
    If your agent can't complete the setup,
@@ -89,10 +95,10 @@ connections. See the
 
    Don't share passwords or authentication tokens in your agent's chat.
 
-   If you've claimed a project, sign in with the Aiven account you used to
-   [claim it](/docs/ai-features/claimable-postgresql#claim-your-project).
-   If Aiven powered off the service,
-   [power it on](/docs/ai-features/claimable-postgresql#power-on-your-service).
+If you've claimed a project, sign in with the Aiven account you used to
+[claim it](/docs/ai-features/claimable-postgresql#claim-your-project).
+If Aiven powered off the service,
+[power it on](/docs/ai-features/claimable-postgresql#power-on-your-service).
 
 ### Set up Aiven tools manually
 
