@@ -1,0 +1,113 @@
+.box {
+  border: 1px solid var(--feature-border-color);
+  border-radius: var(--ifm-global-radius);
+  background-color: var(--aiven-bg-layer);
+  overflow: hidden;
+}
+
+.title {
+  margin: 0;
+  padding: 1rem 1rem 0.5rem;
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--aiven-adm-title-color);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 0.5rem 0 1rem;
+  border-bottom: 1px solid var(--feature-border-color);
+}
+
+.tabList {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.tab {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  padding: 0.6rem 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--aiven-adm-text-color);
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--aiven-adm-title-color);
+}
+
+.tabActive {
+  border-bottom-color: var(--aiven-button-primary-bg);
+  color: var(--aiven-adm-title-color);
+  font-weight: 600;
+}
+
+.copyButton {
+  border: 1px solid var(--aiven-button-primary-bg);
+  background-color: var(--aiven-button-primary-bg);
+  color: var(--nav-btn-primary-text-color);
+  border-radius: var(--aiven-radius);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copyButton:hover,
+.copyButton:focus-visible {
+  background-color: var(--aiven-button-primary-bg-hover);
+  border-color: var(--aiven-button-primary-bg-hover);
+  color: var(--nav-btn-primary-text-color-hover);
+}
+
+.panel {
+  padding: 0.85rem 1rem 1rem;
+}
+
+.intro,
+.footer {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--aiven-adm-text-color);
+}
+
+.footer {
+  margin-top: 0.75rem;
+}
+
+.code {
+  margin: 0.6rem 0 0;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--aiven-adm-title-color);
+  overflow-wrap: anywhere;
+}
+
+.codeLink {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.codeLink:hover {
+  text-decoration: underline;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
