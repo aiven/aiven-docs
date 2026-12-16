@@ -7,8 +7,18 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
+import RequirementsPanel from "@site/src/components/RequirementsPanel";
 
 [OpenSearch Security](/docs/products/opensearch/concepts/os-security) provides a range of security features, including fine-grained access controls, SAML authentication, and audit logging to monitor activity within your Aiven for OpenSearch® service.
+
+<RequirementsPanel
+  items={[
+    {
+      label: 'Permissions',
+      values: ['`service:data:write`', '`role:project:admin`', '`role:project:manager`'],
+    },
+  ]}
+/>
 
 By enabling this, you can manage user permissions, roles, and other security aspects
 through the OpenSearch Dashboard.
