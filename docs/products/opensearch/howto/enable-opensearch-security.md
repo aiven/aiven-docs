@@ -52,6 +52,7 @@ OpenSearch service, note the following:
 
 Enabling OpenSearch Security management creates an administrator user named
 `os-sec-admin`. You set the password for this user, and you can't change the username.
+Use a strong password of 8 to 256 characters.
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
@@ -62,18 +63,14 @@ Enabling OpenSearch Security management creates an administrator user named
 
 1.  On the service page, click <ConsoleLabel name="users"/> in the sidebar.
 
-1.  On the **Users** page, click **Enable OpenSearch Security**.
+1.  On the **Users** page, click **Enable Security management**.
 
 1.  Review the information in the **OpenSearch Security management** window, confirm
     you understand and want to proceed by selecting the checkbox, and click **Continue**.
 
-1.  Enter a password for the administrator user.
+1.  Enter and repeat a password for the administrator user.
 
-1.  Click **Enable OpenSearch Security** to create the administrator user and activate
-    OpenSearch Security management.
-
-After activating OpenSearch Security management, you are redirected to the **Users** page,
-where you can verify that the security feature is enabled.
+1.  Click **Enable**.
 
 </TabItem>
 <TabItem value="cli" label="CLI">
@@ -119,7 +116,7 @@ Replace the following:
 - `PROJECT_NAME`: the name of your project
 - `SERVICE_NAME`: the name of your Aiven for OpenSearch service
 - `API_TOKEN`: your [token](/docs/platform/concepts/authentication-tokens)
-- `ADMIN_PASSWORD`: a password for the administrator user, 8 to 256 characters long
+- `ADMIN_PASSWORD`: the password for the administrator user
 
 To view the status of OpenSearch Security management, call the
 [ServiceOpenSearchSecurityGet](https://api.aiven.io/doc/#tag/Service:_OpenSearch/operation/ServiceOpenSearchSecurityGet)
@@ -146,14 +143,15 @@ To manage user permissions and other security settings, log in to the
 
 ## Change the administrator password
 
-To change the password of the `os-sec-admin` user, you need its current password.
+To change the password of the `os-sec-admin` user, you need its current password. The new
+password follows the same rules as the first one.
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
 1.  In your Aiven for OpenSearch service, click <ConsoleLabel name="users"/>.
 1.  In the `os-sec-admin` row, click <ConsoleLabel name="actions"/> > **Change password**.
-1.  Enter the current password and the new password, and click **Change**.
+1.  Enter the current password, enter and repeat the new password, and click **Change**.
 
 </TabItem>
 <TabItem value="cli" label="CLI">
@@ -195,7 +193,7 @@ Replace the following:
 - `SERVICE_NAME`: the name of your Aiven for OpenSearch service
 - `API_TOKEN`: your [token](/docs/platform/concepts/authentication-tokens)
 - `CURRENT_PASSWORD`: the current password of the administrator user
-- `NEW_PASSWORD`: the new password, 8 to 256 characters long
+- `NEW_PASSWORD`: the new password
 
 </TabItem>
 <TabItem value="terraform" label="Terraform">
