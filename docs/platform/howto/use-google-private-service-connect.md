@@ -1,6 +1,5 @@
 ---
 title: Use Google Private Service Connect with Aiven services
-early: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
@@ -9,15 +8,6 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 Enable Google Private Service Connect and use it with your Aiven-managed services.
-
-:::important
-
-- For services hosted in a [BYOC](/docs/platform/concepts/byoc) custom cloud, see
-  [Use Google Private Service Connect with BYOC services](/docs/platform/howto/byoc/google-private-service-connect-byoc).
-- To activate Google Private Service Connect for Aiven for PostgreSQL®,
-  [contact us](https://aiven.io/contact?department=1306714).
-
-:::
 
 Private Service Connect lets you bring your Aiven services into your
 networks (virtual private clouds) over a private endpoint. The endpoint
@@ -29,11 +19,20 @@ For consistency, Google Private Service Connect is called *privatelink*
 in Aiven tools. This applies to all clouds, including Google Cloud.
 :::
 
+For services hosted in a [BYOC](/docs/platform/concepts/byoc) custom cloud, see
+[Use Google Private Service Connect with BYOC services](/docs/platform/howto/byoc/google-private-service-connect-byoc).
+
+## Costs
+
+Aiven bills Private Service Connect per GB of data processed through it. To check the
+price in each cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+Google Cloud also bills the Private Service Connect endpoints in your Google Cloud
+project. See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
+
 ## Prerequisites
 
-- Google Private Service Connect is an
-  [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-)
-  feature.
 - Your Aiven service needs to be hosted in
   [a project virtual private cloud (VPC)](/docs/platform/howto/manage-project-vpc) in the
   region where the connecting endpoint will be created.

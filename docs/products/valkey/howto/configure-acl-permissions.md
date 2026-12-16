@@ -5,12 +5,14 @@ sidebar_label: Configure ACLs
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
+import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven for Valkey™ uses [access control lists (ACLs)](https://valkey.io/topics/acl/) to manage the usage of commands and keys based on specific username and password combinations.
 Direct use of [ACL commands](https://valkey.io/commands/acl-list/) is restricted to
 ensure the reliability of replication, configuration management, and disaster recovery
-backups for the default user. However, you can create custom ACLs using either the
-[Aiven Console](https://console.aiven.io/) or [Aiven CLI](/docs/tools/cli).
+backups for the default user. However, you can create custom ACLs using the
+[Aiven Console](https://console.aiven.io/), the [Aiven CLI](/docs/tools/cli), or
+[Terraform](/docs/tools/terraform).
 
 Aiven for Valkey 9.1 and later supports
 [database-level access control](#restrict-access-to-databases), allowing you to restrict
@@ -18,7 +20,7 @@ service users to specific logical databases.
 
 ## Create user and configure ACLs
 
-<Tabs>
+<Tabs groupId="acl">
 <TabItem value="console" label="Console" default>
 
 To create a user and configure ACLs using the Aiven Console:
@@ -42,7 +44,7 @@ To create a user and configure ACLs using the Aiven Console:
    - **Databases** (Valkey 9.1 and later): Enter database IDs separated by spaces,
      for example, `0 3`. Leave **Databases** empty or enter `alldbs` to allow access to all
      databases. Enter `resetdbs` to deny access to all databases.
-1. Once you have defined the ACL permissions for the user, click **Save**.
+1. Once you have defined the ACL permissions for the user, click **Create user**.
 
 </TabItem>
 <TabItem value="cli" label="CLI">
@@ -79,6 +81,49 @@ To create a user and configure ACLs using the Aiven CLI:
    ```
 
 </TabItem>
+<TabItem value="terraform" label="Terraform">
+
+Use the
+[`aiven_valkey_user`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/valkey_user)
+resource to create a user and set ACL rules.
+
+Set the following arguments together:
+
+- `valkey_acl_categories`
+- `valkey_acl_commands`
+- `valkey_acl_keys`
+
+`valkey_acl_channels` is optional.
+
+To limit database access, set `valkey_acl_databases`. This argument requires
+[Aiven Provider for Terraform](/docs/tools/terraform) version 4.67.0 or later
+and Valkey 9.1 or later. For the accepted values, see
+[Database access values](#database-access-values).
+
+The following example allows the SET command, denies the GET command, and limits
+access to databases 0 and 3:
+
+```hcl
+resource "aiven_valkey_user" "example" {
+  project      = "PROJECT_NAME"
+  service_name = "SERVICE_NAME"
+  username     = "USERNAME"
+
+  valkey_acl_categories = ["+@all"]
+  valkey_acl_commands   = ["+set", "-get"]
+  valkey_acl_keys       = ["user:*"]
+  valkey_acl_channels   = ["notifications"]
+  valkey_acl_databases  = ["0", "3"]
+}
+```
+
+Replace the following:
+
+- `PROJECT_NAME`: the name of your Aiven project
+- `SERVICE_NAME`: the name of your Aiven for Valkey service
+- `USERNAME`: the name of the service user
+
+</TabItem>
 </Tabs>
 
 ## Restrict access to databases
@@ -91,8 +136,8 @@ By default, service users can access all databases. Existing users have access t
 databases, including after you upgrade to Valkey 9.1 or later.
 
 You can configure database permissions when [creating a user](#create-user-and-configure-acls)
-or [editing ACL rules](#edit-acl-rules) in the Aiven Console. You can also configure
-them using the Aiven API.
+or [editing ACL rules](#edit-acl-rules). Use the Aiven Console, the Aiven API, or
+Terraform.
 
 On Valkey 9.1 and later, the **Users** page shows a **Databases** column.
 
@@ -159,6 +204,10 @@ Valkey documentation.
 
 Manage users of your Aiven for Valkey service directly from the Aiven Console.
 
+You can reset the password for the default user. You can't edit the default user's
+ACL rules, duplicate the user, or delete the user. To configure custom ACL rules,
+[create a user](#create-user-and-configure-acls).
+
 ### Reset password
 
 1. Click **Users** from the left sidebar.
@@ -174,6 +223,10 @@ Manage users of your Aiven for Valkey service directly from the Aiven Console.
 1. In the **Edit access control** dialog, update the ACL rules. On Valkey 9.1 and later,
    you can also update **Databases**, or clear it to remove the restriction.
 1. Click **Save**.
+
+To update ACL rules with Terraform, change these arguments in the
+[`aiven_valkey_user`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/valkey_user)
+resource, and then apply the configuration.
 
 ### Duplicate user
 
@@ -191,3 +244,8 @@ The new user has the same ACL rules as the original user, including database acc
 1. Find the user you intend to delete and
    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete user"/>.
 1. Confirm the deletion by clicking **Delete** on the confirmation dialog.
+
+<RelatedPages/>
+
+- [Manage Aiven for Valkey™ service users](/docs/products/valkey/howto/manage-service-users)
+- [Connect to your service](/docs/products/valkey/howto/connect-services)

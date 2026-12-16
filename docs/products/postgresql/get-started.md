@@ -15,6 +15,10 @@ import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
 
 Start using Aiven for PostgreSQL® by creating a service, connecting to it, and loading sample data.
 
+If you don't have an Aiven account, you can
+[create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql)
+with an AI coding agent.
+
 ## Prerequisites
 
 <Tabs groupId="group1">
@@ -27,7 +31,7 @@ Start using Aiven for PostgreSQL® by creating a service, connecting to it, and 
 <TabItem value="terraform" label="Terraform">
 
 - [Terraform installed](https://www.terraform.io/downloads)
-- A [personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- A [personal token](/docs/platform/howto/create_authentication_token)
 - [psql](https://www.postgresql.org/download/) command line tool installed
 
 </TabItem>

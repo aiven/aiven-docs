@@ -1,5 +1,5 @@
 ---
-title: Monitor a database with Datadog
+title: Monitor Aiven for PostgreSQL® with Datadog Database Monitoring
 sidebar_label: Monitor metrics in Datadog
 ---
 
@@ -37,6 +37,12 @@ PostgreSQL®, by configuring the
 Metrics integration for Aiven for PostgreSQL®, which you plan to
 monitor.
 
+:::note
+With Database Monitoring enabled, the Datadog agent can connect to each of your
+databases. Its connections count toward the connections available to your applications.
+See [Reserved connections](/docs/products/postgresql/reference/pg-connection-limits#reserved-connections).
+:::
+
 Using the `avn service integration-list`
 [Aiven CLI command](/docs/tools/cli/service/integration#avn_service_integration_list),
 you can obtain the Datadog Metric integration to
@@ -52,8 +58,7 @@ using the `datadog_dbm_enabled` configuration parameter. For example:
 
 -   Enable the Datadog Database Monitoring for the Datadog Metrics
     integration with the following command, substituting the
-    `<INTEGRATION_UUID>` with the integration UUID retrieved at the
-    previous step:
+    `<INTEGRATION_UUID>` with the integration UUID you found:
 
     ```bash
     avn service integration-update --project <PROJECT_NAME> --user-config '{"datadog_dbm_enabled": true}' <INTEGRATION_UUID>

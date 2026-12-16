@@ -121,6 +121,9 @@ const config: Config = {
             './src/css/custom.css',
           ],
         },
+        sitemap: {
+          ignorePatterns: [`${baseUrl}search`],
+        },
       } satisfies Preset.Options,
     ],
   ],

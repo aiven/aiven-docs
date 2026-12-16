@@ -156,6 +156,7 @@ Fluentd
 Followerfetching
 Forecast
 Forecasted
+[Ff]orkless
 FusionAuth
 Gantt
 GBs
@@ -370,6 +371,7 @@ reStructuredText
 rivery
 rollout
 rsyslog
+rsync
 safelist
 safelisting
 Sakila
@@ -447,6 +449,7 @@ tokenizer
 tokenizers
 toolchain
 Transport Layer Security
+Trino
 truststore
 truststores
 Uber
@@ -463,9 +466,10 @@ Unmap
 Unschedule
 untrusted
 UpCloud
-upsert
+upserts?
 upstreams
 URIs?
+Url
 UUIDs?
 uv
 Valkey
@@ -475,6 +479,7 @@ vectorizing
 virtualized
 VMs?
 VNets?
+vWAN
 NSGs?
 VPC/MS
 VPCs?

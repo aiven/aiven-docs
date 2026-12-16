@@ -60,6 +60,12 @@ import Link from '@docusaurus/Link'
     </tr>
     <tr>
       <td>
+        <div className="param"><p className="name"><Link id="kafka_connect_version"/><Link to="#kafka_connect_version"><strong>kafka_connect_version</strong></Link></p><p><code className="type">string</code></p></div>
+        <p className="title">Kafka Connect major version</p>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <div className="param"><p className="name"><Link id="secret_providers"/><Link to="#secret_providers"><strong>secret_providers</strong></Link></p><p><code className="type">array</code></p></div>
         <p className="title">Kafka Connect secret providers</p><div className="description"><p>Configure external secret providers in order to reference external secrets in connector configuration. Currently Hashicorp Vault (provider: vault, auth_method: token) and AWS Secrets Manager (provider: aws, auth_method: credentials) are supported. Secrets can be referenced in connector config with $\{&lt;provider_name&gt;:&lt;secret_path&gt;:&lt;key_name&gt;\}</p></div>
       </td>

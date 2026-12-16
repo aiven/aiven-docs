@@ -193,6 +193,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>Australia, Melbourne: Melbourne</td>
   </tr>
   <tr>
+    <td>australia</td>
+    <td>aws-ap-southeast-6</td>
+    <td>Australia, New Zealand: Auckland</td>
+  </tr>
+  <tr>
     <td>europe</td>
     <td>aws-eu-central-1</td>
     <td>Europe, Germany: Frankfurt</td>
@@ -236,6 +241,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>north america</td>
     <td>aws-ca-central-1</td>
     <td>Canada, Quebec: Canada Central</td>
+  </tr>
+  <tr>
+    <td>north america</td>
+    <td>aws-ca-west-1</td>
+    <td>Canada, Calgary: Calgary</td>
   </tr>
   <tr>
     <td>north america</td>
@@ -822,6 +832,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>europe</td>
     <td>upcloud-pl-waw</td>
     <td>Europe, Poland: Warsaw</td>
+  </tr>
+  <tr>
+    <td>europe</td>
+    <td>upcloud-se-pit</td>
+    <td>Europe, Sweden: Pitea</td>
   </tr>
   <tr>
     <td>europe</td>

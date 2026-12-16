@@ -3,6 +3,7 @@ title: Google Cloud Logging
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
+import RelatedPages from "@site/src/components/RelatedPages";
 
 You can send your service logs to Google Cloud Logging to store, search, analyze, monitor, and alert on log data from your Aiven services.
 
@@ -22,13 +23,13 @@ You can send your service logs to Google Cloud Logging to store, search, analyze
 
 ### Step 1. Create the integration endpoint
 
-1. Go to <ConsoleLabel name="integration endpoints"/>.
-1. Select **Google Cloud Logging**.
-1. Click **Add new endpoint**.
+1. In your project, click <ConsoleLabel name="integration endpoints"/>.
+1. Click **Add endpoint**.
+1. Click **Google Cloud Logging**, and click **Next**.
 1. Enter a name.
 1. Enter the **GCP Project ID** and **Log ID** from Google Cloud.
 1. Enter the **Google Service Account Credentials** in JSON format.
-1. Click **Create**.
+1. Click **Add endpoint**.
 
 :::warning
 Cross-project service account credentials do not work with
@@ -71,3 +72,9 @@ avn service integration-endpoint-create --project your-project-name         \
    -t external_google_cloud_logging -s your-service            \
    -D <ENDPOINT_ID>
    ```
+
+<RelatedPages/>
+
+- [Send logs to AWS CloudWatch from Aiven Console](/docs/integrations/cloudwatch/cloudwatch-logs-console)
+- [Send logs to Elasticsearch®](/docs/integrations/send-logs-to-elasticsearch)
+- [Remote syslog integration](/docs/integrations/rsyslog)

@@ -95,15 +95,3 @@ You can tune batching behavior to suit your workload:
 
 Tuning for very low latency (for example, under 10 milliseconds) or small object sizes
 (under 100 KB) can significantly increase costs and reduce performance benefits.
-
-## Components involved in batching and delivery
-
-Diskless topics use several internal components to manage batching and delivery
-efficiently:
-
-- **Batch Coordinator**: Manages partition-level metadata and total ordering. It tracks
-  which messages are stored in which objects and their offset ranges.
-- **Object cache**: Caches recently accessed objects in memory or ephemeral disk to
-  improve consumer fetch performance.
-- **Compaction jobs**: Merges smaller or older objects into larger ones. This improves
-  trailing read efficiency and reduces the number of required storage operations.

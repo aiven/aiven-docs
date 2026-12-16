@@ -2,10 +2,12 @@
 title: avn service privatelink
 ---
 
+import RelatedPages from "@site/src/components/RelatedPages";
+
 Full list of commands for
 `avn service privatelink`.
 
-## Manage Aiven privatelink service for AWS and Azure
+## Manage Aiven privatelink service for AWS, Azure, and Google Cloud
 
 ### `avn service privatelink availability` {#avn_service_privatelink_availability}
 
@@ -365,3 +367,132 @@ for the `kafka-12a3b4c5` service.
 ```bash
 avn service privatelink azure refresh kafka-12a3b4c5
 ```
+
+### `avn service privatelink google connection approve` {#avn_service_privatelink_google_connection_approve}
+
+Approves a pending Google Private Service Connect connection.
+
+| Parameter                     | Information                                                      |
+| ----------------------------- | ---------------------------------------------------------------- |
+| `service_name`                | The name of the service                                          |
+| `--privatelink-connection-id` | The Aiven privatelink connection ID                              |
+| `--user-ip-address`           | The IP address assigned to your Private Service Connect endpoint |
+| `--project`                   | The project to fetch details for                                 |
+| `--format`                    | Format of the output string                                      |
+
+**Example:** Approve the `plc3fd852bec98` connection with the endpoint IP address
+`10.0.0.100` for the `kafka-12a3b4c5` service.
+
+```bash
+avn service privatelink google connection approve kafka-12a3b4c5 \
+  --privatelink-connection-id plc3fd852bec98                      \
+  --user-ip-address 10.0.0.100
+```
+
+### `avn service privatelink google connection list` {#avn_service_privatelink_google_connection_list}
+
+Lists Google Private Service Connect connections for a service.
+
+| Parameter      | Information                      |
+| -------------- | -------------------------------- |
+| `service_name` | The name of the service          |
+| `--project`    | The project to fetch details for |
+| `--format`     | Format of the output string      |
+
+**Example:** List Private Service Connect connections for the `kafka-12a3b4c5` service.
+
+```bash
+avn service privatelink google connection list kafka-12a3b4c5
+```
+
+An example of output:
+
+```text
+PRIVATELINK_CONNECTION_ID  PSC_CONNECTION_ID  STATE                  USER_IP_ADDRESS
+=========================  =================  =====================  ===============
+plc3fd852bec98             12870921937223780  pending-user-approval  null
+```
+
+### `avn service privatelink google create` {#avn_service_privatelink_google_create}
+
+Creates Private Service Connect resources for a service in Google Cloud.
+
+| Parameter      | Information                      |
+| -------------- | -------------------------------- |
+| `service_name` | The name of the service          |
+| `--project`    | The project to fetch details for |
+| `--format`     | Format of the output string      |
+
+**Example:** Create Private Service Connect resources for the `kafka-12a3b4c5` service.
+
+```bash
+avn service privatelink google create kafka-12a3b4c5
+```
+
+### `avn service privatelink google delete` {#avn_service_privatelink_google_delete}
+
+Deletes the Private Service Connect resources of a service in Google Cloud.
+
+| Parameter      | Information                      |
+| -------------- | -------------------------------- |
+| `service_name` | The name of the service          |
+| `--project`    | The project to fetch details for |
+| `--format`     | Format of the output string      |
+
+**Example:** Delete the Private Service Connect resources of the `kafka-12a3b4c5` service.
+
+```bash
+avn service privatelink google delete kafka-12a3b4c5
+```
+
+### `avn service privatelink google get` {#avn_service_privatelink_google_get}
+
+Retrieves the Private Service Connect information for a service in Google Cloud.
+
+| Parameter      | Information                      |
+| -------------- | -------------------------------- |
+| `service_name` | The name of the service          |
+| `--project`    | The project to fetch details for |
+| `--format`     | Format of the output string      |
+
+**Example:** Retrieve the Private Service Connect information for the `kafka-12a3b4c5`
+service.
+
+```bash
+avn service privatelink google get kafka-12a3b4c5
+```
+
+An example of output:
+
+```text
+GOOGLE_SERVICE_ATTACHMENT                                                             STATE
+====================================================================================  ======
+projects/aivenprod/regions/europe-west1/serviceAttachments/privatelink-s3fd836dfc60   active
+```
+
+Use the `GOOGLE_SERVICE_ATTACHMENT` value to connect your Private Service Connect endpoint
+to the service.
+
+### `avn service privatelink google refresh` {#avn_service_privatelink_google_refresh}
+
+Refreshes the state of the Private Service Connect connections of a service in Google
+Cloud, including connected and pending endpoints.
+
+| Parameter      | Information                      |
+| -------------- | -------------------------------- |
+| `service_name` | The name of the service          |
+| `--project`    | The project to fetch details for |
+| `--format`     | Format of the output string      |
+
+**Example:** Refresh the Private Service Connect connections of the `kafka-12a3b4c5`
+service.
+
+```bash
+avn service privatelink google refresh kafka-12a3b4c5
+```
+
+<RelatedPages/>
+
+- [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
+- [Use Azure Private Link with Aiven services](/docs/platform/howto/use-azure-privatelink)
+- [Use Google Private Service Connect with Aiven services](/docs/platform/howto/use-google-private-service-connect)

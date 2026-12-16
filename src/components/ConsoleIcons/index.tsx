@@ -2,6 +2,7 @@ import React, {ReactElement} from 'react';
 import {Icon} from '@iconify/react';
 import * as ConsoleIcons from '@aivenio/aquarium/icons/index';
 import agentIcon from './agentIcon';
+import GatewayIcon from './gateway.svg';
 
 // See the icons in https://aquarium-library.aiven.io/?path=/docs/data-display-icons--docs
 
@@ -139,6 +140,12 @@ export default function ConsoleLabel({name}): ReactElement {
         <>
           <ConsoleIconWrapper icon={ConsoleIcons.performance} />{' '}
           <b>AI insights</b>
+        </>
+      );
+    case 'aigateway':
+      return (
+        <>
+          <GatewayIcon className="icon" /> <b>AI gateway</b>
         </>
       );
     case 'sqleditor':

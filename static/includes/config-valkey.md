@@ -211,6 +211,12 @@ import Link from '@docusaurus/Link'
     </tr>
     <tr>
       <td>
+        <div className="param"><p className="name"><Link id="valkey_forkless_save"/><Link to="#valkey_forkless_save"><strong>valkey_forkless_save</strong></Link></p><p><code className="type">boolean</code></p></div>
+        <p className="title">Forkless save</p><div className="description"><p>Take RDB snapshots without the `fork` system call, avoiding the copy-on-write memory spike and the fork pause. Requires Valkey 9.2 or later and no modules in `valkey_modules_enabled`. Changing it replaces the service nodes.</p></div>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <div className="param"><p className="name"><Link id="valkey_hotkeys_top_k"/><Link to="#valkey_hotkeys_top_k"><strong>valkey_hotkeys_top_k</strong></Link></p><p><code className="type">integer</code></p></div><div className="constraints"><ul><li>max: <code>1000</code></li></ul></div>
         <p className="title">Hot key detection top-K</p><div className="description"><p>Number of hottest keys to track and report with the HOTKEYS GET command. 0 disables hot key detection. Requires Valkey 9.2 or later.</p></div>
       </td>

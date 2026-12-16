@@ -37,8 +37,8 @@ To run Kafka in your own cloud account, see
 1. In **Deployment mode**, click **Aiven cloud**.
 1. If **Select plan variant** appears, click **Standard** or **Classic**:
 
-   - **Standard**: A compute size with usage-based storage and network pricing,
-     and classic and diskless topics.
+   - **Standard**: A compute size with usage-based storage and network pricing.
+     Supports classic topics and diskless topics.
    - **Classic**: A predefined service plan and classic topics.
 
    You cannot change the service type after you create the service.
@@ -173,24 +173,24 @@ In the Aiven CLI and advanced configuration, Standard Kafka is identified as
      -c inkless.enabled=true
    ```
 
-1. Optional: To enable diskless topics when you create the service, also set:
-
-   ```bash
-   -c kafka_diskless.enabled=true
-   ```
-
-   You can also enable diskless topics later in the service configuration.
-
 Replace the following:
 
-- `ORGANIZATION_ID`: organization ID that owns the project
+- `ORGANIZATION_ID`: Organization ID that owns the project
 - `PROJECT_NAME`: Aiven project name
-- `REQUIRED_MBPS`: minimum ingress throughput in megabits per second
-- `CLOUD_PROVIDER`: cloud provider for rate listings: `aws`, `google`, or `azure`
-- `CLOUD_NAME`: cloud or region identifier returned by the rates listing
-- `CLOUD_REGION`: cloud region for the service, such as `aws-us-east-1`
+- `REQUIRED_MBPS`: Minimum ingress throughput in megabits per second
+- `CLOUD_PROVIDER`: Cloud provider for rate listings: `aws`, `google`, or `azure`
+- `CLOUD_NAME`: Cloud or region identifier returned by the rates listing
+- `CLOUD_REGION`: Cloud region for the service, such as `aws-us-east-1`
 - `OFFERING_NAME`: Standard Kafka offering returned by `avn inkless offering list`
-- `SERVICE_NAME`: name of the Kafka service
+- `SERVICE_NAME`: Name of the Kafka service
+
+Optional: Add `-c kafka_diskless.enabled=false` to create the service without
+diskless topics.
+
+To turn on diskless topics for an existing service, set `kafka_diskless.enabled`
+to `true`.
+If the plan does not support diskless topics, the update fails. For details, see
+[Plan restrictions](/docs/products/kafka/diskless/concepts/limitations#plan-restrictions).
 
 </TabItem>
 <TabItem value="classic" label="Classic">
