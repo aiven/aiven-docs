@@ -4,6 +4,9 @@ sidebar_label: Enable OS Security
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import TerraformSample from '@site/src/components/CodeSamples/TerraformSample';
 
 [OpenSearch Security](/docs/products/opensearch/concepts/os-security) provides a range of security features, including fine-grained access controls, SAML authentication, and audit logging to monitor activity within your Aiven for OpenSearch® service.
 
@@ -47,7 +50,11 @@ OpenSearch service, note the following:
 
 ## Enable OpenSearch Security
 
-To activate OpenSearch Security management for your Aiven for OpenSearch service:
+Enabling OpenSearch Security management creates an administrator user named
+`os-sec-admin`. You set the password for this user, and you can't change the username.
+
+<Tabs groupId="group1">
+<TabItem value="console" label="Console" default>
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and access
     the Aiven for OpenSearch service for which to enable
@@ -60,12 +67,7 @@ To activate OpenSearch Security management for your Aiven for OpenSearch service
 1.  Review the information in the **OpenSearch Security management** window, confirm
     you understand and want to proceed by selecting the checkbox, and click **Continue**.
 
-1.  Create your administrator user by entering a password for this user.
-
-    :::note
-    -   OpenSearch Security administrator username set by default cannot be changed.
-    -   To reset the password later, contact [Aiven Support](mailto:support@aiven.io).
-    :::
+1.  Enter a password for the administrator user.
 
 1.  Click **Enable OpenSearch Security** to create the administrator user and activate
     OpenSearch Security management.
@@ -73,6 +75,133 @@ To activate OpenSearch Security management for your Aiven for OpenSearch service
 After activating OpenSearch Security management, you are redirected to the **Users** page,
 where you can verify that the security feature is enabled.
 
-To manage user permissions and other security settings, access OpenSearch Security
-management by logging in to the [OpenSearch Dashboard](/docs/products/opensearch/dashboards)
-using your security admin credentials.
+</TabItem>
+<TabItem value="cli" label="CLI">
+
+Run the following command:
+
+```bash
+avn service opensearch security-management set SERVICE_NAME --project PROJECT_NAME
+```
+
+Replace the following:
+
+- `SERVICE_NAME`: the name of your Aiven for OpenSearch service
+- `PROJECT_NAME`: the name of your project
+
+When prompted, confirm the action and enter a password for the administrator user.
+
+To view the status of OpenSearch Security management, run:
+
+```bash
+avn service opensearch security-management status SERVICE_NAME --project PROJECT_NAME
+```
+
+</TabItem>
+<TabItem value="api" label="API">
+
+Call the
+[ServiceOpenSearchSecuritySet](https://api.aiven.io/doc/#tag/Service:_OpenSearch/operation/ServiceOpenSearchSecuritySet)
+endpoint:
+
+```bash
+curl --request POST \
+  --url "https://api.aiven.io/v1/project/PROJECT_NAME/service/SERVICE_NAME/opensearch/security/admin" \
+  --header "Authorization: Bearer API_TOKEN" \
+  --header "Content-Type: application/json" \
+  --data '{
+    "admin_password": "ADMIN_PASSWORD"
+  }'
+```
+
+Replace the following:
+
+- `PROJECT_NAME`: the name of your project
+- `SERVICE_NAME`: the name of your Aiven for OpenSearch service
+- `API_TOKEN`: your [token](/docs/platform/concepts/authentication-tokens)
+- `ADMIN_PASSWORD`: a password for the administrator user, 8 to 256 characters long
+
+To view the status of OpenSearch Security management, call the
+[ServiceOpenSearchSecurityGet](https://api.aiven.io/doc/#tag/Service:_OpenSearch/operation/ServiceOpenSearchSecurityGet)
+endpoint. In the response, `security_plugin_admin_enabled` is `true` when the
+administrator user exists.
+
+</TabItem>
+<TabItem value="terraform" label="Terraform">
+
+Use the
+[`aiven_opensearch_security_plugin_config` resource](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/opensearch_security_plugin_config).
+Set `admin_password` to the password for the administrator user:
+
+<TerraformSample filename='resources/aiven_opensearch_security_plugin_config/resource.tf' />
+
+Deleting the resource removes it from your Terraform state, and OpenSearch Security
+management stays enabled on the service.
+
+</TabItem>
+</Tabs>
+
+To manage user permissions and other security settings, log in to the
+[OpenSearch Dashboard](/docs/products/opensearch/dashboards) as the `os-sec-admin` user.
+
+## Change the administrator password
+
+To change the password of the `os-sec-admin` user, you need its current password.
+
+<Tabs groupId="group1">
+<TabItem value="console" label="Console" default>
+
+1.  In your Aiven for OpenSearch service, click <ConsoleLabel name="users"/>.
+1.  In the `os-sec-admin` row, click <ConsoleLabel name="actions"/> > **Change password**.
+1.  Enter the current password and the new password, and click **Change**.
+
+</TabItem>
+<TabItem value="cli" label="CLI">
+
+Run the following command:
+
+```bash
+avn service opensearch security-management reset SERVICE_NAME --project PROJECT_NAME
+```
+
+Replace the following:
+
+- `SERVICE_NAME`: the name of your Aiven for OpenSearch service
+- `PROJECT_NAME`: the name of your project
+
+When prompted, enter the current password and the new password.
+
+</TabItem>
+<TabItem value="api" label="API">
+
+Call the
+[ServiceOpenSearchSecurityReset](https://api.aiven.io/doc/#tag/Service:_OpenSearch/operation/ServiceOpenSearchSecurityReset)
+endpoint:
+
+```bash
+curl --request PUT \
+  --url "https://api.aiven.io/v1/project/PROJECT_NAME/service/SERVICE_NAME/opensearch/security/admin" \
+  --header "Authorization: Bearer API_TOKEN" \
+  --header "Content-Type: application/json" \
+  --data '{
+    "admin_password": "CURRENT_PASSWORD",
+    "new_password": "NEW_PASSWORD"
+  }'
+```
+
+Replace the following:
+
+- `PROJECT_NAME`: the name of your project
+- `SERVICE_NAME`: the name of your Aiven for OpenSearch service
+- `API_TOKEN`: your [token](/docs/platform/concepts/authentication-tokens)
+- `CURRENT_PASSWORD`: the current password of the administrator user
+- `NEW_PASSWORD`: the new password, 8 to 256 characters long
+
+</TabItem>
+<TabItem value="terraform" label="Terraform">
+
+In your `aiven_opensearch_security_plugin_config` resource, set `admin_password` to the
+new password and apply the change.
+
+</TabItem>
+</Tabs>
