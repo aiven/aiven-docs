@@ -22,18 +22,19 @@ Use your AI coding agent to create databases, connect applications, and manage A
 - [Connect your AI coding agent to Aiven](#connect-your-ai-coding-agent-to-aiven):
   Create and manage services in your Aiven projects.
 - [Install the Aiven plugin](/docs/ai-features/aiven-plugin):
-  Set up the Aiven MCP server and Aiven agent skills together.
+  Configure access to the Aiven MCP server and install Aiven agent skills.
 
 ## Connect your AI coding agent to Aiven
 
 Connect your agent to Aiven using the hosted Aiven Model Context Protocol (MCP)
 server, the Aiven CLI, or both.
 
-You can ask your agent to set up these tools, or
-[set them up manually](#set-up-aiven-tools-manually).
-To install the Aiven MCP server and Aiven agent skills together, use the
-[Aiven plugin](/docs/ai-features/aiven-plugin). The plugin doesn't
-install the Aiven CLI.
+If your agent supports the [Aiven plugin](/docs/ai-features/aiven-plugin),
+use it to configure access to the Aiven MCP server and install
+Aiven agent skills. The plugin doesn't install the Aiven CLI.
+
+You can [set up access with your agent](#set-up-access-with-your-agent)
+or [set up the tools manually](#set-up-aiven-tools-manually).
 
 To restrict what your agent can do through Aiven MCP, use
 [read-only mode](/docs/tools/mcp-server#read-only-mode) or
@@ -67,12 +68,15 @@ connections. See the
 
    - For MCP, use the hosted server at https://mcp.aiven.live/mcp
      with OAuth. Follow https://aiven.io/docs/tools/mcp-server.md.
-   - For shell access, follow https://aiven.io/docs/tools/cli.md.
+   - If you can run shell commands, install and authenticate
+     the Aiven CLI. Follow https://aiven.io/docs/tools/cli.md.
 
    If a Markdown documentation URL is unavailable, try the
    corresponding URL without the .md extension.
 
-   Configure access appropriate for my intended tasks.
+   Configure access based on my intended tasks and the
+   permissions required. Ask me if you need more information
+   to determine the appropriate access level.
 
    Tell me when I need to sign in or complete a step manually.
    Don't ask me to share passwords or authentication tokens
@@ -85,7 +89,7 @@ connections. See the
    If your agent can't complete the setup,
    [set up the Aiven tools manually](#set-up-aiven-tools-manually).
 
-1. Follow your agent's instructions to authenticate with Aiven:
+1. If authentication is required, follow your agent's instructions:
 
    - **Aiven MCP server:** Sign in to Aiven in your browser and
      authorize access when prompted.
@@ -95,34 +99,31 @@ connections. See the
 
    Don't share passwords or authentication tokens in your agent's chat.
 
-If you've claimed a project, sign in with the Aiven account you used to
-[claim it](/docs/ai-features/claimable-postgresql#claim-your-project).
-If Aiven powered off the service,
-[power it on](/docs/ai-features/claimable-postgresql#power-on-your-service).
-
 ### Set up Aiven tools manually
 
 Set up one or both of the following tools, depending on what your
 AI coding agent supports:
 
-- **Agent supports MCP:**
+- **If your agent supports MCP:**
   [Connect to the Aiven MCP server](/docs/tools/mcp-server) to manage
-  Aiven resources and work with data. The hosted MCP server also
-  supports documentation search.
-- **Agent can run shell commands:**
+  Aiven resources, work with data, and search Aiven documentation.
+- **If your agent can run shell commands:**
   [Install and authenticate the Aiven CLI](/docs/tools/cli) to manage
   Aiven resources.
 
-## Verify your setup
+### Verify your setup
+
+If you've claimed a project, authenticate with the Aiven account
+you used to [claim it](/docs/ai-features/claimable-postgresql#claim-your-project).
 
 If your agent hasn't already listed your Aiven projects, enter the
-following prompt in your AI coding agent:
+following prompt:
 
 ```text
 List my Aiven projects.
 ```
 
-Your agent lists the projects you can access.
+Verify that your agent lists the projects you can access.
 If you've claimed a project, check that it appears in the list.
 
 If the request fails, see
@@ -132,8 +133,11 @@ depending on which tool your agent uses.
 
 ## Start building
 
-After you connect your AI coding agent to Aiven, ask it to perform
-tasks using natural language prompts. For example:
+If you've claimed a project and Aiven powered off the service,
+[power it on](/docs/ai-features/claimable-postgresql#power-on-your-service)
+before you connect to the database.
+
+After you connect your agent to Aiven, try the following prompts:
 
 ```text
 List the PostgreSQL services in my Aiven projects and

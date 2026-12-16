@@ -61,7 +61,7 @@ Aiven-specific tasks.
 
 | Tool | What you can do | Get started |
 | --- | --- | --- |
-| Aiven plugin | Install Aiven MCP and Aiven agent skills together in Claude Code, ChatGPT, Codex, and Antigravity. | [Install the Aiven plugin](/docs/ai-features/aiven-plugin) |
+| Aiven plugin | Install Aiven MCP and Aiven agent skills together in Claude Code, Cursor, ChatGPT, Codex, and Antigravity. | [Install the Aiven plugin](/docs/ai-features/aiven-plugin) |
 | Aiven MCP server | Create and manage services, access metrics and logs, and work with data. Use the hosted server to search Aiven documentation. | [Set up Aiven MCP](/docs/tools/mcp-server) |
 | Kafka agent skills | Create and configure Aiven for Apache Kafka® services, topics, access control lists (ACLs), and Karapace Schema Registry. | [Set up Kafka using skills](/docs/products/kafka/howto/set-up-kafka-with-skills) |
 | DataHub MCP server <LimitedBadge/> | Search metadata, explore data lineage, and generate context-aware SQL. | [Use the DataHub MCP server](/docs/products/datahub/datahub-mcp-server) |

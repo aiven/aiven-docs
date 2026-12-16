@@ -370,6 +370,7 @@ reStructuredText
 rivery
 rollout
 rsyslog
+rsync
 safelist
 safelisting
 Sakila
