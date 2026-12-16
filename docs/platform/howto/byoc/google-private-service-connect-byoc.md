@@ -20,8 +20,8 @@ Aiven bills Google Private Service Connect for BYOC services per GB of data proc
 through it. To check the price for your custom cloud, run
 [avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
 
-Google Cloud also bills the Private Service Connect resources in your Google Cloud project.
-See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
+Google Cloud also bills the Private Service Connect resources in your Google Cloud
+project. See [Private Service Connect pricing](https://cloud.google.com/vpc/pricing).
 
 ## Prerequisites
 
@@ -38,6 +38,17 @@ Use your Terraform template to grant Aiven the permissions to create and manage 
 Service Connect resources in your Google Cloud project for your BYOC service:
 
 1. [Download the latest version of your Terraform template](/docs/platform/howto/byoc/download-infrastructure-template).
+1. If your custom cloud uses the **HIPAA** or **PCI DSS** deployment model, uncomment the
+   following resources in the template:
+
+   - `google_compute_firewall` `private_service_connect_ingress`: allows traffic from the
+     Private Service Connect load balancers and Google Cloud health probes to the
+     workload subnet
+   - `google_project_iam_member` `network`: grants Aiven the
+     `roles/compute.networkAdmin` role to manage the Private Service Connect resources
+
+   In the **Private** deployment model, these resources are enabled by default.
+
 1. [Apply the updated template in your Google Cloud project using Terraform](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud#deploy-the-template).
 
 ## Set up Private Service Connect
