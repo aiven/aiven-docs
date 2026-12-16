@@ -160,7 +160,8 @@ the current password, and the new password follows the same rules as the first o
 <TabItem value="console" label="Console" default>
 
 1.  In your Aiven for OpenSearch service, click <ConsoleLabel name="users"/>.
-1.  In the `os-sec-admin` row, click <ConsoleLabel name="actions"/> > **Change password**.
+1.  In the **`os-sec-admin`** row, click <ConsoleLabel name="actions"/> >
+    **Change password**.
 1.  Enter the current password, enter and repeat the new password, and click **Change**.
 
 </TabItem>
