@@ -58,10 +58,10 @@ runs in a dedicated VPC with no shared infrastructure and adds the following con
   account, so your data stays in your account and Aiven-owned buckets are not used.
 - **Resource tagging for governance**: Aiven tags all resources with their compliance model
   (`pci_dss` or `hipaa`) for governance and audit traceability.
-- **No forking or cross-cloud migration**: You cannot fork or migrate a service running in
-  an enhanced compliance cloud to another cloud. This keeps your data in your own account
-  and prevents a migrated service from depending on backup storage left behind in its
-  original cloud.
+- **Services stay in their cloud**: You can fork a service running in an enhanced
+  compliance cloud only into the same cloud, and you cannot migrate the service to another
+  cloud. This keeps your data in your own account and prevents a migrated service from
+  depending on backup storage left behind in its original cloud.
 
 ### Provider specifics
 
