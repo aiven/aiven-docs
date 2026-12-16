@@ -89,8 +89,13 @@ PCI DSS or HIPAA workloads.
 
 ## Fork services in an ECE
 
-You can [fork](/docs/platform/concepts/service-forking) a service in a PCI DSS ECE only to
-another PCI DSS cloud. This keeps cardholder data in PCI DSS environments.
+To keep regulated data in compliance clouds,
+[forking](/docs/platform/concepts/service-forking) is limited:
+
+- In a PCI DSS ECE, you cannot fork a service to a cloud that isn't a PCI DSS cloud.
+- In an
+  [enhanced compliance BYOC cloud](/docs/platform/concepts/byoc-enhanced-compliance#how-enhanced-compliance-clouds-differ),
+  you cannot fork a service to another cloud.
 
 ## Migrate to an ECE
 
