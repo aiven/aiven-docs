@@ -569,6 +569,20 @@ ready to use.
 </TabItem>
 </Tabs>
 
+## Use diskless topics {#use-diskless-topics}
+
+Aiven for Apache Kafka® services in Azure custom clouds support
+[diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview), which
+store topic data in Azure Blob Storage in your Azure subscription. Aiven accesses this
+storage with short-lived access tokens.
+
+To use diskless topics in your Azure custom cloud:
+
+1. [Request diskless topics for the custom cloud](/docs/products/kafka/get-started/create-kafka-service-byoc#request-diskless-topics-for-a-custom-cloud).
+1. [Create a Kafka service](/docs/products/kafka/get-started/create-kafka-service-byoc)
+   in the custom cloud on a Business or Premium `-inkless` plan, with diskless topics
+   enabled.
+
 ## Limitations
 
 The following features are not supported for Azure custom clouds:
@@ -584,3 +598,4 @@ The following features are not supported for Azure custom clouds:
 - [Bring your own cloud networking and security](/docs/platform/howto/byoc/networking-security)
 - [View the status of a custom cloud](/docs/platform/howto/byoc/view-custom-cloud-status)
 - [Manage services hosted in custom clouds](/docs/platform/howto/byoc/manage-byoc-service)
+- [Create an Apache Kafka® service with BYOC](/docs/products/kafka/get-started/create-kafka-service-byoc)
