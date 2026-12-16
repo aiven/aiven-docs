@@ -22,6 +22,9 @@ Azure Private Link is supported for the following services:
 - Aiven for PostgreSQL®
 - Aiven for Caching
 
+For services hosted in a [BYOC](/docs/platform/concepts/byoc) custom cloud, see
+[Use Azure Private Link with BYOC services](/docs/platform/howto/byoc/azure-privatelink-byoc).
+
 ## Costs
 
 Aiven bills Azure Private Link per GB of data processed through it. To check the price
@@ -308,7 +311,7 @@ avn service privatelink azure delete AIVEN_SERVICE
 
 <RelatedPages/>
 
+- [Use Azure Private Link with BYOC services](/docs/platform/howto/byoc/azure-privatelink-byoc)
 - [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
 - [Use Google Private Service Connect with Aiven services](/docs/platform/howto/use-google-private-service-connect)
 - [Static IP addresses](/docs/platform/concepts/static-ips)
-- [avn service privatelink](/docs/tools/cli/service/privatelink)
