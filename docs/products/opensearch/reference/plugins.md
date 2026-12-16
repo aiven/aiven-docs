@@ -81,7 +81,6 @@ available in each supported Aiven for OpenSearch release.
 
 ## Request a new plugin
 
-To request a new plugin, submit an new idea through our [Aiven Ideas](https://ideas.aiven.io/)
-portal.
-We're always looking to expand our offerings, and your feedback and ideas are important in
-shaping the future updates of our product.
+To request a new plugin,
+[open a support ticket](/docs/platform/howto/support#create-a-support-ticket). Include the
+name of the plugin and the Aiven for OpenSearch service you plan to use it with.
