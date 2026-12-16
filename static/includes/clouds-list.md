@@ -244,6 +244,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
   </tr>
   <tr>
     <td>north america</td>
+    <td>aws-ca-west-1</td>
+    <td>Canada, Calgary: Calgary</td>
+  </tr>
+  <tr>
+    <td>north america</td>
     <td>aws-us-east-1</td>
     <td>United States, Virginia: N. Virginia</td>
   </tr>
