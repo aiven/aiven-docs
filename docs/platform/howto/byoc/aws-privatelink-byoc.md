@@ -1,7 +1,6 @@
 ---
 title: Use AWS PrivateLink with BYOC services
 sidebar_label: Use AWS PrivateLink
-limited: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
@@ -11,12 +10,21 @@ Enable and manage AWS PrivateLink for your Aiven services deployed in your own c
 
 ## Limitations
 
-- AWS PrivateLink for Aiven BYOC is a feature with [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
-- You can enable AWS PrivateLink for your Aiven BYOC service only if it uses the [AWS BYOC
-  private deployment](/docs/platform/concepts/byoc#byoc-architecture) model.
+- You can enable AWS PrivateLink for your Aiven BYOC service only if its custom cloud
+  uses one of the following [deployment models](/docs/platform/concepts/byoc#byoc-architecture):
+  **Private** (`standard`), **HIPAA** (`hipaa`), or **PCI DSS** (`pci_dss`).
 - To use [cross-region
   connections](/docs/platform/howto/use-aws-privatelinks#allow-cross-region-connections)
   with a BYOC service, [set up the required permissions](#set-up-permissions) first.
+
+## Costs
+
+Aiven bills AWS PrivateLink for BYOC services per GB of data processed through it. To
+check the price for your custom cloud, run
+[avn service privatelink availability](/docs/tools/cli/service/privatelink#avn_service_privatelink_availability).
+
+AWS also bills the PrivateLink resources in your AWS account. See
+[AWS PrivateLink pricing](https://aws.amazon.com/privatelink/pricing/).
 
 ## Prerequisites
 
@@ -50,3 +58,4 @@ See
 
 - [Create a custom cloud (BYOC environment in Aiven)](/docs/platform/howto/byoc/create-cloud/create-aws-custom-cloud#create-a-custom-cloud)
 - [Download an infrastructure template and a variables file](/docs/platform/howto/byoc/download-infrastructure-template)
+- [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
