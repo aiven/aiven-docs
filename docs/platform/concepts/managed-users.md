@@ -36,7 +36,8 @@ Users in an organization with a verified domain automatically become managed use
   ]}
 />
 
-1. Click **Admin** > **Users**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="usermanagement"/>, click **Users**.
 
 ## Deactivate a managed user
 
@@ -49,8 +50,8 @@ Users in an organization with a verified domain automatically become managed use
   ]}
 />
 
-1. Click **Admin**.
-1. Select **Users**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="usermanagement"/>, click **Users**.
 1. Find the user and click <ConsoleLabel name="actions"/> > **Deactivate**.
 
    You can also select multiple users and click <ConsoleLabel name="deactivateuser"/>.

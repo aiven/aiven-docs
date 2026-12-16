@@ -24,7 +24,7 @@ Credits expire 12 months after purchase.
 
 ## Add credits
 
-1. In the organization, click **Billing**.
+1. On the **Home** page, click <ConsoleLabel name="billing"/>.
 1. Click <ConsoleLabel name="AI gateway"/>.
 1. Click **Add credits**.
 1. On the payment page, enter an amount and your payment details, and complete the payment.

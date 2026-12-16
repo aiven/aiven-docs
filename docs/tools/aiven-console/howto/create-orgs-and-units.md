@@ -35,9 +35,9 @@ within other units.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  In the organization, click **Admin**.
-1.  Click <ConsoleLabel name="Organization"/>.
-1.  In the **Organizational units** section, click **Create organizational unit**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="organization"/>, click **Organization and units**.
+1.  Click **Create unit**.
 1.  Enter a name for the unit.
 1.  Click **Create organizational unit**.
 
