@@ -114,7 +114,7 @@ To turn on security management, see
 | **Permission scope** | Document-level access control available |
 | **Dashboard tenancy** | Full multi-tenancy support |
 | **External authentication** | SAML and OpenID Connect supported |
-| **Password changes** | You manage passwords directly in OpenSearch. Password changes in the Aiven Console have no effect |
+| **Password changes** | You manage passwords directly in OpenSearch. Password changes in the Aiven Console have no effect, except for the `os-sec-admin` user |
 | **Aiven API support** | Limited; displays state at enablement time only |
 
 :::warning
@@ -190,7 +190,7 @@ you can modify the `provider_*` roles but not the `service_security_admin_access
 |-------|-------------|
 | **Get started** page | Most content is not applicable to Aiven for OpenSearch; only the **multi-tenancy** section applies |
 | **Configuration file instructions** | Dashboard help text references configuration file modifications that you cannot perform in managed services |
-| **Password changes** | When security management is disabled, you change passwords using the Aiven Console. Password changes you make in the OpenSearch dashboard are overwritten during service configuration updates, which occur daily. When security management is enabled, you change passwords directly in OpenSearch and Aiven Console password changes have no effect |
+| **Password changes** | When security management is disabled, you change passwords using the Aiven Console. Password changes you make in the OpenSearch dashboard are overwritten during service configuration updates, which occur daily. When security management is enabled, you change passwords directly in OpenSearch and Aiven Console password changes have no effect, except for the `os-sec-admin` user |
 
 ### Security management
 

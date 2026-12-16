@@ -153,8 +153,9 @@ To manage user permissions and other security settings, log in to the
 
 ## Change the administrator password
 
-To change the password of the `os-sec-admin` user, you need its current password. The new
-password follows the same rules as the first one.
+Aiven manages the password of the `os-sec-admin` user, so change it with one of the
+following methods. Aiven overwrites password changes for this user made in OpenSearch. You
+need the current password, and the new password follows the same rules as the first one.
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
