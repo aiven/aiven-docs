@@ -81,9 +81,3 @@ when you plan or apply changes. Warnings include details on which resources to u
 as replacements and the
 [migration guide](https://registry.terraform.io/providers/aiven/aiven/latest/docs/guides/update-deprecated-resources)
 provides instructions on moving to the new resources.
-
-## Feature roadmap
-
-You can see Aiven's public roadmap, track the progress of
-specific features, submit your own suggestions, and vote on other
-suggestions on [Aiven Ideas](https://ideas.aiven.io/).
