@@ -1,29 +1,29 @@
 ---
 title: Enhanced compliance BYOC clouds
 sidebar_label: Enhanced compliance
-keywords: [AWS, Amazon Web Services, Google Cloud, GCP, byoc, bring your own cloud, custom cloud, compliance, PCI DSS, HIPAA, enhanced compliance]
+keywords: [AWS, Amazon Web Services, Google Cloud, GCP, Azure, Microsoft Azure, byoc, bring your own cloud, custom cloud, compliance, PCI DSS, HIPAA, enhanced compliance]
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Enhanced compliance clouds are [bring your own cloud (BYOC)](/docs/platform/concepts/byoc) custom clouds that you create in your own AWS or Google Cloud account to run Aiven services under specific compliance requirements.
+Enhanced compliance clouds are [bring your own cloud (BYOC)](/docs/platform/concepts/byoc) custom clouds that you create in your own AWS, Google Cloud, or Microsoft Azure account to run Aiven services under specific compliance requirements.
 
 :::important
 To enable this feature, contact your account team. After the
 **compliance deployment models** are enabled for your organization, you select a
 compliance deployment model when you create an
-[AWS](/docs/platform/howto/byoc/create-cloud/create-aws-custom-cloud) or
-[Google Cloud](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud)
-custom cloud.
+[AWS](/docs/platform/howto/byoc/create-cloud/create-aws-custom-cloud),
+[Google Cloud](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud), or
+[Microsoft Azure](/docs/platform/howto/byoc/create-cloud/create-azure-custom-cloud) custom cloud.
 :::
 
 :::note
 Enhanced compliance BYOC clouds are different from
 [Aiven-managed enhanced compliance environments (ECE)](/docs/platform/concepts/enhanced-compliance-env),
 which run on Aiven-managed infrastructure. Enhanced compliance BYOC clouds run in your own
-AWS or Google Cloud account through BYOC.
+AWS, Google Cloud, or Azure account through BYOC.
 :::
 
 ## Compliance deployment models
@@ -65,7 +65,8 @@ runs in a dedicated VPC with no shared infrastructure and adds the following con
 
 ### Provider specifics
 
-The same compliance models run on AWS and Google Cloud, with these provider differences:
+The same compliance models run on AWS, Google Cloud, and Azure, with these provider
+differences:
 
 <Tabs groupId="cloud-provider">
 <TabItem value="aws" label="Amazon Web Services" default>
@@ -95,14 +96,27 @@ See [Create an AWS-integrated custom cloud](/docs/platform/howto/byoc/create-clo
 See [Create a Google-integrated custom cloud](/docs/platform/howto/byoc/create-cloud/create-google-custom-cloud).
 
 </TabItem>
+<TabItem value="azure" label="Microsoft Azure">
+
+- **Private connectivity**: Access services over
+  [VNet peering](/docs/platform/howto/vnet-peering-azure).
+- **Object storage**: Service backups and cold data are stored in Azure Storage accounts
+  in your Azure subscription. Workload nodes reach them through a service endpoint that
+  limits access to the storage accounts in your subscription.
+- **Aiven access**: Aiven uses the Aiven CCE enterprise application, with custom roles
+  that the infrastructure template creates in your subscription.
+
+See [Create a Microsoft Azure-integrated custom cloud](/docs/platform/howto/byoc/create-cloud/create-azure-custom-cloud).
+
+</TabItem>
 </Tabs>
 
 ## Requirements and limitations
 
 - Compliance deployment models must be enabled for your organization before you can use
   them. Contact your account team to enable them.
-- Self-service compliance deployment models are available for **Amazon Web Services (AWS)**
-  and **Google Cloud**. Google Cloud support is a
+- Self-service compliance deployment models are available for **Amazon Web Services
+  (AWS)**, **Google Cloud**, and **Microsoft Azure**. Google Cloud support is a
   [limited availability feature](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
 - Object storage in your own cloud account is required. Aiven uses it for service backups
   and cold data, and you cannot turn it off for these models.
