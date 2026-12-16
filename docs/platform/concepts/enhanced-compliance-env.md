@@ -87,6 +87,16 @@ See [Bring Your Own Cloud (BYOC)](/docs/platform/concepts/byoc) and
 [Enhanced compliance BYOC clouds](/docs/platform/concepts/byoc-enhanced-compliance) for
 PCI DSS or HIPAA workloads.
 
+## Fork services in an ECE
+
+To keep regulated data in compliance clouds,
+[forking](/docs/platform/concepts/service-forking) is limited:
+
+- In a PCI DSS ECE, you cannot fork a service to a cloud that isn't a PCI DSS cloud.
+- In an
+  [enhanced compliance BYOC cloud](/docs/platform/concepts/byoc-enhanced-compliance#how-enhanced-compliance-clouds-differ),
+  you cannot fork a service to another cloud.
+
 ## Migrate to an ECE
 
 Migrations to Aiven are a standard procedure, but migrating
