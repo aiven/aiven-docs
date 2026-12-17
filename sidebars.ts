@@ -2888,7 +2888,6 @@ const sidebars: SidebarsConfig = {
         type: 'doc',
       },
       items: [
-        'products/ai-gateway',
         'products/ai-gateway/api-keys',
         'products/ai-gateway/model-catalog',
         {
