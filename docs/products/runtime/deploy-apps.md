@@ -300,10 +300,10 @@ avn service create example-app \
   }'
 ```
 
-Replace the following:
+Where:
 
-- `PROJECT_NAME`: the name of your Aiven project.
-- `DIGEST`: the 64-character hexadecimal digest of the image.
+- `PROJECT_NAME` is the name of your Aiven project.
+- `DIGEST` is the 64-character hexadecimal digest of the image.
 
 </TabItem>
 <TabItem value="api" label="API">
@@ -337,10 +337,10 @@ curl -sS -X POST \
   }'
 ```
 
-Replace the following:
+Where:
 
-- `PROJECT_NAME`: the name of your Aiven project.
-- `DIGEST`: the 64-character hexadecimal digest of the image.
+- `PROJECT_NAME` is the name of your Aiven project.
+- `DIGEST` is the 64-character hexadecimal digest of the image.
 
 </TabItem>
 </Tabs>
