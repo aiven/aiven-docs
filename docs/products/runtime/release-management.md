@@ -8,18 +8,8 @@ import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-Deploy an Aiven Runtime application from the latest commit or a specific commit.
-
-Pushing changes to your repository doesn't trigger
-deployments. You choose a commit to deploy and pin.
-The pinned commit stays deployed until you change the branch or deploy another commit.
-
-:::note[Note]
-This applies only to applications deployed from a Git repository. For applications
-deployed from a
-[container image](/docs/products/runtime/deploy-apps#deploy-an-application-from-a-container-image),
-change the image digest instead.
-:::
+For applications deployed from a connected GitHub repository, [deploy a specific commit](#deploy-a-specific-commit).
+For applications deployed from a prebuilt container image, [deploy a new image version](#deploy-a-new-image-version).
 
 <RequirementsPanel
   items={[
@@ -96,3 +86,46 @@ Where:
 </Tabs>
 
 Aiven Runtime pins the commit and redeploys the application.
+The commit stays pinned until you change the branch or deploy another commit.
+
+## Deploy a new image version
+
+You can change the image digest, but not the registry or repository.
+In `sha256:DIGEST`, replace `DIGEST` with the 64 lowercase hexadecimal characters of the new digest.
+
+<Tabs groupId="group1">
+<TabItem value="console" label="Console" default>
+
+1. In your project, click <ConsoleLabel name="runtime"/>.
+1. Open your application.
+1. On the **Overview** page, go to the **Deployment configuration** section and click **Edit**.
+1. In **Digest**, enter the new digest in the format `sha256:DIGEST`.
+1. Click **Save changes**.
+
+</TabItem>
+<TabItem value="api" label="API">
+
+To deploy a new image version, set `application.source.digest` with the
+[ServiceUpdate](https://api.aiven.io/doc/#tag/Service/operation/ServiceUpdate) endpoint:
+
+```bash
+curl -sS -X PUT \
+  "https://api.aiven.io/v1/project/PROJECT_NAME/service/APPLICATION_NAME" \
+  -H "Authorization: Bearer $AIVEN_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "user_config": {
+      "application": {
+        "source": {"digest": "sha256:DIGEST"}
+      }
+    }
+  }'
+```
+
+Where:
+
+- `PROJECT_NAME` is the name of your Aiven project.
+- `APPLICATION_NAME` is the name of the Runtime application.
+
+</TabItem>
+</Tabs>

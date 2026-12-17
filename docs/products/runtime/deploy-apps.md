@@ -34,9 +34,8 @@ You can also
   ]}
 />
 
-When you push changes to your GitHub repository, they don't
-automatically trigger deployments in Aiven Runtime.
-You can manually [deploy the latest or a specific commit](/docs/products/runtime/release-management).
+To update an application deployed from a connected GitHub repository,
+[choose a commit to deploy](/docs/products/runtime/release-management#deploy-a-specific-commit).
 
 ## Prerequisites
 
@@ -345,6 +344,5 @@ Where:
 </TabItem>
 </Tabs>
 
-To deploy a new version of the image, change the digest. In the Aiven Console, go to the
-**Deployment configuration** section on the **Overview** page and click **Edit**.
-You can't change the registry or repository.
+For an existing application, see how to
+[deploy a new image version](/docs/products/runtime/release-management#deploy-a-new-image-version).
