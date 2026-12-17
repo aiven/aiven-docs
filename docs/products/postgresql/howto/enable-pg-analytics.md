@@ -104,6 +104,11 @@ fork keeps the PostgreSQL version of its source. Set `pg_version` to `17` in the
 if you leave it out, the fork defaults to another PostgreSQL version and the request
 fails.
 
+Choose the fork's plan with the memory split in mind. PostgreSQL gets roughly half of the
+fork's memory, so on the same plan as the source it has less memory and a lower
+connection limit than the source. To give PostgreSQL resources similar to the source's,
+choose a plan with about twice the memory.
+
 <Tabs groupId="group2">
 <TabItem value="cli" label="CLI" default>
 
