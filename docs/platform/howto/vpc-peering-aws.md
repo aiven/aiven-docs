@@ -9,7 +9,6 @@ import DeletePjPeering from "@site/static/includes/vpc/delete-pj-peering.md";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Set up a peering connection between your Aiven project VPC and an AWS VPC.
 
@@ -122,11 +121,3 @@ the [AWS Management Console](https://console.aws.amazon.com).
 ## Delete the peering
 
 <DeletePjPeering/>
-
-<RelatedPages/>
-
-- [Manage project virtual private clouds (VPCs) in
-  Aiven](/docs/platform/howto/manage-project-vpc)
-- [Set up a project VPC peering](/docs/platform/howto/list-project-vpc-peering)
-- [Manage an organization VPC peering with
-  AWS](/docs/platform/howto/manage-org-vpc-peering-aws)

@@ -4,7 +4,6 @@ title: Manage users in an organization
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Adding users to your organization lets you give them access to specific projects and services within that organization.
 
@@ -63,9 +62,3 @@ To resend an invite to a user:
 
 The users receive a new email with instructions for signing up or accepting the
 invite.
-
-<RelatedPages/>
-
-- [Manage groups of users](/docs/platform/howto/manage-groups)
-- [Manage permissions](/docs/platform/howto/manage-permissions)
-- [Managed users](/docs/platform/concepts/managed-users)

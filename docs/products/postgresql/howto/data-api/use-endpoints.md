@@ -7,7 +7,6 @@ early: true
 
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 After you enable Data API for a database, you can find your API URL and call your endpoints over HTTPS.
 
@@ -62,11 +61,3 @@ A successful request returns `204 No Content` with an empty body.
 
 For the full query syntax, including filtering, ordering, and pagination, see the
 [PostgREST documentation](https://postgrest.org/en/stable/references/api.html).
-
-<RelatedPages/>
-
-- [Enable Aiven for PostgreSQL® Data
-  API](/docs/products/postgresql/howto/data-api/get-started)
-- [Manage Aiven for PostgreSQL® Data API](/docs/products/postgresql/howto/data-api/manage)
-- [Build a REST API with Aiven for PostgreSQL® Data
-  API](/docs/products/postgresql/howto/data-api/tutorial)

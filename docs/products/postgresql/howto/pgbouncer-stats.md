@@ -148,10 +148,8 @@ pgbouncer |                1 |                 1 |              0 |          0 |
 Run `SHOW HELP` to see all `pgbouncer` commands.
 :::
 
-<RelatedPages/>
+<RelatedPages />
 
-- [Aiven for PostgreSQL® connection pooling with
-  PgBouncer](/docs/products/postgresql/concepts/pg-connection-pooling)
-- [Manage connection pooling](/docs/products/postgresql/howto/manage-pool)
-- [Monitor PgBouncer with Datadog for Aiven for
-  PostgreSQL®](/docs/products/postgresql/howto/monitor-pgbouncer-with-datadog)
+- [Aiven for PostgreSQL® connection pooling with PgBouncer](/docs/products/postgresql/concepts/pg-connection-pooling)
+- [Manage connection pooling in Aiven for PostgreSQL®](/docs/products/postgresql/howto/manage-pool)
+- [Monitor PgBouncer with Datadog for Aiven for PostgreSQL®](/docs/products/postgresql/howto/monitor-pgbouncer-with-datadog)

@@ -4,7 +4,6 @@ sidebar_label: Copy data to Aiven
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Backup your OpenSearch® data into Aiven for Opensearch.
 
@@ -85,12 +84,3 @@ elasticdump \
 When the dump is completed, you can check that the index is available in
 the OpenSearch service you send it to. To find it, open your service in the Aiven Console
 and click <ConsoleLabel name="opensearchindexes"/>.
-
-<RelatedPages/>
-
-- [Migrate Elasticsearch data to Aiven for
-  OpenSearch®](/docs/products/opensearch/howto/migrating_elasticsearch_data_to_aiven)
-- [Migrate external OpenSearch or Elasticsearch snapshots to
-  Aiven](/docs/products/opensearch/howto/migrate-external-snapshots-aiven-opensearch)
-- [Copy data from Aiven for OpenSearch® to AWS S3 using elasticsearch-dump](
-  /docs/products/opensearch/howto/import-opensearch-data-elasticsearch-dump-to-aws)

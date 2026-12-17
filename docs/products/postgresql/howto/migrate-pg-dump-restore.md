@@ -4,7 +4,6 @@ sidebar_label: pg_dump & pg_restore
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven for PostgreSQL® supports the same tools as a regular PostgreSQL database, so you can migrate using the standard `pg_dump` and `pg_restore` tools.
 
@@ -169,12 +168,3 @@ statistics are up-to-date.
 For more information about `ANALYZE`, you may see the official [SQL
 analyze](https://www.postgresql.org/docs/current/sql-analyze.html)
 documentation.
-
-<RelatedPages/>
-
-- [Prepare for migrating PostgreSQL® to Aiven using
-  aiven-db-migrate](/docs/products/postgresql/concepts/aiven-db-migrate)
-- [Migrate PostgreSQL® databases to Aiven using the Aiven
-  Console](/docs/products/postgresql/howto/migrate-db-to-aiven-via-console)
-- [Migrate PostgreSQL® databases to Aiven using
-  Bucardo](/docs/products/postgresql/howto/migrate-using-bucardo)

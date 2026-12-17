@@ -4,7 +4,6 @@ sidebar_label: Migrate with Bucardo
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 The preferred approach to migrating a database to Aiven for PostgreSQL® is to use Aiven's open source migration tool ([About aiven-db-migrate](/docs/products/postgresql/concepts/aiven-db-migrate)).
 However, if you are running PostgreSQL 9.6 (or earlier) or
@@ -124,12 +123,3 @@ To migrate your data using Bucardo:
 
 1.  Once all your data is synchronized, switch the database connection
     for your applications to Aiven for PostgreSQL.
-
-<RelatedPages/>
-
-- [Prepare for migrating PostgreSQL® to Aiven using
-  aiven-db-migrate](/docs/products/postgresql/concepts/aiven-db-migrate)
-- [Migrate PostgreSQL® databases to Aiven using the Aiven
-  Console](/docs/products/postgresql/howto/migrate-db-to-aiven-via-console)
-- [Migrate PostgreSQL® databases to Aiven using pg_dump and
-  pg_restore](/docs/products/postgresql/howto/migrate-pg-dump-restore)

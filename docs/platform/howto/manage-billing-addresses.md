@@ -4,7 +4,6 @@ title: Manage billing and shipping addresses
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Create addresses in the billing section of the Aiven Platform and use them as billing and shipping addresses in your billing groups.
 
@@ -61,9 +60,3 @@ that is assigned to a billing group,
 1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billingaddress"/>.
 1.  Find the address and click **Delete**.
-
-<RelatedPages/>
-
-- [Manage billing groups](/docs/platform/howto/use-billing-groups)
-- [Tax information for Aiven services](/docs/platform/concepts/tax-information)
-- [Download invoices](/docs/platform/howto/download-invoices)

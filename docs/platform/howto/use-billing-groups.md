@@ -5,7 +5,6 @@ title: Manage billing groups
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import TrialCredits from "@site/static/includes/trial-credits-block-deletion.md";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Costs associated with services and features in an Aiven project are charged to the payment method assigned to its [billing group](/docs/platform/concepts/billing-and-payment#billing-groups).
 
@@ -109,8 +108,3 @@ different billing group first.
 :::note[Note]
 <TrialCredits/>
 :::
-
-<RelatedPages/>
-
-- [Manage billing and shipping addresses](/docs/platform/howto/manage-billing-addresses)
-- [Manage credit cards](/docs/platform/howto/manage-payment-card)

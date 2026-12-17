@@ -8,7 +8,6 @@ early: true
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import DocCardList from "@theme/DocCardList";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Data API turns your Aiven for PostgreSQL® database into a backend by exposing its tables as secure REST endpoints, without backend code.
 
@@ -64,6 +63,6 @@ service.
   from your PostgreSQL service. Aiven Runtime applications are supported for select
   cloud providers, regions, and plans.
 
-<RelatedPages/>
+## Related pages
 
 <DocCardList />

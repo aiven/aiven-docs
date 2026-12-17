@@ -4,7 +4,6 @@ sidebar_label: Long-running queries
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Aiven does not terminate any customer queries even if they run
 indefinitely, but long-running queries can cause issues by locking
@@ -116,12 +115,3 @@ role as per below:
 ```
 grant testrole to avnadmin;
 ```
-
-<RelatedPages/>
-
-- [Identify PostgreSQL® slow queries with
-  `pg_stat_statements`](/docs/products/postgresql/howto/identify-pg-slow-queries)
-- [Optimize Aiven for PostgreSQL® slow
-  queries](/docs/products/postgresql/howto/optimize-pg-slow-queries)
-- [AI database optimizer for Aiven for
-  PostgreSQL®](/docs/products/postgresql/howto/ai-insights)

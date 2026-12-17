@@ -86,7 +86,7 @@ region.
       command.
     - In the [Aiven Console](https://console.aiven.io/):
       1. Go to your organization, and open your project's page.
-      1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+      1. Click <ConsoleLabel name="projectvpcs"/>.
       1. On the **Virtual private clouds** page, select your project VPC.
       1. On the **VPC details** page, go to the **Overview** section, and copy **ID**.
    </TabItem>
@@ -94,8 +94,8 @@ region.
     - In the [Aiven CLI](/docs/tools/cli), run the
       [avn organization vpc list](/docs/tools/cli/vpc) command.
     - In the [Aiven Console](https://console.aiven.io/):
-      1. Go to your organization, and click **Admin** in the top navigation bar.
-      1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+      1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+      1. In <ConsoleLabel name="networking"/>, click **Organization VPCs**.
       1. On the **Virtual private clouds** page, select your organization VPC.
       1. On the **VPC details** page, go to the **Overview** section, and copy **ID**.
    </TabItem>

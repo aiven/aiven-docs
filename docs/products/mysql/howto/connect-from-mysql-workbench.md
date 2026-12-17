@@ -4,7 +4,6 @@ sidebar_label: MySQL Workbench
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 You can use a graphical client like [MySQL Workbench](https://www.mysql.com/products/workbench/) to connect to Aiven for MySQL® services.
 
@@ -56,10 +55,3 @@ Changing the authentication method for a user resets the password.
 
 In addition to the authentication method, enter a name for the user in
 **Username**, and then click **Add service user**.
-
-<RelatedPages/>
-
-- [Connect to Aiven for MySQL® from the command
-  line](/docs/products/mysql/howto/connect-from-cli)
-- [Create Aiven for MySQL® databases](/docs/products/mysql/howto/create-database)
-- [Manage Aiven for MySQL® service users](/docs/products/mysql/howto/manage-service-users)

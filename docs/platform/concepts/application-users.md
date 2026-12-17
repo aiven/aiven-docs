@@ -3,7 +3,6 @@ title: Application users
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
-import RelatedPages from "@site/src/components/RelatedPages";
 
 An application user is a type of user that provides programmatic access to the Aiven platform and services through the [Aiven API](/docs/tools/api.md), [CLI](/docs/tools/), [Aiven Terraform Provider](/docs/tools/terraform.md), and [Aiven Kubernetes Operator](/docs/tools/kubernetes). They're intended for non-human users that need to access Aiven.
 
@@ -66,9 +65,3 @@ of your organization's application users and the last time they were used:
 
 You can [delete unused users](/docs/platform/howto/manage-application-users#delete-an-application-user)
 and [revoke specific tokens](/docs/platform/howto/manage-application-users#revoke-a-token-for-an-application-user).
-
-<RelatedPages/>
-
-- [Manage application users](/docs/platform/howto/manage-application-users)
-- [Roles and permissions](/docs/platform/concepts/permissions)
-- [Create personal tokens](/docs/platform/howto/create_authentication_token)

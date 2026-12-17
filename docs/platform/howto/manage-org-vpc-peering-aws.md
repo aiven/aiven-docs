@@ -137,7 +137,7 @@ the [AWS Management Console](https://console.aws.amazon.com).
 
 <RelatedPages/>
 
-- [Manage organization virtual private clouds (VPCs) in
-  Aiven](/docs/platform/howto/manage-organization-vpc)
+- [Manage organization VPCs](/docs/platform/howto/manage-organization-vpc)
 - [Set up an organization VPC peering](/docs/platform/howto/list-organization-vpc-peering)
-- [Manage a project VPC peering with AWS](/docs/platform/howto/vpc-peering-aws)
+- [VPC peering in Aiven](/docs/platform/howto/list-vpc-peering)
+- [Manage project VPCs](/docs/platform/howto/manage-project-vpc)

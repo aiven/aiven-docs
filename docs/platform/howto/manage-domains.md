@@ -4,7 +4,6 @@ title: Manage domains
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Adding a verified domain in Aiven adds an extra layer of security to managing your organization's users.
 When you verify a domain, your organization users automatically become
@@ -89,9 +88,3 @@ Removing a domain is an irreversible action.
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
 1. In <ConsoleLabel name="security"/>, click **Domains**.
 1. Find the domain and click <ConsoleLabel name="actions"/> > **Remove**.
-
-<RelatedPages/>
-
-- [Managed users](/docs/platform/concepts/managed-users)
-- [Add SAML identity providers](/docs/platform/howto/saml/add-identity-providers)
-- [Discovered organizations](/docs/platform/concepts/discovered-organizations)

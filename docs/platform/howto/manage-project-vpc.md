@@ -6,7 +6,6 @@ sidebar_label: Manage project VPCs
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Set up or delete a project-wide VPC in your Aiven organization.
 
@@ -155,10 +154,3 @@ Replace the following placeholders with meaningful data:
 
 </TabItem>
 </Tabs>
-
-<RelatedPages/>
-
-- [Virtual private clouds (VPCs) in Aiven](/docs/platform/concepts/vpcs)
-- [Set up a project VPC peering](/docs/platform/howto/list-project-vpc-peering)
-- [Manage organization virtual private clouds (VPCs) in
-  Aiven](/docs/platform/howto/manage-organization-vpc)

@@ -150,7 +150,7 @@ see the [Google Cloud documentation](https://cloud.google.com/vpc/docs/quota).
 
 <RelatedPages/>
 
-- [Manage organization virtual private clouds (VPCs) in
-  Aiven](/docs/platform/howto/manage-organization-vpc)
+- [Manage organization VPCs](/docs/platform/howto/manage-organization-vpc)
 - [Set up an organization VPC peering](/docs/platform/howto/list-organization-vpc-peering)
-- [Manage a project VPC peering with Google Cloud](/docs/platform/howto/vpc-peering-gcp)
+- [VPC peering in Aiven](/docs/platform/howto/list-vpc-peering)
+- [Manage project VPCs](/docs/platform/howto/manage-project-vpc)

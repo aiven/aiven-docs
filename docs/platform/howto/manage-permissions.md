@@ -7,7 +7,6 @@ import {ConsoleIcon} from "@site/src/components/ConsoleIcons"
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 You can grant [organization users](/docs/platform/howto/manage-org-users), [application users](/docs/platform/concepts/application-users), and [groups](/docs/platform/howto/manage-groups) access at the organization, organizational unit, and project level through [roles and permissions](/docs/platform/concepts/permissions).
 
@@ -235,9 +234,3 @@ To remove all permissions to a project:
 
 1. For the user or group click <ConsoleLabel name="actions"/> >
    <ConsoleIcon name="delete"/> **Remove**.
-
-<RelatedPages/>
-
-- [Roles and permissions](/docs/platform/concepts/permissions)
-- [Manage groups of users](/docs/platform/howto/manage-groups)
-- [Manage users in an organization](/docs/platform/howto/manage-org-users)
