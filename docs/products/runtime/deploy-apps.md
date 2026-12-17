@@ -61,7 +61,7 @@ You can manually [deploy the latest or a specific commit](/docs/products/runtime
 </TabItem>
 </Tabs>
 
-## Deploy an application
+## Deploy an application from a GitHub repository {#deploy-an-application}
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
