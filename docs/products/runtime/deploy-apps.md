@@ -132,8 +132,6 @@ You can manually [deploy the latest or a specific commit](/docs/products/runtime
 
 1. To create the application, run the following:
 
-   {/* TODO: avn -c is broken for applications (APP-712). */}
-
    ```bash
    avn service create example-app \
    --project PROJECT_NAME \
@@ -278,8 +276,6 @@ Pin the image by its digest. Tags are not supported.
 
 </TabItem>
 <TabItem value="cli" label="CLI">
-
-{/* Uses --user-config-json because avn -c is broken for applications (APP-712). */}
 
 ```bash
 avn service create example-app \

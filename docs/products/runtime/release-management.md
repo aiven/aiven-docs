@@ -55,8 +55,6 @@ To view the full commit history on GitHub, click **View full history**.
 
 To pin a specific commit, run:
 
-{/* TODO: avn -c is broken for applications (APP-712). */}
-
 ```bash
 avn service update APPLICATION_NAME -c application.source.commit_sha=COMMIT_SHA
 ```
