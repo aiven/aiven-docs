@@ -10,6 +10,9 @@ import AppIntegrationLimitation from "@site/static/includes/runtime-app-integrat
 Aiven Runtime scans your repository for Compose files, such as [Docker Compose files](https://docs.docker.com/compose/), to detect applications, identify supported data services, and create integrations.
 Compose files must be in YAML format and follow the [Compose specification](https://compose-spec.io).
 
+To deploy a prebuilt container image directly from a public registry, see
+[Deploy an application from a container image](/docs/products/runtime/deploy-apps#deploy-an-application-from-a-container-image).
+
 Aiven recognizes Compose files with the following file naming conventions:
 
 <table>
@@ -45,9 +48,7 @@ and in the [Docker Compose file reference](https://docs.docker.com/reference/com
 
 Aiven Runtime does not deploy applications directly from the `image` property
 in your Compose file. Use `build` instead and reference a
-Containerfile or Dockerfile in the repository. To deploy a public image without a
-repository, see
-[Deploy an application from a container image](/docs/products/runtime/deploy-apps#deploy-an-application-from-a-container-image).
+Containerfile or Dockerfile in the repository.
 
 For applications that are available as public container images,
 create a Containerfile or Dockerfile that uses the image in its `FROM` instruction:
