@@ -126,9 +126,9 @@ Both actions apply in the same request, so there's no window where INDEX_NAME re
 to nothing, and existing clients keep reading and writing through INDEX_NAME unchanged.
 For more information, see [Aliases](/docs/products/opensearch/concepts/indices#aliases).
 
-If you use ACLs, make sure your rules match both INDEX_NAME and NEW_INDEX_NAME. How ACL
-rules apply to aliases depends on whether the security plugin is enabled. For more
-information, see [Access control for aliases](/docs/products/opensearch/concepts/access_control#access-control-for-aliases).
+If you use ACLs, rules that match INDEX_NAME keep applying after the swap, because ACL
+rules also apply through aliases. For more information, see
+[Access control for aliases](/docs/products/opensearch/concepts/access_control#access-control-for-aliases).
 
 ## Reindex with more shards
 

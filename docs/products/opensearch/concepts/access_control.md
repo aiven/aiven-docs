@@ -138,19 +138,11 @@ OpenSearch APIs.
 ## Access control for aliases
 
 Aliases are virtual indices that reference one or more physical indices, simplifying
-data management and search. How ACL rules apply to aliases depends on whether the
-[security plugin is enabled](/docs/products/opensearch/howto/enable-opensearch-security):
+data management and search. ACL rules are checked against the indices that a request
+reaches, so they apply through aliases:
 
-- **Security plugin enabled:** A rule that matches an index also applies when you access
-  the index through an alias. A rule that matches an alias also applies to the indices
-  that the alias references.
-- **Security plugin not enabled:** Rules are matched against the index or alias name in
-  the request. To access data through an alias, add a rule that matches the alias name.
-  Rules that match only the indices that the alias references don't apply to requests
-  that use the alias name.
-
-To get the same access in both cases, add rules that match both the alias and the indices
-it references.
+- A rule that matches an index also applies when you access the index through an alias.
+- A rule that matches an alias also applies to the indices that the alias references.
 
 ## Access to top-level APIs
 
