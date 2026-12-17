@@ -278,11 +278,13 @@ For more information, see
 1. Open your MCP client configuration.
 1. Choose your options, then add the generated configuration to your client:
 
+   <!-- vale off -->
    <MCPConfigSection
      baseUrl={mcpUrl}
      format="json"
      configTemplate={(url) => ({mcpServers: {aiven: {url, oauth: {oauthScopes: ["projects", "services", "accounts:read"]}}}})}
    />
+   <!-- vale on -->
 
    Most clients use a configuration similar to the preceding example.
 
