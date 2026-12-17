@@ -58,6 +58,30 @@ Use the Split API to create an index with a multiple of the current shard count.
 new index keeps the source index's mappings and settings automatically, so you don't
 need to recreate them.
 
+The target shard count must be a multiple of the source shard count, and it must divide
+the index's `index.number_of_routing_shards` value. Aiven for OpenSearch uses the default
+OpenSearch value, so by default the target shard count must be the source shard count
+multiplied by a power of two. For example, 2 shards can split into 4, 8, or 16, and
+3 shards can split into 6, 12, or 24.
+
+To split an index by other factors, such as 2 shards into 6, set
+`index.number_of_routing_shards` when you create the index. You can't change this setting
+on an existing index. For example, with 2 shards and `number_of_routing_shards` set to
+`12`, you can split the index into 4, 6, or 12 shards:
+
+```bash
+curl -X PUT "https://USER:PASSWORD@HOST:PORT/INDEX_NAME" \
+     -H 'Content-Type: application/json' \
+     -d '{
+  "settings": {
+    "index.number_of_shards": 2,
+    "index.number_of_routing_shards": 12
+  }
+}'
+```
+
+To split an existing index:
+
 1. Make the source index read-only:
 
     ```bash
@@ -68,9 +92,7 @@ need to recreate them.
     }'
     ```
 
-1. Split it into a new index. The target shard count must be a multiple of the source
-   shard count. For example, 2 shards can split into 4, 6, or 8, and 3 shards can split
-   into 6, 9, or 12:
+1. Split it into a new index with a valid target shard count:
 
     ```bash
     curl -X POST "https://USER:PASSWORD@HOST:PORT/INDEX_NAME/_split/NEW_INDEX_NAME" \
@@ -104,8 +126,8 @@ Both actions apply in the same request, so there's no window where INDEX_NAME re
 to nothing, and existing clients keep reading and writing through INDEX_NAME unchanged.
 For more information, see [Aliases](/docs/products/opensearch/concepts/indices#aliases).
 
-If the security plugin is enabled, ACL rules matching INDEX_NAME don't automatically
-extend to its alias. For more information, see
+If you use ACLs, rules that match INDEX_NAME keep applying after the swap, because ACL
+rules also apply through aliases. For more information, see
 [Access control for aliases](/docs/products/opensearch/concepts/access_control#access-control-for-aliases).
 
 ## Reindex with more shards
