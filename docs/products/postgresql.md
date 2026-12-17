@@ -19,6 +19,7 @@ up and running within a few minutes.
 
 <RelatedPages/>
 
+- [Create a PostgreSQL database without signing up](/docs/ai-features/claimable-postgresql)
 - Learn more about Aiven for PostgreSQL on [Aiven.io](https://aiven.io/postgresql).
 - Find a comprehensive per-release documentation on the
   [PostgreSQL project website](https://www.postgresql.org/).

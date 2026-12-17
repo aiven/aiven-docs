@@ -58,11 +58,13 @@ Before you create topics in your Aiven for Apache Kafka service, review the foll
 
 ## Create an Apache Kafka topic
 
-The topic creation options shown in the Aiven Console depend on the Kafka service type.
-In Classic Kafka services, you create classic topics. Standard Kafka services let you
-choose between classic and diskless topics.
+The topic creation options shown in the Aiven Console depend on the Kafka service
+type. In Classic Kafka services, you create classic topics. Standard Kafka services
+let you choose between classic and diskless topics.
 
-:::tip
+You can also create a topic with the Aiven API, Aiven CLI, or Terraform.
+
+:::tip[AI assistance]
 Use an AI assistant connected to [Aiven MCP](/docs/tools/mcp-server) to
 create a topic and test producing and consuming messages. For example:
 
@@ -75,9 +77,10 @@ create a topic and test producing and consuming messages. For example:
 - When you create a topic with the Kafka CLI (`kafka-topics.sh`), the Kafka Admin API, or
   other Kafka clients without specifying a topic type, the topic is created as a classic
   topic with remote storage by default.
-- To create a diskless topic, use the Aiven Console or Aiven CLI and explicitly select
-  the diskless topic type. If you use `kafka-topics.sh` for diskless topics, use the
-  script from the [Inkless repository](https://github.com/aiven/inkless).
+- In the Aiven API, Aiven CLI, or Terraform, set `diskless_enable` to `true`.
+  Kafka clients set `diskless.enable` to `true`.
+- If you use `kafka-topics.sh` for diskless topics, use the script from the
+  [Inkless repository](https://github.com/aiven/inkless).
 
 :::
 
@@ -180,9 +183,10 @@ avn service topic-create \
 
 For diskless topics, set `--replication 1`.
 
-Use the `--diskless-enable` flag to create a diskless topic. Enable diskless topics on
-the service before creating them. On Standard Kafka services, omitting the flag creates a
-classic topic with remote storage.
+The `--diskless-enable` flag sets `diskless_enable` to `true`. On Standard Kafka
+services, omitting this flag creates a classic topic with remote storage.
+If creating a diskless topic fails, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
 
 </TabItem>
 </Tabs>
@@ -194,6 +198,39 @@ Common parameters:
 - `TOPIC_NAME`: Name of the topic.
 - `PARTITION_COUNT`: Number of partitions to distribute messages.
 - `--replication REPLICATION_FACTOR`: Number of replicas for each partition.
+
+</TabItem>
+<TabItem value="api" label="API">
+
+To create a diskless topic, send a create-topic request with `diskless_enable`
+set to `true`. Diskless topics are supported only in Standard Kafka services.
+Set `replication` to `1`.
+
+```bash
+curl --request POST \
+  --url https://api.aiven.io/v1/project/PROJECT_NAME/service/SERVICE_NAME/topic \
+  --header "Authorization: Bearer TOKEN" \
+  --header "Content-Type: application/json" \
+  --data '{
+    "topic_name": "TOPIC_NAME",
+    "partitions": PARTITION_COUNT,
+    "replication": 1,
+    "config": {
+      "diskless_enable": true
+    }
+  }'
+```
+
+Replace the following:
+
+- `PROJECT_NAME`: Aiven project that contains the Kafka service.
+- `SERVICE_NAME`: Aiven for Apache Kafka service name.
+- `TOPIC_NAME`: Name of the topic.
+- `PARTITION_COUNT`: Number of partitions to distribute messages.
+- `TOKEN`: Your Aiven API token.
+
+If creating a diskless topic fails, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
 
 </TabItem>
 <TabItem value="terraform" label="Terraform">
@@ -209,10 +246,29 @@ resource.
 <TabItem value="diskless" label="Diskless topic">
 
 Diskless topics are supported only in Standard Kafka services.
+Set `replication` to `1`, and set `diskless_enable` to `true`.
 
-Enable diskless in the [`aiven_kafka`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka)
-resource before defining topics
-with [`aiven_kafka_topic`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic).
+```hcl
+resource "aiven_kafka_topic" "example" {
+  project      = "PROJECT_NAME"
+  service_name = "SERVICE_NAME"
+  topic_name   = "TOPIC_NAME"
+  partitions   = 3
+  replication  = 1
+
+  config {
+    diskless_enable = true
+  }
+}
+```
+
+`PROJECT_NAME` is the Aiven project that contains the Kafka service.
+`SERVICE_NAME` is the Aiven for Apache Kafka service name.
+`TOPIC_NAME` is the name of the topic.
+The example uses 3 partitions. Set `partitions` to the number of partitions for your topic.
+
+For the resource schema, see
+[`aiven_kafka_topic`](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic).
 
 </TabItem>
 

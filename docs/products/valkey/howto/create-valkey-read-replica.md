@@ -108,6 +108,10 @@ details remain unchanged, and the original primary service is unaffected.
 
 You can't undo this operation.
 
+Promote a read replica to keep it running when you delete or power off the primary
+service. A primary service can't be deleted or powered off while it has read replicas,
+and a read replica can't be powered off.
+
 <Tabs groupId="method">
 <TabItem value="1" label="Aiven Console">
 
@@ -191,3 +195,4 @@ To promote a read replica to a standalone service:
 <RelatedPages/>
 
 - [Aiven for Valkey read replica](/docs/products/valkey/concepts/read-replica)
+- [Power on/off and delete your Aiven for Valkey™ service](/docs/products/valkey/howto/power-cycle-service)

@@ -4,6 +4,7 @@ sidebar_label: Configure modules
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
+import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
@@ -12,6 +13,9 @@ Enable or disable Valkey modules on your Aiven for Valkey™ service with the `v
 
 For the supported modules and the default list for each Valkey version, see
 [Supported Valkey™ modules](/docs/products/valkey/reference/valkey-modules#module-availability-and-defaults).
+If you create a service with [forkless save](/docs/products/valkey/concepts/memory-usage#forkless-save)
+turned on, the default module list is empty. Forkless save is incompatible with
+all configurable Valkey modules.
 
 To disable a module, first remove its data. See
 [Before you disable a module](#before-you-disable-a-module).
@@ -47,10 +51,19 @@ wait until all nodes are running, then try again.
 
 ## Change the enabled modules
 
+<RequirementsPanel
+  items={[{ label: 'Permissions', values: ['`service:configuration:write`', '`project:services:write`'] }]}
+/>
+
 Enter the complete list of modules you want to enable. To disable a module, leave it
 out of the list.
 
-:::important
+To use forkless save, turn off all configurable modules first. If forkless save
+is on, turn it off before turning on any module or make both changes in one
+request. For memory requirements and instructions, see
+[Disable forkless save](/docs/products/valkey/howto/configure-forkless-save#disable-forkless-save).
+
+:::important[Important]
 Enabling or disabling modules on an existing service triggers node replacement.
 :::
 
@@ -126,6 +139,9 @@ include at least the modules enabled on the source service in the target service
 Forks and read replicas inherit the source modules by default. If you set a different
 module list, include every module enabled on the source service. You can add modules
 that the target Valkey version supports.
+
+If any configurable module is on for the source service, you can't turn on
+forkless save when creating a fork or read replica.
 
 If the target list omits a required module, the request fails. Add the missing
 modules to the target configuration, and try again.

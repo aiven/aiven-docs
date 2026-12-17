@@ -3,11 +3,11 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {FormEvent, useState} from 'react';
 import Layout from '@theme/Layout';
-import HomepageFeatures, {Feature} from '@site/src/components/HomepageFeatures';
+import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import AgentSetupPrompt from '@site/src/components/AgentSetupPrompt';
 import Heading from '@theme/Heading';
 import Asterisk from '@site/static/images/Asterisk.svg';
 import CurlyBraceRight from '@site/static/images/Curly brace left.svg';
-import AI from '@site/static/images/logos/star-ai.svg';
 
 import styles from './index.module.css';
 
@@ -75,35 +75,22 @@ function HomepageHeader() {
             </Heading>
             <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
           </div>
-          <div className={styles.heroActionsRow}>
-            <form className={styles.askAIForm} onSubmit={onAskAISubmit}>
-              <input
-                type="text"
-                value={question}
-                onChange={(event) => setQuestion(event.target.value)}
-                className={styles.askAIInput}
-                placeholder="Get help or learn more about Aiven's products"
-                aria-label="Ask Aiven docs AI"
-              />
-              <button type="submit" className={styles.askAIButton}>
-                Ask AI
-              </button>
-            </form>
-            <div className={styles.heroAiCallout}>
-              <Feature
-                title="AI tools and features"
-                Svg={AI}
-                to="/docs/ai-features"
-                accent="teal"
-                description={
-                  <>
-                    Explore AI-powered tools and features across Aiven services,
-                    from vector search to AI assistants and agent integrations.
-                  </>
-                }
-              />
-            </div>
+          <div className={styles.heroAgentPrompt}>
+            <AgentSetupPrompt />
           </div>
+          <form className={styles.askAIForm} onSubmit={onAskAISubmit}>
+            <input
+              type="text"
+              value={question}
+              onChange={(event) => setQuestion(event.target.value)}
+              className={styles.askAIInput}
+              placeholder="Get help or learn more about Aiven's products"
+              aria-label="Ask Aiven docs AI"
+            />
+            <button type="submit" className={styles.askAIButton}>
+              Ask AI
+            </button>
+          </form>
         </div>
       </div>
     </header>

@@ -24,12 +24,21 @@ are not deleted after their version EOL. They are upgraded and start running the
 version when powered on.
 :::
 
+Before you power off a service in a replication setup, check its role:
+
+- **Primary service with read replicas:** To power off an Aiven for PostgreSQL®, Aiven for
+  MySQL®, or Aiven for Valkey™ primary service, promote all its read replicas to
+  standalone services or delete them.
+- **Read replica:** Promote the read replica to a standalone service or delete it. A read
+  replica's state depends on its primary service, so it can't be powered off.
+- **Cross-cluster replication leader:** To power off an Aiven for OpenSearch® leader
+  service, promote all its followers to standalone services or delete them.
+
 <Tabs groupId="sync">
 <TabItem value="Console" label="Console" default>
 
 1. In your project, click <ConsoleLabel name="services"/>.
-1. Select the service to open the <ConsoleLabel name="overview"/> page.
-1. Click <ConsoleLabel name="actions"/> > **Power off service**.
+1. Select the service, and click <ConsoleLabel name="actions"/> > **Power off service**.
 
 </TabItem>
 <TabItem value="CLI" label="CLI">
@@ -61,8 +70,7 @@ the network bandwidth, the disk IOPS allocated to the service, and the size of t
 <TabItem value="Console" label="Console" default>
 
 1. In your project, click <ConsoleLabel name="services"/>.
-1. Select the service to open the <ConsoleLabel name="overview"/> page.
-1. Click <ConsoleLabel name="actions"/> > **Power on service**.
+1. Select the service, and click <ConsoleLabel name="actions"/> > **Power on service**.
 
 </TabItem>
 <TabItem value="CLI" label="CLI">

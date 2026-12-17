@@ -9,9 +9,9 @@ import RelatedPages from "@site/src/components/RelatedPages";
 
 Copy your Aiven for PostgreSQL® service backups to a secondary region for disaster recovery.
 
-<BtarConcepts/>
+<BtarConcepts showCrdr/>
 
-<BtarInstructions/>
+<BtarInstructions service="postgresql"/>
 
 <RelatedPages/>
 

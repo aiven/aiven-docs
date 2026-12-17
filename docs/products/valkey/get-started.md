@@ -25,7 +25,7 @@ Begin your journey with Aiven for Valkey™, the versatile in-memory data store 
 <TabItem value="cli" label="CLI" default>
 
 - [Aiven CLI](https://github.com/aiven/aiven-client#installation) installed
-- [A personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- [A personal token](/docs/platform/howto/create_authentication_token)
 
 </TabItem>
 <TabItem value="terraform" label="Terraform" default>

@@ -32,6 +32,9 @@ Aiven services are also available on the AWS, Azure, and Google Cloud marketplac
   <ButtonSecondary to="/docs/marketplace-setup">Marketplace signup</ButtonSecondary>
 </GridContainer>
 
+To try PostgreSQL with an AI coding agent, you can
+[create a database without signing up](/docs/ai-features/claimable-postgresql).
+
 ## First steps
 
 Set up your organization and create your first service.

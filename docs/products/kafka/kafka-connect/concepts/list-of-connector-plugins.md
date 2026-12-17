@@ -66,8 +66,7 @@ target technology. The available sink connectors include:
 ## Request new connectors
 
 To request a new connector,
-[submit an idea through the Aiven Ideas portal](https://ideas.aiven.io/). Aiven regularly
-reviews new ideas to help prioritize future updates.
+[open a support ticket](/docs/platform/howto/support#create-a-support-ticket).
 
 Aiven evaluates new Apache Kafka Connect connectors based on the following criteria:
 

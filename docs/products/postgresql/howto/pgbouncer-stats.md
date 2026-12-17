@@ -3,10 +3,9 @@ title: Access PgBouncer statistics for Aiven for PostgreSQL®
 sidebar_label: PgBouncer statistics
 ---
 
-import ConsoleIcon from "@site/src/components/ConsoleIcons";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import VerifyPasswordEncryption from "@site/static/includes/pg-password-encryption.md";
 import RelatedPages from "@site/src/components/RelatedPages";
+import VerifyPasswordEncryption from "@site/static/includes/pg-password-encryption.md";
 
 PgBouncer is used at Aiven as a [connection pooler](/docs/products/postgresql/concepts/pg-connection-pooling) to lower the performance impact of opening new connections to Aiven for PostgreSQL®.
 
@@ -92,11 +91,12 @@ To get the PgBouncer URI, you can use either the
 
 #### PgBouncer URI in the console
 
-1. Log in to the [Aiven Console](https://console.aiven.io/), and go to a desired
+1. Log in to the [Aiven Console](https://console.aiven.io/), and go to your
    organization, project, and service.
-1. In <ConsoleLabel name="datamanagement"/>, click **Connection pools**, and find a
-   desired pool.
-1. Click <ConsoleIcon name="actions"/> > **Info** > **Primary Connection URI**.
+1. In <ConsoleLabel name="datamanagement"/>, click **Connection pools**.
+1. Click the pool name, or click <ConsoleLabel name="actions"/> >
+   <ConsoleLabel name="viewdetails"/>.
+1. Copy the URI from **Primary Connection URI**.
 
 #### PgBouncer URI with the Aiven CLI
 

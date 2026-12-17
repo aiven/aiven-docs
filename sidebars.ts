@@ -186,6 +186,19 @@ const sidebars: SidebarsConfig = {
       items: [
         'ai-features',
         {
+          type: 'category',
+          label: 'Build with AI agents',
+          collapsed: false,
+          link: {
+            type: 'doc',
+            id: 'ai-features/agent-setup',
+          },
+          items: [
+            'ai-features/claimable-postgresql',
+            'ai-features/aiven-plugin',
+          ],
+        },
+        {
           type: 'link',
           label: 'Managed Agents',
           href: '/docs/tools/agents',
@@ -282,6 +295,20 @@ const sidebars: SidebarsConfig = {
           type: 'link',
           label: 'Service management',
           href: '/docs/platform/howto/list-service',
+        },
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Aiven Context',
+      collapsed: false,
+      collapsible: false,
+      className: 'expandedSection',
+      items: [
+        {
+          type: 'link',
+          label: 'Context',
+          href: '/docs/products/context',
         },
       ],
     },
@@ -931,6 +958,7 @@ const sidebars: SidebarsConfig = {
           },
           items: [
             'products/kafka/kafka-connect/get-started',
+            'products/kafka/kafka-connect/howto/upgrade-version',
             'products/kafka/kafka-connect/howto/best-practices',
             {
               type: 'category',
@@ -1548,9 +1576,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/grafana/backups-migration',
           },
-          items: [
-            'products/grafana/howto/track-restore-progress',
-          ],
+          items: ['products/grafana/howto/track-restore-progress'],
         },
         {
           type: 'category',
@@ -2383,9 +2409,7 @@ const sidebars: SidebarsConfig = {
             type: 'doc',
             id: 'products/valkey/get-started',
           },
-          items: [
-            'products/valkey/concepts/valkey-free-tier',
-          ],
+          items: ['products/valkey/concepts/valkey-free-tier'],
         },
         {
           type: 'category',
@@ -2446,6 +2470,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'products/valkey/howto/change-service-plan',
             'products/valkey/concepts/memory-usage',
+            'products/valkey/howto/configure-forkless-save',
             'products/valkey/troubleshooting/warning-overcommit_memory',
             'products/valkey/howto/prepare-for-high-load',
             'products/valkey/concepts/valkey-cluster',
@@ -2610,6 +2635,7 @@ const sidebars: SidebarsConfig = {
                   ],
                 },
                 'platform/howto/byoc/aws-privatelink-byoc',
+                'platform/howto/byoc/azure-privatelink-byoc',
                 'platform/howto/byoc/assign-project-custom-cloud',
                 'platform/howto/byoc/add-customer-info-custom-cloud',
                 'platform/howto/byoc/tag-custom-cloud-resources',
@@ -2683,6 +2709,7 @@ const sidebars: SidebarsConfig = {
                 'platform/howto/google-cloud-functions',
                 'platform/howto/public-access-in-vpc',
                 'platform/howto/attach-vpc-aws-tgw',
+                'platform/howto/attach-vpc-azure-vwan',
                 {
                   type: 'category',
                   label: 'Private link',
@@ -2714,6 +2741,27 @@ const sidebars: SidebarsConfig = {
       ],
     },
   ],
+  // Context dedicated sidebar
+  context: [
+    {
+      type: 'link',
+      label: '← Back to Products',
+      href: '/docs/products/overview',
+    },
+    {
+      type: 'category',
+      label: 'Aiven Context',
+      collapsed: false,
+      collapsible: false,
+      className: 'expandedSection',
+      items: [
+        'products/context',
+        'products/context/enable',
+        'products/context/use-mcp',
+      ],
+    },
+  ],
+
   // Runtime
   runtime: [
     {
@@ -2729,9 +2777,16 @@ const sidebars: SidebarsConfig = {
       className: 'expandedSection',
       items: [
         'products/runtime',
-        'products/runtime/deploy-apps',
-        'products/runtime/templates',
-        'products/runtime/connect-github-account',
+        {
+          type: 'category',
+          label: 'Deploy apps',
+          items: [
+            'products/runtime/deploy-apps',
+            'products/runtime/templates',
+            'products/runtime/release-management',
+            'products/runtime/connect-github-account',
+          ],
+        },
         {
           type: 'category',
           label: 'Manifest files',
@@ -2838,9 +2893,18 @@ const sidebars: SidebarsConfig = {
         'products/ai-gateway/model-catalog',
         {
           type: 'category',
+          label: 'Billing',
+          items: [
+            'products/ai-gateway/billing-overview',
+            'products/ai-gateway/add-credits',
+          ],
+        },
+        {
+          type: 'category',
           label: 'Use AI gateway',
           items: [
             'products/ai-gateway/use-with-agents',
+            'products/ai-gateway/model-residency',
             'products/ai-gateway/rest-api',
             'products/ai-gateway/use-sdks',
           ],

@@ -39,7 +39,7 @@ You can view the service user and ACLs in the following locations in the
 <TabItem value="terraform" label="Terraform">
 
 - [Terraform installed](https://www.terraform.io/downloads)
-- A [personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- A [personal token](/docs/platform/howto/create_authentication_token)
 - A GitHub repository with [approval workflows configured](/docs/products/kafka/howto/terraform-governance-approvals)
 - To use beta features of the Aiven Provider for Terraform, set:
 

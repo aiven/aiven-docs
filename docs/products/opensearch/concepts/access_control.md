@@ -138,15 +138,11 @@ OpenSearch APIs.
 ## Access control for aliases
 
 Aliases are virtual indices that reference one or more physical indices, simplifying
-data management and search. In OpenSearch, you can define access control rules
-for aliases to ensure proper security and control over data access.
+data management and search. ACL rules are checked against the indices that a request
+reaches, so they apply through aliases:
 
-When managing aliases in OpenSearch, note that:
-
-- Aliases are not automatically expanded in access control, so the ACL must explicitly
-  include a rule that matches the alias pattern.
-- Only access control rules that match the alias pattern will be applied. Rules matching
-  the physical indices that the alias references will not be used.
+- A rule that matches an index also applies when you access the index through an alias.
+- A rule that matches an alias also applies to the indices that the alias references.
 
 ## Access to top-level APIs
 

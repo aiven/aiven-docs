@@ -55,16 +55,52 @@ To improve performance, brokers cache recently read data. When a broker fetches 
 object, it temporarily stores the data to speed up future reads—especially within the
 same availability zone.
 
+Compaction jobs merge smaller or older objects into larger ones. This improves
+trailing read efficiency and reduces the number of storage operations.
+
 ## Batch Coordinator and metadata
 
 The Batch Coordinator manages metadata for diskless topics. It assigns offsets to message
 batches, tracks where each batch is stored, and preserves message order within
 partitions. It does not handle message data directly.
 
+Aiven manages this service automatically as part of the Kafka service. The service
+stores the metadata that diskless topics require.
+
+If a service has no diskless topic for two days, Aiven turns off diskless topics
+for the service and turns off the metadata service.
+You can turn diskless topics on again at any time.
+
+When you turn them on again, there can be a short delay before you can create or
+use them while the metadata service starts.
+
+### Aiven Cloud deployments
+
+In Aiven Cloud deployments, this service doesn't appear as a separate service in the
+console or in billing.
+
+### Bring Your Own Cloud (BYOC) deployments {#byoc-deployments}
+
+In BYOC deployments, enabling diskless topics automatically creates an
+Aiven for PostgreSQL® service in the project. This PostgreSQL service:
+
+- Stores metadata required for diskless topics.
+- Appears as a separate service in the project.
+- Gets the linked Kafka service's tags when it's created. Later changes to the Kafka
+  service's tags aren't copied.
+- Has a `batch-coordinator` tag whose value is the Kafka service name.
+- Has termination protection enabled, so you can't delete it directly.
+
+Aiven manages this PostgreSQL service and automatically deletes it when you delete the
+linked Kafka service. Don't configure or manage it independently.
+
+### Maintenance behavior
+
 When you schedule or start maintenance for an Aiven Standard Kafka service that uses
 diskless topics, the internal Batch Coordinator is updated in the same maintenance window
 as the Kafka service. Maintenance details for both components are shown together in the
-service’s maintenance view in the Aiven Console.
+service’s maintenance view in the Aiven Console. References to internal components can
+appear during maintenance or upgrade flows, but you cannot manage them independently.
 
 ## Services with mixed topics: classic and diskless
 

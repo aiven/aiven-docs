@@ -61,27 +61,23 @@
 }
 
 .heroGrid {
-  display: block;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(340px, 34vw, 430px);
+  grid-template-areas:
+    'content prompt'
+    'form prompt';
+  gap: 1.9rem 3rem;
+  align-items: start;
 }
 
 .heroContent {
+  grid-area: content;
   max-width: 40rem;
   text-align: left;
 }
 
-.heroActionsRow {
-  margin-top: 1.9rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 2rem;
-}
-
-.heroAiCallout {
-  display: block;
-  flex: 0 0 auto;
-  width: clamp(300px, 32vw, 390px);
+.heroAgentPrompt {
+  grid-area: prompt;
 }
 
 .heroTitle {
@@ -128,6 +124,7 @@
 }
 
 .askAIForm {
+  grid-area: form;
   display: flex;
   align-items: stretch;
   gap: 12px;
@@ -189,10 +186,12 @@
     padding: clamp(1.25rem, 3.5vw, 2rem) 0 clamp(1.5rem, 4vw, 2.25rem);
   }
 
-  .heroActionsRow {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 1.5rem;
+  .heroGrid {
+    display: block;
+  }
+
+  .heroAgentPrompt {
+    margin-top: 1.5rem;
   }
 
   .heroContent {
@@ -200,12 +199,8 @@
   }
 
   .askAIForm {
-    flex: 0 0 auto;
+    margin-top: 1.5rem;
     max-width: none;
-  }
-
-  .heroAiCallout {
-    width: 100%;
   }
 
   .heroDecoBrace,

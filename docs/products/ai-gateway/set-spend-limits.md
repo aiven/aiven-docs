@@ -1,18 +1,16 @@
 ---
 title: Set spend limits
-early: true
+limited: true
 ---
 
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
-import RelatedPages from "@site/src/components/RelatedPages";
 
 Set spend limits to control AI gateway costs. You can set a cap at the organization level and override it for specific keys and users.
 
 If the limit is reached, all API calls are blocked until the limit resets
 at the end of the reset period. Requests that were already accepted
-before the limit was reached finish and are charged. Setting a limit to $0 USD
-refuses every request.
+before the limit was reached finish and are charged.
 
 ## Multi-level budgets
 
@@ -29,7 +27,7 @@ You can set spend limits at different levels:
 Custom limits can be set for individual keys and users. Keys and users that don't have
 a custom limit inherit their spend limit from the organization and project-level settings.
 
-## Set an organization spend limit
+## Set default limits for an organization
 
 <RequirementsPanel
   items={[
@@ -40,8 +38,8 @@ a custom limit inherit their spend limit from the organization and project-level
   ]}
 />
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="security"/>, click **AI gateway**.
+1. In your organization click **Admin**.
+1. Click <ConsoleLabel name="AI gateway"/>.
 1. Click **Configure**.
 1. Enter the **Spend limit** for the organization, API keys, or users.
 1. Select the **Reset period**.
@@ -58,14 +56,16 @@ a custom limit inherit their spend limit from the organization and project-level
   ]}
 />
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="security"/>, click **AI gateway**.
+1. In your organization click **Admin**.
+1. Click <ConsoleLabel name="AI gateway"/>.
 1. Find the project and click <ConsoleLabel name="actions"/> > **Change spend limit**.
 1. Enter the **Spend limit**.
 1. In the **Daily spend limit** and **Monthly spend limit**,
    select the organization default or custom.
-   Organization admin can also select **Unlimited**. This allows the project spend to
-   exceed the organization-level spend limit.
+   Organization admin can also select **Unlimited**. This allows project spend
+   to exceed the [project default spend limit](#set-default-limits-for-an-organization).
+   The organization spend limit still
+   caps the combined spend of all keys in the organization.
 1. Click **Save changes**.
 
 ## Set the spend limit for an API key
@@ -79,22 +79,18 @@ a custom limit inherit their spend limit from the organization and project-level
   ]}
 />
 
-You can override the organization spend limit by setting the spend limit
+You can override the default spend limit per API key by setting the spend limit
 for a specific key. Only users with the `role:organization:admin` role can set
-a spend limit that exceeds the organization-level setting.
+a spend limit that exceeds the organization default.
 
-1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="security"/>, click **AI gateway**.
+1. In your organization click **Admin**.
+1. Click <ConsoleLabel name="AI gateway"/>.
 1. Find the key and click <ConsoleLabel name="actions"/> > **Change spend limit**.
 1. Enter the **Spend limit**.
 1. In the **Daily spend limit** and **Monthly spend limit**,
    select the organization default or custom.
-   Organization admin can also select **Unlimited**. This allows the key spend to
-   exceed the organization-level spend limit.
+   Organization admin can also select **Unlimited**. This allows key spend to
+   exceed the [default spend limit per API key](#set-default-limits-for-an-organization).
+   The organization spend limit still caps the
+   combined spend of all keys in the organization.
 1. Click **Save changes**.
-
-<RelatedPages/>
-
-- [Manage AI gateway API keys](/docs/products/ai-gateway/api-keys)
-- [Permissions for AI gateway](/docs/products/ai-gateway/permissions)
-- [Track usage and spend](/docs/products/ai-gateway/metrics)

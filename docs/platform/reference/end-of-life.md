@@ -65,3 +65,10 @@ and data they hosted is inaccessible.
 
 The recommended alternative that offers high performance, scalability, and security is
 the managed, in-memory NoSQL database service: [Aiven for Valkey™](/docs/products/valkey).
+
+## Aiven for Apache Flink®
+
+**EOL date**: January 25, 2027
+
+After January 25, 2027, Aiven for Apache Flink services are no longer available,
+and data they hosted is inaccessible.

@@ -117,5 +117,5 @@ information, see [Agent permissions](/docs/tools/agents/permissions).
 - [Manage an agent](/docs/tools/agents/manage-agent)
 - [Manage integrations](/docs/tools/agents/manage-integrations)
 - [Agent permissions](/docs/tools/agents/permissions)
-- [AI tools on Aiven](/docs/ai-features)
+- [AI on Aiven](/docs/ai-features)
 - [Aiven MCP](/docs/tools/mcp-server)

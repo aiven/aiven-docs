@@ -85,7 +85,11 @@ export function Feature({title, Svg, description, to, accent}: FeatureItem) {
         </div>
         <div className={styles.bodyContainer}>
           <div className={styles.logo} data-home-feature-accent={accent}>
-            <Svg className={styles.featureSvg} role="img" />
+            <Svg
+              className={styles.featureSvg}
+              aria-hidden="true"
+              focusable="false"
+            />
           </div>
           <div className={styles.body}>
             <p>{description}</p>

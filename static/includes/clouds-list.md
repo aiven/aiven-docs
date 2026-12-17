@@ -244,6 +244,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
   </tr>
   <tr>
     <td>north america</td>
+    <td>aws-ca-west-1</td>
+    <td>Canada, Calgary: Calgary</td>
+  </tr>
+  <tr>
+    <td>north america</td>
     <td>aws-us-east-1</td>
     <td>United States, Virginia: N. Virginia</td>
   </tr>
@@ -827,6 +832,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>europe</td>
     <td>upcloud-pl-waw</td>
     <td>Europe, Poland: Warsaw</td>
+  </tr>
+  <tr>
+    <td>europe</td>
+    <td>upcloud-se-pit</td>
+    <td>Europe, Sweden: Pitea</td>
   </tr>
   <tr>
     <td>europe</td>

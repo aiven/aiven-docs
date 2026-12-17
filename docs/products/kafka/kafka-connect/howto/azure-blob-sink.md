@@ -13,10 +13,10 @@ The Azure Blob Storage sink connector moves data from Apache Kafka® topics to A
 
 Before you begin, make sure you have:
 
-- An
-  [Aiven for Apache Kafka® service](https://docs.aiven.io/docs/products/kafka/kafka-connect/howto/enable-connect)
-  with Kafka Connect enabled, or a
-  [dedicated Aiven for Apache Kafka Connect® service](https://docs.aiven.io/docs/products/kafka/kafka-connect/get-started#apache_kafka_connect_dedicated_cluster).
+- An [Aiven for Apache Kafka®
+  service](/docs/products/kafka/kafka-connect/howto/enable-connect)
+  with Kafka Connect enabled, or a [dedicated Aiven for Apache Kafka Connect®
+  service](/docs/products/kafka/kafka-connect/get-started#apache_kafka_connect_dedicated_cluster).
 - Access to an Azure Storage account and a container with the following:
   - Azure Storage connection string: Required to authenticate and
     connect to your Azure Storage account.
@@ -74,7 +74,7 @@ in the [Aiven Azure Blob Storage sink connector GitHub repository](https://githu
 
    Alternatively, to enable connectors:
 
-   1. Click <ConsoleLabel name="Service settings"/> in the sidebar.
+   1. In the sidebar, click <ConsoleLabel name="Service settings"/>.
    1. In the **Service management** section, click
       <ConsoleLabel name="Actions"/> > **Enable Kafka connect**.
 

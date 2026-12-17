@@ -31,6 +31,7 @@ For what each installation method means, see
 | pg_cron | 1.6 | 1.0, 1.1, 1.2, 1.3, 1.4, 1.4-1, 1.5, 1.6 | Trusted |
 | pg_partman | 5.5.1 | 5.5.1 | Trusted |
 | pg_prewarm | 1.2 | 1.1, 1.2 | Extension allowlist |
+| pg_stat_monitor | 2.4 | 2.0, 2.1, 2.2, 2.3, 2.4 | Trusted |
 | pg_stat_plans | 2.1 | 2.0, 2.1 | Trusted |
 | pg_stat_statements | 1.13 | 1.10, 1.11, 1.12, 1.13, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9 | Extension allowlist |
 | pg_trgm | 1.6 | 1.3, 1.4, 1.5, 1.6 | Trusted |
@@ -90,7 +91,7 @@ For what each installation method means, see
 | pg_partman | 5.5.1 | 5.5.1 | Trusted |
 | pg_prewarm | 1.2 | 1.1, 1.2 | Extension allowlist |
 | pg_repack | 1.5.2 | 1.5.2 | Extension allowlist |
-| pg_stat_monitor | 2.3 | 2.0, 2.1, 2.2, 2.3 | Extension allowlist |
+| pg_stat_monitor | 2.4 | 2.0, 2.1, 2.2, 2.3, 2.4 | Extension allowlist |
 | pg_stat_plans | 2.1 | 2.0, 2.1 | Trusted |
 | pg_stat_statements | 1.12 | 1.10, 1.11, 1.12, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9 | Extension allowlist |
 | pg_trgm | 1.6 | 1.3, 1.4, 1.5, 1.6 | Trusted |
@@ -156,7 +157,7 @@ For what each installation method means, see
 | pg_prewarm | 1.2 | 1.1, 1.2 | Extension allowlist |
 | pg_repack | 1.5.1 | 1.5.1 | Extension allowlist |
 | pg_similarity | 1.0 | 1.0 | Extension allowlist |
-| pg_stat_monitor | 2.1 | 2.0, 2.1 | Extension allowlist |
+| pg_stat_monitor | 2.4 | 2.0, 2.1, 2.2, 2.3, 2.4 | Extension allowlist |
 | pg_stat_statements | 1.11 | 1.10, 1.11, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9 | Extension allowlist |
 | pg_trgm | 1.6 | 1.3, 1.4, 1.5, 1.6 | Extension allowlist |
 | pgaudit | 17.0 | 17.0 | Extension allowlist |
@@ -384,8 +385,6 @@ For what each installation method means, see
 
 | Extension name | Default version | Supported versions | Installation method |
 |----------------|-----------------|--------------------|---------------------|
-| address_standardizer | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Extension allowlist |
-| address_standardizer_data_us | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Extension allowlist |
 | aiven_extras | 1.1.23 | 1.1.23 | Extension allowlist |
 | bloom | 1.0 | 1.0 | Extension allowlist |
 | bool_plperl | 1.0 | 1.0 | Extension allowlist |
@@ -417,17 +416,10 @@ For what each installation method means, see
 | pg_trgm | 1.5 | 1.3, 1.4, 1.5 | Extension allowlist |
 | pgaudit | 1.5.1 | 1.5.1 | Extension allowlist |
 | pgcrypto | 1.3 | 1.3 | Extension allowlist |
-| pgrouting | 4.0.1 | 3.1.3, 4.0.1 | Extension allowlist |
 | pgrowlocks | 1.2 | 1.2 | Extension allowlist |
 | pgstattuple | 1.5 | 1.4, 1.5 | Extension allowlist |
 | plperl | 1.0 | 1.0 | Extension allowlist |
 | plpgsql | 1.0 | 1.0 | Extension allowlist |
-| postgis | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Extension allowlist |
-| postgis_legacy | 3.3 | 3.3 | Extension allowlist |
-| postgis_raster | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Extension allowlist |
-| postgis_sfcgal | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Extension allowlist |
-| postgis_tiger_geocoder | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Trusted |
-| postgis_topology | 3.3.10 | 3.0.7, 3.1.13, 3.2.10, 3.3.10 | Extension allowlist |
 | postgres_fdw | 1.0 | 1.0 | Extension allowlist |
 | rum | 1.3 | 1.3 | Extension allowlist |
 | seg | 1.3 | 1.1, 1.2, 1.3 | Extension allowlist |

@@ -26,7 +26,7 @@ Start using Aiven for ClickHouse® by creating and configuring a service, connec
 <TabItem value="terraform" label="Terraform" default>
 
 - [Terraform installed](https://www.terraform.io/downloads)
-- A [personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- A [personal token](/docs/platform/howto/create_authentication_token)
 - [Docker](https://docs.docker.com/desktop/) installed
 
 </TabItem>
@@ -34,7 +34,7 @@ Start using Aiven for ClickHouse® by creating and configuring a service, connec
 
 - [Aiven Operator for Kubernetes®](https://aiven.github.io/aiven-operator/installation/helm.html)
   installed
-- A [personal token](https://docs.aiven.io/docs/platform/howto/create_authentication_token.html)
+- A [personal token](/docs/platform/howto/create_authentication_token)
 - A [Kubernetes secret](https://aiven.github.io/aiven-operator/authentication.html)
   storing your token
 - [Docker](https://docs.docker.com/desktop/) installed

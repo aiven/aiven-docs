@@ -1,7 +1,7 @@
 ---
 title: Use the REST API
 sidebar_label: REST API
-early: true
+limited: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
