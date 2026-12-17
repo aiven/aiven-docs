@@ -277,6 +277,8 @@ Pin the image by its digest. Tags are not supported.
 </TabItem>
 <TabItem value="cli" label="CLI">
 
+To deploy an application from a container image, run:
+
 ```bash
 avn service create example-app \
   --project PROJECT_NAME \
@@ -305,6 +307,9 @@ Replace the following:
 
 </TabItem>
 <TabItem value="api" label="API">
+
+To deploy an application from a container image, use the
+`POST /v1/project/{project}/service` endpoint:
 
 ```bash
 curl -sS -X POST \
