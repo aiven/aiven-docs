@@ -38,3 +38,7 @@
   margin: 4px 0 0;
   color: var(--aiven-adm-text-color);
 }
+
+.text p {
+  margin: 0;
+}

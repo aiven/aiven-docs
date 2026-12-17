@@ -5,6 +5,9 @@ keywords: [kafka free tier, kafka free, kafka trial]
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
+import KafkaFreeTierSunset from "@site/static/includes/kafka-free-tier-sunset.md";
+
+<KafkaFreeTierSunset/>
 
 Get started with Apache Kafka® at no cost. The Aiven for Apache Kafka® free tier is a fully managed service for learning, prototyping, and evaluation. No credit card is required.
 
