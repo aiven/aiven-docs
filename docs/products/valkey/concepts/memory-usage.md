@@ -209,13 +209,14 @@ accommodates temporary increases in memory use, particularly when Valkey forks
 to take a snapshot.
 
 For plans with a default `maxmemory` percentage of 70%, enabling
-[forkless save](#forkless-save) increases the percentage to 80%. Valkey still
-needs room for replication buffers and memory fragmentation.
+[forkless save](#forkless-save) increases the percentage to 80%. The remaining
+20% accommodates replication buffers and memory fragmentation.
 
 The [free tier](/docs/products/valkey/concepts/valkey-free-tier) uses a default
 percentage of 50%.
 
-Multi-node services also reserve 5% for the replication backlog.
+Aiven sets the replication backlog size to 5% of `maxmemory`, with a minimum of
+64 MiB and a maximum of 1 GiB.
 
 Optional components, service integrations, connection pools, and plugins can
 use additional memory. If a node runs low on memory, backups and monitoring
@@ -250,18 +251,20 @@ plan with a default memory percentage of 70% and forkless save disabled.
 | RAM reported by the operating system | 877 MiB |
 | Management overhead | 350 MiB |
 | RAM remaining after management overhead | 527 MiB |
-| Estimated `maxmemory` (70% of 527 MiB) | Approximately 369 MiB |
+| Headroom for temporary increases in memory use (30%) | 159 MiB |
+| Estimated `maxmemory` (70% of 527 MiB, rounded down) | 368 MiB |
 
 In this example, the RAM remaining after management overhead is lower than the
 plan RAM, so Aiven uses 527 MiB to calculate `maxmemory`. The resulting limit
-is approximately 36% of the RAM listed for the plan. The actual limit can vary
-by cloud provider and machine type.
+is approximately 36% of the RAM listed for the plan and 42% of the RAM reported
+by the operating system. The actual limit can vary by cloud provider and machine
+type.
 
 If the RAM remaining after management overhead exceeds the RAM listed for the
 plan, Aiven uses the plan RAM to calculate `maxmemory`.
 
-For example, a 1 GiB plan on a node that reports 4 GiB of RAM has an estimated
-`maxmemory` of 717 MiB (70% of 1 GiB).
+For example, a 1 GiB plan on a node that reports 4 GiB of RAM has a `maxmemory`
+of 716 MiB (70% of 1 GiB, rounded down).
 
 When you choose a service plan, account for management overhead and the memory
 Valkey requires for its operations.
