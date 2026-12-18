@@ -7,7 +7,7 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 
 You can change the cloud provider or region of an Aiven Runtime application.
-Changing the cloud triggers a redeployment of the branch's deployed commit.
+Changing the cloud triggers a redeployment of the deployed commit or image.
 
 <RequirementsPanel
   items={[
