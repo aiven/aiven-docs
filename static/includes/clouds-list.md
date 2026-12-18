@@ -149,6 +149,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
   </tr>
   <tr>
     <td>asia-pacific</td>
+    <td>aws-ap-east-2</td>
+    <td>Taiwan, Taipei: Taipei</td>
+  </tr>
+  <tr>
+    <td>asia-pacific</td>
     <td>aws-ap-northeast-1</td>
     <td>Asia, Japan: Tokyo</td>
   </tr>
@@ -181,6 +186,16 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>asia-pacific</td>
     <td>aws-ap-southeast-3</td>
     <td>Asia, Jakarta: Jakarta</td>
+  </tr>
+  <tr>
+    <td>asia-pacific</td>
+    <td>aws-ap-southeast-5</td>
+    <td>Malaysia, Kuala Lumpur: Kuala Lumpur</td>
+  </tr>
+  <tr>
+    <td>asia-pacific</td>
+    <td>aws-ap-southeast-7</td>
+    <td>Thailand, Bangkok: Bangkok</td>
   </tr>
   <tr>
     <td>australia</td>
@@ -238,6 +253,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>Europe, France: Paris</td>
   </tr>
   <tr>
+    <td>middle east</td>
+    <td>aws-il-central-1</td>
+    <td>Israel, Tel Aviv: Tel Aviv</td>
+  </tr>
+  <tr>
     <td>north america</td>
     <td>aws-ca-central-1</td>
     <td>Canada, Quebec: Canada Central</td>
@@ -246,6 +266,11 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
     <td>north america</td>
     <td>aws-ca-west-1</td>
     <td>Canada, Calgary: Calgary</td>
+  </tr>
+  <tr>
+    <td>north america</td>
+    <td>aws-mx-central-1</td>
+    <td>Mexico, Querétaro: Querétaro</td>
   </tr>
   <tr>
     <td>north america</td>
