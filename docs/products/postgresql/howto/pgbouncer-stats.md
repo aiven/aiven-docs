@@ -93,7 +93,7 @@ To get the PgBouncer URI, you can use either the
 
 1. Log in to the [Aiven Console](https://console.aiven.io/), and go to your
    organization, project, and service.
-1. Click <ConsoleLabel name="pools"/>.
+1. In <ConsoleLabel name="datamanagement"/>, click **Connection pools**.
 1. Click the pool name, or click <ConsoleLabel name="actions"/> >
    <ConsoleLabel name="viewdetails"/>.
 1. Copy the URI from **Primary Connection URI**.

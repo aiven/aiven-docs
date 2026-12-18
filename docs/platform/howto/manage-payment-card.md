@@ -24,7 +24,7 @@ assign it to different billing groups. You must be an
 [organization admin](/docs/platform/concepts/permissions#organization-roles-and-permissions)
 to access this feature.
 
-1. Click **Billing**.
+1. On the **Home** page, click <ConsoleLabel name="billing"/>.
 1. Click <ConsoleLabel name="paymentmethods"/>.
 1. Click **Add card**.
 1. Enter the credit card details and click **Add card**.
@@ -36,7 +36,7 @@ to access this feature.
 To delete a credit card,
 [remove it from all billing groups](/docs/platform/howto/use-billing-groups) first.
 
-1. Click **Billing**.
+1. On the **Home** page, click <ConsoleLabel name="billing"/>.
 1. Click <ConsoleLabel name="paymentmethods"/>.
 1. On the **Cards** tab, find the card to delete.
 1. Click <ConsoleLabel name="delete"/>.

@@ -26,7 +26,7 @@ Create a project VPC using a tool of your choice:
 <Tabs groupId="group1">
 <TabItem value="console" label="Aiven Console" default>
 1.  Log in to [Aiven Console](https://console.aiven.io/), go to your project page, and
-    click <ConsoleLabel name="vpcs"/> in the sidebar.
+    click <ConsoleLabel name="projectvpcs"/>.
 
 1.  On the **Virtual private clouds** page, click **Create VPC**.
 
@@ -116,7 +116,7 @@ Delete a project VPC using a tool of your choice:
 <TabItem value="console" label="Aiven Console" default>
 
 1. Log in to [Aiven Console](https://console.aiven.io/), and go to your project.
-1. Click <ConsoleLabel name="vpcs"/> in the sidebar.
+1. Click <ConsoleLabel name="projectvpcs"/>.
 1. On the **Virtual private clouds** page, find a VPC to be deleted and click
    <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete"/>.
 1. In the **Confirmation** window, click **Delete VPC**.

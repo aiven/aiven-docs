@@ -15,8 +15,8 @@ Data API is in <EarlyBadge/>.
 :::
 
 To manage Data API, open your Aiven for PostgreSQL® service in the
-[Aiven Console](https://console.aiven.io/login) and click
-<ConsoleLabel name="connect"/> > **Data API**.
+[Aiven Console](https://console.aiven.io/login). In
+<ConsoleLabel name="datamanagement"/>, click **Data API**.
 
 ## Check the status
 

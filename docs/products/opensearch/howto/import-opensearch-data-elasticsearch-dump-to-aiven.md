@@ -82,5 +82,5 @@ elasticdump \
 ```
 
 When the dump is completed, you can check that the index is available in
-the OpenSearch service you send it to. You will be able to find it under
-**Indexes** in the <ConsoleLabel name="data"/> section in your Aiven Console.
+the OpenSearch service you send it to. To find it, open your service in the Aiven Console
+and click <ConsoleLabel name="opensearchindexes"/>.

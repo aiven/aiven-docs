@@ -14,7 +14,7 @@ To create a MySQL® database:
 2.  In the **Services** page, select an Aiven for MySQL service for
     where to create a database.
 
-3.  In your service's page, in the <ConsoleLabel name="connect"/> section, click **Databases**.
+3.  In your service's page, click <ConsoleLabel name="databases"/>.
 
 4.  In the **Databases** view, select **Create database**.
 

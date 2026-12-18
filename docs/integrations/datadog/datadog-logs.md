@@ -17,7 +17,8 @@ This integration uses TCP endpoints to send logs to Datadog.
 You can use the same integration endpoint for multiple services.
 
 
-1.  In the project, click <ConsoleLabel name="integration endpoints"/>.
+1.  Go to your project.
+1.  In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1.  Click **Add endpoint**.
 1.  Click **Syslog**, and click **Next**.
 1.  Enter an **Endpoint name**.

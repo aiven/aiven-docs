@@ -16,7 +16,7 @@ each plan keeps, see
 
 To restore a backup:
 
-<ForkService backupsNav={<>in the <ConsoleLabel name="backups"/> section, click <b>Backup management</b></>}/>
+<ForkService backupsNav={<>in <ConsoleLabel name="backupsandrecovery"/>, click <b>Backup management</b></>}/>
 
 Once the new service is running, change your application's
 connection settings to point to it and power off the original service.

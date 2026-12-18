@@ -27,7 +27,8 @@ You can create projects in your organization or its organizational units.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  Click <ConsoleLabel name="Projects"/> and select **Create project**.
+1.  On the **Home** page, click <ConsoleLabel name="Projects"/> and select
+    **Create project**.
 1.  Enter a name for the project.
 1.  Select an organization or organizational unit to add the project to.
 1.  Select a [billing group](/docs/platform/howto/use-billing-groups).
@@ -139,8 +140,10 @@ Services in the project continue running during the move.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  In the organization with the project, click **Admin**.
-1.  Click <ConsoleLabel name="Projects"/> and find the project to move.
+1.  On the **Home** page of the organization with the project, click
+     <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="organization"/>, click **Projects**, and find the project to
+    move.
 1.  Click <ConsoleIcon name="more"/> > <ConsoleLabel name="Move project"/>.
 1.  Select the organization or organizational unit to move the project to.
 1.  Select a **Billing group**.

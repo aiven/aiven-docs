@@ -21,8 +21,8 @@ Send your Aiven service logs to the AWS CloudWatch using the [Aiven Console](htt
 Start by configuring the link between the Aiven service and the AWS
 CloudWatch. This setup only needs to be done once.
 
-1.  In your project in the [Aiven Console](https://console.aiven.io/), click
-    <ConsoleLabel name="integration endpoints"/>.
+1.  Go to your project in the [Aiven Console](https://console.aiven.io/).
+1.  In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1.  Click **Add endpoint**.
 1.  Click **Amazon CloudWatch Logs**, and click **Next**.
 1.  Configure the settings for the new endpoint:

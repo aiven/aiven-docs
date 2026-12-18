@@ -24,7 +24,8 @@ Collect these values for the connection:
 Start by setting up an external service integration for Elasticsearch.
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
-1.  In the project, click <ConsoleLabel name="integration endpoints"/>.
+1.  Go to your project.
+1.  In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1.  Click **Add endpoint**.
 1.  Click **External Elasticsearch**, and click **Next**.
 1.  Set a preferred endpoint name, we'll call it `CONNECTION_NAME`
