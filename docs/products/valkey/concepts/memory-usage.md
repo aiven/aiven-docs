@@ -39,16 +39,9 @@ of the eviction policy you use.
 
 ## High memory and high change rate behavior
 
-For most service plans, Aiven sets `maxmemory` to 70% of the usable RAM by
-default. Usable RAM is the smaller of the RAM remaining after management
-overhead and the RAM listed for the plan.
-
-For plans with a default `maxmemory` percentage of 70%, enabling
-[forkless save](#forkless-save) increases the percentage to 80%.
-
-For more information about how Aiven calculates `maxmemory` and an example of
-how management overhead affects smaller plans, see
-[Service memory limits](#service-memory-limits).
+Aiven sets `maxmemory` below the total RAM of the node. For more information
+about how Aiven calculates `maxmemory` and how management overhead affects
+smaller plans, see [Service memory limits](#service-memory-limits).
 
 The RAM that Aiven doesn't assign to `maxmemory` gives Valkey room for
 temporary increases in memory use. When forkless save is off, the primary process
@@ -111,12 +104,9 @@ Forkless save lets Valkey take RDB snapshots and send a full copy of the dataset
 to a replica without forking the primary process. This avoids the fork pause and
 the copy-on-write memory spike as data changes.
 
-For plans with a default `maxmemory` percentage of 70%, turning on forkless save
-raises the percentage to 80%. This gives your dataset more room on the same service plan.
-Forkless save is off by default.
-
-For more information about how Aiven calculates `maxmemory`, see
-[Service memory limits](#service-memory-limits).
+Turning on forkless save increases the default `maxmemory` percentage. This gives
+your dataset more room on the same service plan. Forkless save is off by default.
+For the percentages, see [Service memory limits](#service-memory-limits).
 
 When you turn on forkless save, Aiven turns off replication compression and
 dual-channel replication so that full replica synchronizations can run without
