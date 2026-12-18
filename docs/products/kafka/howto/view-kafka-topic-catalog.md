@@ -5,14 +5,15 @@ early: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 The [Aiven for Apache Kafka® topic catalog](/docs/products/kafka/concepts/topic-catalog-overview) offers a user-friendly interface to manage your Apache Kafka topics within your Aiven for Apache Kafka services.
 
 ## Access the topic catalog
 
-1. Log in to the [Aiven console](https://console.aiven.io/).
-1. Click **Tools**.
-1. Select **Apache Kafka governance operations**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka topic catalog**.
+
+   If governance is enabled, click **Kafka governance** instead. That opens the topic catalog.
 
 ## Browse the topic catalog
 

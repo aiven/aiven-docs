@@ -54,7 +54,7 @@ efficiency.
 
 You can view the size of each partition by selecting the
 [topic](/docs/products/kafka/howto/create-topic) in the
-<ConsoleLabel name="manage stream" /> > **Topics** list and opening the **Partitions**
+**Topics** list in <ConsoleLabel name="streammanagement"/> and opening the **Partitions**
 tab in the [Aiven Console](https://console.aiven.io/).
 
 ## Balance between throughput and latency

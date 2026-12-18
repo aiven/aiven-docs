@@ -16,9 +16,8 @@ You must be a member of the **owner group** of the access to rotate.
 
 ## Request a credential rotation
 
-1. In the [Aiven Console](https://console.aiven.io/), go to
-   **Tools > Apache Kafka governance operations**.
-1. In the sidebar, click <ConsoleLabel name="Streaming catalog"/> > **Access overview**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. In <ConsoleLabel name="streamingcatalog"/>, click **Access overview**.
 1. In the **Access overview** page, locate the service user for which you need
    credentials.
 1. Click <ConsoleLabel name="actions"/> > **Request credential rotation**.
@@ -37,8 +36,8 @@ After you submit a rotation request:
 
 ## Approve a credential rotation
 
-1. Go to **Tools > Apache Kafka governance operations**.
-1. In the sidebar, click **Approvals**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. Click <ConsoleLabel name="approvals"/>.
 1. Find the request with type **Rotate credentials**.
 1. Click the request to view details.
 1. Click **Approve** or **Decline**.
@@ -51,9 +50,9 @@ Another member of the owner group must approve the request.
 
 After your request is approved, you can download the new credentials.
 
-1. Open the request from the email notification or go to
-   **Tools > Apache Kafka governance operations**.
-1. In the sidebar, click <ConsoleLabel name="streamingcatalog" /> > **Access overview**.
+1. Open the request from the email notification, or on the **Home** page, in
+   <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. In <ConsoleLabel name="streamingcatalog"/>, click **Access overview**.
 1. Locate the service user related to your request.
 1. Click <ConsoleLabel name="actions" /> > **Review credentials**.
 1. In the confirmation dialog, click **Show credentials**.

@@ -247,6 +247,60 @@ export default function ConsoleLabel({name}): ReactElement {
           <ConsoleIconWrapper icon={ConsoleIcons.database} /> <b>Data</b>
         </>
       );
+    case 'streammanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.database02} />{' '}
+          <b>Stream management</b>
+        </>
+      );
+    case 'monitoring':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.timelineAreaChart} />{' '}
+          <b>Monitoring</b>
+        </>
+      );
+    case 'queriesandanalysis':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.queriesStatistics} />{' '}
+          <b>Queries and analysis</b>
+        </>
+      );
+    case 'configurationbackups':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.dbBackup} />{' '}
+          <b>Configuration backups</b>
+        </>
+      );
+    case 'kafkamanagement':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.kafkaTopic} />{' '}
+          <b>Kafka management</b>
+        </>
+      );
+    case 'networking':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.globeNetwork} />{' '}
+          <b>Networking</b>
+        </>
+      );
+    case 'servicetools':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.clickTools} /> <b>Service tools</b>
+        </>
+      );
+    case 'admin':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.cog} /> <b>Admin</b>
+        </>
+      );
     case 'overview':
       return (
         <>
@@ -429,6 +483,18 @@ export default function ConsoleLabel({name}): ReactElement {
       return (
         <>
           <ConsoleIconWrapper icon={ConsoleIcons.key} /> <b>ACL</b>
+        </>
+      );
+    case 'acls':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.key} /> <b>ACLs</b>
+        </>
+      );
+    case 'quotas':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.settings} /> <b>Quotas</b>
         </>
       );
     case 'access&control':
@@ -714,12 +780,14 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'tieredstorage':
       return (
         <>
-          <b>Tiered storage</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.tiered} />{' '}
+          <b>Storage</b>
         </>
       );
     case 'inklessstorage':
       return (
         <>
+          <ConsoleIconWrapper icon={ConsoleIcons.tiered} />{' '}
           <b>Storage</b>
         </>
       );

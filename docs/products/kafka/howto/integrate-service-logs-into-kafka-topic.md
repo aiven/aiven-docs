@@ -32,7 +32,7 @@ create a Kafka topic where to receive the logs.
 
 1.  Log in to [Aiven console](https://console.aiven.io) and select your
     source PostgreSQL service.
-1.  In the sidebar, click <ConsoleLabel name="connect" /> > **Integrations**.
+1.  Click <ConsoleLabel name="integrations"/>.
 1.  In **Aiven services**, select **Apache Kafka Logs**.
 1.  Select the destination Kafka service (or external Kafka integration)
     and select **Continue**.
@@ -43,7 +43,7 @@ create a Kafka topic where to receive the logs.
 
 1.  Access your destination Apache Kafka service.
 
-1.  Select <ConsoleLabel name="manage stream" /> > **Topics** from the left sidebar and
+1.  In <ConsoleLabel name="streammanagement"/>, click **Topics** and
     locate the topic you specified to send logs.
 
 1.  From the **Topic info** screen, select **Messages**.

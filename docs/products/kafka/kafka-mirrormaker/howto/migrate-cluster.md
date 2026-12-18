@@ -161,9 +161,9 @@ cluster.
    - **Enable**: Starts the replication when you create the flow.
 
 1. Click **Create**.
-1. In the target service, click <ConsoleLabel name="managestream"/> >
-   <ConsoleLabel name="topics"/> and confirm that the topics appear with the expected
-   names.
+1. In the target service, in <ConsoleLabel name="streammanagement"/>, click
+   **Topics**.
+1. Confirm that the topics appear with the expected names.
 
 After you enable the flow, MirrorMaker 2 checks the source cluster at regular intervals.
 It replicates new topics that match your patterns.

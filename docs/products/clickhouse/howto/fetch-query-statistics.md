@@ -44,7 +44,7 @@ LIMIT 10
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and choose your Aiven for
    ClickHouse service.
-1. In the service sidebar, click <ConsoleLabel name="observe"/> > **Query statistics**.
+1. In <ConsoleLabel name="queriesandanalysis"/>, click **Query statistics**.
 1. View and analyze query statistics in the dashboard.
 
 ## Use the Aiven API

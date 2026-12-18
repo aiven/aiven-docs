@@ -85,7 +85,7 @@ on a table level either in the [Aiven Console](https://console.aiven.io/) or the
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and choose the Aiven for
     ClickHouse service that includes a table to edit.
-1.  In the service sidebar, click <ConsoleLabel name="data"/> > **Databases and tables**.
+1.  Click <ConsoleLabel name="databases"/>.
 1.  Find a database including the table to be edited, and expand the database using
     <ConsoleLabel name="downarrow"/> to display tables inside it.
 1.  Find the table and click:

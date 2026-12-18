@@ -107,7 +107,7 @@ To create a Kafka Connect connector:
     the Aiven for Apache Kafka® or Aiven for Apache Kafka Connect®
     service where the connector needs to be defined.
 
-2.  Select <ConsoleLabel name="manage stream" /> > **Connectors** from the left sidebar.
+2.  Click <ConsoleLabel name="connectors"/>.
 
 3.  Select **Create New Connector**, it is enabled only for
     services
@@ -140,7 +140,7 @@ To create a Kafka Connect connector:
     enable the `kafka.auto_create_topics_enable` advanced parameter.
     :::
 
-9.  Verify the connector status under <ConsoleLabel name="manage stream" /> > **Connectors**
+9.  Verify the connector status under <ConsoleLabel name="connectors"/>
 
 10. Verify the presence of the data in the target Apache Kafka topic
     coming from the MongoDB dataset. The topic name is equal to the

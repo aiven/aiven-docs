@@ -91,7 +91,7 @@ create a topic and test producing and consuming messages. For example:
 <TabItem value="classic-service" label="Classic Kafka service" default>
 
 1. In the [Aiven Console](https://console.aiven.io/), select the Aiven for Apache Kafka service.
-1. In the sidebar, click <ConsoleLabel name="manage stream" /> > **Topics**.
+1. In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 1. Click **Create topic**.
 1. Enter a name in the **Topic** field.
 1. Optional: Turn on **Enable advanced configurations** to set values such as
@@ -109,7 +109,7 @@ create a topic and test producing and consuming messages. For example:
 <TabItem value="inkless-service" label="Standard Kafka service">
 
 1. In the [Aiven Console](https://console.aiven.io/), select the Aiven for Apache Kafka service.
-1. In the sidebar, click <ConsoleLabel name="manage stream" /> > **Topics**.
+1. In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 1. Click **Create topic**.
 1. Enter a name in the **Topic** field.
 1. In **Topic type**, select one of the following:
@@ -134,8 +134,7 @@ create a topic and test producing and consuming messages. For example:
 </TabItem>
 </Tabs>
 
-After creation, the topic appears on the <ConsoleLabel name="manage stream" /> >
-**Topics** page.
+After creation, the topic appears on the **Topics** page in <ConsoleLabel name="streammanagement"/>.
 The **Topic type** column shows **Classic** or **Diskless**.
 
 :::tip

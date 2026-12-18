@@ -23,7 +23,7 @@ To enable automatic restart for an existing connector:
 
 1. In the [Aiven Console](https://console.aiven.io/), select the Aiven for Apache Kafka
    or Aiven for Apache Kafka Connect service where the connector is defined.
-1. Select <ConsoleLabel name="manage stream" /> > **Connectors** from the sidebar.
+1. Click <ConsoleLabel name="connectors"/>.
 1. Open the connector to update.
 1. Select the **Aiven** tab.
 1. For **Automatic restart**, select **True**.

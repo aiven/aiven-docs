@@ -48,8 +48,8 @@ The approvals page displays the following key elements:
 
 ## Approve or decline requests
 
-1. Access the [Aiven console](https://console.aiven.io/), and click
-   **Tools** > **Governance** > **<ConsoleLabel name="Approvals"/>**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. Click <ConsoleLabel name="approvals"/>.
 1. Click a topic to open the **Review request** pane.
 1. Review the request details.
 1. Do one of the following:

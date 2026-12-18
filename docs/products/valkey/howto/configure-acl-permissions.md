@@ -27,7 +27,7 @@ To create a user and configure ACLs using the Aiven Console:
 
 1. Log in to [Aiven Console](https://console.aiven.io/), select your project, and
    select your Aiven for Valkey service.
-1. Click **Users** from the left sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. Click **Create user**, and provide the following details:
    - **Username:** Enter a username for the user.
    - **Categories:** Define the command categories accessible to the user.
@@ -210,14 +210,14 @@ ACL rules, duplicate the user, or delete the user. To configure custom ACL rules
 
 ### Reset password
 
-1. Click **Users** from the left sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. Find the user whose password needs to be reset and
    Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="reset password"/>.
 1. Confirm the password reset by clicking **Reset** on the confirmation dialog.
 
 ### Edit ACL rules
 
-1. Click **Users** from the left sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. Find the user whose ACL rules require editing and
    Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="edit ACL rules"/>.
 1. In the **Edit access control** dialog, update the ACL rules. On Valkey 9.1 and later,
@@ -230,7 +230,7 @@ resource, and then apply the configuration.
 
 ### Duplicate user
 
-1. Click **Users** from the left sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. Locate the user you wish to duplicate and
    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="duplicate user"/>.
 1. Enter a name for the new user in the **Duplicate user** dialog.
@@ -240,7 +240,7 @@ The new user has the same ACL rules as the original user, including database acc
 
 ### Delete user
 
-1. Click **Users** from the left sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. Find the user you intend to delete and
    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete user"/>.
 1. Confirm the deletion by clicking **Delete** on the confirmation dialog.
