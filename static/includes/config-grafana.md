@@ -317,7 +317,7 @@ import Link from '@docusaurus/Link'
     <tr>
       <td>
         <div className="param"><p className="name"><Link id="dashboard_previews_enabled"/><Link to="#dashboard_previews_enabled"><strong>dashboard_previews_enabled</strong></Link></p><p><code className="type">boolean</code></p></div>
-        <p className="title">(DEPRECATED) Enable dashboard previews</p><div className="description"><p>DEPRECATED: dashboard previews were removed from Grafana upstream, so this setting no longer enables browsing of dashboards in grid (pictures) mode. On Grafana 11 and 12 it only enables the bundled image renderer plugin, which is not shipped with Grafana 13 and onward.</p></div>
+        <p className="title">(DEPRECATED) Enable dashboard previews</p><div className="description"><p>DEPRECATED: setting has no effect. Dashboard previews were removed from Grafana upstream, and Aiven for Grafana no longer ships the image renderer plugin that this setting used to enable.</p></div>
       </td>
     </tr>
     <tr>
