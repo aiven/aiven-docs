@@ -16,6 +16,6 @@ You can download monthly invoices from the Aiven Console in PDF or CSV format.
 	]}
 />
 
-1. Click **Billing**.
+1. On the **Home** page, click <ConsoleLabel name="billing"/>.
 1. Click <ConsoleLabel name="invoices"/>.
 1. Click <ConsoleLabel name="Actions"/> > **Download PDF** or **Download CSV**.

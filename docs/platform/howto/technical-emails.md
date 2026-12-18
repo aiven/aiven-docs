@@ -6,6 +6,8 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import RelatedPages from "@site/src/components/RelatedPages";
+import {ConsoleIcon} from "@site/src/components/ConsoleIcons";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 To stay up to date with the latest information about services and projects, you can set service and project contacts to receive email notifications.
 
@@ -40,7 +42,7 @@ project or service notifications.
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  In the project, click **Settings**.
+1.  In the project, click <ConsoleLabel name="projectsettings"/>.
 1.  On the **Notifications** tab, select the project contacts that you
     want to receive email notifications.
 1.  Click **Save changes**.
@@ -68,11 +70,10 @@ Use the `technical_emails` attribute in
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1.  In the service, click **Service settings**.
-1.  In the **Service status** section, open the menu in the top right
-    and select **Change service contacts**.
-1.  Select the contacts that should receive email notifications for
-    this service.
+1.  In the service, click <ConsoleLabel name="servicesettings"/>.
+1.  In the **Service status** section,
+    click <ConsoleLabel name="actions"/> > **Change service contacts**.
+1.  Select the contacts for this service.
 1.  Click **Save**.
 
 </TabItem>

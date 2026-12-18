@@ -54,7 +54,7 @@ sales taxes, depending on the local tax legislation of the customer.
 	]}
 />
 
-1.  Click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billinggroups"/>.
 1.  Find the billing group to update and click **Details**.
 1.  Click **Billing details**.
