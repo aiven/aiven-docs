@@ -36,7 +36,7 @@ To access tiered storage status information:
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and choose your Aiven for
    ClickHouse service.
-1. In the service sidebar, click <ConsoleLabel name="data"/> > **Databases and tables**.
+1. Click <ConsoleLabel name="databases"/>.
 1. Open the database and table that you want to check.
 1. Click <ConsoleLabel name="actions"/> > <ConsoleLabel name="viewdetails"/> >
    **Tiered storage**.

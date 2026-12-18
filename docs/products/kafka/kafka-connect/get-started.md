@@ -59,7 +59,7 @@ integration from the Kafka service.
 
 1. Log in to the [Aiven Console](https://console.aiven.io) and open the
    **Aiven for Apache Kafka** service.
-1. In the left sidebar, click <ConsoleLabel name="manage stream" /> > **Connectors**.
+1. Click <ConsoleLabel name="connectors"/>.
    - For Classic Kafka services, click **Integrate standalone service**.
    - For Standard Kafka services, click **Create Kafka Connect**.
 1. In the Kafka Connect integration dialog, do one of the following:

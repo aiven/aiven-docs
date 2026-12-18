@@ -22,11 +22,10 @@ When you request access to an Apache Kafka topic, the following happens:
 You can view the service user and ACLs in the following locations in the
 [Aiven Console](https://console.aiven.io/):
 
-- Select your **Aiven for Apache Kafka** service. In the sidebar,
-  click <ConsoleLabel name="Access & Control" /> > **ACL** or
-  <ConsoleLabel name="Access & Control" /> > **Users**.
-- Click **Tools** > **Apache Kafka governance operations**. In the sidebar,
-  click <ConsoleLabel name="streamingcatalog" /> > **Access**.
+- On your Aiven for Apache Kafka service, click <ConsoleLabel name="acls"/> or
+  <ConsoleLabel name="users"/>.
+- On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+  In <ConsoleLabel name="streamingcatalog"/>, click **Access overview**.
 
 ## Prerequisites
 
@@ -56,9 +55,7 @@ You can view the service user and ACLs in the following locations in the
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
-1. In the [Aiven console](https://console.aiven.io/),
-   click **Tools** > **Apache Kafka governance operations**.
-1. In the sidebar, click <ConsoleLabel name="Streaming catalog"/> > **Topics**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka topic catalog**.
 1. Click the topic you need access to.
 1. In the Topic details panel, click **Request access**.
 1. Fill in the **Request access** form:
@@ -181,8 +178,7 @@ service user.
 For security reasons, access certificates and access keys are shown only once to limit
 exposure and prevent unauthorized access. To access credentials later or perform tasks
 like resetting credentials, go to the
-**Aiven for Apache Kafka** service page > <ConsoleLabel name="Access & Control" /> >
-<ConsoleLabel name="serviceusers" />.
+**Aiven for Apache Kafka** service page > <ConsoleLabel name="users"/>.
 For more information, see [Manage service users](/docs/products/kafka/howto/add-manage-service-users#manage-users).
 
 This approach:
@@ -195,9 +191,8 @@ This approach:
 
 ### Steps to view and download credentials
 
-1. Access the [Aiven console](https://console.aiven.io/) and go to
-   **Tools > Apache Kafka governance operations**.
-1. In the sidebar, click <ConsoleLabel name="Streaming catalog"/> > **Access overview**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. In <ConsoleLabel name="streamingcatalog"/>, click **Access overview**.
 1. In the **Access overview** page, locate the service user for which you need
    credentials.
 1. Click <ConsoleLabel name="actions"/> > **View credentials**.

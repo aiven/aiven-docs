@@ -31,7 +31,7 @@ using the Aiven Console have tiered storage enabled by default.
 
 1. Access the [Aiven Console](https://console.aiven.io/), select your project,
    and select your Aiven for Apache Kafka service.
-1. Click <ConsoleLabel name="manage stream" /> > **Topics**.
+1. In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 
 1. Either add a new topic with tiered storage or modify an existing one:
    - To add a new topic, click **Add topic**.

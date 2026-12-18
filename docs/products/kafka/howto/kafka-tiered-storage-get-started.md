@@ -35,14 +35,14 @@ Enable tiered storage for your Aiven for Apache Kafka service to set up the nece
 Configure tiered storage for specific topics to control your data storage.
 
 - Follow the instructions to [enable and configure tiered storage for topics](/docs/products/kafka/howto/configure-topic-tiered-storage).
-- On the <ConsoleLabel name="manage stream" /> > **Topics** page,
+- On the **Topics** page in <ConsoleLabel name="streammanagement"/>,
   topics using tiered storage display **Active** in the **Tiered storage** column.
 
 ## Step 3: Monitor storage usage
 
 Monitor storage usage for your Aiven for Apache Kafka® service.
 
-- Open <ConsoleLabel name="observe" /> > **Tiered storage**.
+- Open <ConsoleLabel name="tieredstorage"/>.
 - Review billing, retention settings, and storage usage details.
 
 ## Related Pages

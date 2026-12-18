@@ -33,8 +33,8 @@ The **group requests** page displays the following key elements:
 
 To view and track requests made by you and other members of your group:
 
-- Access the [Aiven console](https://console.aiven.io/) and click
-   **Tools** > **Governance** > **<ConsoleLabel name="Group requests"/>**.
+- On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**,
+  then click <ConsoleLabel name="grouprequests"/>.
 - Use the search bar to find specific requests by topic name.
 - Filter requests by type, status, requester, and group.
 - Click the topic name to view detailed information about the request.
@@ -44,8 +44,8 @@ To view and track requests made by you and other members of your group:
 You can only delete requests you have created. You can view requests from other group
 members but cannot delete them.
 
-1. Access the [Aiven console](https://console.aiven.io/) and click
-   **Tool** > **Governance** > **<ConsoleLabel name="Group requests"/>**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. Click <ConsoleLabel name="grouprequests"/>.
 1. Click the topic name to delete.
 1. In the **Review request** pane, click **Delete**.
 

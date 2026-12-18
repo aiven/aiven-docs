@@ -31,7 +31,7 @@ collected metrics.
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and choose your Aiven for
     ClickHouse service.
-1.  In the service sidebar, click <ConsoleLabel name="data"/> > **Integrations**.
+1.  Click <ConsoleLabel name="integrations"/>.
 1.  In the **Aiven services** section, click **Store Metrics**.
 1.  In the **Metrics integration** window:
     1.  Choose either a new or existing Aiven for Metrics or Aiven for PostgreSQL service.

@@ -75,7 +75,7 @@ Set the cleanup policy on one topic. The topic setting overrides the service def
 <TabItem value="console" label="Console" default>
 
 1. In the [Aiven Console](https://console.aiven.io/), open your Aiven for Apache Kafka service.
-1. Click <ConsoleLabel name="manage stream" /> > **Topics**.
+1. In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 1. Click the topic name to open the **Topic info** screen, and click **Modify**.
 1. In **Cleanup policy**, click **`compact`**.
 1. Click **Update**.

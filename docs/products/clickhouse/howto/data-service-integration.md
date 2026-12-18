@@ -20,7 +20,7 @@ Connect your Aiven for ClickHouse® service with another Aiven-managed service o
 
 ## Create Apache Kafka integrations
 
-:::tip
+:::tip[Managed databases integrations]
 Learn about [managed databases integrations](/docs/products/clickhouse/concepts/data-integration-overview#managed-databases-integration).
 :::
 
@@ -28,7 +28,7 @@ Make Apache Kafka data available in Aiven for ClickHouse using the Kafka engine:
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and choose the Aiven for
    ClickHouse service that you want to integrate with a data source.
-1. In the service sidebar, click <ConsoleLabel name="data"/> > **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. On the **Integrations** page, go to the **Data sources** section and click
    **Apache Kafka**.
 
@@ -42,7 +42,7 @@ Make Apache Kafka data available in Aiven for ClickHouse using the Kafka engine:
 
    1. Select a data source to integrate with, and click **Continue**.
 
-      :::note
+      :::note[Data source not listed]
       If a data source to integrate with is not available on the list, click one of the
       following:
       - **Create service**: to create an Aiven-managed data service to integrate with
@@ -53,7 +53,7 @@ Make Apache Kafka data available in Aiven for ClickHouse using the Kafka engine:
       for ClickHouse. Enter **Table name**, **Consumer group name**, **Topics**, **Data
       format**, and **Table columns**. Click **Save table details**.
 
-      :::note
+      :::note[Kafka table limits and options]
       - You can have up to 400 such tables for receiving and sending messages from multiple
         topics.
       - To query the tables, use the following statement:
@@ -73,7 +73,7 @@ Make Apache Kafka data available in Aiven for ClickHouse using the Kafka engine:
 
 ## Create PostgreSQL integrations
 
-:::tip
+:::tip[Managed databases integrations]
 Learn about [managed databases integrations](/docs/products/clickhouse/concepts/data-integration-overview#managed-databases-integration).
 :::
 
@@ -81,7 +81,7 @@ Make PostgreSQL data available in Aiven for ClickHouse using the PostgreSQL engi
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and choose the Aiven for
    ClickHouse service that you want to integrate with a data source.
-1. In the service sidebar, click <ConsoleLabel name="data"/> > **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. On the **Integrations** page, go to the **Data sources** section and click
    **PostgreSQL**.
 
@@ -95,7 +95,7 @@ Make PostgreSQL data available in Aiven for ClickHouse using the PostgreSQL engi
 
    1. Select a data source to integrate with, and click **Continue**.
 
-      :::note
+      :::note[Data source not listed]
       If a data source to integrate with is not available on the list, click one of the
       following:
       - **Create service**: to create an Aiven-managed data service to integrate with
@@ -105,7 +105,7 @@ Make PostgreSQL data available in Aiven for ClickHouse using the PostgreSQL engi
    1. Optionally, create databases where your PostgreSQL data will be available in Aiven
       for ClickHouse. Enter **Database name** and **Database schema**.
 
-      :::tip
+      :::tip[Query the databases]
       You can query the created databases using the following statement:
 
       ```sql
@@ -115,11 +115,11 @@ Make PostgreSQL data available in Aiven for ClickHouse using the PostgreSQL engi
 
       :::
 
-      :::note
+      :::note[Create integration databases later]
       You can
       [create such integration databases](/docs/products/clickhouse/howto/integration-databases)
       any time later, for example, by finding your integration on the
-      <ConsoleLabel name="data"/> > **Integrations** page and clicking
+      <ConsoleLabel name="integrations"/> page and clicking
       <ConsoleLabel name="actions"/> > <ConsoleLabel name="editdatabase"/>.
       ::::
 
@@ -127,7 +127,7 @@ Make PostgreSQL data available in Aiven for ClickHouse using the PostgreSQL engi
 
 ## Use managed-credentials integrations
 
-:::tip
+:::tip[Managed credentials integrations]
 Learn about [managed credentials integrations](/docs/products/clickhouse/concepts/data-integration-overview#managed-credentials-integration).
 :::
 
@@ -141,7 +141,7 @@ for the data to be made available through the integration.
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and choose the Aiven for
    ClickHouse service that you want to integrate with a data source.
-1. In the service sidebar, click <ConsoleLabel name="data"/> > **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. On the **Integrations** page, go to the **Data sources** section and click
    **ClickHouse Credentials**.
 
@@ -155,7 +155,7 @@ for the data to be made available through the integration.
 
    1. Select a data source to integrate with.
 
-      :::note
+      :::note[Data source not listed]
       If a data source to integrate with is not available on the list, click one of the
       following:
       - **Create service**: to create an Aiven-managed data service to integrate with
@@ -167,7 +167,7 @@ for the data to be made available through the integration.
 
       :::note[Alternative]
       You can test the connection any time later by going to your Aiven for ClickHouse
-      service's <ConsoleLabel name="data"/> > **Integrations** page, finding the
+      service's <ConsoleLabel name="integrations"/> page, finding the
       credentials integration, and clicking
        <ConsoleLabel name="actions"/> > <ConsoleLabel name="testconnection"/>.
       :::
@@ -190,7 +190,7 @@ CREATE TABLE default.POSTGRESQL_TABLE_NAME
 ENGINE = PostgreSQL(postgres_credentials);
 ```
 
-:::tip
+:::tip[Other table engines]
 For details on how to use different table engines for integrations with external
 systems, see the
 [upstream ClickHouse documentation](https://clickhouse.com/docs/en/engines/table-engines/integrations).
@@ -227,7 +227,7 @@ SELECT * FROM s3(
    format='CSVWithNames')
 ```
 
-:::warning
+:::warning[Typos in managed credentials queries]
 When you try to run a managed credentials query with a typo, the query fails with an
 error message related to grants.
 :::
@@ -236,18 +236,18 @@ error message related to grants.
 
 1. Log in to the [Aiven Console](https://console.aiven.io/) and choose the Aiven for
    ClickHouse service whose integrations you want to view.
-1. In the service sidebar, click <ConsoleLabel name="data"/> > **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 
 ## Stop data source integrations
 
-:::warning
+:::warning[Terminating an integration erases data]
 By terminating a data source integration, you disconnect from the data source, which erases
 all databases and configuration information from Aiven for ClickHouse.
 :::
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and choose the Aiven for
     ClickHouse service whose integrations you want to stop.
-1.  In the service sidebar, click <ConsoleLabel name="data"/> > **Integrations**.
+1.  Click <ConsoleLabel name="integrations"/>.
 1.  Find an integration to be stopped, and click <ConsoleLabel name="actions"/> >
     <ConsoleLabel name="disconnect"/>.
 

@@ -31,7 +31,7 @@ Your Aiven for ClickHouse service can support up to 400 databases simultaneously
 1.  Log in to the [Aiven Console](https://console.aiven.io/), and select
     your service from the <ConsoleLabel name="Services"/> page.
 
-1.  In the sidebar, click <ConsoleLabel name="data"/> > **Databases and tables**.
+1.  Click <ConsoleLabel name="databases"/>.
 
 1.  Click **Create database** > **ClickHouse database**.
 
@@ -83,7 +83,7 @@ using an SQL client such as the
 <TabItem value="console" label="Aiven Console" default>
 1.  Log in to the [Aiven Console](https://console.aiven.io/), and select
     your service from the <ConsoleLabel name="Services"/> page.
-1. In the sidebar, click <ConsoleLabel name="data"/> > **Databases and tables**.
+1. Click <ConsoleLabel name="databases"/>.
 1. In the **Databases and tables** list, find your database and click
     <ConsoleLabel name="actions"/> > <ConsoleLabel name="deletedatabase"/>.
 </TabItem>
@@ -164,7 +164,7 @@ To remove your table in the [Aiven Console](https://console.aiven.io/):
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/).
 1.  Go to the table to be removed: organization > project >
-    service > <ConsoleLabel name="data"/> > **Databases and tables**.
+    service > <ConsoleLabel name="databases"/>.
 1.  In the **Databases and tables** view, go to the table and
     select <ConsoleLabel name="actions"/> > <ConsoleLabel name="deletetable"/>.
 
