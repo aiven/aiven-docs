@@ -860,7 +860,14 @@ export default function ConsoleLabel({name}): ReactElement {
       return (
         <>
           <ConsoleIconWrapper icon={ConsoleIcons.tiered} />{' '}
-          <b>Storage</b>
+          <b>Tiered storage</b>
+        </>
+      );
+    case 'clickhousetieredstorage':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.layers} />{' '}
+          <b>Tiered storage</b>
         </>
       );
     case 'inklessstorage':
