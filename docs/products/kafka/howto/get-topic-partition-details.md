@@ -13,7 +13,7 @@ Learn how to get partition details of an Apache Kafka® topic.
 
 1.  Log in to [Aiven Console](https://console.aiven.io/) and select your
     Aiven for Apache Kafka service.
-1.  Select <ConsoleLabel name="manage stream" /> > **Topics** from the left sidebar.
+1.  In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 1.  Select a specific topic or click the ellipsis (More options).
 1.  On the **Topics info** screen, select **Partitions** to view
     detailed information about the partitions.

@@ -13,8 +13,7 @@ To take ownership of a topic that your group does not currently own, you can sub
 
 ## Claim a single topic
 
-1. Access the [Aiven console](https://console.aiven.io/), and
-   click **Tools** > **Apache Kafka topic catalog**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
 1. Click the topic name to open the **Topic details** pane.
 1. Click **Claim topic**.
 1. In the **User group** field, select the group to assign as the owner.
@@ -53,21 +52,23 @@ Alternatively:
 
 ## View and track topic claim requests
 
-1. Click **Tools** > **Apache Kafka topic catalog**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
 1. Click the topic.
 1. In the **Topic details** pane, under the **Topic owner** section, click
    **Open Group requests**.
 
 Alternatively:
 
-1. Click **Tools** > **Governance** > **<ConsoleLabel name="Group requests"/>**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. Click <ConsoleLabel name="grouprequests"/>.
 1. Search for your topic to view its status.
 
 ## Delete a topic claim request
 
 To delete your topic ownership claim request:
 
-1. Click **Tools** > **Governance** > **<ConsoleLabel name="Group requests"/>**.
+1. On the **Home** page, in <ConsoleLabel name="servicetools"/>, click **Kafka governance**.
+1. Click <ConsoleLabel name="grouprequests"/>.
 1. Search for and click the topic to delete the ownership claim request for.
 1. In the **Topic details** pane, click **Delete**.
 

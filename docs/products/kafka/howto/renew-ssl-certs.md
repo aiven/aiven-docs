@@ -41,7 +41,7 @@ To download the new certificate,
 
 1. Access the [Aiven Console](https://console.aiven.io/).
 1. Select your Aiven for Apache Kafka service.
-1. Click **Access & Control** > **Users** in the sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. Select the required user and click **Show access key** and **Show access cert** to
    download the new certificate.
 
@@ -118,7 +118,7 @@ To switch a service user to the new CA without waiting for the renewal, reset it
 credentials after the new CA becomes active:
 
 1. Open your service in the [Aiven Console](https://console.aiven.io/).
-1. Click **Access & Control** > **Users** in the sidebar.
+1. Click <ConsoleLabel name="users"/>.
 1. In the user row, click <ConsoleLabel name="actions" /> > <ConsoleLabel name="reset" />.
 1. Click **Show access key** and **Show access cert** to download the new certificate
    and key. Deploy them to your application.

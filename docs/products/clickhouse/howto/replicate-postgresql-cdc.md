@@ -90,7 +90,7 @@ Aiven for ClickHouse service.
 
 1. In the [Aiven Console](https://console.aiven.io/), open your project and select the
    Aiven for PostgreSQL service.
-1. In the sidebar, click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. Click **Replicate to ClickHouse (CDC)**.
 1. Select the destination ClickHouse service.
 1. Select the destination ClickHouse database.
@@ -104,7 +104,7 @@ Aiven for ClickHouse service.
 
 1. In the [Aiven Console](https://console.aiven.io/), open your project and select the
    Aiven for ClickHouse service.
-1. In the sidebar, click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. Click **Replicate from PostgreSQL (CDC)**.
 1. Select the destination ClickHouse database.
 1. Click **Next**.
@@ -296,7 +296,7 @@ FROM public_orders__current;
 Use the Aiven Console to monitor replication status, progress, and performance.
 
 1. Open your Aiven for PostgreSQL or Aiven for ClickHouse service.
-1. Click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In the **Replications** section, find the CDC integration and click
    <ConsoleLabel name="actions"/> > **View**.
 
@@ -365,7 +365,7 @@ integration.
 ### Add or remove tables
 
 1. Open your Aiven for PostgreSQL or Aiven for ClickHouse service.
-1. Click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In the **Replications** section, find the CDC integration and click
    <ConsoleLabel name="actions"/> > **View**.
 1. Click the **Tables** tab.
@@ -411,7 +411,7 @@ rebuild the replicated data. For more information, see
 To resynchronize tables:
 
 1. Open your Aiven for PostgreSQL or Aiven for ClickHouse service.
-1. Click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In the **Replications** section, find the CDC integration and click
    <ConsoleLabel name="actions"/> > **View**.
 1. Click the **Tables** tab.
@@ -447,7 +447,7 @@ table. Other tables continue replicating.
 To recover:
 
 1. Open your Aiven for PostgreSQL or Aiven for ClickHouse service.
-1. Click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In the **Replications** section, find the CDC integration and click <ConsoleLabel name="actions"/> > **View**.
 1. Click the **Tables** tab.
 1. Find the table that shows the **Error** status.
@@ -510,7 +510,7 @@ If you also plan to delete the Aiven for ClickHouse service, remove the integrat
 :::
 
 1. Open your Aiven for PostgreSQL or Aiven for ClickHouse service.
-1. Click **Integrations**.
+1. Click <ConsoleLabel name="integrations"/>.
 1. In the **Replications** section, find the CDC integration and click
    <ConsoleLabel name="actions"/> > **Remove integration**.
 1. In the **Remove CDC integration?** dialog, click **Remove**.

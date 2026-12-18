@@ -30,7 +30,7 @@ you can use either CLI or the [Aiven Console](https://console.aiven.io).
 <TabItem value="1" label="Console" default>
 1. Log in to the [Aiven Console](https://console.aiven.io) and choose your Aiven for
    ClickHouse service.
-1. In the service sidebar, click <ConsoleLabel name="data"/> > **Databases and tables**.
+1. Click <ConsoleLabel name="databases"/>.
 1. In the **Databases and tables** view, find a table on which to activate tiered
    storage, and click <ConsoleLabel name="actions"/> > <ConsoleLabel name="activatetieredstorage"/>
    \> **Activate**.

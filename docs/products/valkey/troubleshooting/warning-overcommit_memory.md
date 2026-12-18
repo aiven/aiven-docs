@@ -3,8 +3,10 @@ title: Handle the overcommit memory warning
 sidebar_label: Overcommit memory
 ---
 
-When starting an Aiven for Valkey™ service in the [Aiven Console](https://console.aiven.io/),
-you may notice on **Logs** the following **warning** `overcommit_memory`:
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
+
+When starting an Aiven for Valkey™ service, **Logs** in <ConsoleLabel name="monitoring"/>
+can show the following **warning** `overcommit_memory`:
 
 ```plaintext
 # WARNING overcommit_memory is set to 0! Background save may fail under

@@ -73,7 +73,7 @@ Replace the following:
 
 1. Open your Aiven for Apache Kafka service in the
    [Aiven Console](https://console.aiven.io).
-1. Click <ConsoleLabel name="Access & Control" /> > **Users** in the sidebar to
+1. Click <ConsoleLabel name="users"/> to
    view the list of users.
 1. To view the password, click <ConsoleLabel name="show password" /> in the password
    field for the respective user.

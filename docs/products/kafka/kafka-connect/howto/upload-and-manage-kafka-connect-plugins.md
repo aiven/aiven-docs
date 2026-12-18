@@ -46,9 +46,8 @@ information, see
 Uploading a plugin makes it available to your organization, but doesn't
 [install it on a Kafka Connect service](/docs/products/kafka/kafka-connect/howto/create-connectors-from-custom-plugins#install-a-plugin).
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click **Upload plugin**.
 1. On **About plugin**, enter:
    - **Plugin name**: A name for the plugin in your organization.
@@ -100,9 +99,8 @@ automatically. The switch isn't immediate and restarts Kafka Connect, which brie
 interrupts its connectors.
 :::
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin.
 1. Click **Upload new version**.
 1. On **Plugin details**, enter:
@@ -129,9 +127,8 @@ To use the new version on a service,
 
 ## View a plugin
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin.
 
 The **Overview** tab shows the plugin details, including when the plugin was created,
@@ -142,9 +139,8 @@ The **Versions** tab shows the versions uploaded for the plugin.
 
 ## View plugin versions
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin.
 1. Click the **Versions** tab.
 
@@ -156,9 +152,8 @@ The details panel shows each class type and author.
 
 ## Edit plugin details
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin to edit.
 1. In **Plugin details**, click **Edit**.
 1. Update the **Description**.
@@ -168,9 +163,8 @@ You can't change the plugin name.
 
 ## Edit plugin classes metadata
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin to edit.
 1. In **Plugin classes**, click **Edit**.
 1. Update the **Name**, **Documentation link**, **Author**, or **Description** of
@@ -196,9 +190,8 @@ Deleting a plugin version can't be undone.
 To find connectors that use the version, see
 [View plugin versions](#view-plugin-versions).
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin.
 1. Click the **Versions** tab.
 1. Click <ConsoleLabel name="actions"/> next to the version.
@@ -216,9 +209,8 @@ more information, see
 Deleting a plugin also deletes all its versions. You can't undo this action.
 :::
 
-1. In the [Aiven Console](https://console.aiven.io/), select your organization.
-1. Click **Admin**.
-1. Click <ConsoleLabel name="platform management"/> > **Kafka Connect plugins**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="kafkamanagement"/>, click **Kafka Connect plugins**.
 1. Click the plugin.
 1. Click <ConsoleLabel name="actions"/> > **Delete plugin**.
 1. Click **Delete** to confirm.
