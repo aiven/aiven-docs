@@ -34,6 +34,8 @@
   border-bottom: 2px solid transparent;
   background: none;
   padding: 0.6rem 0;
+  /* Buttons don't inherit the page font by default. */
+  font-family: inherit;
   font-size: 0.9rem;
   font-weight: 500;
   color: var(--aiven-adm-text-color);
@@ -60,12 +62,14 @@
   font-weight: 600;
 }
 
+/* Secondary (outline) button, so Ask AI stays the only primary button in the hero. */
 .copyButton {
-  border: 1px solid var(--aiven-button-primary-bg);
-  background-color: var(--aiven-button-primary-bg);
-  color: var(--nav-btn-primary-text-color);
+  border: 1px solid var(--aiven-button-secondary-border);
+  background-color: transparent;
+  color: var(--aiven-button-secondary-fg);
   border-radius: var(--aiven-radius);
   padding: 0.35rem 0.85rem;
+  font-family: inherit;
   font-size: 0.85rem;
   font-weight: 500;
   cursor: pointer;
@@ -76,9 +80,9 @@
 
 .copyButton:hover,
 .copyButton:focus-visible {
-  background-color: var(--aiven-button-primary-bg-hover);
-  border-color: var(--aiven-button-primary-bg-hover);
-  color: var(--nav-btn-primary-text-color-hover);
+  background-color: var(--aiven-button-secondary-surface-hover);
+  border-color: var(--aiven-button-secondary-border-hover);
+  color: var(--aiven-button-secondary-fg-hover);
 }
 
 .panels {
