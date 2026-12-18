@@ -8,9 +8,11 @@ import {ConsoleIcon} from "@site/src/components/ConsoleIcons"
 
 Use the storage overview page to review storage usage, billing, and retention settings for your Aiven for Apache Kafka® service.
 
-In the Aiven Console, both Classic and Standard Kafka services show **Storage**.
-In Classic Kafka services, you can enable and configure tiered storage. In Standard Kafka
-services, object storage is always part of the data path.
+The sidebar item depends on the service type: **Tiered storage** for Classic Kafka
+services and **Storage** for Standard Kafka services.
+
+In Classic services, you can enable and configure tiered storage. In Standard services,
+object storage is always part of the data path.
 
 ## Prerequisite
 
@@ -22,7 +24,8 @@ services, object storage is always part of the data path.
 
 1. In the [Aiven Console](https://console.aiven.io/), select your project and your
    Aiven for Apache Kafka service.
-1. In the sidebar, click <ConsoleLabel name="tieredstorage"/>.
+1. Click <ConsoleLabel name="tieredstorage"/> for Classic Kafka services or
+   <ConsoleLabel name="inklessstorage"/> for Standard Kafka services.
 
    For Classic Kafka clusters:
 
