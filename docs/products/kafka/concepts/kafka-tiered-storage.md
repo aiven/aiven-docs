@@ -17,6 +17,14 @@ configure per topic. In Standard Kafka services, classic topics use managed remo
 storage by default and you cannot turn it off.
 
 :::note
+This page describes tiered storage for classic topics.
+For diskless topics that use tiered storage, local retention follows a different policy.
+Aiven sets `remote.storage.enable` to `true` for those topics.
+For the limits, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
+:::
+
+:::note
 
 - Aiven for Apache Kafka® supports tiered storage starting from Apache Kafka® version
   3.6 or later. It is recommended to upgrade to the latest default version and apply

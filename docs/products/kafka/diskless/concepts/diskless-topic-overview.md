@@ -5,7 +5,8 @@ description: A diskless topic is an Apache Kafka® topic that stores its data in
 
 import RelatedPages from "@site/src/components/RelatedPages";
 
-A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage instead of on local disk.
+A diskless topic is an Apache Kafka® topic that stores its data in cloud object storage.
+Kafka brokers keep a limited cache on local disk.
 You can create both classic and diskless topics in a Standard Kafka service.
 Topics you create are classic topics unless you select the diskless topic type.
 
@@ -18,8 +19,8 @@ the infrastructure and data.
 ## About diskless topics
 
 Topic data is stored in Amazon S3, Google Cloud Storage (GCS), or Azure Blob Storage.
-This design simplifies operations, reduces cross-availability zone (AZ) traffic, and supports
-cost-effective scaling.
+This design simplifies operations, reduces cross-availability zone (AZ) traffic,
+and supports cost-effective scaling.
 
 Data is batched and written to object storage. Partition metadata and message ordering
 are managed by an internal coordination layer that Aiven deploys and operates to support
@@ -38,7 +39,9 @@ Diskless topics are well suited for workloads that require high throughput and r
 scaling. They provide:
 
 - **Elastic scaling**: Supports high throughput and scales in seconds.
-- **No disk overruns**: Shifting to object storage removes broker disk capacity limits.
+- **No disk overruns**: Object storage holds topic history, so broker disk
+  capacity does not limit retention.
+  Brokers use local disk for a cache.
 - **Lower storage and network costs**: Reduces cross-availability zone traffic by
   offloading data to cloud object storage.
 - **Lower latency for hot data**: Frequently accessed data is cached on brokers to
@@ -58,15 +61,21 @@ type or configuration.
 
 ## Diskless vs. classic Kafka topics
 
-Diskless topics store data in cloud object storage and do not rely on broker-managed
-replication or partition leadership. In Classic Kafka services, classic topics store
-data on broker-local disks and use standard Kafka replication.
+In Classic Kafka services, classic topics store data on the local disks of
+Kafka brokers and replicate it between brokers.
+
+Diskless topics store data in cloud object storage, and the storage provider
+handles replication.
+For diskless topics that use tiered storage, each partition has managed replicas.
+Each replica keeps a local cache on a Kafka broker and serves reads for the partition.
+Replicas do not copy topic data from each other.
+For details, see [Diskless topics architecture](/docs/products/kafka/diskless/concepts/diskless-topics-architecture).
 
 On a Standard Kafka service, you can use both diskless and classic topics.
 This allows you to:
 
 - Adopt diskless topics gradually.
-- Continue running workloads that require features not yet supported by diskless topics.
+- Continue running workloads that require features that diskless topics do not support.
 - Maintain flexibility in your deployment strategy.
 
 For a detailed comparison, see [Compare diskless and classic topics](/docs/products/kafka/diskless/concepts/topics-vs-classic).
@@ -78,6 +87,9 @@ In the Aiven Console, select **Diskless topic** when you create the topic.
 In the Aiven API, Aiven CLI, and Terraform, set `diskless_enable` to `true`.
 The Aiven CLI flag is `--diskless-enable`.
 Kafka clients use the topic configuration `diskless.enable`.
+
+On services that use tiered storage for diskless topics, Aiven sets
+`remote.storage.enable` to `true` when you create a diskless topic.
 
 For the steps, see
 [Create Apache Kafka® topics](/docs/products/kafka/howto/create-topic).

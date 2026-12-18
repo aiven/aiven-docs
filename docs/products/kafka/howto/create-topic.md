@@ -181,7 +181,8 @@ avn service topic-create \
   --diskless-enable
 ```
 
-For diskless topics, set `--replication 1`.
+Set `--replication` to 3, or to the number of nodes if your service has fewer than 3.
+The example uses `1`.
 
 The `--diskless-enable` flag sets `diskless_enable` to `true`. On Standard Kafka
 services, omitting this flag creates a classic topic with remote storage.
@@ -202,9 +203,11 @@ Common parameters:
 </TabItem>
 <TabItem value="api" label="API">
 
-To create a diskless topic, send a create-topic request with `diskless_enable`
-set to `true`. Diskless topics are supported only in Standard Kafka services.
-Set `replication` to `1`.
+To create a diskless topic, set `diskless_enable` to `true` in the create-topic
+request.
+Only Standard Kafka services support diskless topics.
+Set `replication` to 3, or to the number of nodes if your service has fewer than 3.
+The example uses `1`.
 
 ```bash
 curl --request POST \
@@ -245,8 +248,9 @@ resource.
 </TabItem>
 <TabItem value="diskless" label="Diskless topic">
 
-Diskless topics are supported only in Standard Kafka services.
-Set `replication` to `1`, and set `diskless_enable` to `true`.
+Only Standard Kafka services support diskless topics.
+Set `replication` to 3, or to the number of nodes if your service has fewer than 3.
+The example uses `1`.
 
 ```hcl
 resource "aiven_kafka_topic" "example" {
