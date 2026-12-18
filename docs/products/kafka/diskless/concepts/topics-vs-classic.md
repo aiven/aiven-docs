@@ -3,29 +3,26 @@ title: Compare diskless and classic Apache Kafka® topics
 sidebar_label: Diskless vs. classic topics
 ---
 
-Diskless topics are Apache Kafka®-compatible topics that store data in cloud object storage instead of broker-managed local disks.
-
-Classic and diskless topics can coexist within the same Standard Kafka service. In
-Standard Kafka services, classic topics use managed remote storage by default and you
+Classic and diskless topics can coexist within the same Standard Kafka service.
+In Standard Kafka services, classic topics use managed remote storage by default and you
 cannot change this setting.
 
 ## Compare classic and diskless topics
 
-The table below highlights the key differences between classic Kafka topics and
-diskless topics.
+The following table compares classic topics on a Standard Kafka service with diskless topics.
 
-| Feature                  | Classic topic              | Diskless topic                                       |
-|--------------------------|----------------------------------|-----------------------------------------------------|
-| Storage                  | Managed remote storage           | Cloud object storage                                |
-| Replication              | Managed by Kafka brokers         | Handled by the storage provider                     |
-| Partition leadership     | Required                         | Not required (leaderless data path)                 |
-| Data path                | Brokers write and serve data     | Brokers batch data and write to object storage      |
-| Rebalancing              | Required when scaling brokers    | Not required                                        |
-| Segment format           | Ordered files per partition      | Objects tracked via metadata              |
-| Retention policies       | Time- and size-based retention   | Limited retention options               |
-| Compacted topics         | Supported                        | Not supported                                   |
-| Transactions             | Supported                        | Not supported                                    |
-| Topic creation           | Auto-creation or manual          | Manual or API-based only                            |
+| Feature | Classic topic | Diskless topic |
+| --- | --- | --- |
+| Storage | Managed remote storage | Cloud object storage |
+| Local disk | Local portion of the log | A limited cache |
+| Replication | Kafka brokers | Storage provider |
+| Partition leader | Required | Not required for writes |
+| Rebalancing | Copies data when scaling | Aiven places replicas without copying data |
+| Retention | Time and size | `retention.ms` and `retention.bytes` apply together |
+| Replication factor | You choose it | 3, or the number of nodes if fewer than 3 |
+| Compacted topics | Supported | Not supported |
+| Transactions | Supported | Not supported |
+| Topic creation | Auto-creation or manual | Name pattern or explicit request |
 
 ## When to use classic or diskless topics
 
@@ -33,8 +30,6 @@ Use **classic Kafka topics** when:
 
 - Your application requires transactions, compaction, or low-latency delivery.
 - You need compatibility with tooling that depends on classic Kafka features.
-- You rely on time- or size-based retention policies that are not yet available for
-  diskless topics.
 
 Use **diskless topics** when:
 

@@ -19,7 +19,7 @@ Standard Kafka changes how Kafka services store and manage data:
 
 - **Classic topics:** Tiered storage of classic topics is enforced with local retention
   set at 15 minutes or a 5 GB partition limit.
-- **Diskless topics:** Store all retained data in object storage.
+- **Diskless topics:** Data is stored in object storage.
   For more information, see
   [Diskless topics](/docs/products/kafka/diskless/concepts/diskless-topic-overview).
 - **Managed configuration:** Some broker-level settings use managed defaults.
