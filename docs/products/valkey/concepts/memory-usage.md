@@ -4,7 +4,6 @@ sidebar_label: Memory management
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
-import ServiceMemoryLimits from "@site/static/includes/service-memory-limits.md";
 import OutOfMemory from "@site/static/includes/out-of-memory-condition.md";
 
 Learn how Aiven for Valkey™ addresses the challenges of high memory usage and high change rate. Discover how it implements robust memory management and persistence strategies.
@@ -20,11 +19,12 @@ Aiven for Valkey is specifically designed to manage.
 Data eviction policy is one of the most important caching settings and it
 is available in the Aiven Console.
 
-Aiven for Valkey sets the `maxmemory` config, which determines the maximum amount
-of data that can be stored. The data eviction policy specifies what happens when this
-limit is reached. By default, all Aiven for Valkey services have the eviction policy
-set to *No eviction*. If you continue storing data without removing anything, write
-operations fail once the maximum memory is reached.
+Aiven for Valkey sets the [`maxmemory`](#service-memory-limits) config, which
+determines the maximum amount of data that can be stored. The data eviction
+policy specifies what happens when this limit is reached. By default, all
+Aiven for Valkey services have the eviction policy set to *No eviction*. If you
+continue storing data without removing anything, write operations fail once the
+maximum memory is reached.
 
 When data is consumed at a rate similar to how it is written, it is acceptable to use
 the current eviction policy. However, for other use cases, it is better to use
@@ -39,12 +39,13 @@ of the eviction policy you use.
 
 ## High memory and high change rate behavior
 
-By default, Aiven sets `maxmemory` to 70% of the RAM available after management
-overhead. Multi-node services also reserve 5% for the replication backlog.
-Turning on [forkless save](#forkless-save) increases the default `maxmemory` to 80%.
+Aiven sets `maxmemory` below the total RAM of the node. For more information
+about how Aiven calculates `maxmemory` and how management overhead affects
+smaller plans, see [Service memory limits](#service-memory-limits).
 
-The remaining RAM gives Valkey room for temporary increases in memory use.
-When forkless save is off, the primary process forks in two cases:
+The RAM that Aiven doesn't assign to `maxmemory` gives Valkey room for
+temporary increases in memory use. When forkless save is off, the primary process
+forks in two cases:
 
 - When a new Valkey replica connects to the primary, the service process on the primary
   node forks and creates an RDB snapshot, which is streamed to the new Valkey replica
@@ -103,9 +104,9 @@ Forkless save lets Valkey take RDB snapshots and send a full copy of the dataset
 to a replica without forking the primary process. This avoids the fork pause and
 the copy-on-write memory spike as data changes.
 
-Turning on forkless save raises the default `maxmemory` from 70% to 80% of the
-RAM available after management overhead. This gives your dataset more room on
-the same service plan. Forkless save is off by default.
+Turning on forkless save increases the default `maxmemory` percentage. This gives
+your dataset more room on the same service plan. Forkless save is off by default.
+For the percentages, see [Service memory limits](#service-memory-limits).
 
 When you turn on forkless save, Aiven turns off replication compression and
 dual-channel replication so that full replica synchronizations can run without
@@ -153,7 +154,7 @@ can exhaust the replica client output buffer and cause synchronization to fail.
 Increasing the buffer limit can help accommodate higher write rates.
 :::
 
-## Mitigation
+## Manage write rates to avoid memory failures
 
 Aiven does not impose a rate limit on traffic for Valkey services because limiting only
 relevant write operations would require a specialized proxy, and restricting all traffic
@@ -190,7 +191,110 @@ For the full list of configuration options, including `valkey_activedefrag`, see
 
 ## Service memory limits
 
-<ServiceMemoryLimits/>
+The memory available for your Valkey data depends on the service plan, cloud
+provider, and machine type.
+
+Aiven reserves 350 MiB of RAM per node for the operating system and service
+management, including monitoring, logging, and backups. This management
+overhead is fixed regardless of node size.
+
+To calculate `maxmemory`, Aiven applies a percentage to the smaller of the
+following values:
+
+- The RAM reported by the operating system minus the 350 MiB management overhead.
+- The RAM listed for the service plan.
+
+For most service plans, the default percentage is 70%. The remaining 30%
+accommodates temporary increases in memory use, particularly when Valkey forks
+to take a snapshot.
+
+For plans with a default `maxmemory` percentage of 70%, enabling
+[forkless save](#forkless-save) increases the percentage to 80%. The remaining
+20% accommodates replication buffers and memory fragmentation.
+
+The [free tier](/docs/products/valkey/concepts/valkey-free-tier) uses a default
+percentage of 50%.
+
+Aiven sets the replication backlog size to 5% of `maxmemory`, with a minimum of
+64 MiB and a maximum of 1 GiB.
+
+Optional components, service integrations, connection pools, and plugins can
+use additional memory. If a node runs low on memory, backups and monitoring
+can fail. For details, see [Out of memory conditions](#out-of-memory-conditions).
+
+### Management overhead by plan size
+
+Fixed management overhead takes a larger percentage of RAM on smaller nodes,
+leaving proportionally less memory for your data.
+
+The following table shows the percentage of plan RAM that Aiven reserves for
+management overhead.
+
+| Plan RAM per node | Management overhead | Percentage of plan RAM |
+|---|---:|---:|
+| 1 GiB | 350 MiB | 34.2% |
+| 2 GiB | 350 MiB | 17.1% |
+| 4 GiB | 350 MiB | 8.5% |
+| 32 GiB | 350 MiB | 1.1% |
+
+### Memory allocation on a 1 GiB node
+
+The RAM reported by the operating system can be lower than the RAM listed for
+the service plan, depending on the cloud provider and machine type.
+
+The following example shows how Aiven calculates `maxmemory` for a 1 GiB service
+plan with a default memory percentage of 70% and forkless save disabled.
+
+| Memory allocation | Amount |
+|---|---:|
+| RAM listed for the plan | 1 GiB (1,024 MiB) |
+| RAM reported by the operating system | 877 MiB |
+| Management overhead | 350 MiB |
+| RAM remaining after management overhead | 527 MiB |
+| Headroom for temporary increases in memory use (30%) | 159 MiB |
+| Estimated `maxmemory` (70% of 527 MiB, rounded down) | 368 MiB |
+
+In this example, the RAM remaining after management overhead is lower than the
+plan RAM, so Aiven uses 527 MiB to calculate `maxmemory`. The resulting limit
+is approximately 36% of the RAM listed for the plan and 42% of the RAM reported
+by the operating system. The actual limit can vary by cloud provider and machine
+type.
+
+If the RAM remaining after management overhead exceeds the RAM listed for the
+plan, Aiven uses the plan RAM to calculate `maxmemory`.
+
+For example, a 1 GiB plan on a node that reports 4 GiB of RAM has a `maxmemory`
+of 716 MiB (70% of 1 GiB, rounded down).
+
+When you choose a service plan, account for management overhead and the memory
+Valkey requires for its operations.
+
+### Check the memory limit of your service
+
+To check the total RAM and configured memory limit for your service,
+[connect with `valkey-cli`](/docs/products/valkey/howto/connect-valkey-cli)
+and run the following command:
+
+```text
+INFO memory
+```
+
+Check the following fields in the output:
+
+- `total_system_memory_human`: Total RAM reported by the operating system.
+- `maxmemory_human`: Configured memory limit for Valkey.
+
+In the following example, the operating system reports approximately 1.90 GiB
+of RAM, and the configured memory limit is 1.09 GiB.
+
+```text
+maxmemory:1172307968
+maxmemory_human:1.09G
+total_system_memory:2042642432
+total_system_memory_human:1.90G
+```
+
+For more information, see the [Valkey `INFO` command](https://valkey.io/commands/info/).
 
 ## Out of memory conditions
 
