@@ -14,6 +14,9 @@ When you fork a service, its configuration and data is copied to the new service
 the latest backup. Support for forking from a specific point in time depends on the
 service type.
 
+In enhanced compliance environments, you can fork a service only into certain clouds. See
+[Fork services in an ECE](/docs/platform/concepts/enhanced-compliance-env#fork-services-in-an-ece).
+
 <ForkInstructions backupStep={'select the backup or point in time to fork from'}/>
 
 <RelatedPages/>
