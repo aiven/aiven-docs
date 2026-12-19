@@ -100,9 +100,7 @@ tables. See [Load data into Iceberg tables](#load-data-into-iceberg-tables).
 The source service must run PostgreSQL 17 and have at least one
 [backup](/docs/products/postgresql/concepts/pg-backups). If it runs an earlier version,
 [upgrade it to PostgreSQL 17](/docs/products/postgresql/howto/upgrade) first, because the
-fork keeps the PostgreSQL version of its source. Set `pg_version` to `17` in the request:
-if you leave it out, the fork defaults to another PostgreSQL version and the request
-fails.
+fork keeps the PostgreSQL version of its source.
 
 Choose the fork's plan with the memory split in mind. PostgreSQL gets roughly half of the
 fork's memory, so on the same plan as the source it has less memory and a lower
@@ -118,7 +116,6 @@ avn service create SERVICE_NAME --project PROJECT_NAME \
   --plan PLAN                                          \
   --cloud CLOUD_REGION                                 \
   --service-to-fork-from SOURCE_SERVICE_NAME           \
-  -c pg_version=17                                     \
   -c variant=pg_lake
 ```
 
@@ -140,7 +137,6 @@ curl --request POST                                          \
     "cloud": "CLOUD_REGION",
     "user_config": {
       "service_to_fork_from": "SOURCE_SERVICE_NAME",
-      "pg_version": "17",
       "variant": "pg_lake"
     }
   }'
