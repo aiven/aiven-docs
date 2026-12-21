@@ -26,16 +26,12 @@ Services and features in early and limited availability are beta services and fe
 under the [Aiven General Terms](https://aiven.io/terms). The
 [Aiven service level agreement](https://aiven.io/sla) applies from general availability.
 
-:::note
-If you already use a service or feature in early or limited availability, its terms don't
-change. You don't need to take any action.
-:::
-
 ### Early availability <EarlyBadge/>
 
 Early availability is a first release of a service or feature that is intentionally
 incomplete. Aiven releases it to learn from real-world use, so its functionality can
-change significantly before general availability.
+change significantly before general availability. Use early availability services and
+features in non-production environments.
 
 - **Access:** By invitation. To join, [contact Aiven](https://aiven.io/contact).
 - **Feedback:** Aiven contacts you to request feedback that helps shape the service or
@@ -46,11 +42,13 @@ change significantly before general availability.
 
 ### Limited availability <LimitedBadge/>
 
-A service or feature in limited availability is complete and ready for production use,
-but access to it is limited. For example, access can be by invitation, open only in some
-regions, or opened to more customers in planned steps.
+A service or feature in limited availability is complete and stable, but access to it is
+limited. For example, access can be by invitation, open only in some regions, or opened to
+more customers in planned steps.
 
 - **Access:** To get access, [contact Aiven](https://aiven.io/contact).
+- **Production use:** Before you use the service or feature in production, check with
+  Aiven. Aiven tells you about any limitations.
 - **Interfaces:** Some API endpoints or Terraform resources for the service or feature can
   still be marked as [experimental](#aiven-api) or [beta](#beta).
 
@@ -63,8 +61,7 @@ How long a service or feature stays in early or limited availability depends on 
 reason for the limited release and the time it takes to address issues found during it.
 
 Generally available features work in the Aiven Console, the Aiven API, and the Aiven
-Provider for Terraform, wherever the interface applies to the feature. If the Aiven CLI
-or the Aiven Operator for Kubernetes® supports the service, the feature works there too.
+Provider for Terraform, wherever the interface applies to the feature.
 
 A feature can become generally available on one cloud provider before others.
 
