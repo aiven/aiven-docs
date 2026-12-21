@@ -65,9 +65,9 @@ Provider for Terraform, wherever the interface applies to the feature.
 
 ### Billing for early and limited availability services
 
-Aiven provides credits for customers to try out early and limited availability services.
-After the credit code expires or after you have used the credits, you are charged for the
-service at the usual rate.
+Aiven might provide credits for customers to try out early and limited availability
+services. After the credit code expires or after you have used the credits, you are
+charged for the service at the usual rate.
 
 ## Aiven API
 
