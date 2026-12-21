@@ -63,8 +63,6 @@ reason for the limited release and the time it takes to address issues found dur
 Generally available features work in the Aiven Console, the Aiven API, and the Aiven
 Provider for Terraform, wherever the interface applies to the feature.
 
-A feature can become generally available on one cloud provider before others.
-
 ### Billing for early and limited availability services
 
 Aiven provides credits for customers to try out early and limited availability services.
