@@ -24,8 +24,8 @@ update the token in your identity provider configuration when you rotate a SCIM 
 
 To generate a SCIM token:
 
-1. In your organization, click **Admin**.
-1. Click <ConsoleLabel name="idp"/>.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="security"/>, click **Identity providers**.
 1. Click the name of the identity provider.
 1. In the **SCIM provisioning** section, click **Edit**.
 1. To generate a new token, click <ConsoleIcon name="reset"/> **Generate new token**.

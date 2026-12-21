@@ -23,7 +23,7 @@ is created for each billing group.
    ]}
 />
 
-1.  In the organization, click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 
 1.  Click <ConsoleLabel name="billinggroups"/>.
 
@@ -55,7 +55,7 @@ is created for each billing group.
 To change the name, payment method, billing and shipping addresses, VAT ID,
 billing contact emails, invoice emails, or other billing details:
 
-1.  In the organization, click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billinggroups"/>.
 1.  Find the billing group to update and click **Edit**.
 1.  Update the billing group and click **Save changes**.
@@ -99,7 +99,7 @@ a billing group from another organization, you have to
 To delete a billing group, [move all projects](#assign-a-billing-group-to-a-project) assigned to it to a
 different billing group first.
 
-1.  In the organization, click **Billing**.
+1.  On the **Home** page, click <ConsoleLabel name="billing"/>.
 1.  Click <ConsoleLabel name="billinggroups"/>.
 1.  Find the billing group to delete and click **Details**.
 1.  Click <ConsoleLabel name="actions"/> at the top of the page.

@@ -9,7 +9,7 @@ import RelatedPages from "@site/src/components/RelatedPages";
 Create personal token in the Aiven Console to use with the Aiven CLI or API.
 
 
-1.  Click <ConsoleIcon name="user"/> **User information**  and select **Tokens**.
+1.  Click <ConsoleIcon name="user"/> **User information** > <ConsoleLabel name="tokens"/>.
 
 1.  Click **Generate token**.
 

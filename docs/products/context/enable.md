@@ -4,6 +4,7 @@ sidebar_label: Enable Context
 early: true
 ---
 
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
 
 Aiven Context gives your organization's agents [access to service metadata](/docs/products/context) through MCP.
@@ -27,6 +28,6 @@ You can request access in the Aiven Console to enable it for your organization.
   ]}
 />
 
-1. In your organization, click **Admin**.
-1. Click **Context**.
+1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1. In <ConsoleLabel name="organization"/>, click **Context**.
 1. Click **Request access**.
