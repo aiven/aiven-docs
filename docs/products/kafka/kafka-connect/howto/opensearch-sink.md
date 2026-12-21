@@ -131,7 +131,7 @@ To create a Kafka Connect connector:
 1. Log in to the [Aiven Console](https://console.aiven.io/) and select
    the Aiven for Apache Kafka® or Aiven for Apache Kafka Connect®
    service where the connector needs to be defined.
-1. Click <ConsoleLabel name="manage stream" /> > **Connectors** from the left sidebar.
+1. Click <ConsoleLabel name="connectors"/>.
 1. Select **Create New Connector**, it is enabled only for services
    [with Kafka Connect enabled](enable-connect).
 1. Select **OpenSearch sink**.
@@ -150,7 +150,7 @@ To create a Kafka Connect connector:
 
 1. After all the settings are correctly configured, click **Create
    connector**.
-1. Verify the connector status under <ConsoleLabel name="manage stream" /> > **Connectors**.
+1. Verify the connector status under <ConsoleLabel name="connectors"/>.
 1. Verify that the data is available in the target OpenSearch resource.
    By default, the connector writes to an index based on the Apache
    Kafka topic name. In your Aiven for OpenSearch service, select

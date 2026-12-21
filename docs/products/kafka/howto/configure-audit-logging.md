@@ -189,8 +189,7 @@ current settings until you change them.
 Audit entries appear in the service logs with the `AUDIT:` prefix. To view them, use
 one of the following methods:
 
-- In the [Aiven Console](https://console.aiven.io/), open your service and click
-  <ConsoleLabel name="observe" /> > <ConsoleLabel name="logs"/>.
+- In the [Aiven Console](https://console.aiven.io/), open your service and in <ConsoleLabel name="monitoring"/>, click **Logs**.
 - With the Aiven CLI, run:
 
   ```bash

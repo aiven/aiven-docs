@@ -94,8 +94,8 @@ storage.
 When you [enable](/docs/products/clickhouse/howto/enable-tiered-storage) tiered storage,
 you can preview its details in the [Aiven Console](https://console.aiven.io/):
 
-- Click <ConsoleLabel name="observe"/> > **Tiered storage** or
-- Click <ConsoleLabel name="data"/> > **Databases and tables** > your table >
+- Click <ConsoleLabel name="clickhousetieredstorage"/>.
+- Or open <ConsoleLabel name="databases"/>, select your table, then click
   <ConsoleLabel name="actions"/> > <ConsoleLabel name="viewdetails"/> > **Tiered storage**.
 
 ## Typical use case
@@ -134,14 +134,14 @@ threshold to control how your data is stored between the two layers.
 
 -   In the [Aiven Console](https://console.aiven.io/), there can be a mismatch in the
     displayed amount of data in object storage between what's shown in
-    [<ConsoleLabel name="observe"/> > **Tiered storage**](#access-tiered-storage-details)
+    [<ConsoleLabel name="clickhousetieredstorage"/>](#access-tiered-storage-details)
     and
     [Storage details](#access-tiered-storage-details).
 
     This is because:
 
     - Information in
-      [<ConsoleLabel name="observe"/> > **Tiered storage**](#access-tiered-storage-details)
+      [<ConsoleLabel name="clickhousetieredstorage"/>](#access-tiered-storage-details)
       is updated every hour.
 
       :::tip

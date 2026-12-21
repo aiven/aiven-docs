@@ -14,6 +14,7 @@ keywords:
 ---
 
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 Custom plugins let you upload and use your own connectors, converters, and single message transformations (SMTs) with Aiven for Apache Kafka® Connect.
 Use a custom plugin when Aiven doesn't provide the component or when you need a specific plugin version.
@@ -56,8 +57,9 @@ To use a different version,
 [change the plugin version](/docs/products/kafka/kafka-connect/howto/create-connectors-from-custom-plugins#change-the-plugin-version)
 on the service. The change applies to every connector on that service that uses the plugin.
 
-In the Aiven Console, organization admins manage uploaded plugins under
-**Admin** > **Kafka Connect plugins**. Installed plugins appear on the
+In the Aiven Console, organization admins manage uploaded plugins from the **Home**
+page. Click <ConsoleLabel name="admin"/>, then in <ConsoleLabel name="kafkamanagement"/>,
+click **Kafka Connect plugins**. Installed plugins appear on the
 **Custom plugins** tab of a Kafka Connect service's **Connectors** page.
 
 The **Custom plugins** tab shows only the installed version of each plugin. To see other

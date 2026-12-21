@@ -100,8 +100,8 @@ time, and a link to review messages.
 - To stop the stream, click **Stop streaming** in the **Data generator** section on
   the <ConsoleLabel name="overview" /> page. This option is only visible in the browser
   tab where the generator was started.
-- To view topic settings, message details, or the applied schema, click
-  <ConsoleLabel name="manage stream" /> > **Topics** in the sidebar, then select the
+- To view topic settings, message details, or the applied schema, in
+  <ConsoleLabel name="streammanagement"/>, click **Topics**, then select the
   topic created by the generator.
 
 <RelatedPages/>

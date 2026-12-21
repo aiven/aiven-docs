@@ -40,7 +40,7 @@ query editor, the Play UI, and
 
 Aiven for ClickHouse® includes a web-based query editor. To open it, log in to the
 [Aiven Console](https://console.aiven.io/), choose your Aiven for ClickHouse service, and
-click <ConsoleLabel name="data"/> > **Query editor** in the service sidebar.
+in <ConsoleLabel name="queriesandanalysis"/>, click **Query editor**.
 
 #### When to use the query editor
 
@@ -82,8 +82,8 @@ if you expect a large size of the response.
 
 1.  Log in to the [Aiven Console](https://console.aiven.io/) and choose your Aiven for
     ClickHouse service.
-1.  On the <ConsoleLabel name="overview"/> page, in the **Connection information**
-    section, select **ClickHouse HTTPS & JDBC**.
+1.  Click <ConsoleLabel name="overview"/>.
+1.  In **Connection information**, select **ClickHouse HTTPS & JDBC**.
 1.  Copy **Service URI** and go to `YOUR_SERVICE_URI/play` from a
     web browser.
 1.  Set the name and the password of the user on whose behalf you want

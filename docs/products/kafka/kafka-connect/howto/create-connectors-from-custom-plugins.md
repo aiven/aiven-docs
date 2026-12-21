@@ -244,7 +244,7 @@ admin to perform the task or to grant you access.
 
 ### A connector fails after a plugin version change
 
-In your Kafka Connect service, click <ConsoleLabel name="logs"/> to find the error that
+In your Kafka Connect service, in <ConsoleLabel name="monitoring"/>, click **Logs** to find the error that
 caused the failure.
 
 Configuration options can differ between plugin versions. Compare the connector

@@ -119,7 +119,7 @@ To create a Kafka Connect connector:
 1.  Select the Aiven for Apache Kafka® or Aiven for Apache Kafka Connect® service
     to define the connector.
 
-1.  Select <ConsoleLabel name="manage stream" /> > **Connectors** from the sidebar.
+1.  Click <ConsoleLabel name="connectors"/>.
 
 1.  Select **Create New Connector**, which is available only for
     services [that have Apache Kafka Connect enabled](enable-connect).
@@ -152,7 +152,7 @@ To create a Kafka Connect connector:
      See [Enable automatic topic creation with Aiven CLI](/docs/products/kafka/howto/create-topics-automatically).
    :::
 
-1. Verify the connector status under <ConsoleLabel name="manage stream" /> > **Connectors**.
+1. Verify the connector status under <ConsoleLabel name="connectors"/>.
 
 1. Verify the presence of the data in the target Apache Kafka topic
    coming from the MySQL dataset. The topic name is equal to

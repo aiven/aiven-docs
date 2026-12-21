@@ -312,6 +312,13 @@ export default function ConsoleLabel({name}): ReactElement {
           <ConsoleIconWrapper icon={ConsoleIcons.user} /> <b>User management</b>
         </>
       );
+    case 'configurationbackups':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.dbBackup} />{' '}
+          <b>Configuration backups</b>
+        </>
+      );
     case 'kafkamanagement':
       return (
         <>
@@ -548,6 +555,18 @@ export default function ConsoleLabel({name}): ReactElement {
       return (
         <>
           <ConsoleIconWrapper icon={ConsoleIcons.key} /> <b>ACL</b>
+        </>
+      );
+    case 'acls':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.key} /> <b>ACLs</b>
+        </>
+      );
+    case 'quotas':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.settings} /> <b>Quotas</b>
         </>
       );
     case 'access&control':
@@ -840,12 +859,21 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'tieredstorage':
       return (
         <>
+          <ConsoleIconWrapper icon={ConsoleIcons.tiered} />{' '}
+          <b>Tiered storage</b>
+        </>
+      );
+    case 'clickhousetieredstorage':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.layers} />{' '}
           <b>Tiered storage</b>
         </>
       );
     case 'inklessstorage':
       return (
         <>
+          <ConsoleIconWrapper icon={ConsoleIcons.tiered} />{' '}
           <b>Storage</b>
         </>
       );

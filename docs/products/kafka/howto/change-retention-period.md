@@ -20,7 +20,7 @@ To change the retention period for a single topic:
 1. In the [Aiven Console](https://console.aiven.io/), select your
    project and choose your Aiven for Apache Kafka® service.
 
-1. Select <ConsoleLabel name="manage stream" /> > **Topics** from the left sidebar.
+1. In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 
 1. Select the topic to modify.
 

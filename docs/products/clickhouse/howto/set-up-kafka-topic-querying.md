@@ -37,7 +37,7 @@ Query Kafka topic data is not available for every cloud provider.
 
 1. In the [Aiven Console](https://console.aiven.io), select your Aiven for Apache Kafka®
    service.
-1. Click <ConsoleLabel name="topics" />.
+1. In <ConsoleLabel name="streammanagement"/>, click **Topics**.
 1. Click the topic name to open the topic info panel.
 1. Start the setup in one of the following ways:
 
@@ -107,13 +107,14 @@ If you need more configuration options, click **Go to the full service creation*
 
 1. Click **Query**.
 
-   The ClickHouse <ConsoleLabel name="data"/> > **Query editor** opens with a generated
+   The ClickHouse **Query editor** in <ConsoleLabel name="queriesandanalysis"/> opens with a generated
    `SELECT` query for the table created during setup.
 
 1. Review the generated SQL query.
 1. Click **Execute**.
-1. View the integration on the <ConsoleLabel name="data"/> > **Integrations** page of
-   either the Kafka service or the ClickHouse service.
+1. View the integration on the **Integrations** page. On a Kafka service, open it
+   in <ConsoleLabel name="streammanagement"/>. On a ClickHouse service, click
+   <ConsoleLabel name="integrations"/>.
 
 ## Troubleshoot
 
@@ -141,7 +142,7 @@ service to a supported cloud region.
 ### Data not appearing after deployment
 
 If data does not appear in the ClickHouse table after deployment, review
-<ConsoleLabel name="observe"/> > **Logs** for the Aiven for ClickHouse® service.
+**Logs** in <ConsoleLabel name="monitoring"/> for the Aiven for ClickHouse® service.
 Ingestion errors are reported on the ClickHouse side.
 
 Also ensure the selected ingestion start point includes messages from the topic. For
