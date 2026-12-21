@@ -1,7 +1,7 @@
 ---
 title: Enable governance for Aiven for Apache Kafka®
 sidebar_label: Enable governance
-limited: true
+early: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
@@ -31,8 +31,8 @@ can manually select which services to govern through the Apache Kafka governance
 
 ## Prerequisites
 
-- This is a [limited availability feature](/docs/platform/concepts/service-and-feature-releases). To try
-  it out, contact the [sales team](https://aiven.io/contact).
+- This is an
+  [early availability feature](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 - Ensure you have either
   [super admin role](/docs/platform/howto/manage-permissions#make-users-super-admin)
   or [organization admin role](/docs/platform/concepts/permissions#organization-roles)

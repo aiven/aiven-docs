@@ -1,7 +1,7 @@
 ---
 title: Aiven for Apache Kafka® governance
 sidebar_label: Governance
-limited: true
+early: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
@@ -13,7 +13,7 @@ Aiven for Apache Kafka environments effectively.
 
 :::note
 Governance for Aiven for Apache Kafka is in
-[limited availability (LA)](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+[early availability (EA)](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 Only a subset of governance features are available at this stage. More features and
 functionalities are incrementally added as development continues.
 :::

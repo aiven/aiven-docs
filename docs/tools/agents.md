@@ -2,7 +2,7 @@
 title: Managed Agents
 sidebar_label: Managed Agents
 description: Create and run AI agents on the Aiven Platform with built-in tools and MCP integrations.
-limited: true
+early: true
 keywords: [Managed Agents, Agents, MCP, Model Context Protocol]
 ---
 
@@ -23,7 +23,7 @@ maintain the underlying infrastructure.
 
 :::note
 Managed Agents is in
-[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 You need access for each project. For more information, see
 [Enable Managed Agents](#enable-managed-agents).
 :::

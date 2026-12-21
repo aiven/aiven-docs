@@ -1,6 +1,6 @@
 ---
 title: Manage Aiven for Apache Kafka® resource requests
-limited: true
+early: true
 sidebar_label: Manage requests
 ---
 
