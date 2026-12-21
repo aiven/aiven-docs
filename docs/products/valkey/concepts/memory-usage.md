@@ -263,7 +263,7 @@ type.
 If the RAM remaining after management overhead exceeds the RAM listed for the
 plan, Aiven uses the plan RAM to calculate `maxmemory`.
 
-For example, a 1 GiB plan on a node that reports 4 GiB of RAM has a `maxmemory`
+For example, a 1 GiB plan on a node that reports 2 GiB of RAM has a `maxmemory`
 of 716 MiB (70% of 1 GiB, rounded down).
 
 When you choose a service plan, account for management overhead and the memory
