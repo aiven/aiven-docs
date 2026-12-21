@@ -67,16 +67,15 @@ A feature can become generally available on one cloud provider before others.
 
 ### Billing for early and limited availability services
 
-Aiven can provide credits for you to try out services and features in early and limited
-availability. After the credits expire or after you use them, you're charged for the
-service at the usual rate. For early availability, Aiven confirms the billing terms when
-you join.
+Aiven provides credits for customers to try out early and limited availability services.
+After the credit code expires or after you have used the credits, you are charged for the
+service at the usual rate.
 
 ## Aiven API
 
-Some API endpoints are marked experimental. These endpoints are functional, but their
-specification can change based on feedback or evolving requirements. Aiven communicates
-any such changes to ensure a smooth transition.
+Some endpoints in the [Aiven API reference](https://api.aiven.io/doc/) are labeled
+experimental. These endpoints are functional, but their specification can change based on
+feedback or evolving requirements.
 
 When a feature becomes generally available, the API endpoints it relies on are no longer
 experimental.
