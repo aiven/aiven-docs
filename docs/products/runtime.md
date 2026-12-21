@@ -34,5 +34,7 @@ To start using Aiven Runtime with your own application, make sure you have
 [container manifests](/docs/products/runtime/manifest-files/manifests) in your repository.
 You [deploy the application](/docs/products/runtime/deploy-apps) by connecting your
 GitHub account and selecting the repository and branch.
+You can also deploy a
+[prebuilt image from a public registry](/docs/products/runtime/deploy-apps#deploy-an-application-from-a-container-image).
 
 You can also test Runtime using one of Aiven's [templates](https://templates.aiven.io).

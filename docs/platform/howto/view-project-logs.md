@@ -22,8 +22,7 @@ Monitor activity in your Aiven projects with the project event logs, which show 
 
 ## View project event logs
 
-1.  On the **Home** page, click <ConsoleLabel name="Projects"/> and choose a project.
-1.  Click <ConsoleLabel name="logs"/>.
+In your project, click <ConsoleLabel name="eventlogs"/>.
 
 ## Export project event logs
 

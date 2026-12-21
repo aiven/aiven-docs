@@ -72,6 +72,12 @@ export default function ConsoleLabel({name}): ReactElement {
           <ConsoleIconWrapper icon={ConsoleIcons.cog} /> <b>Project settings</b>
         </>
       );
+    case 'servicesettings':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.cog} /> <b>Service settings</b>
+        </>
+      );
     case 'moveproject':
       return (
         <>
@@ -170,8 +176,7 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'openschemamap':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.map} />{' '}
-          <b>Open schema map</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.map} /> <b>Open schema map</b>
         </>
       );
     case 'downloadorcopyresults':
@@ -250,31 +255,42 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'datamanagement':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.database} /> <b>Data management</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.database} />{' '}
+          <b>Data management</b>
         </>
       );
     case 'streammanagement':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.database02} /> <b>Stream management</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.database02} />{' '}
+          <b>Stream management</b>
         </>
       );
     case 'monitoring':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.timelineAreaChart} /> <b>Monitoring</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.timelineAreaChart} />{' '}
+          <b>Monitoring</b>
+        </>
+      );
+    case 'adminmonitoring':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.chart} /> <b>Monitoring</b>
         </>
       );
     case 'queriesandanalysis':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.queriesStatistics} /> <b>Queries and analysis</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.queriesStatistics} />{' '}
+          <b>Queries and analysis</b>
         </>
       );
     case 'backupsandrecovery':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.dbBackup} /> <b>Backups and recovery</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.dbBackup} />{' '}
+          <b>Backups and recovery</b>
         </>
       );
     case 'projectvpcs':
@@ -286,7 +302,8 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'networking':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.globeNetwork} /> <b>Networking</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.globeNetwork} />{' '}
+          <b>Networking</b>
         </>
       );
     case 'usermanagement':
@@ -298,7 +315,8 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'kafkamanagement':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.kafkaTopic} /> <b>Kafka management</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.kafkaTopic} />{' '}
+          <b>Kafka management</b>
         </>
       );
     case 'security':
@@ -322,7 +340,8 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'eventlogs':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.properties} /> <b>Event logs</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.properties} />{' '}
+          <b>Event logs</b>
         </>
       );
     case 'overview':
@@ -334,19 +353,22 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'logs':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.properties} /> <b>Event logs</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.properties} />{' '}
+          <b>Event logs</b>
         </>
       );
     case 'runtimelogs':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.properties} /> <b>Runtime logs</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.properties} />{' '}
+          <b>Runtime logs</b>
         </>
       );
     case 'buildlogs':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.jobsAndData} /> <b>Build logs</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.jobsAndData} />{' '}
+          <b>Build logs</b>
         </>
       );
     case 'integrationendpoints':
@@ -398,7 +420,8 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'projectpermissions':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.people} /> <b>Permissions</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.managedUsers} />{' '}
+          <b>Permissions</b>
         </>
       );
     case 'orgpermissions':
@@ -462,6 +485,12 @@ export default function ConsoleLabel({name}): ReactElement {
       return (
         <>
           <ConsoleIconWrapper icon={ConsoleIcons.key} /> <b>Authentication</b>
+        </>
+      );
+    case 'tokens':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.key} /> <b>Tokens</b>
         </>
       );
     case 'revokekey':
@@ -647,7 +676,8 @@ export default function ConsoleLabel({name}): ReactElement {
     case 'downloadfile':
       return (
         <>
-          <ConsoleIconWrapper icon={ConsoleIcons.download} /> <b>Download file</b>
+          <ConsoleIconWrapper icon={ConsoleIcons.download} />{' '}
+          <b>Download file</b>
         </>
       );
     case 'editaclrules':

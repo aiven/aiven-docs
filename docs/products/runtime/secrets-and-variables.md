@@ -27,7 +27,7 @@ environment variables for connected data services.
 
 When you edit environment variables, Aiven
 redeploys your application with the new configuration. It deploys the same commit
-from your Git branch that was deployed previously.
+or image that was deployed previously.
 
 1. In your project, click <ConsoleLabel name="runtime"/>.
 1. Open your application.

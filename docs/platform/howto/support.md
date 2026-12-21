@@ -2,8 +2,8 @@
 title: Support
 ---
 
-import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RequirementsPanel from "@site/src/components/RequirementsPanel";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 All customers using paid services have access to the Basic support tier. Aiven also offers [paid support tiers](https://aiven.io/support-services) with faster response times, phone support, and other services. Custom [service level agreements](https://aiven.io/sla) are available for the Premium support tier.
 

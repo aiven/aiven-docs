@@ -18,7 +18,7 @@ that you
 
 ## Enable two-factor authentication {#enable-2fa}
 
-1.  Click <ConsoleIcon name="user"/> **User information** and select
+1.  Click <ConsoleIcon name="user"/> **User information** >
     <ConsoleLabel name="authenticationmethod"/>.
 
 1.  On the **Aiven Password** method, click the **Two-factor authentication** toggle
@@ -40,7 +40,7 @@ and enable it on the new device.
 
 ## Disable two-factor authentication {#disable-2fa}
 
-1.  Click <ConsoleIcon name="user"/> **User information** and select
+1.  Click <ConsoleIcon name="user"/> **User information** >
     <ConsoleLabel name="authenticationmethod"/>.
 1.  On the **Aiven Password** method, click the **Two-factor authentication** toggle
     to the disabled position.

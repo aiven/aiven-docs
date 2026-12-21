@@ -45,7 +45,7 @@ contractual data protection terms between Aiven and OxygenIT.
 />
 
 1. On the **Home** page, click <ConsoleLabel name="admin"/>.
-1. In <ConsoleLabel name="monitoring"/>, click **Carbon footprint**.
+1. In <ConsoleLabel name="adminmonitoring"/>, click **Carbon footprint**.
 
 In the **Carbon emissions explorer**, you can filter the data by:
 

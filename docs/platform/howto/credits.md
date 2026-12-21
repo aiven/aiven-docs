@@ -29,3 +29,4 @@ To add credits to a billing group:
 1. Click <ConsoleLabel name="billinggroups"/>.
 1. Find the billing group and click **Details**.
 1. On the **Credits** tab, enter the credit code and click **Claim credits**.
+
