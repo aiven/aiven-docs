@@ -28,11 +28,11 @@ Learn how to manage your organizations via the Aiven Console.
     to pay for your services, cancel the subscription in the marketplace.
 1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
 1.  In <ConsoleLabel name="organization"/>, click **Organization and units**.
-1.  Open each organizational unit by clicking its name then click
-    **Delete** to delete it.
-1.  After all the organizational units have been deleted, on the
-    **Organization** page click **Delete**.
-1.  To confirm, click **Delete**.
+1.  For each organizational unit,
+    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete"/>.
+1.  After all organizational units are deleted, for the organization
+    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete"/>.
+1.  Enter the name of the organization and click **Delete**.
 
 :::note[Note]
 <TrialCredits/>
@@ -52,10 +52,10 @@ Learn how to manage your organizations via the Aiven Console.
 
 1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
 1.  In <ConsoleLabel name="organization"/>, click **Organization and units**.
-1.  Click **Rename**.
-1.  Select **Rename**.
+1.  Find the organization, and
+    click <ConsoleLabel name="actions"/> > <ConsoleLabel name="rename"/>.
 1.  Enter the new name.
-1.  Click **Rename**.
+1.  Click **Save changes**.
 
 ## Leave an organization
 

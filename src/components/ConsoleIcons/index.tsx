@@ -712,6 +712,12 @@ export default function ConsoleLabel({name}): ReactElement {
           <ConsoleIconWrapper icon={ConsoleIcons.edit} /> <b>Edit</b>
         </>
       );
+    case 'rename':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.edit} /> <b>Rename</b>
+        </>
+      );
     case 'duplicateuser':
       return (
         <>
