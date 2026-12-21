@@ -132,13 +132,14 @@ sections present data from the  `10` runs. The following sections present the `B
 Running this command on various Aiven for Valkey services or the same service under
 different conditions allows for effective performance comparisons
 
-:::note
-Aiven has `rate limit` on services. By default it's `200` new
-connections per 0.5 second per CPU core. Also be aware of the connection
-limit depending on memory size as explained in
-[Estimate maximum number of connection](/docs/products/valkey/howto/estimate-max-number-of-connections).
+:::note[Note]
+By default, each node accepts 200 new connections per second per CPU core,
+with a burst capacity of 100 connections per CPU core.
 
-Aiven enforces a `rate limit` on services. By default, it's set to `200` new connections
-per 0.5 seconds per CPU core. Additionally, consider the connection limit based on memory
-size as explained in [Estimate maximum number of connection](/docs/products/valkey/howto/estimate-max-number-of-connections).
+Aiven silently drops connection requests over the limit. Clients might experience
+connection or TLS handshake timeouts.
+
+The maximum number of concurrent connections also depends on the available
+memory. For details, see
+[Estimate the maximum number of connections](/docs/products/valkey/howto/estimate-max-number-of-connections).
 :::
