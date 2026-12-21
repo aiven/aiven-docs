@@ -446,6 +446,18 @@ export default function ConsoleLabel({name}): ReactElement {
           <ConsoleIconWrapper icon={ConsoleIcons.gift} /> <b>Referrals</b>
         </>
       );
+    case 'help':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.questionMark} /> <b>Help</b>
+        </>
+      );
+    case 'supporttickets':
+      return (
+        <>
+          <ConsoleIconWrapper icon={ConsoleIcons.lifeBuoy} /> <b>Support tickets</b>
+        </>
+      );
     case 'authenticationmethod':
       return (
         <>
