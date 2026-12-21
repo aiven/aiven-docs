@@ -5,74 +5,96 @@ title: Service and feature releases
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 
-New services and features follow a release lifecycle that promotes quality by giving customers the chance to test them and provide feedback.
+Learn what early availability, limited availability, and general availability mean for Aiven services and features.
 
-The release stages and labels for new services and features vary across the Aiven Console
-and other interfaces like the Aiven API and Aiven Terraform Provider.
+Before general availability, a service or feature can go through early availability to
+gather feedback and limited availability to control access. Many new features and
+improvements are released directly in general availability.
 
+Labels for services and features can differ between the Aiven Console, the Aiven API, and
+the Aiven Provider for Terraform.
 
-## Aiven Console
+## Release stages
 
-The release stages for features in the Aiven Console are:
+Services and features can go through the following release stages, in this order:
 
-1. Limited availability
 1. Early availability
+1. Limited availability
 1. General availability
 
-### Limited availability <LimitedBadge/>
+Services and features in early and limited availability are beta services and features
+under the [Aiven General Terms](https://aiven.io/terms). The
+[Aiven service level agreement](https://aiven.io/sla) applies from general availability.
 
-The limited availability stage is an initial release of a
-new feature or service that you can try out by invitation only.
-
-To try a service or feature in this stage, contact the
-[sales team](https://aiven.io/contact).
+:::note
+If you already use a service or feature in early or limited availability, its terms don't
+change. You don't need to take any action.
+:::
 
 ### Early availability <EarlyBadge/>
 
-Features and services in the early availability stage are
-released to all users for testing and feedback. There are some
-restrictions on the functionality and [service level agreement](https://aiven.io/sla).
+Early availability is a first release of a service or feature that is intentionally
+incomplete. Aiven releases it to learn from real-world use, so its functionality can
+change significantly before general availability.
 
-They are intended for use in non-production environments, but you can test them with
-production-like workloads to gauge their behavior under heavy load. Support tickets
-for these services and features are considered
-[low severity](https://aiven.io/support-services).
+- **Access:** By invitation. To join, [contact Aiven](https://aiven.io/contact).
+- **Feedback:** Aiven contacts you to request feedback that helps shape the service or
+  feature. Using an early availability service or feature means that you consent to this
+  contact.
+- **Support:** Support is provided on a best-effort basis. When you join, Aiven tells you
+  who your support contact is and what response times to expect.
 
-You can enable most early availability features yourself on the
-[feature preview page](/docs/platform/howto/feature-preview) in the user profile.
+### Limited availability <LimitedBadge/>
 
-:::note
-Using an early availability means that you consent to Aiven contacting
-you to request feedback that helps shape the products.
-:::
+A service or feature in limited availability is complete and ready for production use,
+but access to it is limited. For example, access can be by invitation, open only in some
+regions, or opened to more customers in planned steps.
+
+- **Access:** To get access, [contact Aiven](https://aiven.io/contact).
+- **Interfaces:** Some API endpoints or Terraform resources for the service or feature can
+  still be marked as [experimental](#aiven-api) or [beta](#beta).
 
 ### General availability
 
-New services and features become generally available once they are ready
-for production use at scale. The duration of the early and limited
-availability stages depends on customer adoption and the time it takes
-to address any issues discovered during testing.
+A generally available service or feature is complete, stable, and available to all
+customers. The Aiven service level agreement applies.
 
-### Billing for limited and early availability services
+How long a service or feature stays in early or limited availability depends on the
+reason for the limited release and the time it takes to address issues found during it.
 
-Aiven provides credits for customers to try out limited and early availability
-services. After the credit code expires or after you have used the
-credits, you are charged for the service at the usual rate.
+Generally available features work in the Aiven Console, the Aiven API, and the Aiven
+Provider for Terraform, wherever the interface applies to the feature. If the Aiven CLI
+or the Aiven Operator for Kubernetes® supports the service, the feature works there too.
+
+A feature can become generally available on one cloud provider before others.
+
+### Billing for early and limited availability services
+
+Aiven can provide credits for you to try out services and features in early and limited
+availability. After the credits expire or after you use them, you're charged for the
+service at the usual rate. For early availability, Aiven confirms the billing terms when
+you join.
 
 ## Aiven API
 
-Some new API endpoints are marked experimental, but the feature is stable and functional.
-The API specification for experimental endpoints can be adjusted based on feedback or
-evolving requirements. Any such changes are communicated to ensure a smooth transition.
+Some API endpoints are marked experimental. These endpoints are functional, but their
+specification can change based on feedback or evolving requirements. Aiven communicates
+any such changes to ensure a smooth transition.
+
+When a feature becomes generally available, the API endpoints it relies on are no longer
+experimental.
 
 ## Aiven Provider for Terraform
 
 Resources and data sources can be beta or deprecated.
 
 ### Beta
-Resources and data sources that are in development have the beta label. You can use
-these by setting the
+
+Resources and data sources that are in development have the beta label. To use them, set
+the
 [beta environment variable](https://registry.terraform.io/providers/aiven/aiven/latest/docs#environment-variables).
+When a feature becomes generally available, the resources and data sources it relies on
+are no longer beta.
 
 ### Deprecated
 
