@@ -113,7 +113,7 @@ For what each installation method means, see
 | sslinfo | 1.2 | 1.2 | Extension allowlist |
 | tablefunc | 1.0 | 1.0 | Trusted |
 | tcn | 1.0 | 1.0 | Trusted |
-| timescaledb | 2.32.1 | 2.23.1, 2.24.0, 2.25.2, 2.26.4, 2.27.3, 2.28.5, 2.29.3, 2.30.3, 2.31.2, 2.32.1 | Extension allowlist |
+| timescaledb | 2.32.3 | 2.23.1, 2.24.0, 2.25.2, 2.26.4, 2.27.3, 2.28.5, 2.29.3, 2.30.3, 2.31.2, 2.32.3 | Extension allowlist |
 | tsm_system_rows | 1.0 | 1.0 | Trusted |
 | tsm_system_time | 1.0 | 1.0 | Trusted |
 | unaccent | 1.1 | 1.1 | Trusted |
@@ -178,7 +178,7 @@ For what each installation method means, see
 | sslinfo | 1.2 | 1.2 | Extension allowlist |
 | tablefunc | 1.0 | 1.0 | Extension allowlist |
 | tcn | 1.0 | 1.0 | Extension allowlist |
-| timescaledb | 2.32.1 | 2.17.2, 2.18.2, 2.19.3, 2.20.3, 2.21.4, 2.22.1, 2.23.1, 2.24.0, 2.25.2, 2.26.4, 2.27.3, 2.28.5, 2.29.3, 2.30.3, 2.31.2, 2.32.1 | Extension allowlist |
+| timescaledb | 2.32.3 | 2.17.2, 2.18.2, 2.19.3, 2.20.3, 2.21.4, 2.22.1, 2.23.1, 2.24.0, 2.25.2, 2.26.4, 2.27.3, 2.28.5, 2.29.3, 2.30.3, 2.31.2, 2.32.3 | Extension allowlist |
 | tsm_system_rows | 1.0 | 1.0 | Extension allowlist |
 | tsm_system_time | 1.0 | 1.0 | Extension allowlist |
 | unaccent | 1.1 | 1.1 | Extension allowlist |
@@ -243,7 +243,7 @@ For what each installation method means, see
 | sslinfo | 1.2 | 1.2 | Extension allowlist |
 | tablefunc | 1.0 | 1.0 | Extension allowlist |
 | tcn | 1.0 | 1.0 | Extension allowlist |
-| timescaledb | 2.32.1 | 2.13.1, 2.14.2, 2.15.3, 2.16.1, 2.17.2, 2.18.2, 2.19.3, 2.20.3, 2.21.4, 2.22.1, 2.23.1, 2.24.0, 2.25.2, 2.26.4, 2.27.3, 2.28.5, 2.29.3, 2.30.3, 2.31.2, 2.32.1 | Extension allowlist |
+| timescaledb | 2.32.3 | 2.13.1, 2.14.2, 2.15.3, 2.16.1, 2.17.2, 2.18.2, 2.19.3, 2.20.3, 2.21.4, 2.22.1, 2.23.1, 2.24.0, 2.25.2, 2.26.4, 2.27.3, 2.28.5, 2.29.3, 2.30.3, 2.31.2, 2.32.3 | Extension allowlist |
 | tsm_system_rows | 1.0 | 1.0 | Extension allowlist |
 | tsm_system_time | 1.0 | 1.0 | Extension allowlist |
 | unaccent | 1.1 | 1.1 | Extension allowlist |
