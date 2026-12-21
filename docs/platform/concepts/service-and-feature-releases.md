@@ -37,8 +37,8 @@ features in non-production environments.
 - **Feedback:** Aiven contacts you to request feedback that helps shape the service or
   feature. Using an early availability service or feature means that you consent to this
   contact.
-- **Support:** Support is provided on a best-effort basis. When you join, Aiven tells you
-  who your support contact is and what response times to expect.
+- **Support:** Support tickets for early availability services and features are
+  considered [low severity](https://aiven.io/support-services).
 
 ### Limited availability <LimitedBadge/>
 
