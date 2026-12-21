@@ -8,8 +8,9 @@ import RequirementsPanel from "@site/src/components/RequirementsPanel";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-For applications deployed from a connected GitHub repository, [deploy a specific commit](#deploy-a-specific-commit).
-For applications deployed from a prebuilt container image, [deploy a new image version](#deploy-a-new-image-version).
+Deploy a different version of your Aiven Runtime application without creating a new service.
+For applications deployed from a GitHub repository, view deployed commits and choose a commit to deploy.
+For applications deployed from a prebuilt container image, change the image digest.
 
 <RequirementsPanel
   items={[
@@ -20,7 +21,9 @@ For applications deployed from a prebuilt container image, [deploy a new image v
   ]}
 />
 
-## View deployed commits
+## Applications deployed from GitHub repositories
+
+### View deployed commits
 
 To view a timeline of recent commits on the configured branch:
 
@@ -30,7 +33,7 @@ To view a timeline of recent commits on the configured branch:
 
 To view the full commit history on GitHub, click **View full history**.
 
-## Deploy a specific commit
+### Deploy a specific commit
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
@@ -88,7 +91,9 @@ Where:
 Aiven Runtime pins the commit and redeploys the application.
 The commit stays pinned until you change the branch or deploy another commit.
 
-## Deploy a new image version
+## Applications deployed from prebuilt container images
+
+### Deploy a new image version
 
 You can change the image digest, but not the registry or repository.
 In `sha256:DIGEST`, replace `DIGEST` with the 64 lowercase hexadecimal characters of the new digest.
