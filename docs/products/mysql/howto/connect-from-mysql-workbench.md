@@ -25,15 +25,15 @@ settings.
 ## Create an additional database
 
 To create more databases, go to the service's page in [Aiven
-Console](https://console.aiven.io/). In the <ConsoleLabel name="connect"/> section, click
-**Databases**. In the **Databases** view, click **Create database**, enter a
-name for your database and click **Add database**.
+Console](https://console.aiven.io/) and click <ConsoleLabel name="databases"/>. In the
+**Databases** view, click **Create database**, enter a name for your database and click
+**Add database**.
 
 ## Add a database user
 
 To add database users, go to [Aiven Console](https://console.aiven.io/)
 and select your Aiven for MySQL service from the **Services** page. In
-your service's page, in the <ConsoleLabel name="connect"/> section, click **Users**. In the
+your service's page, click <ConsoleLabel name="serviceusers"/>. In the
 **Users** view, click **Add service user**.
 
 In the **Add service user** window, you can choose the

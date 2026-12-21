@@ -26,8 +26,8 @@ Learn how to manage your organizations via the Aiven Console.
     and in the organizational units.
 1.  If you use a [marketplace subscription](/docs/platform/howto/list-marketplace-payments)
     to pay for your services, cancel the subscription in the marketplace.
-1.  Click **Admin**.
-1.  Click **Organization**.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  In <ConsoleLabel name="organization"/>, click **Organization and units**.
 1.  For each organizational unit,
     click <ConsoleLabel name="actions"/> > <ConsoleLabel name="delete"/>.
 1.  After all organizational units are deleted, for the organization
@@ -55,7 +55,7 @@ Learn how to manage your organizations via the Aiven Console.
 1.  Find the organization, and
     click <ConsoleLabel name="actions"/> > <ConsoleLabel name="rename"/>.
 1.  Enter the new name.
-1.  Click **Rename**.
+1.  Click **Save changes**.
 
 ## Leave an organization
 

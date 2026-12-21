@@ -21,7 +21,7 @@ its databases and tables.
 <Tabs groupId="add-user">
 <TabItem value="console" label="Aiven Console" default>
 
-<AddUser sectionName="connect"/>
+<AddUser/>
 
 A new user gets admin-level privileges unless you select a narrower set. See
 [Restrict privileges for a new user](#restrict-privileges-for-a-new-user).
@@ -103,7 +103,7 @@ update.
 <Tabs groupId="restrict-privileges">
 <TabItem value="console" label="Aiven Console" default>
 
-1.  In your service, in the <ConsoleLabel name="connect"/> section, click **Users**.
+1.  In your service, click <ConsoleLabel name="serviceusers"/>.
 1.  Click **Add service user**.
 1.  Enter a name for your service user.
 1.  For **Privileges**, select **Custom privileges**.

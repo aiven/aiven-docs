@@ -24,7 +24,7 @@ Customers who use only free services do not have access to support services.
   ]}
 />
 
-1.  1. On the **Home** page, click <ConsoleLabel name="admin"/>.
+1.  On the **Home** page, click <ConsoleLabel name="admin"/>.
 
 1.  In the **Support tier** section, click **View details or change tier**.
 
@@ -54,7 +54,8 @@ Create a ticket for issues or problems with the platform. For other services inc
 in your support tier like business reviews or disaster recovery planning, contact
 your account team.
 
-1.  Click <ConsoleLabel name="help"/> > <ConsoleLabel name="supporttickets"/>.
+1.  To open the Aiven Support Center, in the [Aiven Console](https://console.aiven.io/),
+    click <ConsoleLabel name="help"/> > <ConsoleLabel name="supporttickets"/>.
 
 1.  Click **Create ticket**.
 
@@ -108,8 +109,8 @@ tickets in your organization contact your account team.
 
 To add Aiven users to a support ticket:
 
-1.  Click <ConsoleLabel name="help"/> > <ConsoleLabel name="supporttickets"/>
-    to open the Aiven Support Center.
+1.  To open the Aiven Support Center, in the [Aiven Console](https://console.aiven.io/),
+    click <ConsoleLabel name="help"/> > <ConsoleLabel name="supporttickets"/>.
 1.  On the **My tickets** page, open the ticket.
 1.  Click **Add to conversation**.
 1.  Add the email addresses in the **CC** field separated by a space.
@@ -129,8 +130,8 @@ To add Aiven users to a support ticket:
 
 To get notifications for updates on all tickets in the organization:
 
-1.  Click <ConsoleLabel name="help"/> > <ConsoleLabel name="supporttickets"/>
-    to open the Aiven Support Center.
+1.  To open the Aiven Support Center, in the [Aiven Console](https://console.aiven.io/),
+    click <ConsoleLabel name="help"/> > <ConsoleLabel name="supporttickets"/>.
 1.  Click **My tickets**.
 1.  On the **Tickets in my organization** tab, click **Follow all tickets**.
 

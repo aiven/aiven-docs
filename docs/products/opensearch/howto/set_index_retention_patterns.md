@@ -1,5 +1,6 @@
 ---
-title: Index retention patterns
+title: Index retention patterns in Aiven for OpenSearch®
+sidebar_label: Index retention patterns
 ---
 
 import Tabs from '@theme/Tabs';
@@ -23,7 +24,7 @@ To define index retention policies for your OpenSearch indices:
 
 1. Log in to the [Aiven Console](https://console.aiven.io), select your project,
    and select your Aiven for OpenSearch service.
-1. In the <ConsoleLabel name="data"/> section, click **Indexes**.
+1. Click <ConsoleLabel name="opensearchindexes"/>.
    The **Indexes** section lists the patterns that are currently in use.
 1. Click **Add pattern**.
 1. Enter the pattern to use and the maximum index count for the pattern.

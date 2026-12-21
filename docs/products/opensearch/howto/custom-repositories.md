@@ -76,7 +76,7 @@ the appropriate settings for the selected storage provider.
 
 1. Log in to the [Aiven Console](https://console.aiven.io/), go to your project, and
    open your service's page.
-1. In the <ConsoleLabel name="backups"/> section, click **Snapshots**.
+1. In <ConsoleLabel name="backupsandrecovery"/>, click **Snapshots**.
 1. On the **Snapshots** page, click **Add repository**.
 1. In the **Add custom repository** window:
    1. Enter a repository name.
@@ -142,7 +142,7 @@ Aiven for OpenSearch supports Amazon S3 and any S3-compatible object storage ser
 
 1. Log in to the [Aiven Console](https://console.aiven.io/), go to your project, and
    open your service's page.
-1. In the <ConsoleLabel name="backups"/> section, click **Snapshots**.
+1. In <ConsoleLabel name="backupsandrecovery"/>, click **Snapshots**.
 
 Find your custom repositories listed on the **Snapshots** page.
 
@@ -191,7 +191,7 @@ Example response:
 
 1. Log in to the [Aiven Console](https://console.aiven.io/), go to your project, and
    open your service's page.
-1. In the <ConsoleLabel name="backups"/> section, click **Snapshots**.
+1. In <ConsoleLabel name="backupsandrecovery"/>, click **Snapshots**.
 1. On the **Snapshots** page, find your custom repository and click
    <ConsoleLabel name="actions"/> > <ConsoleLabel name="editrepo"/>.
 1. Edit repository details and save your changes by clicking **Update**.
@@ -200,7 +200,7 @@ Example response:
 
 1. Log in to the [Aiven Console](https://console.aiven.io/), go to your project, and
    open your service's page.
-1. In the <ConsoleLabel name="backups"/> section, click **Snapshots**.
+1. In <ConsoleLabel name="backupsandrecovery"/>, click **Snapshots**.
 1. On the **Snapshots** page, find your custom repository and click
    <ConsoleLabel name="actions"/> > <ConsoleLabel name="removerepo"/> > **Remove**.
 

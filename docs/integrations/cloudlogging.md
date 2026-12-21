@@ -23,7 +23,8 @@ You can send your service logs to Google Cloud Logging to store, search, analyze
 
 ### Step 1. Create the integration endpoint
 
-1. In your project, click <ConsoleLabel name="integration endpoints"/>.
+1. Go to your project.
+1. In <ConsoleLabel name="integrations"/>, click **Integration endpoints**.
 1. Click **Add endpoint**.
 1. Click **Google Cloud Logging**, and click **Next**.
 1. Enter a name.
