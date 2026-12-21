@@ -39,6 +39,10 @@ Aiven replaces the service nodes when you enable or disable forkless save.
 
 ## Enable forkless save
 
+For plans with a default `maxmemory` percentage of 70%, turning on forkless save
+raises the percentage to 80%. For more information about how Aiven calculates `maxmemory`,
+see [Service memory limits](/docs/products/valkey/concepts/memory-usage#service-memory-limits).
+
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
 
@@ -86,12 +90,15 @@ without configurable modules by default.
 
 ## Disable forkless save
 
-Turning off forkless save lowers the default `maxmemory` from 80% to 70% of
-available RAM and replaces the service nodes. With the default memory settings,
-`used_memory` on the primary must be at or below 87.5% of that node's current
-`maxmemory`. In cluster mode, this limit applies to each shard's primary.
-If you switch to a smaller plan in the same request, memory usage on every
-primary must be within the new plan's lower limit as well.
+For plans with a default `maxmemory` percentage of 70%, turning off forkless
+save lowers the percentage from 80% to 70% and replaces the service nodes. With the default
+memory settings, `used_memory` on the primary must be at or below 87.5% of that
+node's current `maxmemory`. In cluster mode, this limit applies to each shard's
+primary. If you switch to a smaller plan in the same request, memory usage on
+every primary must be within the new plan's lower limit as well.
+
+For more information about how Aiven calculates `maxmemory`, see
+[Service memory limits](/docs/products/valkey/concepts/memory-usage#service-memory-limits).
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Console" default>
