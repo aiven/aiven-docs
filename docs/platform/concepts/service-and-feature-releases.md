@@ -47,18 +47,18 @@ limited. For example, access can be by invitation, open only in some regions, or
 more customers in planned steps.
 
 - **Access:** To get access, [contact Aiven](https://aiven.io/contact).
-- **Production use:** Before you use the service or feature in production, check with
-  Aiven. Aiven tells you about any limitations.
+- **Production use:** Before you use the service or feature in production, check its
+  documentation for any limitations.
 - **Interfaces:** Some API endpoints or Terraform resources for the service or feature can
   still be marked as [experimental](#aiven-api) or [beta](#beta).
 
 ### General availability
 
 A generally available service or feature is complete, stable, and available to all
-customers. The Aiven service level agreement applies.
+customers.
 
-How long a service or feature stays in early or limited availability depends on the
-reason for the limited release and the time it takes to address issues found during it.
+The length of early and limited availability depends on the reason for the limited
+release and the time needed to fix issues.
 
 Generally available features work in the Aiven Console, the Aiven API, and the Aiven
 Provider for Terraform, wherever the interface applies to the feature.
