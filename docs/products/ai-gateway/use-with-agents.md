@@ -277,6 +277,8 @@ The Aiven Console provides a setup prompt for coding agents.
 </TabItem>
 <TabItem value="opencode" label="OpenCode">
 
+This configuration is for OpenCode v2.
+
 1. Create a file at `~/.config/aiven/ai-gateway-key` and paste your API key there.
 
 1. Set the key file permissions to allow only your user account to read or modify it:
@@ -285,16 +287,16 @@ The Aiven Console provides a setup prompt for coding agents.
    chmod 600 ~/.config/aiven/ai-gateway-key
    ```
 
-1. In the `~/.config/opencode/opencode.json` file, add `aiven` in `provider` block:
+1. In the `~/.config/opencode/opencode.json` file, add `aiven` in the `providers` block:
 
    ```json
    {
      "$schema": "https://opencode.ai/config.json",
-     "provider": {
+     "providers": {
        "aiven": {
-         "npm": "@ai-sdk/openai-compatible",
+         "package": "@opencode/ai/providers/openai-compatible",
          "name": "Aiven AI gateway",
-         "options": {
+         "settings": {
            "baseURL": "https://ai.aiven.io/v1",
            "apiKey": "{file:~/.config/aiven/ai-gateway-key}"
          },
@@ -311,10 +313,18 @@ The Aiven Console provides a setup prompt for coding agents.
 
    <ModelResidencyLink/>
 
-1. To start OpenCode with the gateway, run:
+1. To start OpenCode, run:
 
    ```bash
-   opencode --model aiven/MODEL_NAME
+   opencode
+   ```
+
+   Select a model from the `aiven` provider with `/models`, or set `"model": "aiven/MODEL_NAME"`
+   in the `~/.config/opencode/opencode.json` file. For a single run, pass the model to
+   `opencode run`:
+
+   ```bash
+   opencode run --model aiven/MODEL_NAME
    ```
 
 1. [Verify the request in the Aiven Console](#verify-requests-in-the-aiven-console).
