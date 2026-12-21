@@ -3,6 +3,8 @@ title: Get started with Aiven for Apache Kafka®
 sidebar_label: Get started
 ---
 
+import KafkaFreeTierSunset from "@site/static/includes/kafka-free-tier-sunset.md";
+
 Create a managed Apache Kafka® service on Aiven.
 Choose the tier and deployment model that fit your workload, then send sample data
 to verify end-to-end streaming.
@@ -16,7 +18,7 @@ to verify end-to-end streaming.
 
 Choose a path based on your workload and deployment needs:
 
-- Start with [Free tier](#free-tier) for no-cost, low-throughput Kafka workloads.
+- Use the [Free tier](#free-tier) only until it retires on January 16, 2027.
 - Use [Developer tier](#developer-tier) for paid development and smaller
   production workloads.
 - Use [Professional tier](#professional-tier) for production workloads on Aiven Cloud
@@ -25,6 +27,8 @@ Choose a path based on your workload and deployment needs:
   setup and configuration.
 
 ## Free tier
+
+<KafkaFreeTierSunset/>
 
 The Free tier provides a fully managed Kafka service with limited resources.
 For limits, regions, and supported features, see the

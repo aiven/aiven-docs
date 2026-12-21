@@ -95,7 +95,7 @@ To keep regulated data in compliance clouds,
 - In a PCI DSS ECE, you cannot fork a service to a cloud that isn't a PCI DSS cloud.
 - In an
   [enhanced compliance BYOC cloud](/docs/platform/concepts/byoc-enhanced-compliance#how-enhanced-compliance-clouds-differ),
-  you cannot fork a service to another cloud.
+  you can fork a service only into the same cloud.
 
 ## Migrate to an ECE
 

@@ -9,11 +9,14 @@ import TabItem from '@theme/TabItem';
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import RelatedPages from "@site/src/components/RelatedPages";
+import KafkaFreeTierSunset from "@site/static/includes/kafka-free-tier-sunset.md";
 
 You can create a free tier Aiven for Apache Kafka® service to learn Kafka, test producers and consumers, or run small proof-of-concept workloads.
 
 For details about throughput, topic limits, and feature restrictions, see
 [Free tier service limitations](/docs/products/kafka/free-tier/kafka-free-tier).
+
+<KafkaFreeTierSunset/>
 
 ## Prerequisites
 

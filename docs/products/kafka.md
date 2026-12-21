@@ -21,7 +21,7 @@ customers. Free and Developer tier services use Classic Kafka.
 
 ## Service tiers and deployment models
 
-- **Free**: Evaluate and experiment with limited throughput and storage.
+- **Free**: Limited throughput and storage. This tier retires on January 16, 2027.
 - **Developer**: A paid Classic Kafka tier between Free and Professional, with higher
   limits than Free and optional Kafka Connect billed separately.
 - **Professional**: Production workloads, with Kafka Connect on Standard and Classic
