@@ -33,7 +33,9 @@ incomplete. Aiven releases it to learn from real-world use, so its functionality
 change significantly before general availability. Use early availability services and
 features in non-production environments.
 
-- **Access:** By invitation. To join, [contact Aiven](https://aiven.io/contact).
+- **Access:** Some early availability services and features are open to everyone, and
+  others are by invitation. If one isn't available to you,
+  [contact Aiven](https://aiven.io/contact).
 - **Feedback:** Aiven contacts you to request feedback that helps shape the service or
   feature. Using an early availability service or feature means that you consent to this
   contact.
@@ -46,7 +48,8 @@ A service or feature in limited availability is complete and stable, but access 
 limited. For example, access can be by invitation, open only in some regions, or opened to
 more customers in planned steps.
 
-- **Access:** To get access, [contact Aiven](https://aiven.io/contact).
+- **Access:** If a limited availability service or feature isn't available to you,
+  [contact Aiven](https://aiven.io/contact).
 - **Production use:** Before you use the service or feature in production, check its
   documentation for any limitations.
 - **Interfaces:** Some API endpoints or Terraform resources for the service or feature can
