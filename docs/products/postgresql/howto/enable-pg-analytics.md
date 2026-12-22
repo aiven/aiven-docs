@@ -106,10 +106,11 @@ fork's memory, so on the same plan as the source it has less memory than the sou
 give PostgreSQL resources similar to the source's, choose a plan with about twice the
 memory.
 
-Settings that depend on the plan, such as the connection limit, get the defaults of the
-fork's plan. If you set
-[`pg.max_connections` or `pg.max_worker_processes`](/docs/products/postgresql/reference/advanced-params)
-on the source, the fork keeps those values, so check that they suit the fork's plan.
+The fork keeps the [advanced parameters](/docs/products/postgresql/reference/advanced-params)
+that you set on the source, such as `pg.max_connections`, `pg.max_worker_processes`,
+`shared_buffers_percentage`, and `work_mem`. Parameters that you didn't set get the
+defaults of the fork's plan. PostgreSQL has less memory in the fork, so check that the
+values you set suit the fork's plan.
 
 In the request, set `pg_version` to `17` and `variant` to `pg_lake`.
 
