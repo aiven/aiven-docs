@@ -25,8 +25,8 @@ You move an index to cold storage with an
 [Index State Management (ISM)](/docs/products/opensearch/howto/migrate-ism-policies)
 policy. The policy takes a snapshot of the index in the cold storage repository,
 `aiven_repo_searchable_snapshots`. It then restores the snapshot as a searchable snapshot
-index, which has the `remote_snapshot` store type. The policy then deletes the original
-index to free disk space on the data nodes.
+index, which has the `remote_snapshot` store type. The policy then deletes or replaces the
+original index to free disk space on the data nodes.
 
 ```mermaid
 graph LR
@@ -56,12 +56,20 @@ Cold indices behave differently from indices on data nodes:
   the cache of the warm-role nodes are faster.
 - **Replicas**: A cold index has at most one replica fewer than the number of warm-role
   nodes. Aiven lowers the replica count of a cold index that exceeds this limit.
+- **Outside data streams**: A cold index made from a backing index of a data stream isn't
+  part of the data stream. Searches of the data stream don't include the cold index, and
+  the data stream doesn't manage it.
 
 ## Requirements
 
 - Aiven for OpenSearch® 3.6 or later.
 - A cluster plan with a group of warm-role nodes.
   [Contact Aiven](https://aiven.io/contact) to get a plan with cold storage.
+- [OpenSearch Security management](/docs/products/opensearch/howto/enable-opensearch-security)
+  enabled, and the
+  [`opensearch.enable_snapshot_api`](/docs/products/opensearch/reference/advanced-params#opensearch_enable_snapshot_api)
+  advanced parameter set to `true`. ISM policies need the snapshot API to move indices to
+  cold storage.
 
 When you create a service on a plan with warm-role nodes, or change an existing service
 to such a plan, Aiven sets up cold storage for the service automatically.

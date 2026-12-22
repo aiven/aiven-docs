@@ -4,6 +4,9 @@ sidebar_label: Move indices to cold storage
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
+import ConsoleLabel from "@site/src/components/ConsoleIcons";
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
 Automate moving aging Aiven for OpenSearch® indices to cold storage with Index State Management (ISM) policies, and keep searching them with your other indices.
 
@@ -14,6 +17,10 @@ For a feature overview, see
 
 - An Aiven for OpenSearch® service on version 3.6 or later, with a cluster plan that
   includes warm-role nodes. [Contact Aiven](https://aiven.io/contact) to get one.
+- [OpenSearch Security management](/docs/products/opensearch/howto/enable-opensearch-security)
+  enabled for the service.
+- An OpenSearch user with permissions to manage snapshots, snapshot repositories, and ISM
+  policies, such as `avnadmin`.
 - A tool for sending requests to the OpenSearch API, such as OpenSearch Dashboards Dev
   Tools or `curl`.
 
@@ -26,6 +33,33 @@ GET _nodes?filter_path=nodes.*.name,nodes.*.roles
 ```
 
 At least one node in the response has `warm` in its `roles` list.
+
+## Enable the snapshot API
+
+ISM policies use the snapshot API to move indices to cold storage. Set the
+[`opensearch.enable_snapshot_api`](/docs/products/opensearch/reference/advanced-params#opensearch_enable_snapshot_api)
+advanced parameter to `true`:
+
+<Tabs groupId="group1">
+<TabItem value="console" label="Aiven Console" default>
+
+1. Click <ConsoleLabel name="Services"/>, then click your Aiven for OpenSearch service.
+1. Click <ConsoleLabel name="service settings"/>. Scroll to the
+   **Advanced configuration** section and click **Configure**.
+1. Click **Add configuration options**, then click `opensearch.enable_snapshot_api`.
+1. Enable the option and click **Save configuration**.
+
+</TabItem>
+<TabItem value="cli" label="Aiven CLI">
+
+```bash
+avn service update SERVICE_NAME -c opensearch.enable_snapshot_api=true
+```
+
+Replace `SERVICE_NAME` with the name of your service.
+
+</TabItem>
+</Tabs>
 
 ## Create an ISM policy
 
@@ -98,6 +132,40 @@ The policy does the following:
 Use a `rename_pattern` that the `index_patterns` of your ISM policies don't match.
 Otherwise, the policy also applies to the cold index.
 
+### Keep the original index names
+
+To keep the index names, so that your clients and searches don't change, close the index
+before the conversion and keep its name in `rename_pattern`. Replace the `cold` state and
+remove the `delete_original` state in the policy:
+
+```json
+{
+  "name": "cold",
+  "actions": [
+    { "force_merge": { "max_num_segments": 1 } },
+    {
+      "snapshot": {
+        "repository": "aiven_repo_searchable_snapshots",
+        "snapshot": "{{ctx.index}}"
+      }
+    },
+    { "close": {} },
+    {
+      "convert_index_to_remote": {
+        "repository": "aiven_repo_searchable_snapshots",
+        "snapshot": "{{ctx.index}}",
+        "rename_pattern": "$1"
+      }
+    }
+  ],
+  "transitions": []
+}
+```
+
+The cold index replaces the closed original index. Without the `close` action, the
+conversion fails because an open index with the same name exists. After the conversion,
+the policy stays attached to the cold index and shows as completed.
+
 :::tip
 On Aiven for OpenSearch 3.8 and later, `convert_index_to_remote` also accepts the
 `delete_original_index`, `include_aliases`, and `number_of_replicas` parameters. For
@@ -108,11 +176,16 @@ in the OpenSearch documentation.
 
 ## Search cold indices
 
-Cold indices have new names, so include them in your search requests, for example:
+If your policy renames the indices, include the cold indices in your search requests, for
+example:
 
 ```
 GET logs-*,cold-logs-*/_search
 ```
+
+If you move backing indices of a data stream to cold storage, the cold indices aren't part
+of the data stream. Searches of the data stream don't include them, so search the cold
+indices by their names.
 
 ## Check the cold index
 
@@ -132,6 +205,43 @@ GET logs-*,cold-logs-*/_search
 
    The value of `store.type` is `remote_snapshot`.
 
+## Move an index manually
+
+To move a single index without an ISM policy, use the snapshot API:
+
+1. Take a snapshot of the index:
+
+   ```json
+   PUT _snapshot/aiven_repo_searchable_snapshots/logs-000001?wait_for_completion=true
+   {
+     "indices": "logs-000001",
+     "include_global_state": false
+   }
+   ```
+
+   Wait until the `state` in the response is `SUCCESS`.
+
+1. Delete the original index:
+
+   ```
+   DELETE logs-000001
+   ```
+
+   :::warning
+   Delete the index only after the snapshot `state` is `SUCCESS`. Otherwise, you can lose
+   the data of the index.
+   :::
+
+1. Restore the snapshot as a cold index with the same name:
+
+   ```json
+   POST _snapshot/aiven_repo_searchable_snapshots/logs-000001/_restore?wait_for_completion=true
+   {
+     "indices": "logs-000001",
+     "storage_type": "remote_snapshot"
+   }
+   ```
+
 ## Size the warm-role nodes
 
 Warm-role nodes use their local disks as a cache for the cold data that searches read. A
@@ -143,13 +253,19 @@ them.
 
 ### The snapshot action fails
 
-Confirm that the policy uses the `aiven_repo_searchable_snapshots` repository. Aiven manages
-this repository, so don't change or delete it.
+Confirm the following:
+
+- The policy uses the `aiven_repo_searchable_snapshots` repository. Aiven manages this
+  repository, so don't change or delete it.
+- The `opensearch.enable_snapshot_api` advanced parameter is set to `true`. See
+  [Enable the snapshot API](#enable-the-snapshot-api).
 
 ### The convert action fails because the index exists
 
-`convert_index_to_remote` fails if an index with the new name exists. Delete the existing
-index, or change `rename_pattern`, then retry the action:
+`convert_index_to_remote` fails if an open index with the new name exists. Delete the
+existing index or change `rename_pattern`, then retry the action. To keep the original
+name, add a `close` action before the conversion, as in
+[Keep the original index names](#keep-the-original-index-names).
 
 ```
 POST _plugins/_ism/retry/logs-000001
