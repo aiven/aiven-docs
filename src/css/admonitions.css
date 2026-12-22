@@ -18,10 +18,6 @@
   font-weight: 600;
 }
 
-.alert>div:first-child::first-letter {
-  text-transform: uppercase;
-}
-
 .alert>div:first-child>span {
   /* Icon container */
   margin: 0;
