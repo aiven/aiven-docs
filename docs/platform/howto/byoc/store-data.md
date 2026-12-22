@@ -45,8 +45,8 @@ and
 
 ## Enable tiered storage in an AWS custom cloud
 
-To enable tiered storage in your AWS custom cloud,
-[contact Aiven](https://aiven.io/contact).
+[Contact the Aiven support team](mailto:support@aiven.io) to request enabling tiered
+storage in your AWS custom cloud.
 
 ## Enable tiered storage on a service
 

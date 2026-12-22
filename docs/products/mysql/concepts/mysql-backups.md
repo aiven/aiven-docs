@@ -127,8 +127,8 @@ The reduced DDL lock works with both full and
 The reduced DDL lock is in
 [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-),
 and Aiven enables it on request for each service. To enable it for your service,
-[contact Aiven](https://aiven.io/contact) with your project and service names. To return
-to the default backup lock, contact Aiven again.
+[contact Aiven support](mailto:support@aiven.io) with your project and service names. To
+return to the default backup lock, contact Aiven support again.
 
 #### DDL during backups with the reduced DDL lock
 

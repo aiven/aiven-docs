@@ -896,8 +896,8 @@ import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 :::note
 Oracle Cloud Infrastructure (OCI) is supported on the Aiven Platform in
 [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-)
-for [BYOC](/docs/platform/concepts/byoc) only. To get access,
-[contact Aiven](https://aiven.io/contact).
+for [BYOC](/docs/platform/concepts/byoc) only. For more information or access,
+contact your account team.
 :::
 
 <table>

@@ -13,7 +13,7 @@ Your data stays where it is, with no separate warehouse to copy it to.
 :::note
 PostgreSQL for Analytics is in
 [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
-To get access, [contact Aiven](https://aiven.io/contact).
+[Request access](https://aiven.io/contact) to use it.
 :::
 
 ## About PostgreSQL for Analytics

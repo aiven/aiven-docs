@@ -11,8 +11,8 @@ Enabling [the bring your own cloud (BYOC) feature](/docs/platform/concepts/byoc)
 :::note
 BYOC supports Amazon Web Services (AWS), Google Cloud, and Microsoft Azure with
 self-service, and Oracle Cloud Infrastructure (OCI) in
-[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
-To use BYOC with OCI, [contact Aiven](https://aiven.io/contact).
+[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-)
+upon [request](https://aiven.io/contact).
 :::
 
 To enable [BYOC](/docs/platform/concepts/byoc), open the
