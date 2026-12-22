@@ -13,6 +13,7 @@ Control when primary node switchover happens during Aiven for PostgreSQL® maint
 :::important
 Controlled maintenance updates are in
 [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+To get access, [contact Aiven](https://aiven.io/contact).
 :::
 
 ## Benefits and use cases

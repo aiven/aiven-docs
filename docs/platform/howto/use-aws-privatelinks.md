@@ -306,7 +306,7 @@ PrivateLink endpoint service.
 :::important
 Cross-region connections for AWS PrivateLink are in
 [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
-Contact the [sales team](https://aiven.io/contact) to enable this for your project.
+To enable this for your project, [contact Aiven](https://aiven.io/contact).
 :::
 
 ### Limitations
