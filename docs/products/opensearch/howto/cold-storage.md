@@ -38,7 +38,8 @@ At least one node in the response has `warm` in its `roles` list.
 
 ISM policies use the snapshot API to move indices to cold storage. Set the
 [`opensearch.enable_snapshot_api`](/docs/products/opensearch/reference/advanced-params#opensearch_enable_snapshot_api)
-advanced parameter to `true`:
+advanced parameter to `true`. Aiven makes this parameter available for your project
+together with the cold storage plan.
 
 <Tabs groupId="group1">
 <TabItem value="console" label="Aiven Console" default>

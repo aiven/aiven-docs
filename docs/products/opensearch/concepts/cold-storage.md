@@ -64,7 +64,8 @@ Cold indices behave differently from indices on data nodes:
 
 - Aiven for OpenSearch® 3.6 or later.
 - A cluster plan with a group of warm-role nodes.
-  [Contact Aiven](https://aiven.io/contact) to get a plan with cold storage.
+  [Contact Aiven](https://aiven.io/contact) to get a plan with cold storage. With the plan,
+  Aiven gives your project access to the snapshot API setting.
 - [OpenSearch Security management](/docs/products/opensearch/howto/enable-opensearch-security)
   enabled, and the
   [`opensearch.enable_snapshot_api`](/docs/products/opensearch/reference/advanced-params#opensearch_enable_snapshot_api)
