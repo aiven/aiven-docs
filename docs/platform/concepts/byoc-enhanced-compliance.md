@@ -100,7 +100,7 @@ See [Create a Google-integrated custom cloud](/docs/platform/howto/byoc/create-c
 ## Requirements and limitations
 
 - Compliance deployment models must be enabled for your organization before you can use
-  them. Contact your account team to enable them.
+  them. To enable them, [contact Aiven](https://aiven.io/contact).
 - Self-service compliance deployment models are available for **Amazon Web Services (AWS)**
   and **Google Cloud**. Google Cloud support is a
   [limited availability feature](/docs/platform/concepts/service-and-feature-releases#limited-availability-).

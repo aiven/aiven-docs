@@ -5,15 +5,14 @@ description: Authenticate Data API requests with JWTs from your own identity pro
 early: true
 ---
 
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
-
 Data API authenticates every request with a bearer token in the `Authorization` header. The
 token is a JWT issued by your own identity provider (IdP) and verified against your JWKS URL.
 The token carries a role, and your Aiven for PostgreSQL® database enforces that role's
 privileges.
 
 :::note
-Data API is in <EarlyBadge/>.
+Data API is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 :::
 
 ## Authenticate with your identity provider

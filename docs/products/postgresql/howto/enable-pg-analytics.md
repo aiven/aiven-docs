@@ -23,8 +23,9 @@ Connect your [PostgreSQL for Analytics](/docs/products/postgresql/concepts/pg-an
 />
 
 :::note
-PostgreSQL for Analytics is in early availability.
-[Request access](https://aiven.io/contact) to use it.
+PostgreSQL for Analytics is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
+To get access, [contact Aiven](https://aiven.io/contact).
 :::
 
 ## Prerequisites

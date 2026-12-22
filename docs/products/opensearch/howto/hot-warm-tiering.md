@@ -5,11 +5,12 @@ limited: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
-import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 
 Set up Index State Management (ISM) policies to automate index lifecycle management across hot and warm data nodes in Aiven for OpenSearch®.
 
-This is a <LimitedBadge/> feature. See
+Hot/warm data tiering is in
+[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+See
 [hot/warm data tiering](/docs/products/opensearch/concepts/hot-warm-tiering) for a
 feature overview.
 

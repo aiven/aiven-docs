@@ -68,7 +68,9 @@ your Cloud DNS private zones.
 
 ## Enable private DNS
 
-Private DNS is in early availability. To enable it for a service,
+Private DNS is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
+To enable it for a service,
 [contact Aiven](https://aiven.io/contact) with the following details:
 
 - The project and service name
