@@ -10,9 +10,6 @@ Migrate your data from your free Aiven for MySQL® service before the free tier 
 
 :::warning
 **Retirement date**: December 21, 2026
-
-On December 21, 2026, remaining free Aiven for MySQL services will be powered off, and
-their data and backups will be deleted. Move your data before this date.
 :::
 
 Aiven for MySQL remains fully available across all paid plans, and only the free tier
