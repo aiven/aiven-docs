@@ -94,18 +94,24 @@ If PostgreSQL for Analytics isn't enabled for your project, the request fails wi
 To start from the data in an existing Aiven for PostgreSQL service, fork it into a new
 PostgreSQL for Analytics service. The source service keeps running unchanged, and the
 fork gets a copy of its databases from the latest backup. In the fork, your existing
-tables are regular PostgreSQL tables, so copy the data you want to analyze into Iceberg
-tables. See [Load data into Iceberg tables](#load-data-into-iceberg-tables).
+tables are regular PostgreSQL tables, so copy the data you need into Iceberg tables.
+See [Load data into Iceberg tables](#load-data-into-iceberg-tables).
 
 The source service must run PostgreSQL 17 and have at least one
 [backup](/docs/products/postgresql/concepts/pg-backups). If it runs an earlier version,
-[upgrade it to PostgreSQL 17](/docs/products/postgresql/howto/upgrade) first, because the
-fork keeps the PostgreSQL version of its source.
+[upgrade it to PostgreSQL 17](/docs/products/postgresql/howto/upgrade) first.
 
 Choose the fork's plan with the memory split in mind. PostgreSQL gets roughly half of the
-fork's memory, so on the same plan as the source it has less memory and a lower
-connection limit than the source. To give PostgreSQL resources similar to the source's,
-choose a plan with about twice the memory.
+fork's memory, so on the same plan as the source it has less memory than the source. To
+give PostgreSQL resources similar to the source's, choose a plan with about twice the
+memory.
+
+Settings that depend on the plan, such as the connection limit, get the defaults of the
+fork's plan. If you set
+[`pg.max_connections` or `pg.max_worker_processes`](/docs/products/postgresql/reference/advanced-params)
+on the source, the fork keeps those values, so check that they suit the fork's plan.
+
+In the request, set `pg_version` to `17` and `variant` to `pg_lake`.
 
 <Tabs groupId="group2">
 <TabItem value="cli" label="CLI" default>
@@ -116,6 +122,7 @@ avn service create SERVICE_NAME --project PROJECT_NAME \
   --plan PLAN                                          \
   --cloud CLOUD_REGION                                 \
   --service-to-fork-from SOURCE_SERVICE_NAME           \
+  -c pg_version=17                                     \
   -c variant=pg_lake
 ```
 
@@ -137,6 +144,7 @@ curl --request POST                                          \
     "cloud": "CLOUD_REGION",
     "user_config": {
       "service_to_fork_from": "SOURCE_SERVICE_NAME",
+      "pg_version": "17",
       "variant": "pg_lake"
     }
   }'
@@ -145,7 +153,7 @@ curl --request POST                                          \
 </TabItem>
 </Tabs>
 
-Service integrations aren't copied to the fork, so connect your storage bucket to it.
+Service integrations aren't copied to the fork.
 
 ## Connect your storage bucket
 

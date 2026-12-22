@@ -62,9 +62,11 @@ two engines get an even share, and when one is idle the other can use the spare 
 ### Service and plan
 
 - PostgreSQL for Analytics is set when the service is created, so you enable it on a new
-  service. To start from existing data, fork an Aiven for PostgreSQL service into a new
-  PostgreSQL for Analytics service. See
+  service. See
   [Create your service](/docs/products/postgresql/howto/enable-pg-analytics#create-your-service).
+  To start from existing data,
+  [fork an Aiven for PostgreSQL service](/docs/products/postgresql/howto/enable-pg-analytics#fork-an-existing-service)
+  into a new PostgreSQL for Analytics service.
 - PostgreSQL gets roughly half of the service's memory because it shares the service
   with DuckDB, so its connection limit is lower than on a regular service with the same
   plan.
