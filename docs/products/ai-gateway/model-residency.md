@@ -1,7 +1,7 @@
 ---
 title: Set model residency
 sidebar_label: Model residency
-early: true
+limited: true
 ---
 
 import Tabs from '@theme/Tabs';
