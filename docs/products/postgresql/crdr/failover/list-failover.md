@@ -1,5 +1,6 @@
 ---
 title: Failover & failback
+limited: true
 ---
 
 import DocCardList from '@theme/DocCardList';

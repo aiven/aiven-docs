@@ -1,5 +1,6 @@
 ---
 title: Switchover & switchback
+limited: true
 ---
 
 import DocCardList from '@theme/DocCardList';

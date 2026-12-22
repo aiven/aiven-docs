@@ -13,7 +13,9 @@ BTAR is not a live replica of your database. It replicates backup files asynchro
 so recovery means forking or restoring from those files rather than failing over to a
 running standby.{props.showCrdr && <> For a live standby with managed failover, use <Link
 to="/docs/products/postgresql/crdr/crdr-overview">cross-region disaster recovery</Link> on
-Aiven for PostgreSQL® instead.</>}
+Aiven for PostgreSQL® instead. It's in <Link
+to="/docs/platform/concepts/service-and-feature-releases#limited-availability-">limited
+availability</Link>.</>}
 
 ## Charges
 
