@@ -49,7 +49,8 @@ you define and control to deploy and manage resources.
   distinct subnets
 - Hybrid cloud architecture: Connecting on-premises networks to the cloud securely
 - [Private name resolution](/docs/platform/howto/use-private-dns): Resolving hostnames
-  from your own private DNS zones in Aiven services
+  from your own private DNS zones in Aiven services, in
+  [early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-)
 
 ## VPC types
 
