@@ -22,20 +22,23 @@ Services and features can go through the following release stages, in this order
 1. Limited availability
 1. General availability
 
+The duration of early and limited availability depends on the reason for the limited
+release and the time needed to resolve issues.
+
 Services and features in early and limited availability are beta services and features
 under the [Aiven General Terms](https://aiven.io/terms). The
 [Aiven service level agreement](https://aiven.io/sla) applies from general availability.
 
 ### Early availability <EarlyBadge/>
 
-Early availability is a first release of a service or feature that is intentionally
-incomplete. Aiven releases it to learn from real-world use, so its functionality can
+Early availability is an initial release of a service or feature that's still in
+development. Aiven releases it to learn from real-world use, so its functionality can
 change significantly before general availability. Use early availability services and
 features in non-production environments.
 
 - **Access:** Some early availability services and features are open to everyone, and
-  others are by invitation. If one isn't available to you,
-  [contact Aiven](https://aiven.io/contact).
+  others require an invitation. Check the service or feature documentation for access
+  instructions. If you still need access, [contact Aiven](https://aiven.io/contact).
 - **Feedback:** Aiven contacts you to request feedback that helps shape the service or
   feature. Using an early availability service or feature means that you consent to this
   contact.
@@ -48,8 +51,8 @@ A service or feature in limited availability is complete and stable, but access 
 limited. For example, access can be by invitation, open only in some regions, or opened to
 more customers in planned steps.
 
-- **Access:** If a limited availability service or feature isn't available to you,
-  [contact Aiven](https://aiven.io/contact).
+- **Access:** Check the service or feature documentation for access instructions. If you
+  still need access, [contact Aiven](https://aiven.io/contact).
 - **Production use:** Before you use the service or feature in production, check its
   documentation for any limitations.
 - **Interfaces:** Some API endpoints or Terraform resources for the service or feature can
@@ -59,9 +62,6 @@ more customers in planned steps.
 
 A generally available service or feature is complete, stable, and available to all
 customers.
-
-The length of early and limited availability depends on the reason for the limited
-release and the time needed to fix issues.
 
 Generally available features work in the Aiven Console, the Aiven API, and the Aiven
 Provider for Terraform, wherever the interface applies to the feature.
