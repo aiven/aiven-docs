@@ -12,9 +12,10 @@ import TabItem from '@theme/TabItem';
 Connect an Aiven VPC to your [Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about) hub so that services in the Aiven VPC and clients in every spoke connected to the hub can reach each other.
 
 :::important
-This feature is in early access. To enable it for your project or organization,
-[contact Aiven](https://aiven.io/contact). During early access, the commands and API
-endpoints can change.
+This feature is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
+To enable it for your project or organization, [contact Aiven](https://aiven.io/contact).
+During early availability, the commands and API endpoints can change.
 :::
 
 This page uses the following terms:

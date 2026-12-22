@@ -5,6 +5,7 @@ sidebar_label: Use AWS PrivateLink
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
+import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 
 Enable and manage AWS PrivateLink for your Aiven services deployed in your own cloud using [bring your own cloud (BYOC)](/docs/platform/concepts/byoc).
 
@@ -49,7 +50,7 @@ required permissions to your own AWS account:
 See
 [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks#enable-aws-privatelink).
 
-## Allow cross-region connections
+## Allow cross-region connections <LimitedBadge/> {#allow-cross-region-connections}
 
 See
 [Allow cross-region connections](/docs/platform/howto/use-aws-privatelinks#allow-cross-region-connections).

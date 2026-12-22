@@ -111,8 +111,8 @@ GTID to be set to `on`.
 <MysqlMigrationFreeze/>
 
 1. Create a user in the source database with sufficient privileges for the pre-flight
-   checks, the bulk copy (using `mysqldump` or `mydumper` in <EarlyBadge/>), and the ongoing
-   replication. Replace `%` with the IP address of the Aiven for MySQL database, if already
+   checks, the bulk copy (using `mysqldump` or `mydumper`), and the ongoing replication.
+   Replace `%` with the IP address of the Aiven for MySQL database, if already
    existing.
 
     ```sql

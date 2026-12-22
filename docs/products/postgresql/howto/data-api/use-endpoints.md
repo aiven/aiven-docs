@@ -5,13 +5,13 @@ description: Find your API URL and call your database over HTTPS with bearer tok
 early: true
 ---
 
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 After you enable Data API for a database, you can find your API URL and call your endpoints over HTTPS.
 
 :::note
-Data API is in <EarlyBadge/>.
+Data API is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 :::
 
 ## Find the base URL

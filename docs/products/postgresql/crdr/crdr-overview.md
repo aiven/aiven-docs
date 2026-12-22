@@ -17,6 +17,12 @@ import crdrSwitchback from "@site/static/images/content/figma/crdr-switchback.pn
 The cross-region disaster recovery (CRDR) feature ensures your business continuity by recovering your workloads to a remote region in the event of a region-wide
 failure.
 
+:::note
+CRDR is in
+[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+To get access, [contact Aiven](https://aiven.io/contact).
+:::
+
 ## Region-wide outage
 
 CRDR allows you to cope with the primary region failure by initiating a recovery transition

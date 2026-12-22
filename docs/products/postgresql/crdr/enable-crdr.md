@@ -15,6 +15,7 @@ Enable [cross-region disaster recovery (CRDR)](/docs/products/postgresql/crdr/cr
 
 ## Prerequisites
 
+- CRDR enabled for your project. To get access, [contact Aiven](https://aiven.io/contact).
 - Aiven for PostgreSQL service on at least a Startup plan - [see limitations](/docs/products/postgresql/crdr/crdr-overview#limitations)
 - One of the following tools for operating CRDR:
   - [Aiven Console](https://console.aiven.io/) - [see limitations](/docs/products/postgresql/crdr/crdr-overview#limitations)

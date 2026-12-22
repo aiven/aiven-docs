@@ -5,13 +5,13 @@ description: Check status, expose more databases, and remove the Data API.
 early: true
 ---
 
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 After you enable Data API, you can monitor it, expose more databases, and remove it for a database you no longer need.
 
 :::note
-Data API is in <EarlyBadge/>.
+Data API is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 :::
 
 To manage Data API, open your Aiven for PostgreSQL® service in the

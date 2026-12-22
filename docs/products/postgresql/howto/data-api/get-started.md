@@ -5,7 +5,6 @@ description: Expose an Aiven for PostgreSQL database as REST endpoints.
 early: true
 ---
 
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 Enable Data API to expose a database in your Aiven for PostgreSQL® service as REST endpoints.

@@ -5,14 +5,14 @@ keywords: ["Data API", "REST API", "PostgREST", "REST endpoints", "JWT", "JWKS",
 early: true
 ---
 
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import DocCardList from "@theme/DocCardList";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 
 Data API turns your Aiven for PostgreSQL® database into a backend by exposing its tables as secure REST endpoints, without backend code.
 
 :::note
-Data API is in <EarlyBadge/>.
+Data API is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 :::
 
 To access Data API, open your Aiven for PostgreSQL® service in the

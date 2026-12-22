@@ -1,6 +1,7 @@
 ---
 title: Cross-region disaster recovery in Aiven for PostgreSQL®
 sidebar_label: X-region disaster recovery
+limited: true
 ---
 
 import DocCardList from '@theme/DocCardList';
@@ -12,4 +13,4 @@ import DocCardList from '@theme/DocCardList';
 - [Backups in Aiven for PostgreSQL®](/docs/products/postgresql/concepts/pg-backups)
 - [Read-only replicas in Aiven for PostgreSQL®](/docs/products/postgresql/howto/create-read-replica)
 - [High availability in Aiven for PostgreSQL®](/docs/products/postgresql/concepts/high-availability)
-- [Upgrade and failover procedures in in Aiven for PostgreSQL®](/docs/products/postgresql/concepts/upgrade-failover)
+- [Upgrade and failover procedures in Aiven for PostgreSQL®](/docs/products/postgresql/concepts/upgrade-failover)

@@ -5,14 +5,15 @@ limited: true
 ---
 
 import RelatedPages from "@site/src/components/RelatedPages";
-import LimitedBadge from "@site/src/components/Badges/LimitedBadge";
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 Control when primary node switchover happens during Aiven for PostgreSQL® maintenance.
 
 :::important
-This feature is in <LimitedBadge/>.
+Controlled maintenance updates are in
+[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+To get access, [contact Aiven](https://aiven.io/contact).
 :::
 
 ## Benefits and use cases
@@ -74,7 +75,7 @@ Window limits:
 Before you configure controlled maintenance updates, ensure the following:
 
 - Your service is Aiven for PostgreSQL.
-- Aiven has enabled this <LimitedBadge/> feature for your project.
+- Aiven has enabled controlled maintenance updates for your project.
 - Your service has a configured
   maintenance window.
 - You can update service configuration with

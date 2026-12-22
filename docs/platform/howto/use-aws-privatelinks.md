@@ -297,16 +297,16 @@ allowed to connect a VPC endpoint:
         to include in the **Principal ARNs** field and
         click **Save**.
 
-## Allow cross-region connections
+## Allow cross-region connections <LimitedBadge/> {#allow-cross-region-connections}
 
 AWS PrivateLink supports connections between different AWS regions. Use this
 to let a VPC endpoint in another AWS region connect to your Aiven service's
 PrivateLink endpoint service.
 
 :::important
-Cross-region connections for AWS PrivateLink are a <LimitedBadge/> feature.
-Contact the [sales team](https://aiven.io/contact) to enable this for your
-project.
+Cross-region connections for AWS PrivateLink are in
+[limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
+To enable this for your project, [contact Aiven](https://aiven.io/contact).
 :::
 
 ### Limitations

@@ -34,7 +34,9 @@ Use incremental backups for:
   backup.
 - Incremental backups reduce DDL lock duration, but they don't eliminate DDL locks. To
   block DDL only for a short final step of each backup, use the
-  [reduced DDL lock](/docs/products/mysql/concepts/mysql-backups#reduced-ddl-lock).
+  [reduced DDL lock](/docs/products/mysql/concepts/mysql-backups#reduced-ddl-lock), which
+  is in
+  [limited availability](/docs/platform/concepts/service-and-feature-releases#limited-availability-).
 
 :::
 

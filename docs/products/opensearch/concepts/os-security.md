@@ -87,20 +87,9 @@ service. These include:
     as document-level security, field-level security, user and role
     mapping, and field masking to control access to sensitive data.
 
-    :::note
-    User impersonation and cross-cluster search are not supported for
-    the beta release.
-    :::
-
 -   **SAML integration:** Aiven for OpenSearch provides basic SAML
     integration. This allows you to access your OpenSearch Dashboard
     through the identity provider of your choice.
-
-    :::note
-    Aiven for OpenSearch provides basic SAML integration for the beta
-    release, and certain features, such as logout support and request
-    signing, is not be included.
-    :::
 
 -   **OpenID Connect integration**: Aiven for OpenSearch enables you to
     securely authenticate and authorize users through OpenID Connect,

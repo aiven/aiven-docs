@@ -5,14 +5,14 @@ description: Turn a table into REST endpoints, secure them with Auth0, and call 
 early: true
 ---
 
-import EarlyBadge from "@site/src/components/Badges/EarlyBadge";
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
 
 Expose a table in Aiven for PostgreSQL® as REST endpoints, secure them with Auth0, and call them with a bearer token.
 
 :::note
-Data API is in <EarlyBadge/>.
+Data API is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
 :::
 
 ## Prerequisites
