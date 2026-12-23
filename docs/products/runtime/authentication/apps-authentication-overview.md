@@ -31,3 +31,17 @@ to your Aiven Runtime applications, including:
 - [Google Cloud](/docs/products/runtime/authentication/oidc-google-cloud/)
 - [Microsoft Entra ID](/docs/products/runtime/authentication/oidc-ms-entra-id/)
 - [Okta](/docs/products/runtime/authentication/oidc-okta/)
+
+## Limitations
+
+When an application has an authentication method, requests without a login session
+are rejected or redirected to the login page, including requests with a bearer token.
+For logged-in users, the `Authorization` header is removed from requests before they
+reach your application. This affects applications that:
+
+- Serve an API to command-line tools, scripts, or other services
+- Receive webhooks
+- Have a frontend that sends its own bearer token to its backend
+
+To serve an API, remove the authentication method from the application or deploy the
+API as a separate application without one, and validate tokens in the application.
