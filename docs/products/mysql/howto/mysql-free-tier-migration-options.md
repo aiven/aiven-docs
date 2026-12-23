@@ -73,8 +73,7 @@ To keep a copy of your data outside Aiven, export it to a file with `mysqldump` 
 `mydumper`. For the commands and connection details, see
 [Backup and restore Aiven for MySQL® with mysqldump or mydumper](/docs/products/mysql/howto/migrate-database-mysqldump).
 
-Verify your export before you delete your service, as you can't recover your data after
-the service is deleted.
+Verify your export before you delete your service.
 
 <RelatedPages/>
 
