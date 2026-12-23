@@ -1,6 +1,6 @@
 ---
 title: Manage approvals
-limited: true
+early: true
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons"

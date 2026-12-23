@@ -1,6 +1,6 @@
 ---
 title: Claim topic ownership
-limited: true
+early: true
 ---
 import ConsoleLabel from "@site/src/components/ConsoleIcons"
 import RelatedPages from "@site/src/components/RelatedPages";

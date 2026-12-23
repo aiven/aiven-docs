@@ -18,7 +18,9 @@ interfaces (protocols):
 - `Arrow Flight`
 
 :::note
-`Arrow Flight` is available for new services running ClickHouse 25.8 LTS or 26.3 LTS.
+`Arrow Flight` is in
+[early availability](/docs/platform/concepts/service-and-feature-releases#early-availability-).
+It is available for new services running ClickHouse 25.8 LTS or 26.3 LTS.
 To get the connection details, use the [Aiven API](/docs/tools/api),
 [Aiven CLI](/docs/tools/cli), or [Aiven MCP server](/docs/tools/mcp-server).
 :::
