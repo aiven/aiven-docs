@@ -8,6 +8,14 @@ import ConsoleLabel from "@site/src/components/ConsoleIcons"
 
 Aiven for Apache Kafka® allows you to configure tiered storage and set retention policies for individual topics.
 
+:::note
+This page describes tiered storage for classic topics.
+For diskless topics that use tiered storage, local retention follows a different policy.
+Aiven sets `remote.storage.enable` to `true` for those topics.
+For the limits, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
+:::
+
 ## Prerequisite
 
 [Tiered storage enabled for the Aiven for Apache Kafka service](/docs/products/kafka/howto/enable-kafka-tiered-storage).

@@ -8,6 +8,14 @@ The main trade-off of tiered storage is the higher latency when accessing and re
 Adding local caching can partially mitigate this issue, but it cannot eliminate the
 latency entirely.
 
+:::note
+This page describes tiered storage for classic topics.
+For diskless topics that use tiered storage, local retention follows a different policy.
+Aiven sets `remote.storage.enable` to `true` for those topics.
+For the limits, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
+:::
+
 ## Limitations
 
 - Tiered storage does not support compacted topics.

@@ -28,6 +28,14 @@ retention settings that control how much data is kept on broker disks before off
 
 Standard Kafka services manage storage for classic topics automatically.
 
+:::note
+This page describes tiered storage for classic topics.
+For diskless topics that use tiered storage, local retention follows a different policy.
+Aiven sets `remote.storage.enable` to `true` for those topics.
+For the limits, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
+:::
+
 ## Local vs. remote data retention
 
 When tiered storage is enabled, data produced to a topic is initially stored on the

@@ -21,7 +21,10 @@ horizontal scalability.
 ## Objects in diskless topics
 
 In classic Kafka, partitioned data is stored in ordered segment files on broker disks.
-Diskless topics replace these segments with cloud-stored objects.
+Diskless topics write batches to shared objects in cloud object storage.
+Aiven consolidates those batches into per-partition Kafka log segments.
+For details about data storage, see
+[Diskless topics architecture](/docs/products/kafka/diskless/concepts/diskless-topics-architecture).
 
 Each object is a batch of messages that a broker uploads to cloud object storage. Unlike
 classic Kafka segments, an object is not limited to a single partition. It can include
