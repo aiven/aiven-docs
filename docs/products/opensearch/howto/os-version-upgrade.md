@@ -30,15 +30,26 @@ you can select the starting version. See all available versions in
 Except for a few [specific cases](/docs/products/opensearch/howto/os-version-upgrade#mandatory-automatic-upgrades),
 upgrades are voluntary and require
 [your action](/docs/products/opensearch/howto/os-version-upgrade#upgrade-your-service).
+The versions you can upgrade to depend on the version your service runs. See
+[Supported upgrade paths](/docs/products/opensearch/howto/os-version-upgrade#supported-upgrade-paths).
 
-- Upgrading between minor versions of the **same major version**:
-  [upgrade](/docs/products/opensearch/howto/os-version-upgrade#upgrade-your-service)
-  directly to the target version.
-- Upgrading between minor versions of two **different major versions**:
-  1. [Upgrade](/docs/products/opensearch/howto/os-version-upgrade#upgrade-your-service)
-     to the latest major version.
-  1. [Upgrade](/docs/products/opensearch/howto/os-version-upgrade#upgrade-your-service)
-     to a minor version of the latest major version.
+### Supported upgrade paths
+
+Versions 2.19 and 3.6 are long-term support (LTS) versions. You upgrade to the next LTS
+version. If no later LTS version exists, you upgrade to the latest version.
+
+| Current version | Version you can upgrade to |
+| --------------- | -------------------------- |
+| 2.19 LTS        | 3.6 LTS                    |
+| 3.3             | 3.6 LTS                    |
+| 3.6 LTS         | 3.10                       |
+| 3.8             | 3.10                       |
+
+To reach a later version, upgrade in steps. For example, to upgrade from 2.19 to 3.10,
+upgrade to 3.6 first, and then to 3.10.
+
+If you request an upgrade path that the table doesn't list, the request fails with an
+error that names the versions you can upgrade from.
 
 ### Mandatory automatic upgrades
 
