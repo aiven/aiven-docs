@@ -1,6 +1,6 @@
 ---
-title: "Aiven for MySQL® free tier: migration options"
-sidebar_label: Free tier migration options
+title: "Upgrade or move your data after the Aiven for MySQL® free tier retirement"
+sidebar_label: Free tier retirement
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
