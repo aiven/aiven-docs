@@ -2,7 +2,7 @@
 title: Manage an agent
 sidebar_label: Manage an agent
 description: View, update, and delete an agent, or remove Managed Agents from a project.
-early: true
+limited: true
 keywords: [Managed Agents, manage agent, edit agent, delete agent, remove Managed Agents]
 ---
 
