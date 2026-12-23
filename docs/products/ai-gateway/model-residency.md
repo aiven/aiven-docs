@@ -40,6 +40,8 @@ The available regions are:
 </TabItem>
 <TabItem value="opencode" label="OpenCode">
 
+This configuration is for OpenCode v2.
+
 <ModelResidencyOpenCode/>
 
 </TabItem>
