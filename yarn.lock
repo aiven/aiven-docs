@@ -7603,7 +7603,7 @@ __metadata:
     commander: "npm:^12.1.0"
     docusaurus-plugin-image-zoom: "npm:^2.0.0"
     dotenv: "npm:^16.3.1"
-    glob: "npm:^15.0.2"
+    glob: "npm:^15.0.3"
     handlebars: "npm:^4.7.10"
     lodash: "npm:^4.18.1"
     lodash-es: "npm:^4.18.1"
@@ -10123,27 +10123,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"es-toolkit@npm:^1.39.3":
-  version: 1.44.0
-  resolution: "es-toolkit@npm:1.44.0"
+"es-toolkit@npm:^1.39.3, es-toolkit@npm:^1.45.1":
+  version: 1.54.0
+  resolution: "es-toolkit@npm:1.54.0"
   dependenciesMeta:
-    "@trivago/prettier-plugin-sort-imports@4.3.0":
+    vitepress-plugin-sandpack@1.1.4:
       unplugged: true
-    prettier-plugin-sort-re-exports@0.0.1:
-      unplugged: true
-  checksum: 10c0/b80ff52ddc85ba26914cda57c9d4e46379ccc38c60dc097ef0d065cc0b20f95a16cf8d537969eea600b51c6687b5900a6cce67489db16d5ccc14d47597a29c34
-  languageName: node
-  linkType: hard
-
-"es-toolkit@npm:^1.45.1":
-  version: 1.46.1
-  resolution: "es-toolkit@npm:1.46.1"
-  dependenciesMeta:
-    "@trivago/prettier-plugin-sort-imports@4.3.0":
-      unplugged: true
-    prettier-plugin-sort-re-exports@0.0.1:
-      unplugged: true
-  checksum: 10c0/6a4c3dd0ddc2138fa13d983d93ebaf8061759c52c2cf7c3101315139fc1fca826d253daa67fe85ad880c03cc4c092bd53a83a7cbf58b4721c251479122ba5303
+  checksum: 10c0/9f286c21f58f74a1085dfe404999a3faa0795bfd21ccd8676131326e4b51d65831b652015f2a4a5e61154eab4a86b84e2d2a384167d68e869d21345044ee800b
   languageName: node
   linkType: hard
 
@@ -10809,13 +10795,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^15.0.2":
-  version: 15.0.2
-  resolution: "glob@npm:15.0.2"
+"glob@npm:^15.0.3":
+  version: 15.0.3
+  resolution: "glob@npm:15.0.3"
   dependencies:
-    minimatch: "npm:^11.0.10"
+    minimatch: "npm:^11.0.12"
     path-scurry: "npm:^4.1.0"
-  checksum: 10c0/905b576172ba59957b7a00d26c5611db41d24cb319a7e7e617f52cb21cf3570abaae8ec6c81259a454da6c3c5cad6705c580ccaf7cff30e80ee01fe19cbc286f
+  checksum: 10c0/859b5a5e2d5d45528628feac59f018e3fbc92d140e2c8efe4e7f678047f141e294a2a39d9bfb1f4ba9bc6775a11d54336782ddd2fd1ad8a6e40ed95f1410de6c
   languageName: node
   linkType: hard
 
@@ -13658,7 +13644,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.10":
+"minimatch@npm:^11.0.12":
   version: 11.0.22
   resolution: "minimatch@npm:11.0.22"
   dependencies:
