@@ -35,18 +35,18 @@ The versions you can upgrade to depend on the version your service runs. See
 
 ### Supported upgrade paths
 
-Upgrade paths go through the long-term support (LTS) versions, 2.19 and 3.6. The
-following table lists the versions you can upgrade to from each supported version:
+Versions 2.19 and 3.6 are long-term support (LTS) versions. You upgrade to the next LTS
+version. If no later LTS version exists, you upgrade to the latest version.
 
-| Current version | Versions you can upgrade to |
-| --------------- | --------------------------- |
-| 2.19 LTS        | 3.6 LTS                     |
-| 3.3             | 3.6 LTS                     |
-| 3.6 LTS         | 3.8, 3.10                   |
-| 3.8             | 3.10                        |
+| Current version | Version you can upgrade to |
+| --------------- | -------------------------- |
+| 2.19 LTS        | 3.6 LTS                    |
+| 3.3             | 3.6 LTS                    |
+| 3.6 LTS         | 3.10                       |
+| 3.8             | 3.10                       |
 
-To reach a version that your current version can't upgrade to directly, upgrade in steps.
-For example, to upgrade from 2.19 to 3.10, upgrade to 3.6 first, and then to 3.10.
+To reach a later version, upgrade in steps. For example, to upgrade from 2.19 to 3.10,
+upgrade to 3.6 first, and then to 3.10.
 
 If you request an upgrade path that the table doesn't list, the request fails with an
 error that names the versions you can upgrade from.
