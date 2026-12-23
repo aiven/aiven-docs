@@ -366,7 +366,12 @@ are not accessible from the internet.
 Each VNet has its own **NAT gateway** for outbound internet access.
 
 **Azure Blob Storage** accounts (Premium LRS and Standard LRS) are provisioned in your
-Azure subscription for service backups.
+Azure subscription.
+
+<LimitedBadge/> Object storage in your Azure subscription is where your service's
+[backups](/docs/platform/concepts/byoc#byoc-service-backups) and
+[cold data](/docs/platform/howto/byoc/store-data) are stored. To enable this optional
+feature for your new BYOC clouds, [contact Aiven](https://aiven.io/contact).
 
 Aiven manages these resources through the Aiven CCE enterprise application in your
 Microsoft Entra tenant, which has role assignments on the BYOC resource group.
@@ -398,7 +403,12 @@ workload nodes. You are responsible for ensuring this configuration complies wit
 organization's policies and regulations.
 
 **Azure Blob Storage** accounts (Premium LRS and Standard LRS) are provisioned in your
-Azure subscription for service backups.
+Azure subscription.
+
+<LimitedBadge/> Object storage in your Azure subscription is where your service's
+[backups](/docs/platform/concepts/byoc#byoc-service-backups) and
+[cold data](/docs/platform/howto/byoc/store-data) are stored. To enable this optional
+feature for your new BYOC clouds, [contact Aiven](https://aiven.io/contact).
 
 Aiven manages these resources through the Aiven CCE enterprise application in your
 Microsoft Entra tenant, which has role assignments on the BYOC resource group.
