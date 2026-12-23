@@ -1,19 +1,19 @@
 ---
-title: "Aiven for MySQL® free tier: migration options"
-sidebar_label: Free tier migration options
+title: "Upgrade or move your data after the Aiven for MySQL® free tier retirement"
+sidebar_label: Free tier retirement
 ---
 
 import ConsoleLabel from "@site/src/components/ConsoleIcons";
 import RelatedPages from "@site/src/components/RelatedPages";
 
-Migrate your data from your free Aiven for MySQL® service before the free tier is retired, by upgrading to a paid plan, switching to Aiven for PostgreSQL®, or exporting your data.
+Upgrade your powered-off free Aiven for MySQL® service to a paid plan to keep using it, and then keep it on MySQL, switch to Aiven for PostgreSQL®, or export your data.
 
 :::warning
 **Retirement date**: December 21, 2026
 :::
 
-Aiven for MySQL remains fully available across all paid plans, and only the free tier
-is being discontinued.
+Aiven for MySQL remains fully available across all paid plans. Only the free tier is
+retired.
 
 ## What happens to your free service
 
@@ -23,12 +23,14 @@ The following table lists the stages of the free tier retirement.
 | ----- | ------------ |
 | November 6, 2026 | You cannot create new free Aiven for MySQL services. Existing free services keep running. |
 | Until December 21, 2026 | Your free service runs as before. Upgrade it, migrate your data, or export it. |
-| December 21, 2026 | Aiven powers off all remaining free services and deletes their data and backups. |
-
-Self-serve data retrieval will not be available after services are terminated on the
-retirement date.
+| December 21, 2026 | Aiven powers off all remaining free services. |
+| After December 21, 2026 | Your free service stays powered off until Aiven deletes it. You can still upgrade it to the Developer plan to keep using it. |
 
 ## Choose a migration path
+
+Your powered-off free service can't be powered on with the free plan. To migrate or
+export your data, first
+[upgrade the service to the Developer plan](#upgrade-to-the-aiven-for-mysql-developer-plan).
 
 Pick the path that matches what you need:
 
@@ -36,7 +38,7 @@ Pick the path that matches what you need:
   data stays in place and you keep the same connection details.
 - **Keep using a free database on Aiven**: create an Aiven for PostgreSQL free service
   and migrate your data to it. This changes your database engine.
-- **Take your data with you**: export your data to a file before the retirement date.
+- **Take your data with you**: export your data to a file.
 
 ## Upgrade to the Aiven for MySQL Developer plan
 
@@ -71,8 +73,7 @@ To keep a copy of your data outside Aiven, export it to a file with `mysqldump` 
 `mydumper`. For the commands and connection details, see
 [Backup and restore Aiven for MySQL® with mysqldump or mydumper](/docs/products/mysql/howto/migrate-database-mysqldump).
 
-Verify your export before the retirement date, as you will not be able to recover your
-data after this deadline.
+Verify your export before you delete your service.
 
 <RelatedPages/>
 
