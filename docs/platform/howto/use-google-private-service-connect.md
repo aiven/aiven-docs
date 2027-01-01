@@ -19,6 +19,9 @@ For consistency, Google Private Service Connect is called *privatelink*
 in Aiven tools. This applies to all clouds, including Google Cloud.
 :::
 
+For services hosted in a [BYOC](/docs/platform/concepts/byoc) custom cloud, see
+[Use Google Private Service Connect with BYOC services](/docs/platform/howto/byoc/google-private-service-connect-byoc).
+
 ## Costs
 
 Aiven bills Private Service Connect per GB of data processed through it. To check the
@@ -320,5 +323,5 @@ avn service privatelink google delete SERVICE_NAME
 
 - [Use AWS PrivateLink with Aiven services](/docs/platform/howto/use-aws-privatelinks)
 - [Use Azure Private Link with Aiven services](/docs/platform/howto/use-azure-privatelink)
+- [Use Google Private Service Connect with BYOC services](/docs/platform/howto/byoc/google-private-service-connect-byoc)
 - [Manage project VPCs](/docs/platform/howto/manage-project-vpc)
-- [avn service privatelink](/docs/tools/cli/service/privatelink)
