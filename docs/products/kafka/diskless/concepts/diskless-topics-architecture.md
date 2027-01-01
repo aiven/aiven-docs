@@ -7,6 +7,7 @@ import schemaProducerConsumer from "@site/static/images/content/figma/schema-pro
 Diskless topics extend the Apache Kafka® storage model by replacing local disk storage with cloud object storage.
 This approach reduces broker responsibilities and avoids inter-broker replication for
 diskless topics.
+Kafka brokers keep a limited cache of frequently accessed data on local disk.
 
 The architecture introduces an internal metadata service (the Batch Coordinator)
 and relies on object storage for durability and scalability.
@@ -16,7 +17,6 @@ and relies on object storage for durability and scalability.
 In diskless topics, brokers write messages in batches to object storage. Each
 batch is registered with the Batch Coordinator, which tracks its offset range and
 location. Consumers use this metadata to fetch message data directly from storage.
-Frequently accessed data may be cached on brokers to reduce latency.
 
 Apache Kafka’s partition and topic model remains unchanged. Diskless topics continue
 to support parallelism and ordering guarantees, using object storage for the data path
@@ -24,23 +24,56 @@ and the coordinator for metadata.
 
 <img src={schemaProducerConsumer} className="centered" alt="Producer and consumer flow in diskless topics" width="100%" />
 
-## Leaderless data layer
+## How data moves into tiered storage
 
-In diskless topics, partitions do not have leaders. Any broker in the cluster can
-read data from any diskless topic partition because all brokers access the same
-underlying object storage. This design eliminates inter-broker replication for diskless
-topic data and reduces operational complexity.
+The write-ahead log is a short-lived buffer.
+Data moves through three stages:
 
-Although the data path is leaderless, metadata still requires coordination. Diskless
-topics use the Batch Coordinator to manage this metadata. It tracks which data
-batches map to which offsets and where they are stored. To ensure consistency, the
-Batch Coordinator has a single leader that handles updates and preserves message order
-across the cluster.
+1. Producers write batches to a shared write-ahead log in object storage.
+   The Batch Coordinator records where each batch is stored.
+1. Aiven reads that log and builds Kafka log segments for each partition.
+   The segments are cached on broker disk.
+1. When a segment closes, Aiven uploads it to tiered storage.
+   After the upload succeeds, Aiven deletes the matching write-ahead log data
+   and Batch Coordinator metadata.
 
-To reduce costs and latency, brokers are designed to access object storage and serve
-cached data within the same availability zone (AZ). This AZ-aware affinity minimizes
-cross-zone traffic and improves performance, especially in cloud environments where
-network costs between zones can be high.
+A segment closes at 128 MiB or after 24 hours, whichever comes first.
+An open segment stays in the write-ahead log and on local disk until it closes.
+Local retention size defaults to 128 MiB.
+Local retention time matches the topic retention.
+Disk use can be higher while uploads catch up, for example after a broker
+replacement.
+`retention.ms` and `retention.bytes` apply to the full log, across local and
+remote data.
+For the limits, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
+
+## Writes and replicas
+
+Any broker can accept a write and store it in the write-ahead log.
+Brokers do not copy topic data to each other.
+The storage provider handles replication.
+
+Each partition has managed replicas.
+A managed replica is a copy of a partition on a Kafka broker.
+It keeps a local cache and serves reads for that partition.
+It builds that cache from object storage.
+When the service spans multiple availability zones and the topic has multiple
+replicas, Aiven distributes the replicas across zones.
+Only the partition leader uploads a closed segment to tiered storage.
+
+To read from a broker in the client's availability zone, set the `diskless_az`
+hint in `client.id`, or use availability zone-aware listeners.
+A local read is available when that zone has a replica for the partition.
+For the steps, see
+[Configure availability zone-aware listeners](/docs/products/kafka/howto/configure-az-aware-listeners).
+
+When a broker is replaced, the new replica rebuilds its cache from tiered storage.
+Until that replica can read older records, it returns the retriable error `OFFSET_NOT_AVAILABLE`.
+Clients that retry retriable errors request the records again.
+
+Metadata for these topics still uses the Batch Coordinator.
+For details, see [Batch Coordinator and metadata](#batch-coordinator-and-metadata).
 
 ## Role of object storage
 
@@ -55,8 +88,28 @@ To improve performance, brokers cache recently read data. When a broker fetches 
 object, it temporarily stores the data to speed up future reads—especially within the
 same availability zone.
 
-Compaction jobs merge smaller or older objects into larger ones. This improves
-trailing read efficiency and reduces the number of storage operations.
+On a diskless topic that stores data as shared objects, compaction jobs merge smaller or older objects into larger ones.
+This improves read efficiency for older data and reduces the number of storage operations.
+For diskless topics that use tiered storage, Aiven consolidates those objects into per-partition Kafka log segments.
+
+## How reads are served
+
+For diskless topics that use tiered storage, a read uses the layer that holds the offset:
+
+- Recent data is served from memory or the write-ahead log.
+- Data that was recently consolidated is served from the cache on broker disk.
+- Older data is served from tiered storage as sequential reads of per-partition Kafka log segments.
+
+The layers overlap while data moves between them.
+The earliest offset is the same on every broker, including after older segments expire from tiered storage.
+You do not need to change your consumers.
+
+## Topics that use tiered storage
+
+On services that use tiered storage for diskless topics, Aiven sets
+`remote.storage.enable` to `true` when you create a diskless topic.
+For the limits, see
+[Diskless topic limitations and behavior](/docs/products/kafka/diskless/concepts/limitations).
 
 ## Batch Coordinator and metadata
 

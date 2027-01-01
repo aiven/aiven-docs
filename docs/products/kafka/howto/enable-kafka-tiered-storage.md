@@ -120,7 +120,7 @@ To manage data retention, set default policies for tiered storage at the service
 1. Click **Save configuration** to apply your changes.
 
 You can configure retention policies from the
-[Storage usage and settings in Aiven Console](/docs/products/kafka/howto/view-kafka-storage-in-console#modify-retention-polices) page.
+[Storage usage and settings in Aiven Console](/docs/products/kafka/howto/view-kafka-storage-in-console#modify-retention-policies) page.
 
 
 ## Optional: Configure client-side parameter

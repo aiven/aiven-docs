@@ -51,7 +51,7 @@ View the current local cache details and retention policy configurations for tie
 - **Default local retention time (ms):** The current local data retention set in milliseconds
 - **Default local retention bytes:** The configured volume of data, in bytes, for local retention
 
-### Modify retention policies {#modify-retention-polices}
+### Modify retention policies {#modify-retention-policies}
 
 :::note
 You can update tiered storage retention settings only in Classic Kafka services. In
