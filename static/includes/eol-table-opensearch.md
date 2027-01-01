@@ -11,3 +11,4 @@ as such in the following table.
 | 3.3.x      | 2027-02-01   | Automatic upgrade to 3.6                 | 2027-02-01                       | 2026-01-20                      |
 | 3.6.x LTS  | Date not set | Automatic upgrade to a supported version | Date not set                     | 2026-06-23                      |
 | 3.8.x      | Date not set | Automatic upgrade to a supported version | Date not set                     | 2026-10-08                      |
+| 3.10.x     | Date not set | Automatic upgrade to a supported version | Date not set                     | To be announced                 |
