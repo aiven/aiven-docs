@@ -44,6 +44,9 @@ graph LR
     style C fill:#cfeefc
 ```
 
+To keep rarely searched data in low-cost object storage, see
+[cold storage](/docs/products/opensearch/concepts/cold-storage).
+
 ## Dynamic Disk Sizing
 
 Dynamic Disk Sizing adds capacity to both tiers
